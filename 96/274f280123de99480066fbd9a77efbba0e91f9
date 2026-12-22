@@ -1,0 +1,62 @@
+inst/spec.json
+  s_7e41f462c6e419::t_cbda6dd7860821 8-9,14-15,17-18,29,38-39,55,70-83
+README.md
+  s_7e41f462c6e419::t_68526b330e3897 35-47
+docs/cds_data.csv
+  s_7e41f462c6e419::t_1c7dd4000d1b8a 1
+  s_7e41f462c6e419::t_4c642e9b56c9c6 2-479
+process.R
+  s_7e41f462c6e419::t_4c642e9b56c9c6 22,27-40,42-54,56-61
+R/cds_data.R
+  s_7e41f462c6e419::t_68526b330e3897 11,13,17-23
+R/cds_process_report.R
+  s_7e41f462c6e419::t_2e7299ae6e9946 9-11,21-22,27-29,36-37,39-40,42-52,54-56,62-65,68-71,74-79,81-104,108-170,172-256
+  s_7e41f462c6e419::t_c035d77858577e 19-20,57-59
+  s_7e41f462c6e419::t_cbda6dd7860821 32-33,38,41,72-73
+  s_7e41f462c6e419::t_04e632fe63e914 80
+  s_7e41f462c6e419::t_dbdcec3b6def3a 105-107
+  s_7e41f462c6e419::t_e2f1e89e5cb95a 25
+man/cds_data.Rd
+  s_7e41f462c6e419::t_2479d3430426dc 14,16,20-26
+man/cds_process_report.Rd
+  s_7e41f462c6e419::t_5a88c6eb36cc9b 7,16
+  s_7e41f462c6e419::t_2479d3430426dc 12,17-19,23-26,34
+R/cds_table_parser.R
+  s_7e41f462c6e419::t_2b221a7c15c3be 1-315
+tests/testthat/test-cds_process_report.R
+  s_7e41f462c6e419::t_cbda6dd7860821 3-13,15-18,20-105,107-140,142-147
+  s_7e41f462c6e419::t_3bfa318561e33d 141
+R/cds_item_parsers.R
+  s_7e41f462c6e419::t_0a4e332fee2f26 168
+  s_7e41f462c6e419::t_1c7dd4000d1b8a 209-214
+  s_7e41f462c6e419::t_4c642e9b56c9c6 54,57
+  s_7e41f462c6e419::t_c035d77858577e 286-288
+  s_7e41f462c6e419::t_04e632fe63e914 55,250,264,272-276,278,280,285
+  s_7e41f462c6e419::t_125ed65bc48c40 134-136
+  s_7e41f462c6e419::t_64b1d4ecc46a48 291
+  s_7e41f462c6e419::t_410d256cccebe8 63
+  s_7e41f462c6e419::t_dbdcec3b6def3a 292,310
+  s_7e41f462c6e419::t_a11dbb7df45d2a 311
+  s_7e41f462c6e419::t_c6074dd5700a96 277
+  s_7e41f462c6e419::t_b5ddce3e17f561 229-232
+  s_7e41f462c6e419::t_c9f3fd7712e68b 246,259,282,290
+  s_7e41f462c6e419::t_ecd11c173e708c 1-46,49-53,56,58-62,64-78,80-82,84-111,114-125,127-133,138-146,148-167,169-173,176-199,202-205,207-208,216-227,234-240,244-245,247-249,251-258,260-262,265-270,281,293-295,297-309,312
+DESCRIPTION
+  s_7e41f462c6e419::t_e4ced0f17688ca 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "96274f280123de99480066fbd9a77efbba0e91f9",
+  "prompts": {},
+  "sessions": {
+    "s_7e41f462c6e419": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57b0471e-38e5-4c30-9da1-3eed2047b86e",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Micah <micah.iserman@gmail.com>"
+    }
+  }
+}
