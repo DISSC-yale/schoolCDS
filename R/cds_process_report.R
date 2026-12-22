@@ -6,6 +6,9 @@
 #' @param file Path to the report file (PDF, text, or JSON).
 #' @param ocr Logical; if \code{TRUE}, will use Optical Character Recognition to extract
 #' text from the file.
+#' @param alternate Path to another version of the same report (such as Optical Character
+#' Recognition results), to be used for items that are missing from \code{file}, or that have totals
+#' which only match their parts in the \code{alternate} version.
 #' @examples
 #' file <- "../../reports/text/Yale University/cds2008_2009_1.txt"
 #' if (file.exists(file)) {
@@ -13,147 +16,242 @@
 #'   values[1:10]
 #' }
 #' @return A \code{list} containing the \code{locations} of items identified in the report
-#' and the \code{values} extracted from the report.
+#' (including the \code{file} they were found in, if that is \code{alternate}, and any
+#' \code{mismatched} totals, which do not equal the sum of their parts), and the
+#' \code{values} extracted from the report. Values are \code{NA} if they are blank or are not single
+#' numbers (such as ranges) in the report. \code{year} is the starting year of the report.
 #' @export
 
-cds_process_report <- function(school, file, ocr = FALSE) {
+cds_process_report <- function(school, file, ocr = FALSE, alternate = NULL) {
   if (!file.exists(file)) stop("file does not exist", call. = FALSE)
-  text <- if (grepl("json$", file, ignore.case = TRUE)) {
-    text <- strsplit(paste(vapply(
-      jsonlite::read_json(file)$pages, "[[", "", "markdown"
-    ), collapse = "\n"), "\n+")[[1]]
-    text <- gsub("\\\\[a-z]+\\{([^}])\\}", "\\1", sub("#+\\s+", "", text))
-    table_inds <- grep("^\\|", text)
-    start <- 1L
-    last <- length(table_inds) + 1L
-    for (i in c(seq_along(table_inds)[-1L], last)) {
-      if (i == last || table_inds[i] != table_inds[i - 1L] + 1L) {
-        row_inds <- seq(table_inds[start], table_inds[i - 1L])
-        rows <- strsplit(text[row_inds], "\\s*\\|\\s*")
-        row <- character(max(vapply(rows, length, 0L)))
-        text[row_inds] <- do.call(paste, lapply(
-          as.data.frame(do.call(rbind, lapply(rows, function(r) {
-            row[seq_along(r)] <- r
-            row
-          }))),
-          function(col) {
-            len <- max(nchar(col)) + 3L
-            base <- paste(rep(" ", len), collapse = "")
-            vapply(col, function(x) {
-              xlen <- nchar(x)
-              substring(paste0(x, base), 1L, len)
-            }, "")
-          }
-        ))
-        start = i
-      }
-    }
-    text
-  } else if (grepl("pdf$", file, ignore.case = TRUE)) {
-    strsplit(paste(
-      (if (ocr) pdftools::pdf_ocr_text else pdftools::pdf_text)(file),
-      collapse = "\n"
-    ), "\n+")[[1]]
-  } else {
-    readLines(file)
-  }
-  text <- text[text != ""]
-  text_start <- paste(text[seq_len(100L)], collapse = " ")
-  if (!grepl("Address Information", text_start, fixed = TRUE)) {
+  specs <- jsonlite::read_json(system.file("spec.json", package = "schoolCDS"))
+  text <- cds_read_text(file, ocr)
+  if (!any(grepl("address information|common data set|institutional enrollment", text, ignore.case = TRUE))) {
     stop("file does not appear to be a Common Data Set report: ", file, call. = FALSE)
   }
-  if (!grepl(tolower(school), tolower(text_start), fixed = TRUE)) {
+  text_lower <- tolower(text)
+  if (!any(grepl(tolower(school), text_lower, fixed = TRUE))) {
     message("School name (", school, ") not found in ", file)
   }
-  item_starts <- grep("^\\s*[A-Z](?:\\. [A-Z]{2}|[0-9][A-Z0-9-]*)(?:[. ]|$)", text)
-  item_ids <- sub("[. ]+[^ ]*$", "", sub("^\\s+", "", unlist(regmatches(
-    text[item_starts],
-    gregexpr("^\\s*[A-Z](?:\\. [A-Z]{2}|[0-9][A-Z0-9-]*)(?:[. ]|$)", text[item_starts])
-  ))))
-  item_locations <- list()
-  section <- ""
-  item <- ""
-  for (i in seq_along(item_ids)) {
-    id <- item_ids[[i]]
-    part <- substr(id, 1L, 1L)
-    if (part != section) {
-      if (!is.null(item_locations[[part]])) next
-      if (section != "") item_locations[[section]]$end <- item_starts[[i]] - 1L
-      section <- part
-      item_locations[[section]] <- list(
-        start = item_starts[[i]],
-        end = item_starts[[i]],
-        items = list()
-      )
-    }
-    if (!grepl("[0-9]$", id)) next
-    if (item != id) {
-      item <- id
-      existing_items <- item_locations[[section]]$items
-      if (
-        id == "H1" && !is.null(existing_items[[id]]) && is.null(existing_items$H2) &&
-          !is.null(existing_items$H3)
-      ) {
-        # ignore the part of H1 that is sometimes separated by an early H3
-        item_locations[[section]]$items$H1 <- NULL
-        item_locations[[section]]$items$H3 <- NULL
-      }
-      if (!(id %in% names(item_locations[[section]]$items))) {
-        item_locations[[section]]$items[[id]] <- list(
-          start = item_starts[[i]],
-          end = item_starts[[i]]
-        )
-      }
-    }
-  }
-  item_locations <- lapply(item_locations, function(section) {
-    nitems <- length(section$items)
-    if (nitems) {
-      if (nitems > 1L) {
-        for (i in seq_len(nitems - 1L)) {
-          section$items[[i]]$end <- section$items[[i + 1L]]$start - 1L
+  alternate_text <- NULL
+  locations <- list()
+  values <- list(year = cds_find_year(text_lower, file))
+  for (section in names(specs)) {
+    for (item in names(specs[[section]]$items)) {
+      result <- cds_extract_item(school, text, item, text_lower)
+      checks <- cds_check_sums(item, result$values)
+      if (!is.null(alternate) && file.exists(alternate) && (!length(result$values) || !all(checks))) {
+        if (is.null(alternate_text)) alternate_text <- cds_read_text(alternate, ocr)
+        other <- cds_extract_item(school, alternate_text, item)
+        other_checks <- cds_check_sums(item, other$values)
+        if (
+          !length(result$values) && length(other$values) ||
+            sum(other_checks) > sum(checks) && sum(!other_checks) <= sum(!checks)
+        ) {
+          result <- c(other, file = alternate)
         }
       }
-      section$items[[nitems]]$end <- section$end
+      if (is.null(result)) {
+        message("failed to locate ", item, " in ", file)
+      } else {
+        locations[[section]]$items[[item]] <- c(
+          result[names(result) != "values"],
+          list(mismatched = names(which(!cds_check_sums(item, result$values))))
+        )
+      }
+      slots <- structure(as.list(rep(NA_real_, length(cds_slots[[item]]))), names = cds_slots[[item]])
+      slots[names(result$values)] <- result$values
+      names(slots) <- paste(item, names(slots), sep = "_")
+      values <- c(values, slots)
     }
-    section
-  })
-  specs <- jsonlite::read_json(system.file("spec.json", package = "schoolCDS"))
-  list(
-    locations = item_locations,
-    values = c(
-      year = as.integer(regmatches(
-        text_start, gregexpr("(?:20[012]|199)\\d", text_start)
-      )[[1L]][[1L]]),
-      as.list(unlist(lapply(names(specs), function(section) {
-        spec <- specs[[section]]
-        lapply(names(spec$items), function(item) {
-          locs <- item_locations[[section]]$items[[item]]
-          if (is.null(locs)) {
-            stop("failed to locate ", item)
-          }
-          parser <- cds_item_parsers[[item]]
-          if (!is.null(parser)) {
-            part <- text[seq(locs$start, locs$end)]
-            part <- gsub("­", " ", part)
-            part <- part[!grepl(paste(c(
-              "^(?:CDS[^ ]+)?\\s+(?:P\\s*a\\s*g\\s*e\\s*\\|\\s*)?\\d+(?: of \\d+)?$",
-              "Common Data Set",
-              school,
-              "^\\s*[^0-9]?\\s*\\d+\\s*[^0-9]?\\s*$",
-              "^\\s*\\*",
-              "[A-Z][a-z]+\\s{1,2}\\d{1,2},\\s\\d{4}$"
-            ), collapse = "|"), part)]
-            part <- sub(
-              "\\(?(?:row|page)[ |+-]\\d+[ +-]*(?:of|row|page)?\\s*\\d*\\)?\\s*$", "", part,
-              ignore.case = TRUE
-            )
-            values <- cds_item_parsers[[item]](part)
-            names(values) <- paste(item, names(values), sep = "_")
-            values
-          }
-        })
-      })))
+  }
+  if (!length(locations)) stop("failed to locate any items in ", file, call. = FALSE)
+  list(locations = locations, values = values)
+}
+
+# Locates an item, and parses its lines after removing page headers and footers.
+cds_extract_item <- function(school, text, item, text_lower = tolower(text)) {
+  location <- cds_locate_item(text_lower, item)
+  if (is.null(location)) {
+    return(NULL)
+  }
+  lines <- seq(location$start, location$end)
+  is_noise <- grepl(paste(c(
+    "^[^\\w$]*(?:cds[^ ]*)?\\s*(?:p\\s*a\\s*g\\s*e\\s*\\|?\\s*)?(?!0\\b)\\d{1,3}(?: of \\d+)?\\W*$",
+    "\\bpage\\s+[a-z]?-?\\d+(?:\\s+of\\s+\\d+)?\\s*$",
+    "common data set(?! question| item)",
+    paste0("^\\W*", tolower(school)),
+    "https?://|www\\.",
+    "\\bpage\\s+\\d+\\s+of\\s+\\d+\\s",
+    "^\\s*\\d{1,2}/\\d{1,2}/\\d{2,4}\\s.*\\bcds\\b",
+    "^\\s*(?:\\d{1,3}\\s+)?[a-z]*/?\\d{1,2}/\\d{1,2}/\\d{2,4}\\s*\\d*\\s*$",
+    "^\\W*(?:last )?(?:updated?|revised)\\b",
+    "(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* (?:\\d{1,2}, )?\\d{4}\\s*\\d*$"
+  ), collapse = "|"), text_lower[lines], perl = TRUE)
+  values <- cds_item_parsers[[item]](text[lines[!is_noise]])
+  c(location, list(values = values[names(values) %in% cds_slots[[item]]]))
+}
+
+# Checks each reported total against its parts, where both are present.
+cds_check_sums <- function(item, values) {
+  groups <- paste(rep(c("men", "women", "other"), each = 2L), c("full", "part"), sep = "_")
+  parts <- if (item == "B1") {
+    c(
+      unlist(lapply(groups, function(g) {
+        structure(list(
+          paste(g, c("new", "first", "other"), "undergrad", sep = "_"),
+          paste(g, c("degree", "credit"), "undergrad", sep = "_"),
+          paste(g, c("new", "other"), "professional", sep = "_"),
+          paste(g, c("new", "other", "credit"), "grad", sep = "_"),
+          paste(g, "total", c("undergrad", "professional", "grad"), sep = "_")
+        ), names = paste(g, c("degree_undergrad", "total_undergrad", "total_professional", "total_grad", "total"), sep = "_"))
+      }), FALSE),
+      list(
+        undergrad = paste0(groups, "_total_undergrad"),
+        grad = paste0(groups, "_total_", rep(c("professional", "grad"), each = 6L)),
+        total = c("undergrad", "grad")
+      )
     )
-  )
+  } else if (item == "H1") {
+    unlist(lapply(c("need", "non_need"), function(type) {
+      structure(list(
+        paste0(type, "_scholarship_", c("federal", "state", "institutional", "external")),
+        paste0(type, "_self_", c("loan", "federal", "other"))
+      ), names = paste0(type, c("_scholarship_total", "_self_total")))
+    }), FALSE)
+  }
+  parts <- parts[names(parts) %in% names(values)]
+  parts <- parts[vapply(parts, function(p) any(p %in% names(values)), TRUE)]
+  vapply(names(parts), function(total) {
+    found <- unlist(values[names(values) %in% parts[[total]]])
+    # professional programs are not always included with graduate
+    sums <- c(sum(found), if (total == "grad") sum(found[!grepl("professional", names(found), fixed = TRUE)]))
+    any(abs(sums - values[[total]]) < 4)
+  }, TRUE)
+}
+
+# Reads in lines of text, standardized to single-width characters.
+cds_read_text <- function(file, ocr = FALSE) {
+  text <- if (grepl("json$", file, ignore.case = TRUE)) {
+    cds_read_markdown(file)
+  } else if (grepl("pdf$", file, ignore.case = TRUE)) {
+    unlist(strsplit((if (ocr) pdftools::pdf_ocr_text else pdftools::pdf_text)(file), "\n", fixed = TRUE))
+  } else {
+    readLines(file, warn = FALSE, encoding = "UTF-8")
+  }
+  text <- gsub("[\u2010-\u2015\u2212\u2796\u00ad]", "-", enc2utf8(text))
+  text <- gsub("[\u2018\u2019\u02bc]", "'", gsub("[\u201c\u201d]", '"', text))
+  text <- gsub("\ufb01", "fi", gsub("\ufb00", "ff", gsub("\ufb03", "ffi", text)))
+  text <- gsub("[^ -~]", " ", text)
+  text[grepl("[^ ]", text)]
+}
+
+# Finds the lines containing an item's table, based on a line within the table (anchor).
+cds_locate_item <- function(text, item) {
+  patterns <- list(
+    B1 = c(
+      start = "^\\W*(?:cds[ -]*)?b1\\b|institutional enrollment",
+      anchor = "other first[- ]|degree[- ]+seeking,? first",
+      end = "racial|^\\W*(?:cds[ -]*)?b3\\b"
+    ),
+    G1 = c(
+      start = "^\\W*(?:cds[ -]*)?g1\\b|full[- ]time,? tuition,? (?:and )?(?:required )?fees",
+      anchor = "in[- ]+district|(?:private|public) institution|undergraduates?\\s*$",
+      end = "^\\W*(?:cds[ -]*)?g2\\b|credits per term"
+    ),
+    G5 = c(
+      start = "^\\W*(?:cds[ -]*)?g5\\b|estimated expenses|residents\\s+commuters|commuters\\s+commuters",
+      anchor = "books",
+      end = "^\\W*(?:cds[ -]*)?g6\\b|per[- ]credit"
+    ),
+    H1 = c(
+      start = "^\\W*(?:cds[ -]*)?h1\\b|aid awarded to enrolled",
+      anchor = "total scholarships|student loans",
+      end = "^\\W*(?:cds[ -]*)?h2a?\\b|number of enrolled|awarded aid"
+    )
+  )[[item]]
+  hits <- lapply(patterns, grep, text, perl = TRUE)
+  for (anchor in hits$anchor) {
+    start <- hits$start[hits$start <= anchor]
+    if (length(start) && anchor - start[[length(start)]] < 70L) {
+      # start from the first mention in a continuous set
+      from <- length(start)
+      while (from > 1L && start[[from]] - start[[from - 1L]] < 45L) from <- from - 1L
+      end <- hits$end[hits$end > anchor]
+      return(list(
+        start = start[[from]],
+        end = min(if (length(end)) end[[1L]] - 1L else length(text), anchor + 150L)
+      ))
+    }
+  }
+  NULL
+}
+
+# Finds the starting year by agreement between the file name, the B1 reporting date, and titles,
+# any of which may be left over from another year.
+cds_find_year <- function(text, file) {
+  text <- gsub("\\s+", " ", paste(text, collapse = " "))
+  first_years <- function(pattern, x) {
+    found <- regmatches(x, gregexpr(pattern, x, perl = TRUE))[[1L]]
+    digits <- gsub("[^0-9]", "", found)
+    start <- as.integer(substring(digits, 1L, nchar(digits) - 2L))
+    # years are either 2 or 4 digits, and should be consecutive
+    start <- ifelse(start > 9999L, start %/% 100L, start)
+    start <- start[which((start + 1L) %% 100L == as.integer(substring(digits, nchar(digits) - 1L)))]
+    ifelse(start < 100L, start + ifelse(start > 90L, 1900L, 2000L), start)
+  }
+  pair <- "(?:19|20)\\d\\d ?[-/] ?(?:19|20)?\\d\\d(?!\\d)"
+  name <- gsub("%20", " ", basename(file), fixed = TRUE)
+  from_name <- first_years("(?<!\\d)(?:19|20)\\d\\d[-_ ]*(?:19|20)?\\d\\d(?!\\d)", name)
+  if (!length(from_name)) from_name <- first_years("(?<!\\d)\\d\\d[-_ ]?\\d\\d(?!\\d)", name)
+  date <- regmatches(text, regexpr("reporting date or as of [a-z]+ \\d*,? ?\\d{4}", text))
+  titles <- table(first_years(paste0(
+    "(?:common data set|\\bcds)[^a-z0-9]{0,6}", pair, "|", pair, "[^a-z0-9]{0,6}common data set"
+  ), gsub("(?:of|for|fall|academic|year) ", "", text)))
+  if (!length(titles)) titles <- table(first_years(pair, text))
+  candidates <- as.integer(c(
+    if (length(from_name)) from_name[[1L]],
+    if (length(date)) sub("^.*(\\d{4})$", "\\1", date),
+    if (length(titles)) names(titles)[[which.max(titles)]]
+  ))
+  if (!length(candidates)) {
+    return(NA_integer_)
+  }
+  candidates[[which.max(tabulate(match(candidates, candidates), length(candidates)))]]
+}
+
+# Reads in Mistral results, with markdown tables converted to aligned text.
+cds_read_markdown <- function(file) {
+  text <- unlist(strsplit(vapply(
+    jsonlite::read_json(file)$pages, "[[", "", "markdown"
+  ), "\n+"))
+  # some values are in LaTeX, with spaces between characters
+  text <- gsub("<br>", " ", sub("^#+\\s+", "", text), fixed = TRUE)
+  text <- gsub("\\\\[a-z]+\\s?(?=\\{)|[{}]|\\\\(?=[$%])", "", text, perl = TRUE)
+  text <- gsub("(?<=[0-9,]) (?=[0-9,]+(?:[ $|]|$))|(?<=[0-9]) (?=, ?[0-9])", "", text, perl = TRUE)
+  is_table <- grepl("^\\|", text)
+  is_divider <- is_table & grepl("--", text, fixed = TRUE) & !grepl("[A-Za-z0-9]", text)
+  text <- text[!is_divider]
+  table_lines <- which(is_table[!is_divider])
+  for (rows in split(table_lines, cumsum(c(1L, diff(table_lines)) != 1L))) {
+    cells <- strsplit(sub("^\\|\\s*", "", text[rows]), "\\s*\\|\\s*")
+    text[rows] <- ""
+    for (column in seq_len(max(lengths(cells)))) {
+      values <- vapply(cells, function(r) if (length(r) < column) "" else r[[column]], "")
+      text[rows] <- paste0(text[rows], values, strrep(" ", max(nchar(values)) - nchar(values) + 3L))
+    }
+  }
+  # sets of totals are sometimes separated from their labels
+  is_value <- grepl("^[0-9][0-9,]*\\s*$", text)
+  starts <- which(is_value & !c(FALSE, is_value[-length(is_value)]))
+  for (start in starts) {
+    n <- match(FALSE, c(is_value, FALSE)[-seq_len(start)])
+    labels <- start - rev(seq_len(n))
+    if (n > 1L && labels[[1L]] > 0L && all(grepl("^[^0-9]*\\btotal\\b[^0-9]*$", text[labels], ignore.case = TRUE))) {
+      values <- seq(start, start + n - 1L)
+      text[labels] <- paste0(text[labels], "    ", text[values])
+      text[values] <- ""
+    }
+  }
+  text
 }

@@ -4,19 +4,26 @@
 \alias{cds_process_report}
 \title{Process a CDS Report}
 \usage{
-cds_process_report(school, file, ocr = FALSE)
+cds_process_report(school, file, ocr = FALSE, alternate = NULL)
 }
 \arguments{
 \item{school}{Name of the school, to be checked for in the document.}
 
-\item{file}{Path to the PDF report.}
+\item{file}{Path to the report file (PDF, text, or JSON).}
 
 \item{ocr}{Logical; if \code{TRUE}, will use Optical Character Recognition to extract
 text from the file.}
+
+\item{alternate}{Path to another version of the same report (such as Optical Character
+Recognition results), to be used for items that are missing from \code{file}, or that have totals
+which only match their parts in the \code{alternate} version.}
 }
 \value{
 A \code{list} containing the \code{locations} of items identified in the report
-and the \code{values} extracted from the report.
+(including the \code{file} they were found in, if that is \code{alternate}, and any
+\code{mismatched} totals, which do not equal the sum of their parts), and the
+\code{values} extracted from the report. Values are \code{NA} if they are blank or are not single
+numbers (such as ranges) in the report. \code{year} is the starting year of the report.
 }
 \description{
 Extract data from a CDS PDF report.
@@ -24,7 +31,7 @@ Extract data from a CDS PDF report.
 \examples{
 file <- "../../reports/text/Yale University/cds2008_2009_1.txt"
 if (file.exists(file)) {
-  values <- cds_process_report("Yale University", file)
+  values <- cds_process_report("Yale University", file)$values
   values[1:10]
 }
 }

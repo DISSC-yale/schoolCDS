@@ -19,58 +19,45 @@ for (file in list.files("reports/mistral", recursive = TRUE, full.names = TRUE))
   out_file <- sub("mistral", "mistral_text", sub("json", "md", file))
   dir.create(dirname(out_file), FALSE)
   write(paste(vapply(
-      jsonlite::read_json(file)$pages, "[[", "", "markdown"
+    jsonlite::read_json(file)$pages, "[[", "", "markdown"
   ), collapse = "\n"), out_file)
 }
 
 # process reports
-mistrel_ocr <- FALSE
-manifests <- list.files(source_dir, "manifest", recursive = TRUE, full.names = TRUE)
-process_log <- list()
-processed <- list()
-for (manifest_file in manifests) {
-  manifest <- jsonlite::read_json(manifest_file)
-  school_dir <- sub("record", if (mistrel_ocr) "mistral" else "text", dirname(manifest_file))
-  school <- basename(school_dir)
-  process_log[[school]] <- list()
-  for (file in names(manifest)) {
-    info <- manifest[[file]]
-    path <- paste0(school_dir, "/", sub(
-      "pdf$", if (mistrel_ocr) "json" else "txt", file, ignore.case = TRUE
-    ))
-    if (is.null(process_log[[school]][[info$md5]])) {
-      if (file.exists(path)) {
-        message("trying ", path)
-        report <- tryCatch(
-          cds_process_report(school, path),
-          error = function(e) e$message
-        )
-        if (is.list(report)) {
-          processed[[info$md5]] <- c(
-            school = school,
-            source = info$url,
-            md5 = info$md5,
-            retrieved = info$retrieved,
-            processed = date(),
-            report$values
-          )
-          process_log[[school]][[info$md5]] <- list(
-            file = file,
-            items = report$locations,
-            values = processed[[info$md5]]
-          )
-        } else {
-          message("failed to process ", school, " file ", file, ": ", report)
-          process_log[[school]][[info$md5]] <- paste("failed:", report)
-        }
-      } else {
-        message("file doesn't exist: ", file)
-        process_log[[school]][[info$md5]] <- "not found"
-      }
-    }
+reports <- do.call(rbind, lapply(
+  list.files(source_dir, "manifest", recursive = TRUE, full.names = TRUE), function(manifest_file) {
+    school <- basename(dirname(manifest_file))
+    manifest <- jsonlite::read_json(manifest_file)
+    do.call(rbind, lapply(names(manifest), function(file) {
+      data.frame(
+        school = school,
+        source = manifest[[file]]$url,
+        md5 = manifest[[file]]$md5,
+        retrieved = manifest[[file]]$retrieved,
+        text = file.path(source_dir, "text", school, sub("pdf$", "txt", file, ignore.case = TRUE)),
+        mistral = file.path(source_dir, "mistral", school, sub("pdf$", "json", file, ignore.case = TRUE))
+      )
+    }))
   }
-}
+))
+reports <- reports[!duplicated(reports[c("school", "md5")]) & file.exists(reports$text), ]
+cluster <- parallel::makeCluster(max(1L, parallel::detectCores() - 2L))
+process_log <- parallel::parLapplyLB(cluster, split(reports, seq_len(nrow(reports))), function(report) {
+  tryCatch(
+    schoolCDS::cds_process_report(report$school, report$text, alternate = report$mistral),
+    error = function(e) e$message
+  )
+}, chunk.size = 1L)
+parallel::stopCluster(cluster)
+names(process_log) <- reports$text
+failed <- vapply(process_log, is.character, TRUE)
+for (file in reports$text[failed]) message("failed to process ", file, ": ", process_log[[file]])
 
-cds_data <- do.call(rbind, unname(lapply(processed, as.data.frame)))
+cds_data <- cbind(
+  reports[!failed, c("school", "source", "md5", "retrieved")],
+  processed = date(),
+  do.call(rbind, unname(lapply(process_log[!failed], function(report) as.data.frame(report$values))))
+)
+rownames(cds_data) <- NULL
 save(cds_data, file = "data/cds_data.rda", compress = "xz")
 write.csv(cds_data, "docs/cds_data.csv", row.names = FALSE)

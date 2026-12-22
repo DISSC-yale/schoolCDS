@@ -11,12 +11,19 @@ A few columns contain metadata:
   \item{school}{Name of the school.}
   \item{source}{URL of the original PDF file.}
   \item{md5}{MD5 hash of the original PDF file.}
-  \item{retieved}{Date downloaded.}
+  \item{retrieved}{Date downloaded.}
   \item{processed}{Date processed.}
-  \item{year}{Year of the report.}
+  \item{year}{Starting year of the report (e.g., 2023 for 2023-2024).}
 }
 The rest are named first by section and item number (e.g., B1), then by a combination
 of levels such as the part, column name, and row name from the original table.
+
+Values are as printed in each report, even where a report's totals do not match its parts.
+They are \code{NA} where a report is blank, or gives something other than a single number
+(such as a range). Totals are only included if they are in the report.
+
+Years refer to the report rather than to each value: Costs (G1 and G5) are generally for the
+following academic year, and financial aid (H1) may be for the previous academic year.
 }
 \usage{
 cds_data

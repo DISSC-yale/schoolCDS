@@ -32,4 +32,16 @@ to extract text from the PDF reports, and save results to [reports/mistral](repo
 python process_mistral.py
 ```
 
-This is an experimental alternative to using the texts directly, or other OCR methods.
+These are used as an alternate version of each report: values come from the text of the PDFs, unless an
+item is missing from that text, or its totals only match their parts in the Mistral version. This can also
+be done for individual reports:
+
+```R
+report <- cds_process_report(
+  "Yale University", "reports/text/Yale University/cds2008_2009_1.txt",
+  alternate = "reports/mistral/Yale University/cds2008_2009_1.json"
+)
+
+# totals that do not match their parts, which may be worth checking
+report$locations$H$items$H1$mismatched
+```

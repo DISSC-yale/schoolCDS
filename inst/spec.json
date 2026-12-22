@@ -5,15 +5,17 @@
       "B1": {
         "label": "Enrollment by Sex",
         "slot_parts": [
-          {"men": "Men", "women": "Women"},
-          {"undergrad": "Undergraduate", "grad": "Graduate"},
+          {"men": "Men", "women": "Women", "other": "Another or unreported gender"},
+          {"full": "Full-time", "part": "Part-time"},
           {
             "new": "Degree-seeking, first-time",
             "first": "Other first-year, degree-seeking",
             "other": "All other degree-seeking",
-            "credit": "All other enrolled in credit sources",
+            "degree": "Total degree-seeking",
+            "credit": "All other enrolled in credit courses",
             "total": "All students"
-          }
+          },
+          {"undergrad": "Undergraduate", "professional": "First-professional", "grad": "Graduate"}
         ]
       }
     }
@@ -24,7 +26,7 @@
       "G1": {
         "label": "Undergraduate Tuition",
         "slot_parts": [
-          {"first_year": "First-Year", "undergraduate": "Undergraduate"},
+          {"first_year": "First-Year", "undergrad": "Undergraduate"},
           {"private": "Private institution", "public": "Public Institution", "non_resident": "Non-Resident Alien"},
           {
             "district": "In-district",
@@ -33,7 +35,8 @@
             "fees": "Required Fees",
             "food_room": "Room and Board",
             "room": "Housing only",
-            "food": "Board only"
+            "food": "Board only",
+            "total": "Comprehensive tuition and room and board fee"
           }
         ]
       },
@@ -49,6 +52,7 @@
             "book_supplies": "Books and supplies",
             "room": "Housing only",
             "food": "Board only",
+            "room_food": "Room and board total",
             "transport": "Transportation",
             "other": "Other expenses"
           }
@@ -63,8 +67,20 @@
         "label": "Amount Awarded",
         "slot_parts": [
           {"need": "Need-Based", "non_need": "Non-Need-Based"},
-          {"scholarship": "Scholarship/Grant", "self": "Self-Help"},
-          {"parent_load": "Parent Loans", "waiver": "Tuition Waivers", "athletic": "Athletic Awards"}
+          {
+            "scholarship_federal": "Federal scholarships/grants",
+            "scholarship_state": "State scholarships/grants",
+            "scholarship_institutional": "Institutional scholarships/grants",
+            "scholarship_external": "Scholarships/grants from external sources",
+            "scholarship_total": "Total scholarships/grants",
+            "self_loan": "Student loans",
+            "self_federal": "Federal work-study",
+            "self_other": "State and other work-study",
+            "self_total": "Total self-help",
+            "parent_loan": "Parent loans",
+            "waiver": "Tuition waivers",
+            "athletic": "Athletic awards"
+          }
         ]
       }
     }
