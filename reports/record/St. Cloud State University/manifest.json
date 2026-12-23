@@ -1,0 +1,50 @@
+{
+  "fall-2018-new-student-enrollment.pdf": {
+    "url": "https://www.stcloudstate.edu/_files/documents/_archive/enrollment/new-student/fall-2018-new-student-enrollment.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "cds_2025-2026.pdf": {
+    "url": "https://www.stcloudstate.edu/air/_files/documents/common-data-sets/cds_2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:32:29 2026",
+    "md5": "c42a69d1818903b68b9e1fdbf7d77c41",
+    "removed": false
+  },
+  "cds-2024-2025.pdf": {
+    "url": "https://www.stcloudstate.edu/air/_files/documents/common-data-sets/cds-2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:32:31 2026",
+    "md5": "a78ed985c7e94066b9456ffc4a29ec5d",
+    "removed": false
+  },
+  "cds-2023-2024.pdf": {
+    "url": "https://www.stcloudstate.edu/air/_files/documents/common-data-sets/cds-2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:32:32 2026",
+    "md5": "bb83ff2c0a76dd0fddfb2c235809e636",
+    "removed": false
+  },
+  "cds-2022-2023.pdf": {
+    "url": "https://www.stcloudstate.edu/air/_files/documents/common-data-sets/cds-2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:32:33 2026",
+    "md5": "67755d8e7f2c9437e90b60777a0c8f3e",
+    "removed": false
+  },
+  "cds-2021-2022.pdf": {
+    "url": "https://www.stcloudstate.edu/air/_files/documents/common-data-sets/cds-2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:32:34 2026",
+    "md5": "378ccf1680230dbb99070d9bf415d0a2",
+    "removed": false
+  },
+  "cds-2020-2021.pdf": {
+    "url": "https://www.stcloudstate.edu/air/_files/documents/common-data-sets/cds-2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:32:35 2026",
+    "md5": "a4048cfac7cde8f672c9e4bc25a5ef25",
+    "removed": false
+  },
+  "cds-2004-2005.pdf": {
+    "url": "https://www.stcloudstate.edu/_files/documents/_archive/cds-2004-2005.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

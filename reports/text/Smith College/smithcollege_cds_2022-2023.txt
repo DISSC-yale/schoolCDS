@@ -1,0 +1,114 @@
+G. ANNUAL EXPENSES
+
+G0                   Please provide the URL of your institution’s net price calculator:
+
+
+                     Provide 2023-2024 academic year costs of attendance for the following categories that are applicable to your institution.
+
+X                    Check here if your institution's 2023-2024 academic year costs of attendance are not available at this time and provide an approximate date (i.e., month/day) when your institution's final 2023-2024 academic year costs of attendance will be available:
+
+
+                     Mid-December
+
+G1                   Undergraduate full-time tuition, required fees, room and board
+                     List the typical tuition, required fees, and room and board for a full-time undergraduate student for the FULL 2023-2024 academic year. (30 semester hours or 45 quarter hours for institutions that derive annual tuition by multiplying credit hour cost by number of credits).
+                     •A full academic year refers to the period of time generally extending from September to June; usually equated to two semesters, two trimesters, three quarters, or the period covered by a four-one-four plan.
+                     • Room and board is defined as double occupancy and 19 meals per week or the maximum meal plan.
+                     • Required fees include only charges that all full-time students must pay that are not included in tuition (e.g., registration, health, or activity fees.)
+                     • Do not include optional fees (e.g., parking, laboratory use).
+
+G1                                                                                                                                               First-Year   Undergraduates
+                     PRIVATE INSTITUTIONS
+                     Tuition:
+                     PUBLIC INSTITUTIONS
+                     Tuition: In-district
+                     Tuition: In-state (out-of-district):
+                     Tuition: Out-of-state:
+                     Tuition: Non-resident
+                     FOR ALL INSTITUTIONS
+                     Required Fees
+                     Room and Board (on-campus):
+                     Room Only (on-campus):
+                     Board Only (on-campus meal plan):
+
+                     Comprehensive tuition and room and board fee (if your college cannot provide separate tuition and room and board fees):
+
+                     Other:
+
+                                                                                                                                                              Minimum                      Maximum
+G2                   Number of credits per term a student can take for the stated full-time tuition.                                                          12.0                         24.0
+
+                                                                                                                                                              Yes                          No
+G3                   Do tuition and fees vary by year of study (e.g., sophomore, junior, senior)?                                                                                          X
+G4                   Do tuition and fees vary by undergraduate instructional program?                                                                                                      X
+                     If yes, what percentage of full-time undergraduates pay more than the tuition and fees reported in G1?
+
+G5                   Provide the estimated expenses for a typical full-time undergraduate student:
+                                                                                                                                                 Residents    Commuters (living at home)   Commuters (not living at home)
+                     Books and supplies:
+                     Room only:
+                     Board only:
+                     Room and board total*
+                     Transportation:
+                     Other expenses:
+                     * If your college cannot provide separate room and board figures for commuters not living at home
+
+G6                   Undergraduate per-credit-hour charges (tuition only):
+                     PRIVATE INSTITUTIONS:
+                     PUBLIC INSTITUTIONS:
+                     In-district:
+                     In-state (out-of-district):
+                     Out-of-state:
+                     NONRESIDENTS:
+I. INSTRUCTIONAL FACULTY AND CLASS SIZE
+
+I-1.                                      Please report the number of instructional faculty members in each category for Fall 2022. Include faculty who are on your institution’s payroll on the census date your institution uses for IPEDS/AAUP.
+                                          The following definition of full-time instructional faculty is used by the American Association of University Professors (AAUP) in its annual Faculty Compensation Survey (the part time definitions are not used by AAUP). Instructional Faculty is defined as those members of the instructional-research staff whose major regular assignment is instruction, including those with released time for research. Use the chart below to determine inclusions and exclusions:
+                                                                                                                                                                                                                                                                                                                      Full-time   Part-time
+                                          A                                                                                            Instructional faculty in preclinical and clinical medicine, faculty who are not paid (e.g., those who donate their services or are in the military), or research-only faculty, post-doctoral fellows, or pre-doctoral fellows                                                       Exclude     Include only if they teach one or more non-clinical credit courses
+                                          B                                                                                            Administrative officers with titles such as dean of students, librarian, registrar, coach, and the like, even though they may devote part of their time to classroom instruction and may have faculty status                                                       Exclude     Include if they teach one or more non-clinical credit courses
+                                          C                                                                                            Other administrators/staff who teach one or more non-clinical credit courses even though they do not have faculty status                                                       Exclude     Include
+                                          D                                                                                            Undergraduate or graduate students who assist in the instruction of courses, but have titles such as teaching assistant, teaching fellow, and the like                                                       Exclude     Exclude
+                                          E                                                                                            Faculty on sabbatical or leave with pay                                                                                                                                        Include     Exclude
+                                          F                                                                                            Faculty on leave without pay                                                                                                                                                   Exclude     Exclude
+                                          G                                                                                            Replacement faculty for faculty on sabbatical leave or leave with pay                                                                                                          Exclude     Include
+
+                                          Full-time instructional faculty:faculty employed on a full-time basis for instruction (including those with released time for research)
+                                          Part-time instructional faculty:Adjuncts and other instructors being paid solely for part-time classroom instruction. Also includes full-time faculty teaching less than two semesters, three quarters, two trimesters, or two four-month sessions. Employees who are not considered full-time instruction faculty but who teach one or more non-clinical credit courses may be counted as part-time faculty.
+                                          Minority faculty:includes faculty who designate themselves as Black, non-Hispanic; American Indian or Alaska Native; Asian, Native Hawaiian or other Pacific Islander, or Hispanic.
+                                          Doctorate: includes such degrees as Doctor of Philosophy, Doctor of Education, Doctor of Juridical Science, and Doctor of Public Health in any field such as arts, sciences, education, engineering, business, and public administration. Also includes terminal degrees formerly designated as “first professional,” including dentistry (DDS or DMD), medicine (MD), optometry (OD), osteopathic medicine (DO), pharmacy (DPharm or BPharm), podiatric medicine (DPM), veterinary medicine (DVM), chiropractic (DC or DCM), or law (JD).
+                                          Terminal master’s degree: a master’s degree that is considered the highest degree in a field: example, M. Arch (in architecture) and MFA (master of fine arts in art or theater).
+
+I-1.                                                                                                                                                                                                                                                                                                      Full-Time   Part-Time   Total
+                                          A                                                                                            Total number of instructional faculty                                                                                                                              296.0       17.0        313
+                                          B                                                                                            Total number who are members of minority groups                                                                                                                    72.0        4.0         76
+                                          C                                                                                            Total number who are women                                                                                                                                         185.0       9.0         194
+                                          D                                                                                            Total number who are men                                                                                                                                           111.0       8.0         119
+                                          E                                                                                            Total number who are nonresidents (international)                                                                                                                  23.0        0.0         23
+                                          F                                                                                            Total number with doctorate, or other terminal degree                                                                                                              294.0       10.0        304
+                                          G                                                                                            Total number whose highest degree is a master’s but not a terminal master’s                                                                                    1.0         3.0         4
+                                          H                                                                                            Total number whose highest degree is a bachelor’s                                                                                                                1.0         4.0         5
+                                          I                                                                                            Total number whose highest degree is unknown or other (Note: Items f, g, h, and i must sum up to item a.)                                                          0.0         0.0         0
+                                          J                                                                                            Total number in stand-alone graduate/professional programs in which faculty teach virtually only graduate-level students                                           0.0         0.0         0.0
+
+I-2.                                      Student to Faculty Ratio
+                                          Report the Fall 2022 ratio of full-time equivalent students (full-time plus 1/3 part time) to full-time equivalent instructional faculty (full time plus 1/3 part time). In the ratio calculations, exclude both faculty and students in stand-alone graduate or professional programs such as medicine, law, veterinary, dentistry, social work, business, or public health in which faculty teach virtually only graduate level students.
+                                          • Do not count undergraduate or graduate student teaching assistants as faculty.
+
+                                          Fall 2022 Student to Faculty ratio                                                                                                                                                                                                                      to 1    (based on               students
+                                                                                                                                                                                                                                                                                                          and         302.0       faculty).
+I-3.                                      Undergraduate Class Size
+                                          In the table below, please use the following definitions to report information about the size of classes and class sections offered in the Fall 2022 term.
+                                          • Please include classes that have been moved online in response to the COVID-19 pandemic.
+                                          Class Sections: A class section is an organized course offered for credit, identified by discipline and number, meeting at a stated time or times in a classroom or similar setting, and not a subsection such as a laboratory or discussion session. Undergraduate class sections are defined as any sections in which at least one degree-seeking undergraduate student is enrolled for credit. Exclude distance learning classes and noncredit classes and individual instruction such as dissertation or thesis research, music instruction, or one-to-one readings. Exclude students in independent study, co-operative programs, internships, foreign language taped tutor sessions, practicums, and all students in one-on-one classes. Each class section should be counted only once and should not be duplicated because of course catalog cross-listings.
+                                          Class Subsections: A class subsection includes any subsection of a course, such as laboratory, recitation, and discussion subsections that are supplementary in nature and are scheduled to meet separately from the lecture portion of the course. Undergraduate subsections are defined as any subsections of courses in which degree-seeking undergraduate students enrolled for credit. As above, exclude noncredit classes and individual instruction such as dissertation or thesis research, music instruction, or one-to-one readings. Each class subsection should be counted only once and should not be duplicated because of cross-listings.
+                                          Using the above definitions, please report for each of the following class-size intervals the number of class sections and class subsections offered in Fall 2022. For example, a lecture class with 800 students who met at another time in 40 separate labs with 20 students should be counted once in the “100+” column in the class section column and 40 times under the “20-29” column of the class subsections table.
+
+                                          Number of Class Sections with Undergraduates Enrolled
+
+                                          Undergraduate Class Size (provide numbers)
+                                                                                                                                                                                                                                                                  2-9     10-19   20-29   30-39   40-49   50-99       100+        Total
+                                          CLASS SECTIONS                                                                                                                                                                                                          115.0   310.0   125.0   39.0    11.0    15.0        1.0         616
+
+                                                                                                                                                                                                                                                                  2-9     10-19   20-29   30-39   40-49   50-99       100+        Total
+                                          CLASS SUB-SECTIONS                                                                                                                                                                                                                                                                      0

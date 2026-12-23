@@ -1,0 +1,50 @@
+{
+  "CDS_2020-2021__0.pdf": {
+    "url": "https://www.uvawise.edu/sites/default/files/attachments/pages/2021-09/CDS_2020-2021__0.pdf",
+    "retrieved": "Tue Dec 22 19:36:35 2026",
+    "md5": "f1664471e8c6cd8e09d986a4dec14908",
+    "removed": false
+  },
+  "cds_2021-2022.pdf": {
+    "url": "https://www.uvawise.edu/sites/default/files/attachments/pages/2025-01/cds_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:36:37 2026",
+    "md5": "ad11889979949746edccbb220bca84df",
+    "removed": false
+  },
+  "cds%202022-2023.pdf": {
+    "url": "https://www.uvawise.edu/sites/default/files/attachments/pages/2025-01/cds%202022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:36:38 2026",
+    "md5": "9ab36dde0acd814c07f7cdb261160599",
+    "removed": true
+  },
+  "cds%202023-2024.pdf": {
+    "url": "https://www.uvawise.edu/sites/default/files/attachments/pages/2025-01/cds%202023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:36:39 2026",
+    "md5": "235531a5c4db6a558f5f0cc027de5b45",
+    "removed": false
+  },
+  "institutional-research_CDS_2020-2021__0.pdf": {
+    "url": "https://www.uvawise.edu/about/leadership/institutional-research/CDS_2020-2021__0.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "institutional-research_cds_2021-2022.pdf": {
+    "url": "https://www.uvawise.edu/about/leadership/institutional-research/cds_2021-2022.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "institutional-research_cds%202022-2023.pdf": {
+    "url": "https://www.uvawise.edu/about/leadership/institutional-research/cds%202022-2023.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "institutional-research_cds%202023-2024.pdf": {
+    "url": "https://www.uvawise.edu/about/leadership/institutional-research/cds%202023-2024.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

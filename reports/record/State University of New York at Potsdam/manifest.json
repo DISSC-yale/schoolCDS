@@ -1,0 +1,80 @@
+{
+  "CDS_2025-2026.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/CDS_2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:32:52 2026",
+    "md5": "68fb04f16365e560975a69850b763863",
+    "removed": false
+  },
+  "CDS-2024-2025.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/2025-02/CDS-2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:32:53 2026",
+    "md5": "c44e00235759763d7331a5d364c7fe2e",
+    "removed": false
+  },
+  "CDS_2023-2024.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/inline-files/CDS_2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:32:55 2026",
+    "md5": "b506bccb8a1031fe05082798745ce494",
+    "removed": false
+  },
+  "CDS_2022-2023.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/inline-files/CDS_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:32:56 2026",
+    "md5": "fbaa50d30056be2614b3b7ade9c95a57",
+    "removed": false
+  },
+  "CDS_2021-2022.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/inline-files/CDS_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:32:57 2026",
+    "md5": "ef94e30cbb5527d7f852450e1e23c1c2",
+    "removed": false
+  },
+  "CDS2020-2021.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/inline-files/CDS2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:32:58 2026",
+    "md5": "98823a96920ce8df88f42a4d4b27240a",
+    "removed": false
+  },
+  "CDS%202019-2020.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/inline-files/CDS%202019-2020.pdf",
+    "retrieved": "Tue Dec 22 19:32:59 2026",
+    "md5": "3620064c5aed86428c4215fc80b08440",
+    "removed": false
+  },
+  "CDS_2018-2019.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/documents/offices/ie/statistics/CDS_2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:33:00 2026",
+    "md5": "6cc296194790b633cb0e5c3b8076bed4",
+    "removed": false
+  },
+  "CDS_2017-2018.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/CDS_2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:33:01 2026",
+    "md5": "070a57041d5e667fcb45c4400917a0a4",
+    "removed": false
+  },
+  "CDS_2016-2017.pdf": {
+    "url": "https://www.potsdam.edu/sites/default/files/CDS_2016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:33:02 2026",
+    "md5": "9d46001ecd2c7dd6c1328a6f4857572e",
+    "removed": false
+  },
+  "campus-statistics_CDS_2023-2024.pdf": {
+    "url": "https://www.potsdam.edu/about/administrative-offices/office-institutional-effectiveness/campus-statistics/CDS_2023-2024.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "campus-statistics_CDS_2022-2023.pdf": {
+    "url": "https://www.potsdam.edu/about/administrative-offices/office-institutional-effectiveness/campus-statistics/CDS_2022-2023.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "campus-statistics_CDS_2021-2022.pdf": {
+    "url": "https://www.potsdam.edu/about/administrative-offices/office-institutional-effectiveness/campus-statistics/CDS_2021-2022.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

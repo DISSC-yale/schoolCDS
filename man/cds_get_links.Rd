@@ -4,17 +4,22 @@
 \alias{cds_get_links}
 \title{Get CDS Links}
 \usage{
-cds_get_links(school, out_dir, url = NULL, overwrite = FALSE)
+cds_get_links(school, out_dir, url = NULL, overwrite = FALSE,
+  filter = NULL)
 }
 \arguments{
 \item{school}{Name of the school.}
 
 \item{out_dir}{Path to an output directory.}
 
-\item{url}{Link to the school's CDS page, containing links to individual reports.}
+\item{url}{Link to the school's CDS page, containing links to individual reports, or to a
+single report. Can also be a vector of links, if reports are listed on multiple pages.}
 
 \item{overwrite}{Logical; if \code{TRUE}, will always try to retrieve fresh links,
 rather than using a previous pull.}
+
+\item{filter}{A regular expression that addresses or labels of links must match, for pages that
+list the reports of multiple schools (such as each campus in a system).}
 }
 \value{
 A list, which is also saved as \code{\{out_dir\}/record/\{school\}/links.json}:
@@ -22,11 +27,13 @@ A list, which is also saved as \code{\{out_dir\}/record/\{school\}/links.json}:
   \item \strong{\code{school}}: Name of the school.
   \item \strong{\code{url}}: Link to the school's CDS page.
   \item \strong{\code{retrieved}}: Time the links were retrieved.
-  \item \strong{\code{links}}: A vector of extracted links.
+  \item \strong{\code{links}}: A vector of extracted links. Labels are added to the end of
+    links that do not include a file name (after \code{#}).
 }
 }
 \description{
-Scrape links to individual CDS reports from school websites.
+Scrape links to individual CDS reports from school websites, including any pages about the
+Common Data Set that the initial page links to.
 }
 \examples{
 if (dir.exists("../../reports")) {

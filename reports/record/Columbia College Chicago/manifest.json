@@ -1,0 +1,38 @@
+{
+  "factbook_2018.pdf": {
+    "url": "https://about.colum.edu/effectiveness/pdf/factbook_2018.pdf",
+    "retrieved": "Tue Dec 22 19:25:46 2026",
+    "md5": "8016e15625efc82f5fd7fea9f7941773",
+    "removed": true
+  },
+  "columbia_college_chicago_common_dataset_2025-2026.pdf": {
+    "url": "https://about.colum.edu/effectiveness/columbia_college_chicago_common_dataset_2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:25:48 2026",
+    "md5": "ba3645900399b2279f21d609b0fc3195",
+    "removed": false
+  },
+  "columbia-college-chicago-cds_2024_2025-final-2-12-2025-publish-ready.pdf": {
+    "url": "https://about.colum.edu/effectiveness/columbia-college-chicago-cds_2024_2025-final-2-12-2025-publish-ready.pdf",
+    "retrieved": "Tue Dec 22 19:25:49 2026",
+    "md5": "1a4d561dc6d6193eea0779f024873ba6",
+    "removed": false
+  },
+  "columbia-college-chicago-cds_2023-2024-final-4-5-2024-publish-ready.pdf": {
+    "url": "https://about.colum.edu/effectiveness/columbia-college-chicago-cds_2023-2024-final-4-5-2024-publish-ready.pdf",
+    "retrieved": "Tue Dec 22 19:25:50 2026",
+    "md5": "91e131def5cf49e20d9f826c4d0f2b9e",
+    "removed": false
+  },
+  "cds_2022-2023-columbia-college-chicago-final.pdf": {
+    "url": "https://about.colum.edu/effectiveness/cds_2022-2023-columbia-college-chicago-final.pdf",
+    "retrieved": "Tue Dec 22 19:25:52 2026",
+    "md5": "523df26ee9ad8fe9ccb9bcc9bafce488",
+    "removed": false
+  },
+  "FactBook_2016.pdf": {
+    "url": "https://about.colum.edu/effectiveness/pdf/FactBook_2016.pdf",
+    "retrieved": "Tue Dec 22 19:25:53 2026",
+    "md5": "60f3fa417435a6aa939873e88c8a7a80",
+    "removed": true
+  }
+}

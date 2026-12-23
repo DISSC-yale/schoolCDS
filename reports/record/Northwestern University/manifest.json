@@ -123,5 +123,17 @@
     "url": "https://enrollment.northwestern.edu/data/2023-2024.pdf",
     "retrieved": "Thu Oct 10 03:07:10 2024",
     "md5": "32eaa32e4b71967c7841796fb97a1587"
+  },
+  "2025-2026.pdf": {
+    "url": "https://enrollment.northwestern.edu/data/2025-2026.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "f296eea20a9a89cc08fd525b5fdd7b83",
+    "removed": false
+  },
+  "2024-2025.pdf": {
+    "url": "https://enrollment.northwestern.edu/data/2024-2025.pdf",
+    "retrieved": "Tue Dec 22 18:43:58 2026",
+    "md5": "dd17bbf61b5fc4b4cfc806b213483cb2",
+    "removed": false
   }
 }

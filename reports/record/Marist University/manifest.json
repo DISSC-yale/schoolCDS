@@ -1,0 +1,38 @@
+{
+  "2025-26.xlsx": {
+    "url": "https://www.marist.edu/documents/d/guest/cds_2025-2026#2025-26",
+    "retrieved": "Tue Dec 22 19:28:28 2026",
+    "md5": "3baeb196543ec218d17d7c1e6acda382",
+    "removed": false
+  },
+  "2024-25.xlsx": {
+    "url": "https://www.marist.edu/documents/d/guest/cds_2024-2025_final#2024-25",
+    "retrieved": "Tue Dec 22 19:28:34 2026",
+    "md5": "8a4467aa469e25680a3d3dac87d0e5fd",
+    "removed": true
+  },
+  "2023-24.pdf": {
+    "url": "https://www.marist.edu/documents/d/guest/cds_2023-2024-final#2023-24",
+    "retrieved": "Tue Dec 22 19:28:41 2026",
+    "md5": "e5496e6eb5bd0c30213f9480596340ea",
+    "removed": false
+  },
+  "2022-23.pdf": {
+    "url": "https://www.marist.edu/documents/d/guest/commondataset-ir#2022-23",
+    "retrieved": "Tue Dec 22 19:28:42 2026",
+    "md5": "939ce44aa92feba6e4ecccf34e04cc70",
+    "removed": false
+  },
+  "2021-22.pdf": {
+    "url": "https://www.marist.edu/documents/d/guest/cds_2021-2022-final-data-set#2021-22",
+    "retrieved": "Tue Dec 22 19:28:43 2026",
+    "md5": "f671c206af554bfe6c2ca6c5c85e2ea9",
+    "removed": false
+  },
+  "2020-21.pdf": {
+    "url": "https://www.marist.edu/documents/d/guest/cds_2020-2021-final#2020-21",
+    "retrieved": "Tue Dec 22 19:28:44 2026",
+    "md5": "ef6a04719fc8b8be70354972812c8c0f",
+    "removed": false
+  }
+}

@@ -120,5 +120,17 @@
     "retrieved": "Tue Oct 29 16:37:43 2024",
     "md5": "7def4683bf88fb0c0b040ca77d197218",
     "removed": true
+  },
+  "CDS_2025-26.pdf": {
+    "url": "https://oie.wwu.edu/files/2026/02/CDS_2025-26.pdf",
+    "retrieved": "Tue Dec 22 18:43:58 2026",
+    "md5": "bffbab39d4a5d365c302e2ba27bc03dd",
+    "removed": false
+  },
+  "CDS2024-2025.pdf": {
+    "url": "https://oie.wwu.edu/files/2025/06/CDS2024-2025.pdf",
+    "retrieved": "Tue Dec 22 18:43:59 2026",
+    "md5": "75b22f62c0348969f705b9f0d97eead7",
+    "removed": false
   }
 }

@@ -1,0 +1,647 @@
+QuestionQuestion                                                  Answer                                         Value type
+                                            B. ENROLLMENT AND PERSISTENCE
+
+
+
+B1      Institutional Enrollment ‐ Men and Women
+        Provide numbers of students for each of the following categories as of the institution's official fall
+        reporting date or as of October 15, 2024.
+
+        • Note: Report students formerly designated as “first professional” in the graduate cells.
+        • For information on reporting study abroad students please see:
+        https://nces.ed.gov/ipeds/pdf/Reporting_Study_Abroad_Students.pdf.
+        • Dual Enrollment: If your institution enrolls high school students in college courses for credit
+
+
+
+
+        Undergraduate Students: Full‐Time                          Total
+B101   Degree-seeking, first-time first-year students: men                                               250 Number
+
+B102   Degree-seeking, first-time first-year students: women                                             283 Number
+       Degree-seeking, first-time first-year students
+B103   another gender                                                                                            Number
+
+       Degree-seeking, first-time first-year students:
+B104   unknown                                                                                                   Number
+
+
+B105   Other first-year, degree-seeking: men                                                             140 Number
+B106   Other first-year, degree-seeking: women                                                           143 Number
+B107   Other first-year, degree-seeking: another gender                                                          Number
+B108   Other first-year, degree-seeking: unknown                                                                 Number
+
+
+B109   All other degree-seeking: men                                                                     708 Number
+B110   All other degree-seeking: women                                                                 1014 Number
+B111   All other degree-seeking: another gender                                                                  Number
+B112   All other degree-seeking: unknown                                                                         Number
+
+
+B113   Total degree-seeking: men                                                                       1098 Number
+B114   Total degree-seeking: women                                                                     1440 Number
+B115   Total degree-seeking: another gender                                                                 0 Number
+B116   Total degree-seeking: unknown                                                                        0 Number
+
+       All other undergraduates enrolled in credit course
+B117   men                                                                                                13 Number
+       All other undergraduates enrolled in credit course
+B118   women                                                                                              28 Number
+       All other undergraduates enrolled in credit course
+B119   another gender                                                                                            Number
+       All other undergraduates enrolled in credit course
+B120   unknown                                                                                                   Number
+
+
+B121   Total undergraduate Full-Time Students: men                                                     1111 Number
+B122   women                                                                                           1468 Number
+       Total undergraduate Full-Time Students:
+B123   another gender                                                                                       0 Number
+B124   unknown                                                                                              0 Number
+
+
+        Undergraduate Students: Part‐Time                          Total
+B125   Degree-seeking, first-time first-year students: men                                                12 Number
+
+B126   Degree-seeking, first-time first-year students: women         22 Number
+       Degree-seeking, first-time first-year students:
+B127   another gender                                                   Number
+       Degree-seeking, first-time first-year students:
+B128   unknown                                                          Number
+
+
+B129   Other first-year, degree-seeking: men                         42 Number
+B130   Other first-year, degree-seeking: women                       51 Number
+B131   Other first-year, degree-seeking: another gender                 Number
+B132   Other first-year, degree-seeking: unknown                        Number
+
+
+B133   All other degree-seeking: men                                548 Number
+B134   All other degree-seeking: women                              768 Number
+B135   All other degree-seeking: another gender                         Number
+B136   All other degree-seeking: unknown                                Number
+
+
+B137   Total degree-seeking: men                                    602 Number
+B138   Total degree-seeking: women                                  841 Number
+B139   Total degree-seeking: another gender                           0 Number
+B140   Total degree-seeking: unknown                                  0 Number
+
+       All other undergraduates enrolled in credit course
+B141   men                                                           96 Number
+       All other undergraduates enrolled in credit course
+B142   women                                                        108 Number
+       All other undergraduates enrolled in credit course
+B143   another gender                                                   Number
+       All other undergraduates enrolled in credit course
+B144   unknown                                                          Number
+
+
+B145   Total undergraduate Part-Time Students: men                  698 Number
+B146   women                                                        949 Number
+       Total undergraduate Part-Time Students:
+B147   another gender                                                 0 Number
+B148   unknown                                                        0 Number
+
+
+       Undergraduate Students: All                          Total
+B149   Total undergraduate students: men                            1809 Number
+B150   Total undergraduate students: women                          2417 Number
+B151   Total undergraduate students: another gender                   0 Number
+B152   Total undergraduate students: unknown                          0 Number
+
+
+       Graduate Students: Full‐Time                         Total
+B153   Degree-seeking, first-time: men                               45 Number
+B154   Degree-seeking, first-time: women                             81 Number
+B155   Degree-seeking, first-time: another gender                       Number
+B156   Degree-seeking, first-time: unknown                              Number
+
+
+B157   All other degree-seeking: men                                 64 Number
+B158   All other degree-seeking: women                              159 Number
+B159   All other degree-seeking: another gender                         Number
+B160   All other degree-seeking: unknown                                Number
+
+B161   All other graduates enrolled in credit courses: men            31 Number
+B162   All other graduates enrolled in credit courses: women          22 Number
+       All other graduates enrolled in credit courses
+B163   another gender                                                    Number
+B164   unknown                                                           Number
+
+
+B165   Total graduate Full-Time Students: men                        140 Number
+B166   Total graduate Full-Time Students: women                      262 Number
+B167   gender                                                          0 Number
+B168   Total graduate Full-Time Students: unknown                      0 Number
+
+
+       Graduate Students: Part‐Time                          Total
+B169   Degree-seeking, first-time: men                                70 Number
+B170   Degree-seeking, first-time: women                             121 Number
+B171   Degree-seeking, first-time: another gender                        Number
+B172   Degree-seeking, first-time: unknown                               Number
+
+
+B173   All other degree-seeking: men                                 196 Number
+B174   All other degree-seeking: women                               439 Number
+B175   All other degree-seeking: another gender                          Number
+B176   All other degree-seeking: unknown                                 Number
+
+
+B177   All other graduates enrolled in credit courses: men            98 Number
+B178   All other graduates enrolled in credit courses: women         182 Number
+       All other graduates enrolled in credit courses
+B179   another gender                                                    Number
+B180   unknown                                                           Number
+
+
+B181   Total graduate Part-Time Students: men                        364 Number
+B182   Total graduate Part-Time Students: women                      742 Number
+B183   gender                                                          0 Number
+B184   Total graduate Part-Time Students: unknown                      0 Number
+
+
+       Graduate Students: All                                Total
+
+B185   Total Graduate Students: men                                  504 Number
+B186   Total Graduate Students: women                                1004 Number
+B187   Total Graduate Students: another gender                         0 Number
+B188   Total Graduate Students: unknown                                0 Number
+
+
+       All Students: Total                                   Total
+B189   Total All Students: men                                       2313 Number
+B190   Total All Students: women                                     3421 Number
+B191   Total All Students: another gender                              0 Number
+B192   Total All Students: unknown                                     0 Number
+
+
+B193   Total all undergraduates                                      4226 Number
+B194   Total all graduate                                            1508 Number
+B195   Grand Total All Students                                      5734 Number
+
+
+B2     Enrollment by Racial/Ethnic Category.
+
+       Provide numbers of undergraduate students for each of the following categories as of the institution’s
+       official fall reporting date or as of October 15, 2024.
+
+       • Include international students only in the category "Nonresidents."
+       • Complete the “Total Undergraduates” column only if you cannot provide data for the first two columns.
+       • Report as your institution reports to IPEDS: persons who are Hispanic should be reported only on the
+       Hispanic line, not under any race, and persons who are
+            non‐Hispanic multi‐racial should be reported only under "Two or more races."
+       • New guidance from IPEDS for reporting aggregate data: Racial/ethnic designations are requested only
+       for United States citizens, residents, and other eligible
+            non‐citizens.
+
+       Eligible non‐citizens include all students who completed high school or a GED equivalency within the United
+       States
+       (including DACA and undocumented students) and who were not on an F‐1 non‐immigrant student visa at
+       the time of
+       high school graduation.
+
+       More information about other eligible (for financial aid purposes) non‐citizens is available at
+       https://studentaid.gov/understand‐aid/eligibility/requirements/non‐us‐citizens
+
+       Nonresident ‐ A person who is not a citizen or national of the United States and who is in this country on a
+       student visa
+       or temporary basis and does not have the right to remain indefinitely. Do not include DACA, undocumented,
+       or other
+       eligible noncitizens in this category.
+
+       NOTE ‐ Nonresidents are to be reported separately, in the boxes provided, rather than included in any of
+
+
+
+       Degree‐Seeking First‐Time First Year                      Total
+B201   Nonresidents                                                                                       8 Number
+B202   Hispanic/Latino                                                                                   272 Number
+B203   Black or African American, non-Hispanic                                                           139 Number
+B204   White, non-Hispanic                                                                               61 Number
+B205   American Indian or Alaska Native, non-Hispanic                                                     3 Number
+B206   Asian, non-Hispanic                                                                               53 Number
+       Native Hawaiian or other Pacific Islander, no
+B207   Hispanic                                                                                           1 Number
+B208   Two or more races, non-Hispanic                                                                    3 Number
+B209   Race and/or ethnicity unknown                                                                     27 Number
+B210   TOTAL                                                                                             567 Number
+
+
+        Degree‐Seeking Undergraduates (include first‐time        Total
+        first‐year)
+
+B211   Nonresidents                                                                                      50 Number
+B212   Hispanic/Latino                                                                               2084 Number
+B213   Black or African American, non-Hispanic                                                           479 Number
+B214   White, non-Hispanic                                                                               627 Number
+B215   American Indian or Alaska Native, non-Hispanic                                                    11 Number
+B216   Asian, non-Hispanic                                                                               308 Number
+       Native Hawaiian or other Pacific Islander, non-
+B217   Hispanic                                                                                           6 Number
+B218   Two or more races, non-Hispanic                                                                   80 Number
+B219   Race and/or ethnicity unknown                                                                     336 Number
+B220   TOTAL                                                                                         3981 Number
+
+
+       Total Undergraduates (both degree & non‐degree‐           Total
+       seeking)
+
+B221   Nonresidents                                                                                   91 Number
+B222   Hispanic/Latino                                                                               2164 Number
+B223   Black or African American, non-Hispanic                                                        505 Number
+B224   White, non-Hispanic                                                                            675 Number
+B225   American Indian or Alaska Native, non-Hispanic                                                 11 Number
+B226   Asian, non-Hispanic                                                                            344 Number
+       Native Hawaiian or other Pacific Islander, no
+B227   Hispanic                                                                                        6 Number
+B228   Two or more races, non-Hispanic                                                                91 Number
+B229   Race and/or ethnicity unknown                                                                  339 Number
+B230   TOTAL                                                                                         4226 Number
+
+
+B3     Persistence
+
+
+
+
+       Number of degrees awarded by your institution from         Total
+       July 1, 2023, to June 30, 2024.
+
+
+B301   Certificate/diploma                                                                               Number
+B302   Associate degrees                                                                                 Number
+B303   Bachelor's degrees                                                                             867 Number
+B304   Postbachelor's certificates                                                                       Number
+B305   Master's degrees                                                                               467 Number
+B306   Post-Master's certificates                                                                        Number
+B307   Doctoral degrees – research/scholarship                                                           Number
+B308   Doctoral degrees – professional practice                                                          Number
+B309   Doctoral degrees – other                                                                          Number
+
+
+
+B4     B4‐B21: Graduation Rates
+
+       The items in this section correspond to data elements collected by the IPEDS Web‐based Data
+       Collection System’s Graduation Rate Survey (GRS).
+
+       • For complete instructions and definitions of data elements, see the IPEDS GRS Forms and
+       Instructions for the 2024‐2025 Survey. https://nces.ed.gov/ipeds/use‐the‐data/survey‐
+       components/9/graduation‐rates
+
+       In the following section for bachelor’s or equivalent programs, please disaggregate the Fall
+       2017 and Fall 2018 cohorts (formerly CDS B4‐B11) into four groups:
+       • Students who received a Federal Pell Grant*
+       • Recipients of a subsidized Stafford Loan who did not receive a Pell Grant
+       • Students who did not receive either a Pell Grant or a subsidized Stafford Loan
+       • Total (all students, regardless of Pell Grant or subsidized loan status)
+
+       *Students who received both a Federal Pell Grant and a subsidized Stafford Loan should be
+       reported in the "Recipients of a Federal Pell Grant" column.
+
+       For each graduation rate grid below, the numbers in the first three columns for Questions A‐G
+       should sum to the cohort total in the fourth column (formerly CDS B4‐B11).
+
+
+
+
+                                    For Bachelor’s or Equivalent Programs
+
+       Please provide data for the Fall 2018 cohort if available. If Fall 2018 cohort data are not
+       available, provide data for the Fall 2017 cohort.
+
+                                                Fall 2018 Cohort
+
+
+
+A       Initial 2018 cohort of first‐time, full‐time, bachelor's   Total
+        (or equivalent) degree‐seeking undergraduate
+        students
+B401   Recipients of a Federal Pell Grant                                  301 Number
+       Recipients of a Subsidized Stafford Loan who did
+B402   receive a Pell Grant                                                19 Number
+       Students who did not receive either a Pell Grant o
+B403   subsidized Stafford Loan                                            105 Number
+B404   Total                                                               425 Number
+
+
+B      Of the initial 2018 cohort, how many did not persist        Total
+       and did not graduate for the following reasons:
+       • Deceased
+       • Permanently Disabled
+       • Armed Forces
+       • Foreign Aid Service of the Federal Government
+       • Official church missions
+       • Report Total Allowable Exclusions
+
+B405   Recipients of a Federal Pell Grant                                   0 Number
+       Recipients of a Subsidized Stafford Loan who did
+B406   receive a Pell Grant                                                 0 Number
+       Students who did not receive either a Pell Grant o
+B407   subsidized Stafford Loan                                             0 Number
+B408   Total                                                                0 Number
+
+
+C      Final 2018 cohort, after adjusting for allowable            Total
+       exclusions
+
+
+B409   Recipients of a Federal Pell Grant                                  301 Number
+       Recipients of a Subsidized Stafford Loan who did
+B410   receive a Pell Grant                                                19 Number
+       Students who did not receive either a Pell Grant o
+B411   subsidized Stafford Loan                                            105 Number
+B412   Total                                                               425 Number
+
+
+D      Of the initial 2018 cohort, how many completed the          Total
+       program in four years or less (by Aug. 31, 2022)
+
+
+B413   Recipients of a Federal Pell Grant                                  20 Number
+       Recipients of a Subsidized Stafford Loan who did
+B414   receive a Pell Grant                                                 3 Number
+       Students who did not receive either a Pell Grant o
+B415   subsidized Stafford Loan                                             7 Number
+B416   Total                                                               30 Number
+
+
+E      Of the initial 2018 cohort, how many completed the          Total
+       program in more than four years but in five years or
+       less (after Aug. 31, 2022 and by Aug. 31, 2023)
+
+B417   Recipients of a Federal Pell Grant                                  29 Number
+       Recipients of a Subsidized Stafford Loan who did
+B418   receive a Pell Grant                                                 2 Number
+       Students who did not receive either a Pell Grant o
+B419   subsidized Stafford Loan                                            10 Number
+
+B420   Total                                                                  41 Number
+
+
+F       Of the initial 2018 cohort, how many completed the         Total
+        program in more than five years but in six years or
+        less (after Aug. 31, 2023 and by Aug. 31, 2024)
+
+
+B421   Recipients of a Federal Pell Grant                                     16 Number
+       Recipients of a Subsidized Stafford Loan who did
+B422   receive a Pell Grant                                                    2 Number
+       Students who did not receive either a Pell Grant o
+B423   subsidized Stafford Loan                                                3 Number
+B424   Total                                                                  21 Number
+
+
+G      Total graduating within six years (sum of lines D, E,       Total
+       and F)
+
+
+B425   Recipients of a Federal Pell Grant                                     65 Number
+       Recipients of a Subsidized Stafford Loan who did
+B426   receive a Pell Grant                                                    7 Number
+       Students who did not receive either a Pell Grant o
+B427   subsidized Stafford Loan                                               20 Number
+B428   Total                                                                  92 Number
+
+
+H      Six‐year graduation rate for 2018 cohort (G divided         Total
+       by C)
+
+
+B429   Recipients of a Federal Pell Grant                                  21.6% Whole Number or Round to Nearest Tenths
+       Recipients of a Subsidized Stafford Loan who did
+B430   receive a Pell Grant                                                36.8% Whole Number or Round to Nearest Tenths
+       Students who did not receive either a Pell Grant o
+B431   subsidized Stafford Loan                                            19.0% Whole Number or Round to Nearest Tenths
+B432   Total                                                               21.6% Whole Number or Round to Nearest Tenths
+
+
+
+
+                                                Fall 2017 Cohort
+
+
+
+A       Initial 2017 cohort of first‐time, full‐time, bachelor's   Total
+        (or equivalent) degree‐seeking undergraduate
+        students
+B501   Recipients of a Federal Pell Grant                                    561 Number
+       Recipients of a Subsidized Stafford Loan who did
+B502   receive a Pell Grant                                                   41 Number
+       Students who did not receive either a Pell Grant o
+B503   subsidized Stafford Loan                                              190 Number
+B504   Total                                                                 792 Number
+
+
+B       Of the initial 2017 cohort, how many did not persist       Total
+        and did not graduate for the following reasons:
+        • Deceased
+        • Permanently Disabled
+        • Armed Forces
+        • Foreign Aid Service of the Federal Government
+        • Official church missions
+        • Report Total Allowable Exclusions
+
+
+B505   Recipients of a Federal Pell Grant                                      0 Number
+
+       Recipients of a Subsidized Stafford Loan who did
+B506   receive a Pell Grant                                             0 Number
+       Students who did not receive either a Pell Grant o
+B507   subsidized Stafford Loan                                         0 Number
+B508   Total                                                            0 Number
+
+
+C      Final 2017 cohort, after adjusting for allowable        Total
+       exclusions
+
+
+B509   Recipients of a Federal Pell Grant                              561 Number
+       Recipients of a Subsidized Stafford Loan who did
+B510   receive a Pell Grant                                            41 Number
+       Students who did not receive either a Pell Grant o
+B511   subsidized Stafford Loan                                        190 Number
+B512   Total                                                           792 Number
+
+
+D      Of the initial 2017 cohort, how many completed the      Total
+       program in four years or less (by Aug. 31, 2021)
+
+
+B513   Recipients of a Federal Pell Grant                              20 Number
+       Recipients of a Subsidized Stafford Loan who did
+B514   receive a Pell Grant                                             0 Number
+       Students who did not receive either a Pell Grant o
+B515   subsidized Stafford Loan                                        12 Number
+B516   Total                                                           32 Number
+
+
+E      Of the initial 2017 cohort, how many completed the      Total
+       program in more than four years but in five years or
+       less (after Aug. 31, 2021 and by Aug. 31, 2022)
+
+B517   Recipients of a Federal Pell Grant                              40 Number
+       Recipients of a Subsidized Stafford Loan who did
+B518   receive a Pell Grant                                             5 Number
+       Students who did not receive either a Pell Grant o
+B519   subsidized Stafford Loan                                        15 Number
+B520   Total                                                           60 Number
+
+
+F      Of the initial 2017 cohort, how many completed the      Total
+       program in more than five years but in six years or
+       less (after Aug. 31, 2022 and by Aug. 31, 2023)
+
+B521   Recipients of a Federal Pell Grant                              29 Number
+       Recipients of a Subsidized Stafford Loan who did
+B522   receive a Pell Grant                                             2 Number
+       Students who did not receive either a Pell Grant o
+B523   subsidized Stafford Loan                                        10 Number
+B524   Total                                                           41 Number
+
+
+G      Total graduating within six years (sum of lines D, E,   Total
+       and F)
+
+
+B525   Recipients of a Federal Pell Grant                              89 Number
+       Recipients of a Subsidized Stafford Loan who did
+B526   receive a Pell Grant                                             7 Number
+
+        Students who did not receive either a Pell Grant o
+B527    subsidized Stafford Loan                                                                          37 Number
+B528    Total                                                                                            133 Number
+
+
+H       Six‐year graduation rate for 2017 cohort (G divided       Total
+        by C)
+
+
+B529    Recipients of a Federal Pell Grant                                                             15.9% Whole Number or Round to Nearest Tenths
+        Recipients of a Subsidized Stafford Loan who did
+B530    receive a Pell Grant                                                                           17.1% Whole Number or Round to Nearest Tenths
+        Students who did not receive either a Pell Grant o
+B531    subsidized Stafford Loan                                                                       19.5% Whole Number or Round to Nearest Tenths
+B532    Total                                                                                          16.8% Whole Number or Round to Nearest Tenths
+
+
+
+        For Two‐Year Institutions
+        Please provide data for the 2021 cohort if available. If 2021 cohort data are not available,
+        provide data for the 2020 cohort.
+
+
+
+B12     Initial cohort, total of first‐time, full‐time            Total
+        degree/certificate‐seeking students:
+B1201   2021 Cohort                                                                                          Number
+B1202   2020 Cohort                                                                                          Number
+
+
+B13     Of the initial cohort, how many did not persist and       Total
+        did not graduate for the following reasons:
+        • Death
+        • Permanently Disability
+        • Service in the armed forces,
+        • Foreign aid service of the federal government
+        • Official church missions
+        • Report total allowable exclusions
+
+B1301   2021 Cohort                                                                                          Number
+B1302   2020 Cohort                                                                                          Number
+
+B14     Final cohort, after adjusting for allowable exclusions:   Total
+
+B1401   2021 Cohort                                                                                        0 Number
+B1402   2020 Cohort                                                                                        0 Number
+
+
+B15     Completers of programs of less than two years             Total
+        duration (total):
+B1501   2021 Cohort                                                                                          Number
+B1502   2020 Cohort                                                                                          Number
+
+B16     Completers of programs of less than two years             Total
+        within 150 percent of normal time:
+B1601   2021 Cohort                                                                                          Number
+B1602   2020 Cohort                                                                                          Number
+
+
+B17     Completers of programs of at least two but less than      Total
+        four years (total):
+B1701   2021 Cohort                                                                                          Number
+B1702   2020 Cohort                                                                                          Number
+
+
+B18     Completers of programs of at least two but less than      Total
+
+             p        p g
+        four‐years within 150 percent of normal time:
+B1801   2021 Cohort                                                                                        Number
+B1802   2020 Cohort                                                                                        Number
+
+
+
+B19     Total transfers‐out (within three years) to other         Total
+        institutions:
+
+B1901   2021 Cohort                                                                                        Number
+B1902   2020 Cohort                                                                                        Number
+
+
+
+B20     Total transfers to two‐year institutions:                 Total
+
+
+B2001   2021 Cohort                                                                                        Number
+B2002   2020 Cohort                                                                                        Number
+
+
+
+B21     Total transfers to four‐year institutions:                Total
+
+
+B2101   2021 Cohort                                                                                        Number
+B2102   2020 Cohort                                                                                        Number
+
+
+B22     B22. Retention Rates
+        Report for the cohort of all full‐time, first‐time bachelor’s (or equivalent) degree‐seeking
+        undergraduate students who entered in Fall 2023 (or the preceding summer term).
+        • The initial cohort may be adjusted for students who departed for the following reasons:
+        * Death
+        * Permanent Disability
+        * Service in the armed forces
+        * Foreign aid service of the federal government
+        * Official church missions
+        * No other adjustments to the initial cohort should be made.
+
+
+
+                                                                  Percentage
+        For the cohort of all full-time bachelor’s (or
+        equivalent) degree-seeking undergraduate students
+        who entered your institution as first-year students in
+        Fall 2023 (or the preceding summer term), what
+        percentage was enrolled at your institution as of the
+        date your institution calculates its official enrollmen
+B2201   Fall 2024.                                                                                     52.3 Whole Number or Round to Nearest Tenths
+
+
+        Total students retained = students from the Fall 2023 cohort who are still enrolled as of Fall
+        2024 + students from Fall 2023 cohort who completed their bachelor’s program as of Fall
+        2024
+
+        (Students from the Fall 2023 cohort still enrolled as of Fall 2024 + Students from Fall 2023
+        cohort who completed their bachelor’s program as of Fall 2024)/(Adjusted Fall 2023 cohort)
+        *100
+
+        Note: The number of first‐time students seeking a bachelor’s degree (or equivalent) who
+        attain a bachelor’s degree (or equivalent) by their second fall term is expected to be zero or
+        very small. In exceptional cases when a first‐time student does satisfy all degree
+        requirements including full credit completion (e.g., typically 120 credit hours) and is awarded
+        a bachelor’s degree (or equivalent) by their second fall term, they are to be considered
+        “retained” for EF reporting purposes.
+

@@ -1,0 +1,26 @@
+{
+  "CDS_2025-2026_GGC%20Data.pdf": {
+    "url": "https://www.ggc.edu/sites/default/files/2026-07/CDS_2025-2026_GGC%20Data.pdf",
+    "retrieved": "Tue Dec 22 19:26:58 2026",
+    "md5": "2a9f4585b24b7d56a46418c1c9051cf4",
+    "removed": false
+  },
+  "CDS_2024-2025_GGC%20Data_final.pdf": {
+    "url": "https://www.ggc.edu/sites/default/files/2025-07/CDS_2024-2025_GGC%20Data_final.pdf",
+    "retrieved": "Tue Dec 22 19:27:00 2026",
+    "md5": "b67ce11d53ee21eeca0697c279b3cf54",
+    "removed": false
+  },
+  "2023 fall semester (pdf).pdf": {
+    "url": "https://www.ggc.edu/media/institutional-research-and-analytics-common-data-set-cds-2023-2024#2023%20fall%20semester%20%28pdf%29",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2022 fall semester (pdf).pdf": {
+    "url": "https://www.ggc.edu/media/institutional-research-and-analytics-common-data-set-cds-2022-2023#2022%20fall%20semester%20%28pdf%29",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

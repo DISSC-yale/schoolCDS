@@ -37,5 +37,23 @@
     "retrieved": "Tue Oct 29 16:37:42 2024",
     "md5": "acb8ee0e9c9d812fec5f537b92a9f2d8",
     "removed": true
+  },
+  "2425_UDM_CDS_Final.pdf": {
+    "url": "https://www.udmercy.edu/academics/academic-affairs/research/files/cds/2425_UDM_CDS_Final.pdf",
+    "retrieved": "Tue Dec 22 18:43:59 2026",
+    "md5": "f44c4c48ecedcebc7819cf4fe2c3689d",
+    "removed": false
+  },
+  "2324_UDM_CDS_Final.pdf": {
+    "url": "https://www.udmercy.edu/academics/academic-affairs/research/files/cds/2324_UDM_CDS_Final.pdf",
+    "retrieved": "Tue Dec 22 18:44:00 2026",
+    "md5": "d08f127a3d2276bafc1dc461245e43ae",
+    "removed": false
+  },
+  "2526_UDM_CDS.pdf": {
+    "url": "https://www.udmercy.edu/academics/academic-affairs/research/files/cds/2526_UDM_CDS.pdf",
+    "retrieved": "Tue Dec 22 18:45:28 2026",
+    "md5": "1a97b2075bf2b94891cdebcfda9f087c",
+    "removed": false
   }
 }

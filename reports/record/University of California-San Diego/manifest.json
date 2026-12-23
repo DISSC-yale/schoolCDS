@@ -1,0 +1,308 @@
+{
+  "Common%20Data%20Set.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/Common%20Data%20Set",
+    "retrieved": "Tue Dec 22 19:33:53 2026",
+    "md5": "e0ec2f2286a140703ab4c2466eadbbf6",
+    "removed": false
+  },
+  "CDS-2025-2026-Final2.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS-2025-2026-Final2.pdf",
+    "retrieved": "Tue Dec 22 19:33:54 2026",
+    "md5": "3a4e7784aed6e799beab030f19139415",
+    "removed": false
+  },
+  "CDS-G.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS-G.pdf",
+    "retrieved": "Tue Dec 22 19:33:55 2026",
+    "md5": "6556f7e721c3490f423acbdcfa9eb2c5",
+    "removed": false
+  },
+  "CDS-H3.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS-H3.pdf",
+    "retrieved": "Tue Dec 22 19:33:56 2026",
+    "md5": "a6852e0d5da520ff6af24250906cd003",
+    "removed": false
+  },
+  "CDS-I2.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS-I2.pdf",
+    "retrieved": "Tue Dec 22 19:33:57 2026",
+    "md5": "8719f8c897332816dc7a0d93a3ba6f33",
+    "removed": true
+  },
+  "Definitions3.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/Definitions3.pdf",
+    "retrieved": "Tue Dec 22 19:33:57 2026",
+    "md5": "2e8b9710b7d0413f0c510c6994c832bb",
+    "removed": true
+  },
+  "CDS_2024-2025_Final3.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS_2024-2025_Final3.pdf",
+    "retrieved": "Tue Dec 22 19:33:59 2026",
+    "md5": "99272fda342f3c6005a926b3bb00525e",
+    "removed": false
+  },
+  "CDS_UCSD_2023_20242.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS_UCSD_2023_20242.pdf",
+    "retrieved": "Tue Dec 22 19:34:00 2026",
+    "md5": "94cb9b6468e6eb290c276dc1c1f2f49d",
+    "removed": false
+  },
+  "UCSD-CDS_2022-20233.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/UCSD-CDS_2022-20233.pdf",
+    "retrieved": "Tue Dec 22 19:34:01 2026",
+    "md5": "b8c8bf9126f7394ed6a811e543136a05",
+    "removed": false
+  },
+  "UCSD-2020-2021.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:34:03 2026",
+    "md5": "2d12eeb1f17cbcb8c62dbeff140cb3c1",
+    "removed": false
+  },
+  "UCSD-CDS_2021-2022.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/UCSD-CDS_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:34:04 2026",
+    "md5": "e31dd78b28876cc81890c2026a96af1f",
+    "removed": false
+  },
+  "UCSD-CDS_2018-2019.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-CDS_2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:34:05 2026",
+    "md5": "ecd469d7b3db8cd0712da6838b568b23",
+    "removed": false
+  },
+  "UCSD_CDS_2019-2020.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD_CDS_2019-2020.pdf",
+    "retrieved": "Tue Dec 22 19:34:07 2026",
+    "md5": "b6def4bc4933d5c218edfeaf150c28a4",
+    "removed": false
+  },
+  "UCSD_CDS_2017-2018.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD_CDS_2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:34:08 2026",
+    "md5": "75d07ebb258e9d06ae7b727702c1eb6e",
+    "removed": false
+  },
+  "ucsd20162017.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/ucsd20162017.pdf",
+    "retrieved": "Tue Dec 22 19:34:09 2026",
+    "md5": "5c3d7c1b9e75970a72d5aaba610f8a00",
+    "removed": false
+  },
+  "UCSD-2015-2016.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2015-2016.pdf",
+    "retrieved": "Tue Dec 22 19:34:10 2026",
+    "md5": "51603357ad8482e95974c5e3cf1e8e10",
+    "removed": false
+  },
+  "UCSD-2014-2015.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2014-2015.pdf",
+    "retrieved": "Tue Dec 22 19:34:11 2026",
+    "md5": "bcbf4e51d9afc0777e62aa6448392156",
+    "removed": false
+  },
+  "UCSD-2013-2014.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:34:12 2026",
+    "md5": "05cb7e3b4b3d57fc71bc1d48c7079cdf",
+    "removed": false
+  },
+  "UCSD-2012-2013.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2012-2013.pdf",
+    "retrieved": "Tue Dec 22 19:34:13 2026",
+    "md5": "c5f99100a2abb39c2e68f1482b8dbe6c",
+    "removed": false
+  },
+  "UCSD-2011-2012.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2011-2012.pdf",
+    "retrieved": "Tue Dec 22 19:34:14 2026",
+    "md5": "ad1b22f6f815e125809396c0d49674df",
+    "removed": false
+  },
+  "UCSD-2010-2011.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2010-2011.pdf",
+    "retrieved": "Tue Dec 22 19:34:15 2026",
+    "md5": "639d81e1c77fc78407eebd193e292555",
+    "removed": false
+  },
+  "UCSD-2009-2010.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2009-2010.pdf",
+    "retrieved": "Tue Dec 22 19:34:16 2026",
+    "md5": "24d079ba4d98ffdec3e0fd77085ba338",
+    "removed": false
+  },
+  "UCSD-2008-2009.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2008-2009.pdf",
+    "retrieved": "Tue Dec 22 19:34:17 2026",
+    "md5": "cc06f456aee3e8d21db0648146c297df",
+    "removed": false
+  },
+  "UCSD-2007-2008.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2007-2008.pdf",
+    "retrieved": "Tue Dec 22 19:34:18 2026",
+    "md5": "1ad76b96afcb6135715a43928c9fd5ed",
+    "removed": false
+  },
+  "UCSD-2006-2007.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2006-2007.pdf",
+    "retrieved": "Tue Dec 22 19:34:18 2026",
+    "md5": "5f00d83022609ad067566e835680e7f3",
+    "removed": false
+  },
+  "UCSD-2005-2006.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/common-data-set/UCSD-2005-2006.pdf",
+    "retrieved": "Tue Dec 22 19:34:19 2026",
+    "md5": "8b266bb692a69ddf243b486160e5323c",
+    "removed": false
+  },
+  "CDS-2025-2026-Final4.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS-2025-2026-Final4.pdf",
+    "retrieved": "Tue Dec 22 19:34:20 2026",
+    "md5": "3a4e7784aed6e799beab030f19139415",
+    "removed": false
+  },
+  "CDS-G1.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS-G1.pdf",
+    "retrieved": "Tue Dec 22 19:34:21 2026",
+    "md5": "6556f7e721c3490f423acbdcfa9eb2c5",
+    "removed": false
+  },
+  "CDS-H4.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS-H4.pdf",
+    "retrieved": "Tue Dec 22 19:34:22 2026",
+    "md5": "a6852e0d5da520ff6af24250906cd003",
+    "removed": false
+  },
+  "CDS-I3.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/CDS-I3.pdf",
+    "retrieved": "Tue Dec 22 19:34:23 2026",
+    "md5": "8719f8c897332816dc7a0d93a3ba6f33",
+    "removed": true
+  },
+  "Definitions4.pdf": {
+    "url": "https://ir.ucsd.edu/stats/undergrad/Definitions4.pdf",
+    "retrieved": "Tue Dec 22 19:34:23 2026",
+    "md5": "2e8b9710b7d0413f0c510c6994c832bb",
+    "removed": true
+  },
+  "21_22_StudentProfiles.pdf": {
+    "url": "https://ir.ucsd.edu/stats/publications/21_22_StudentProfiles.pdf",
+    "retrieved": "Tue Dec 22 19:34:25 2026",
+    "md5": "784011ed960bee16ea1d575092767436",
+    "removed": true
+  },
+  "6-25INORDER.pdf": {
+    "url": "https://ir.ucsd.edu/stats/publications/6-25INORDER.pdf",
+    "retrieved": "Tue Dec 22 19:34:26 2026",
+    "md5": "2963c719e43c739f60e9623536dea87e",
+    "removed": true
+  },
+  "EDITED2019-20201.pdf": {
+    "url": "https://ir.ucsd.edu/stats/publications/EDITED2019-20201.pdf",
+    "retrieved": "Tue Dec 22 19:34:32 2026",
+    "md5": "e0fcca071cc4ec1647a4b53d66e99453",
+    "removed": true
+  },
+  "2018-2019EDITED.pdf": {
+    "url": "https://ir.ucsd.edu/stats/publications/2018-2019EDITED.pdf",
+    "retrieved": "Tue Dec 22 19:34:35 2026",
+    "md5": "2435cc7ef66188049c242c028c65aebd",
+    "removed": true
+  },
+  "profile-2016-2017.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:34:36 2026",
+    "md5": "64edd54232f178a6ef2e2446539b7432",
+    "removed": true
+  },
+  "profile-2015.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2015.pdf",
+    "retrieved": "Tue Dec 22 19:34:37 2026",
+    "md5": "1d6488101804b86885197d8f7d215d5c",
+    "removed": true
+  },
+  "profile-2014.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2014.pdf",
+    "retrieved": "Tue Dec 22 19:34:38 2026",
+    "md5": "82b8c56685baa63807af7584e01e3fb7",
+    "removed": true
+  },
+  "profile-2013.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2013.pdf",
+    "retrieved": "Tue Dec 22 19:34:39 2026",
+    "md5": "ceede0e9d4aa6fcc00e66c1c50b90ca2",
+    "removed": true
+  },
+  "profile-2012.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2012.pdf",
+    "retrieved": "Tue Dec 22 19:34:40 2026",
+    "md5": "599802b533fe6d0555e95b1d1b10f9e3",
+    "removed": true
+  },
+  "profile-2011.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2011.pdf",
+    "retrieved": "Tue Dec 22 19:34:41 2026",
+    "md5": "81dac5a059d87052f201feb8525508c9",
+    "removed": true
+  },
+  "profile-2010.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2010.pdf",
+    "retrieved": "Tue Dec 22 19:34:42 2026",
+    "md5": "84cf99a6562a082de8a53886a056491c",
+    "removed": true
+  },
+  "profile-2009.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2009.pdf",
+    "retrieved": "Tue Dec 22 19:34:43 2026",
+    "md5": "f1a69f4a6b2fb2bfa8bf3539d31b9429",
+    "removed": true
+  },
+  "profile-2008.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2008.pdf",
+    "retrieved": "Tue Dec 22 19:34:44 2026",
+    "md5": "e165c2fc29e8cd17fb9ad7874e2fe0a3",
+    "removed": true
+  },
+  "profile-2007.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2007.pdf",
+    "retrieved": "Tue Dec 22 19:34:45 2026",
+    "md5": "227d577fdd13e8129519aa020a998d68",
+    "removed": true
+  },
+  "profile-2006.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2006.pdf",
+    "retrieved": "Tue Dec 22 19:34:47 2026",
+    "md5": "844b2f451ea965249bf3e26cc6bc5583",
+    "removed": true
+  },
+  "profile-2005.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2005.pdf",
+    "retrieved": "Tue Dec 22 19:34:48 2026",
+    "md5": "a8bf47f6907db8472f66067705364795",
+    "removed": true
+  },
+  "profile-2004.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2004.pdf",
+    "retrieved": "Tue Dec 22 19:34:49 2026",
+    "md5": "0f31b7569dbde43d58139047f3342ead",
+    "removed": true
+  },
+  "profile-2003.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2003.pdf",
+    "retrieved": "Tue Dec 22 19:34:50 2026",
+    "md5": "2e7fa4d7c1a4d810a7ed08839d8a0490",
+    "removed": true
+  },
+  "profile-2002.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/profile-2002.pdf",
+    "retrieved": "Tue Dec 22 19:34:51 2026",
+    "md5": "366307e27f2f19a4b3ff3a7f7aaf0276",
+    "removed": true
+  },
+  "summary.pdf": {
+    "url": "https://ir.ucsd.edu/_files/stats-data/profile/summary.pdf",
+    "retrieved": "Tue Dec 22 19:34:52 2026",
+    "md5": "8abfd813e2ce99af57d007b1dd5efe4d",
+    "removed": true
+  }
+}

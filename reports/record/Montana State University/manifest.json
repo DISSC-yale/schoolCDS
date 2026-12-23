@@ -1,0 +1,32 @@
+{
+  "cds25.pdf": {
+    "url": "https://www.montana.edu/data/common-data-set/cds25.pdf",
+    "retrieved": "Tue Dec 22 19:28:51 2026",
+    "md5": "b1de522166ed853c7d06120f60fc6b7e",
+    "removed": false
+  },
+  "cds24.pdf": {
+    "url": "https://www.montana.edu/data/common-data-set/cds24.pdf",
+    "retrieved": "Tue Dec 22 19:28:53 2026",
+    "md5": "5713a74fe5139f81a5652bbe3a33d5f6",
+    "removed": false
+  },
+  "cds23.pdf": {
+    "url": "https://www.montana.edu/data/common-data-set/cds23.pdf",
+    "retrieved": "Tue Dec 22 19:28:54 2026",
+    "md5": "946f471ffef0b4291c72b7970270efd6",
+    "removed": false
+  },
+  "cds22.pdf": {
+    "url": "https://www.montana.edu/data/common-data-set/cds22.pdf",
+    "retrieved": "Tue Dec 22 19:28:56 2026",
+    "md5": "b6ad51c7e2c3328a77442d3a384db154",
+    "removed": false
+  },
+  "cds21.pdf": {
+    "url": "https://www.montana.edu/data/common-data-set/cds21.pdf",
+    "retrieved": "Tue Dec 22 19:28:57 2026",
+    "md5": "038ba81379daf67b35356a1461da6da5",
+    "removed": false
+  }
+}

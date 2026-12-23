@@ -1,0 +1,44 @@
+{
+  "2025-2026-cds.pdf": {
+    "url": "https://irda.wayne.edu/common-data-set/2025-2026-cds.pdf",
+    "retrieved": "Tue Dec 22 19:37:18 2026",
+    "md5": "6c6ebf6b41b846be34e3381ff2d0f3e4",
+    "removed": false
+  },
+  "2024-2025-cds-final.xlsx": {
+    "url": "https://irda.wayne.edu/common-data-set/2024-2025-cds-final.xlsx",
+    "retrieved": "Tue Dec 22 19:37:20 2026",
+    "md5": "c8c7db04be8c8b0a08203451804b1452",
+    "removed": true
+  },
+  "2024-2025-cds-final.pdf": {
+    "url": "https://irda.wayne.edu/common-data-set/2024-2025-cds-final.pdf",
+    "retrieved": "Tue Dec 22 19:37:24 2026",
+    "md5": "f36f8119d6947771900cac726e3fdf1c",
+    "removed": false
+  },
+  "cds-2023-2024-final.xlsx": {
+    "url": "https://irda.wayne.edu/common-data-set/cds-2023-2024-final.xlsx",
+    "retrieved": "Tue Dec 22 19:37:25 2026",
+    "md5": "9bc4774537ba939d81f04fa8f00a0843",
+    "removed": false
+  },
+  "cds-2023-2024-final.pdf": {
+    "url": "https://irda.wayne.edu/common-data-set/cds-2023-2024-final.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds-2022-2023-final.xlsx": {
+    "url": "https://irda.wayne.edu/common-data-set/cds-2022-2023-final.xlsx",
+    "retrieved": "Tue Dec 22 19:37:29 2026",
+    "md5": "d43c2762add50e5608aff72076c191ae",
+    "removed": false
+  },
+  "cds-2022-2023-final.pdf": {
+    "url": "https://irda.wayne.edu/common-data-set/cds-2022-2023-final.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  }
+}

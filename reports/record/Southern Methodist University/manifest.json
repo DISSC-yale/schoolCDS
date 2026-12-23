@@ -1,0 +1,1772 @@
+{
+  "cds-2025-26-part-a-general-information-final.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-a-general-information-final.pdf",
+    "retrieved": "Tue Dec 22 19:32:22 2026",
+    "md5": "7b9dfc66e30e1059e3830bbac553c7e0",
+    "removed": false
+  },
+  "cds-2025-26-part-b-enrollment-final.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-b-enrollment-final.pdf",
+    "retrieved": "Tue Dec 22 19:32:23 2026",
+    "md5": "9e03c148a60d0933b6b38497a894502b",
+    "removed": false
+  },
+  "cds-2025-26-part-c-first-time-freshman-final.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-c-first-time-freshman-final.pdf",
+    "retrieved": "Tue Dec 22 19:32:24 2026",
+    "md5": "538326c504f8fb300914d2e911586960",
+    "removed": true
+  },
+  "cds-2025-26-part-d-transfer-admission-final.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-d-transfer-admission-final.pdf",
+    "retrieved": "Tue Dec 22 19:32:25 2026",
+    "md5": "db42074b3e9470b9db5a292e108245b3",
+    "removed": true
+  },
+  "cds-2025-26-part-e-academic-offerings-final.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-e-academic-offerings-final.pdf",
+    "retrieved": "Tue Dec 22 19:32:26 2026",
+    "md5": "4f95a58a43b36e521b1550ff6c6774da",
+    "removed": true
+  },
+  "cds-2025-26-part-f-student-life-final.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-f-student-life-final.pdf",
+    "retrieved": "Tue Dec 22 19:32:26 2026",
+    "md5": "9c9333924f5086cb31d34b3f743a4c67",
+    "removed": true
+  },
+  "cds-2025-26-part-g-annual-expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-g-annual-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:32:27 2026",
+    "md5": "860c0cb19ad2e40c902a513d0d93e51a",
+    "removed": false
+  },
+  "cds-2025-26-part-h-financial-aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-h-financial-aid.pdf",
+    "retrieved": "Tue Dec 22 19:32:28 2026",
+    "md5": "ce15882c5cbae17c71ad3453d52b23fd",
+    "removed": false
+  },
+  "cds-2025-26-part-i-instructional-faculty-class-size.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-i-instructional-faculty-class-size.pdf",
+    "retrieved": "Tue Dec 22 19:32:29 2026",
+    "md5": "35b1312c335f923b9342656fe5c2c10a",
+    "removed": true
+  },
+  "cds-2025-26-part-j-degrees-conferred-final.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-j-degrees-conferred-final.pdf",
+    "retrieved": "Tue Dec 22 19:32:30 2026",
+    "md5": "944446bd9ff71119756cbe1e96149be1",
+    "removed": true
+  },
+  "cds-2025-26-definitions-final.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-definitions-final.pdf",
+    "retrieved": "Tue Dec 22 19:32:31 2026",
+    "md5": "0c4754fc511d7a66081c9cbec04ed0db",
+    "removed": true
+  },
+  "cds-2024-25-part-a-general-info.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-a-general-info.pdf",
+    "retrieved": "Tue Dec 22 19:32:32 2026",
+    "md5": "5a291a99dd82027e994320572c62bc58",
+    "removed": false
+  },
+  "cds-2024-25-part-b-enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-b-enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:32:34 2026",
+    "md5": "4313b911280cef482b72ab720fee1587",
+    "removed": false
+  },
+  "cds-2024-25-part-c-first-time-freshman.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-c-first-time-freshman.pdf",
+    "retrieved": "Tue Dec 22 19:32:35 2026",
+    "md5": "4e451f68606cba43372b58494d9b1d09",
+    "removed": true
+  },
+  "cds-2024-25-part-d-transfer-admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-d-transfer-admission.pdf",
+    "retrieved": "Tue Dec 22 19:32:36 2026",
+    "md5": "ab48f4a800cf1577b0de5cda92959f10",
+    "removed": true
+  },
+  "cds_2024-25-pt-e-academic-offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds_2024-25-pt-e-academic-offerings.pdf",
+    "retrieved": "Tue Dec 22 19:32:36 2026",
+    "md5": "2b30b145c0b9d8312998db12917b7180",
+    "removed": true
+  },
+  "cds-2024-25-part-f-student-life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-f-student-life.pdf",
+    "retrieved": "Tue Dec 22 19:32:37 2026",
+    "md5": "fd6ff7b14ff94250771f515378ab49c1",
+    "removed": true
+  },
+  "cds-2024-25-part-g-annual-expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-g-annual-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:32:38 2026",
+    "md5": "2e84bfb7293fca20fabe878e395e9192",
+    "removed": false
+  },
+  "cds-2024-25-part-h-financial-aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-h-financial-aid.pdf",
+    "retrieved": "Tue Dec 22 19:32:39 2026",
+    "md5": "fc9ba8e3f72ac1b25d6d9bc1a022d94b",
+    "removed": false
+  },
+  "cds-2024-25-part-i-instructional-faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-i-instructional-faculty.pdf",
+    "retrieved": "Tue Dec 22 19:32:40 2026",
+    "md5": "a6da782ba775fa82f1fcd6d8038513fb",
+    "removed": true
+  },
+  "cds-2024-25-part-j-degrees-conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds-2024-25-part-j-degrees-conferred.pdf",
+    "retrieved": "Tue Dec 22 19:32:41 2026",
+    "md5": "b2791abf08f6a6fdef1419508b68cf84",
+    "removed": true
+  },
+  "cds_2024-2025-definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2024/cds_2024-2025-definitions.pdf",
+    "retrieved": "Tue Dec 22 19:32:42 2026",
+    "md5": "04dee69791318886952f3dac28e360f3",
+    "removed": true
+  },
+  "cds_2023-2024_part-a-general-information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024_part-a-general-information.pdf",
+    "retrieved": "Tue Dec 22 19:32:43 2026",
+    "md5": "d8574072ea47fbf29d30e9a2a7a6362a",
+    "removed": false
+  },
+  "cds_2023-2024-part-b-enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024-part-b-enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:32:44 2026",
+    "md5": "cdc0bd83c0ff041181c027ee6de3aa40",
+    "removed": false
+  },
+  "cds_2023-2024-part-c-first-time-freshman.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024-part-c-first-time-freshman.pdf",
+    "retrieved": "Tue Dec 22 19:32:45 2026",
+    "md5": "1946a6bdbd8d984cc6713a3eef45ba1e",
+    "removed": true
+  },
+  "cds_2023-24-part-d-transfer-admissions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-24-part-d-transfer-admissions.pdf",
+    "retrieved": "Tue Dec 22 19:32:46 2026",
+    "md5": "ccf7bca56cbdb80675ec193b16268622",
+    "removed": true
+  },
+  "cds_2023-2024-part-e-academic-offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024-part-e-academic-offerings.pdf",
+    "retrieved": "Tue Dec 22 19:32:47 2026",
+    "md5": "f79d8ee698d5a21b660a19e4a1fc3b21",
+    "removed": true
+  },
+  "cds_2023-2024-part-f-student-life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024-part-f-student-life.pdf",
+    "retrieved": "Tue Dec 22 19:32:48 2026",
+    "md5": "38008a966bd3525aea7f62f0b974aeed",
+    "removed": true
+  },
+  "cds_2023-2024-part-g-annual-expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024-part-g-annual-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:32:49 2026",
+    "md5": "4ba97a1b0277c3e6096ecb6559ae6998",
+    "removed": false
+  },
+  "cds_2023-24-part-h-financial-aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-24-part-h-financial-aid.pdf",
+    "retrieved": "Tue Dec 22 19:32:50 2026",
+    "md5": "a9425e8c8518fe4426ff94621456e443",
+    "removed": false
+  },
+  "cds_2023-2024-part-i-instructional-faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024-part-i-instructional-faculty.pdf",
+    "retrieved": "Tue Dec 22 19:32:50 2026",
+    "md5": "818dade36e1e4536d64d3228527bbc3d",
+    "removed": true
+  },
+  "cds_2023-2024-part-j-degrees-conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024-part-j-degrees-conferred.pdf",
+    "retrieved": "Tue Dec 22 19:32:52 2026",
+    "md5": "377152e6bdc50e9f3e74e9cd93da5005",
+    "removed": true
+  },
+  "cds_2023-2024-definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2023/cds_2023-2024-definitions.pdf",
+    "retrieved": "Tue Dec 22 19:32:53 2026",
+    "md5": "9dd63828fccf338e82dbcd9469eb639a",
+    "removed": true
+  },
+  "cds_2022-2023-part-a-general-information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-2023-part-a-general-information.pdf",
+    "retrieved": "Tue Dec 22 19:32:54 2026",
+    "md5": "83607ccadb55c23d49003361dfdb7fab",
+    "removed": false
+  },
+  "cds_2022-23-part-b-enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-23-part-b-enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:32:55 2026",
+    "md5": "e7e7ff72fb2e880cf1589043357fad3d",
+    "removed": false
+  },
+  "cds_2022-23-part-c-first-time-freshman.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-23-part-c-first-time-freshman.pdf",
+    "retrieved": "Tue Dec 22 19:32:56 2026",
+    "md5": "ec6a3e9fb8f04d6f17df3b3e97c2616a",
+    "removed": true
+  },
+  "cds_2022-2023-part-d-transfer-admissions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-2023-part-d-transfer-admissions.pdf",
+    "retrieved": "Tue Dec 22 19:32:57 2026",
+    "md5": "be31b42dabace6d9291dcdbd649a3861",
+    "removed": true
+  },
+  "cds_2022-2023-part-e-academic-offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-2023-part-e-academic-offerings.pdf",
+    "retrieved": "Tue Dec 22 19:32:59 2026",
+    "md5": "be8582413f98f022b5125e3b813480b4",
+    "removed": true
+  },
+  "cds_2022-2023-part-f-student-life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-2023-part-f-student-life.pdf",
+    "retrieved": "Tue Dec 22 19:33:00 2026",
+    "md5": "dad966a30d8926d75e9d8a5c40ab5a5b",
+    "removed": true
+  },
+  "cds_2022-2023-part-g-annual-expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-2023-part-g-annual-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:33:01 2026",
+    "md5": "d0f67b2fe0b9cf2112c40fa2d8141d6e",
+    "removed": false
+  },
+  "cds_2022-2023-part-h-financial-aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-2023-part-h-financial-aid.pdf",
+    "retrieved": "Tue Dec 22 19:33:02 2026",
+    "md5": "81e824430336982c5fbe95ceee335334",
+    "removed": false
+  },
+  "cds_2022-2023-part-i-instructional-faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-2023-part-i-instructional-faculty.pdf",
+    "retrieved": "Tue Dec 22 19:33:03 2026",
+    "md5": "bc739adaaf878f64ed484cec76ef3fb0",
+    "removed": true
+  },
+  "cds_2022-23-part-j-degrees-conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-23-part-j-degrees-conferred.pdf",
+    "retrieved": "Tue Dec 22 19:33:04 2026",
+    "md5": "7329fd82fdda38270745266d88ec76a3",
+    "removed": true
+  },
+  "cds_2022-23-definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2022/cds_2022-23-definitions.pdf",
+    "retrieved": "Tue Dec 22 19:33:05 2026",
+    "md5": "cd38e6047124183db7c553f6ca84b827",
+    "removed": true
+  },
+  "cds_2021-2022-part-a-general-information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-a-general-information.pdf",
+    "retrieved": "Tue Dec 22 19:33:06 2026",
+    "md5": "bf81641c4b29c0fb202836f9c85b70d5",
+    "removed": false
+  },
+  "cds_2021-2022-part-b-enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-b-enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:33:07 2026",
+    "md5": "9f1953cf079b77745a54c5541d70e5e0",
+    "removed": false
+  },
+  "cds_2021-2022-part-c-first-time-freshman.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-c-first-time-freshman.pdf",
+    "retrieved": "Tue Dec 22 19:33:08 2026",
+    "md5": "6f3aaba7592ad23eb757fab4a197714f",
+    "removed": true
+  },
+  "cds_2021-2022-part-d-transfer-admissions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-d-transfer-admissions.pdf",
+    "retrieved": "Tue Dec 22 19:33:09 2026",
+    "md5": "46927f7009940254a847f06050d8bb1e",
+    "removed": true
+  },
+  "cds_2021-2022-part-e-academic-offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-e-academic-offerings.pdf",
+    "retrieved": "Tue Dec 22 19:33:10 2026",
+    "md5": "02c05cc27d17943e558dafd11c36eae4",
+    "removed": true
+  },
+  "cds_2021-2022-part-f-student-life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-f-student-life.pdf",
+    "retrieved": "Tue Dec 22 19:33:11 2026",
+    "md5": "28604c8fa1e979b99a9af6bfdb3a4edb",
+    "removed": true
+  },
+  "cds_2021-2022-part-g-annual-expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-g-annual-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:33:12 2026",
+    "md5": "6b85366f4401efda9c1ed582936a8461",
+    "removed": false
+  },
+  "cds_2021-22-part_h-financial-aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-22-part_h-financial-aid.pdf",
+    "retrieved": "Tue Dec 22 19:33:13 2026",
+    "md5": "e9ff355542a5aac8b62eded527b421f8",
+    "removed": false
+  },
+  "cds_2021-2022-part-i-instructional-faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-i-instructional-faculty.pdf",
+    "retrieved": "Tue Dec 22 19:33:14 2026",
+    "md5": "adfa5789416990684b8dc96c0a99bcbd",
+    "removed": true
+  },
+  "cds_2021-2022-part-j-degrees-conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-part-j-degrees-conferred.pdf",
+    "retrieved": "Tue Dec 22 19:33:15 2026",
+    "md5": "e2fcec60e384c82341df2d3e2ffb1e5c",
+    "removed": true
+  },
+  "cds_2021-2022-cds-definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2021/cds_2021-2022-cds-definitions.pdf",
+    "retrieved": "Tue Dec 22 19:33:16 2026",
+    "md5": "3d3220f578ee11fb12d16a7c70a9a4c2",
+    "removed": true
+  },
+  "cds_2020-2021_parta_general_information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_parta_general_information.pdf",
+    "retrieved": "Tue Dec 22 19:33:17 2026",
+    "md5": "f4a7d5670cc32fee9a49f6602f306027",
+    "removed": false
+  },
+  "cds_2020-2021_partb_enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_partb_enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:33:17 2026",
+    "md5": "252a95915bd3e8f1f149752199f42486",
+    "removed": false
+  },
+  "cds_2020-2021_partc_first_time_freshman.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_partc_first_time_freshman.pdf",
+    "retrieved": "Tue Dec 22 19:33:18 2026",
+    "md5": "b9749765fab13bec700f07001f440312",
+    "removed": true
+  },
+  "cds_2020-21---partd-transfer-admissions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-21---partd-transfer-admissions.pdf",
+    "retrieved": "Tue Dec 22 19:33:19 2026",
+    "md5": "bbcdaf54bc333b555c4f9424523052d8",
+    "removed": true
+  },
+  "cds_2020-2021_parte_academic_offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_parte_academic_offerings.pdf",
+    "retrieved": "Tue Dec 22 19:33:19 2026",
+    "md5": "684cdb58f10c3a5c5a7728371864e60c",
+    "removed": true
+  },
+  "cds_2020-2021_partf_student_life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_partf_student_life.pdf",
+    "retrieved": "Tue Dec 22 19:33:20 2026",
+    "md5": "df80a7dd9349d3e97fc3ea25e045d88e",
+    "removed": true
+  },
+  "cds_2020-2021_partg_annual_expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_partg_annual_expenses.pdf",
+    "retrieved": "Tue Dec 22 19:33:21 2026",
+    "md5": "96110d70ee2cda6bc251f8c241d3ed46",
+    "removed": false
+  },
+  "cds-2020-2021_parth_financial_aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds-2020-2021_parth_financial_aid.pdf",
+    "retrieved": "Tue Dec 22 19:33:22 2026",
+    "md5": "3565dfb58f5cdce4ec61cf94ff49ab3c",
+    "removed": false
+  },
+  "cds_2020-2021_parti_instructional_faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_parti_instructional_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:33:22 2026",
+    "md5": "ab0813fdbea111bd590efa41cb0ebe58",
+    "removed": true
+  },
+  "cds_2020-2021_partj_degrees_conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_partj_degrees_conferred.pdf",
+    "retrieved": "Tue Dec 22 19:33:23 2026",
+    "md5": "84402a450c5a4389cf54fcb3787ccc3d",
+    "removed": true
+  },
+  "cds_2020-2021_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2020/cds_2020-2021_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:33:24 2026",
+    "md5": "dc572517799e6c748fd31ce02eac3546",
+    "removed": true
+  },
+  "cds_2019-2020_part_a_general_information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_part_a_general_information.pdf",
+    "retrieved": "Tue Dec 22 19:33:25 2026",
+    "md5": "bc40f583c9babc3dd8554a81a1502448",
+    "removed": false
+  },
+  "cds_2019-2020_partb_enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_partb_enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:33:26 2026",
+    "md5": "d2ae4c328c1e5cee704b5b43faabc05b",
+    "removed": false
+  },
+  "cds_2019-2020_part_c_first_time_freshman.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_part_c_first_time_freshman.pdf",
+    "retrieved": "Tue Dec 22 19:33:26 2026",
+    "md5": "bb386ebd04f62419747e36521ad0f125",
+    "removed": true
+  },
+  "cds_2019-20_part_d_transfer_admissions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-20_part_d_transfer_admissions.pdf",
+    "retrieved": "Tue Dec 22 19:33:27 2026",
+    "md5": "c829a421485978d2bc72cf9ead240ad1",
+    "removed": true
+  },
+  "cds_2019-2020_part_e_academic_offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_part_e_academic_offerings.pdf",
+    "retrieved": "Tue Dec 22 19:33:28 2026",
+    "md5": "9a5e39f1615b9f3b5ea9081da9e8396c",
+    "removed": true
+  },
+  "cds_2019-2020_part_f_student_life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_part_f_student_life.pdf",
+    "retrieved": "Tue Dec 22 19:33:28 2026",
+    "md5": "5e40fc52aed1edb11dc7cff9d6cab19f",
+    "removed": true
+  },
+  "cds_2019-2020_part_g_annual_expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_part_g_annual_expenses.pdf",
+    "retrieved": "Tue Dec 22 19:33:29 2026",
+    "md5": "11d7906a728a14b8e568fa4b7d78b34f",
+    "removed": false
+  },
+  "cds_2019-2020_part_h_financial_aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_part_h_financial_aid.pdf",
+    "retrieved": "Tue Dec 22 19:33:30 2026",
+    "md5": "081b471ba7d13439d80ce15a5db0477a",
+    "removed": false
+  },
+  "cds_2019-2020_part_i_instructional_faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_part_i_instructional_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:33:31 2026",
+    "md5": "f552972e10a5b12ec319f268d9cab3d7",
+    "removed": true
+  },
+  "cds_2019-2020_part_j_degrees_conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_part_j_degrees_conferred.pdf",
+    "retrieved": "Tue Dec 22 19:33:31 2026",
+    "md5": "39f6654dfcef82082d92cac1fed07dda",
+    "removed": true
+  },
+  "cds_2019-2020_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2019/cds_2019-2020_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:33:32 2026",
+    "md5": "c8029d15b2b9bb5edf6e8a310aaa45d5",
+    "removed": true
+  },
+  "cds_2018-2019_parta_general_information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-2019_parta_general_information.pdf",
+    "retrieved": "Tue Dec 22 19:33:33 2026",
+    "md5": "ee6bb95b199d21ccfa49319efa1b8604",
+    "removed": false
+  },
+  "cds_2018-2019_part_b_enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-2019_part_b_enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:33:34 2026",
+    "md5": "c38eab93b497a3fba0f8b4a93833dcec",
+    "removed": false
+  },
+  "cds_2018-19_part_c_first_time_freshman.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-19_part_c_first_time_freshman.pdf",
+    "retrieved": "Tue Dec 22 19:33:35 2026",
+    "md5": "374519553234f9552b0d0ef6c6b154a4",
+    "removed": true
+  },
+  "cds_2018-19_part_d_transfer_admissions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-19_part_d_transfer_admissions.pdf",
+    "retrieved": "Tue Dec 22 19:33:35 2026",
+    "md5": "426119c08e58154de317411fc72a6593",
+    "removed": true
+  },
+  "cds_2018-2019_part_e_academic_offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-2019_part_e_academic_offerings.pdf",
+    "retrieved": "Tue Dec 22 19:33:36 2026",
+    "md5": "154e1055ea6534f6ad3b35f00430935a",
+    "removed": true
+  },
+  "cds_2018-19_partf_student_life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-19_partf_student_life.pdf",
+    "retrieved": "Tue Dec 22 19:33:37 2026",
+    "md5": "6121ae68f13e75be42fe6be0545f6e06",
+    "removed": true
+  },
+  "cds_2018-2019_part_g_annual_expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-2019_part_g_annual_expenses.pdf",
+    "retrieved": "Tue Dec 22 19:33:37 2026",
+    "md5": "962dc586660ce0df9f08476493a166a2",
+    "removed": false
+  },
+  "cds_2018-19_part_h_financial_aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-19_part_h_financial_aid.pdf",
+    "retrieved": "Tue Dec 22 19:33:38 2026",
+    "md5": "1fc9e0670b8e94f2ab12e852444426a5",
+    "removed": false
+  },
+  "cds_2018-2019_part_i_instructional_faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-2019_part_i_instructional_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:33:39 2026",
+    "md5": "152d767f4ba10048d92a808a943a8b1c",
+    "removed": true
+  },
+  "cds_2018-2019_part_j_degrees_conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-2019_part_j_degrees_conferred.pdf",
+    "retrieved": "Tue Dec 22 19:33:40 2026",
+    "md5": "4b258d8f9307b82dd40a61f82a67963d",
+    "removed": true
+  },
+  "cds_2018-2019_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2018/cds_2018-2019_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:33:40 2026",
+    "md5": "0142088840e5643da04ae22168567dc7",
+    "removed": true
+  },
+  "cds_2017-2018_part_a_general_information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_part_a_general_information.pdf",
+    "retrieved": "Tue Dec 22 19:33:41 2026",
+    "md5": "b9785ade909b2d48c62eb2c50e236e7d",
+    "removed": false
+  },
+  "cds_2017-2018_part_b_enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_part_b_enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:33:42 2026",
+    "md5": "ada912916c02869c6a95c764df8343bb",
+    "removed": false
+  },
+  "cds_2017-2018_part_c_first_time_freshman.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_part_c_first_time_freshman.pdf",
+    "retrieved": "Tue Dec 22 19:33:43 2026",
+    "md5": "65c84ea17a15d0574530ced4b4656b53",
+    "removed": true
+  },
+  "cds_2017-18_part_d_transfer_admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-18_part_d_transfer_admission.pdf",
+    "retrieved": "Tue Dec 22 19:33:43 2026",
+    "md5": "892a125f9615f3a667e3ff644ce7fe4a",
+    "removed": true
+  },
+  "cds_2017-2018_part_e_academic_offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_part_e_academic_offerings.pdf",
+    "retrieved": "Tue Dec 22 19:33:44 2026",
+    "md5": "51a3d0f423c93c262bc1ed0f7e0be2b2",
+    "removed": true
+  },
+  "cds_2017-18_part_f_student_life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-18_part_f_student_life.pdf",
+    "retrieved": "Tue Dec 22 19:33:45 2026",
+    "md5": "68926981ed3ca4c0e4f63a6a9161d742",
+    "removed": true
+  },
+  "cds_2017-2018_part_g_annual_expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_part_g_annual_expenses.pdf",
+    "retrieved": "Tue Dec 22 19:33:45 2026",
+    "md5": "6f6ea4aa4eabc413bcece70a928132f8",
+    "removed": false
+  },
+  "cds_2017-2018_part_h_financial_aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_part_h_financial_aid.pdf",
+    "retrieved": "Tue Dec 22 19:33:46 2026",
+    "md5": "fc719809c2646e132258e9b191a3ffaf",
+    "removed": false
+  },
+  "cds_2017-2018_part_i_instructional_faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_part_i_instructional_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:33:47 2026",
+    "md5": "b0b95fdc4cd3c9c46ab002e8516b876f",
+    "removed": true
+  },
+  "cds_2017-2018_part_j_degree_conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_part_j_degree_conferred.pdf",
+    "retrieved": "Tue Dec 22 19:33:48 2026",
+    "md5": "a7b5bdfd5a2c4a2e4604cddd7125657e",
+    "removed": true
+  },
+  "cds_2017-2018_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2017/cds_2017-2018_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:33:48 2026",
+    "md5": "9daf5b0b48daab40f2d382aaf36f0255",
+    "removed": true
+  },
+  "cds_2016-2017_part_a_general_information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_part_a_general_information.pdf",
+    "retrieved": "Tue Dec 22 19:33:49 2026",
+    "md5": "a3b90f6d5cd67fbfdcea52d1629bff0d",
+    "removed": false
+  },
+  "cds_2016-2017_partb_enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_partb_enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:33:50 2026",
+    "md5": "078a89fb0a5a6b60e08e5b1a276c9043",
+    "removed": false
+  },
+  "cds_2016-2017_part_c_admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_part_c_admission.pdf",
+    "retrieved": "Tue Dec 22 19:33:50 2026",
+    "md5": "1342478705aed8f7d9bde82113f3af65",
+    "removed": true
+  },
+  "cds_2016-2017_part_d_transfer_admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_part_d_transfer_admission.pdf",
+    "retrieved": "Tue Dec 22 19:33:51 2026",
+    "md5": "1b6ba20467de305a55073a846aa26c0e",
+    "removed": true
+  },
+  "cds_2016-2017_part_e_academic_offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_part_e_academic_offerings.pdf",
+    "retrieved": "Tue Dec 22 19:33:52 2026",
+    "md5": "00855784a86c7057c74776aa687c06c3",
+    "removed": true
+  },
+  "cds_2016-17_part_f_student_life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-17_part_f_student_life.pdf",
+    "retrieved": "Tue Dec 22 19:33:53 2026",
+    "md5": "9b3ee7523031177a35fd9eb0ad000894",
+    "removed": true
+  },
+  "cds_2016-17_part_g_annual_expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-17_part_g_annual_expenses.pdf",
+    "retrieved": "Tue Dec 22 19:33:53 2026",
+    "md5": "8618f5155324756b8f5d9e49526a2153",
+    "removed": false
+  },
+  "cds_2016-2017_parth_financial_aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_parth_financial_aid.pdf",
+    "retrieved": "Tue Dec 22 19:33:54 2026",
+    "md5": "6b891de9525912236ee428c9ce009af5",
+    "removed": false
+  },
+  "cds_2016-2017_part_i_instructional_faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_part_i_instructional_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:33:55 2026",
+    "md5": "17e1f5f74038c9242f32ec251017a3ff",
+    "removed": true
+  },
+  "cds_2016-2017_partj_degrees_conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_partj_degrees_conferred.pdf",
+    "retrieved": "Tue Dec 22 19:33:55 2026",
+    "md5": "dc0292e3b5220ac1be81e5f1877b3230",
+    "removed": true
+  },
+  "cds_2016-2017_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2016/cds_2016-2017_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:33:56 2026",
+    "md5": "1283ce46ee453f7a9a4a45b2a49bfd82",
+    "removed": true
+  },
+  "cds_2015-2016_part_a_general_information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-2016_part_a_general_information.pdf",
+    "retrieved": "Tue Dec 22 19:33:57 2026",
+    "md5": "3277effe6f78ed170d5df989a35a45a5",
+    "removed": false
+  },
+  "cds_2015-16_part_b_enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-16_part_b_enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:33:58 2026",
+    "md5": "b009a100b7e99385643f84cfc18af9b7",
+    "removed": false
+  },
+  "cds_2015-16_part_c_freshman_admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-16_part_c_freshman_admission.pdf",
+    "retrieved": "Tue Dec 22 19:33:58 2026",
+    "md5": "a8bbde13f7a42b57318b9faf58af2eda",
+    "removed": true
+  },
+  "cds_2015-2016_part_d_transfer_admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-2016_part_d_transfer_admission.pdf",
+    "retrieved": "Tue Dec 22 19:33:59 2026",
+    "md5": "2b132d613bb772be8acd28867afd36be",
+    "removed": true
+  },
+  "cds_2015-2016_part_e_academic_offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-2016_part_e_academic_offerings.pdf",
+    "retrieved": "Tue Dec 22 19:34:00 2026",
+    "md5": "a2dea9a8c7de3f4d2746a8e65db14b1a",
+    "removed": true
+  },
+  "cds_2015-16_part_f_student_life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-16_part_f_student_life.pdf",
+    "retrieved": "Tue Dec 22 19:34:00 2026",
+    "md5": "c682fa4a2f1164e638a864b51510a810",
+    "removed": true
+  },
+  "cds_2015-2016_part_g_annual_expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-2016_part_g_annual_expenses.pdf",
+    "retrieved": "Tue Dec 22 19:34:01 2026",
+    "md5": "71b52eab32dad5c18305fd70b21b48d4",
+    "removed": false
+  },
+  "cds_2015-2016_part_h_financial_aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-2016_part_h_financial_aid.pdf",
+    "retrieved": "Tue Dec 22 19:34:02 2026",
+    "md5": "0d6eb881ada3df67f66bb40a6905fbd0",
+    "removed": false
+  },
+  "cds_2015-2016_part_i_instructional_faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-2016_part_i_instructional_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:34:03 2026",
+    "md5": "585c0aff5ab4a6face4c8ef5eced27c6",
+    "removed": true
+  },
+  "cds_2015-16_part_j_degrees_conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-16_part_j_degrees_conferred.pdf",
+    "retrieved": "Tue Dec 22 19:34:03 2026",
+    "md5": "bc524ab4f0ef2a19af3bae1621654ca8",
+    "removed": true
+  },
+  "cds_2015-16_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2015/cds_2015-16_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:34:04 2026",
+    "md5": "612e238b29cbb8b5b925c1749de00b7c",
+    "removed": true
+  },
+  "cds_2014-2015_part_a_general_information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_a_general_information.pdf",
+    "retrieved": "Tue Dec 22 19:34:05 2026",
+    "md5": "f16099042a04f5ff1d17d20124cf8f25",
+    "removed": false
+  },
+  "cds_2014-2015_part_b_enrollment.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_b_enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:34:06 2026",
+    "md5": "cc7549c0d2a095b367323c5833daa844",
+    "removed": false
+  },
+  "cds_2014-2015_part_c_freshman_admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_c_freshman_admission.pdf",
+    "retrieved": "Tue Dec 22 19:34:07 2026",
+    "md5": "68a256d98087344209f8c0d1d67d0592",
+    "removed": true
+  },
+  "cds_2014-2015_part_d_transfer_admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_d_transfer_admission.pdf",
+    "retrieved": "Tue Dec 22 19:34:08 2026",
+    "md5": "aa69ed34cc6e51ca4b1a9e446833b4db",
+    "removed": true
+  },
+  "cds_2014-2015_part_e_academic_offerings.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_e_academic_offerings.pdf",
+    "retrieved": "Tue Dec 22 19:34:08 2026",
+    "md5": "b157574c99c2e25c649928c83d8c8403",
+    "removed": true
+  },
+  "cds_2014-2015_part_f_student_life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_f_student_life.pdf",
+    "retrieved": "Tue Dec 22 19:34:09 2026",
+    "md5": "79eccfae67ca89592efcd6057b622572",
+    "removed": true
+  },
+  "cds_2014-2015_part_g_annual_expenses_corrected.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_g_annual_expenses_corrected.pdf",
+    "retrieved": "Tue Dec 22 19:34:10 2026",
+    "md5": "a07029ccc3330d1f2e317cbae777c7b9",
+    "removed": false
+  },
+  "cds_2014-2015_part_h_financial_aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_h_financial_aid.pdf",
+    "retrieved": "Tue Dec 22 19:34:10 2026",
+    "md5": "2137012c53dbd29388ef217b427cad24",
+    "removed": false
+  },
+  "cds_2014-2015_part_i_faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_i_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:34:11 2026",
+    "md5": "25d7d5728983fa2c8d476e841281262c",
+    "removed": true
+  },
+  "cds_2014-2015_part_j_degrees_conferred.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_part_j_degrees_conferred.pdf",
+    "retrieved": "Tue Dec 22 19:34:12 2026",
+    "md5": "78e357495d89d7732f164ddb5321db76",
+    "removed": true
+  },
+  "cds_2014-2015_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2014/cds_2014-2015_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:34:12 2026",
+    "md5": "115c137ebe9e60c34e68da0e6ca68a45",
+    "removed": true
+  },
+  "cds2013-2014_part_a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_part_a.pdf",
+    "retrieved": "Tue Dec 22 19:34:13 2026",
+    "md5": "d25fbc72f2824795b283f254944cb7fd",
+    "removed": false
+  },
+  "cds2013_2014_part_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013_2014_part_b.pdf",
+    "retrieved": "Tue Dec 22 19:34:14 2026",
+    "md5": "271acc2940e6fca8c6d3a887451d59ce",
+    "removed": false
+  },
+  "cds2013-2014_part_c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_part_c.pdf",
+    "retrieved": "Tue Dec 22 19:34:15 2026",
+    "md5": "afbe03b41b0809e25a458b0b0d863496",
+    "removed": true
+  },
+  "cds2013-2014_part_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_part_d.pdf",
+    "retrieved": "Tue Dec 22 19:34:16 2026",
+    "md5": "4e9765c48fec74886d0aae9d8e75404a",
+    "removed": true
+  },
+  "cds2013-2014_part_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_part_e.pdf",
+    "retrieved": "Tue Dec 22 19:34:16 2026",
+    "md5": "5e695425e2ba529b930eb37781f160a2",
+    "removed": true
+  },
+  "cds2013-2014_part_f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_part_f.pdf",
+    "retrieved": "Tue Dec 22 19:34:17 2026",
+    "md5": "ef0d70c7496ef388e5d12b8157001554",
+    "removed": true
+  },
+  "cds2013-2014_part_g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_part_g.pdf",
+    "retrieved": "Tue Dec 22 19:34:18 2026",
+    "md5": "eb6e051c9681ea9c6a05d0cb92cd6f02",
+    "removed": false
+  },
+  "cds2013-2014_part_h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_part_h.pdf",
+    "retrieved": "Tue Dec 22 19:34:19 2026",
+    "md5": "ab1621eff49177f6ccb4f51f76eef942",
+    "removed": false
+  },
+  "cds2013-2014_part_i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_part_i.pdf",
+    "retrieved": "Tue Dec 22 19:34:20 2026",
+    "md5": "774ddbd945fb472ed0c856565483c0e4",
+    "removed": true
+  },
+  "cds2013_2014_part_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013_2014_part_j.pdf",
+    "retrieved": "Tue Dec 22 19:34:21 2026",
+    "md5": "37323c60d37f82b5cfdd54a66a1dcc9f",
+    "removed": true
+  },
+  "cds2013-2014_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2013/cds2013-2014_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:34:21 2026",
+    "md5": "7e1bf1ca84dbce5b728e8c9d46f5a3fc",
+    "removed": true
+  },
+  "cds_2012-2013_part_a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_a.pdf",
+    "retrieved": "Tue Dec 22 19:34:22 2026",
+    "md5": "f82b074ec2a953391f6095ee3e0c30a9",
+    "removed": false
+  },
+  "cds_2012-2013_part_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_b.pdf",
+    "retrieved": "Tue Dec 22 19:34:23 2026",
+    "md5": "f51b4da069ee8aa6755c4bf78f7a86c1",
+    "removed": false
+  },
+  "cds_2012-2013_part_c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_c.pdf",
+    "retrieved": "Tue Dec 22 19:34:24 2026",
+    "md5": "2a0209ca906ed0eb4ffb0db47203afff",
+    "removed": true
+  },
+  "cds_2012-2013_part_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_d.pdf",
+    "retrieved": "Tue Dec 22 19:34:25 2026",
+    "md5": "814965ef0861994383481b3b23e3e2ff",
+    "removed": true
+  },
+  "cds_2012-2013_part_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_e.pdf",
+    "retrieved": "Tue Dec 22 19:34:25 2026",
+    "md5": "52b42e0e21d50e062baeff4b724d79aa",
+    "removed": true
+  },
+  "cds_2012-2013_part_f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_f.pdf",
+    "retrieved": "Tue Dec 22 19:34:26 2026",
+    "md5": "fd0f46c4f03bab0408e5001ee03ca5cf",
+    "removed": true
+  },
+  "cds_2012-2013_part_g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_g.pdf",
+    "retrieved": "Tue Dec 22 19:34:27 2026",
+    "md5": "7f84b310121c9062c7d5de54bb824733",
+    "removed": false
+  },
+  "cds_2012-2013_part_h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_h.pdf",
+    "retrieved": "Tue Dec 22 19:34:28 2026",
+    "md5": "2fbe04a9a4062c2fa4592929695e7a18",
+    "removed": false
+  },
+  "cds_2012-2013_part_i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_i.pdf",
+    "retrieved": "Tue Dec 22 19:34:28 2026",
+    "md5": "66a956adeb6bcd9091bc12e5efc8aa70",
+    "removed": true
+  },
+  "cds_2012-2013_part_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_part_j.pdf",
+    "retrieved": "Tue Dec 22 19:34:29 2026",
+    "md5": "35a8dc2e0202ba42b5c440b20d76fd40",
+    "removed": true
+  },
+  "cds_2012-2013_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2012/cds_2012-2013_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:34:30 2026",
+    "md5": "55bf68fe831caeea4a85388fd5bcc883",
+    "removed": true
+  },
+  "cds_2011-2012_part_a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_a.pdf",
+    "retrieved": "Tue Dec 22 19:34:32 2026",
+    "md5": "ffcc4a03927b268b1f521a9ab9de75b4",
+    "removed": false
+  },
+  "cds_2011-2012_part_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_b.pdf",
+    "retrieved": "Tue Dec 22 19:34:33 2026",
+    "md5": "7aa3d3354a12214175cb7c61b421d0cf",
+    "removed": false
+  },
+  "cds_2011-2012_part_c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_c.pdf",
+    "retrieved": "Tue Dec 22 19:34:35 2026",
+    "md5": "fb5500142fa4c7791d1d82b872050bef",
+    "removed": true
+  },
+  "cds_2011-2012_part_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_d.pdf",
+    "retrieved": "Tue Dec 22 19:34:35 2026",
+    "md5": "8ca570a9da8ce694e00cbd901034ffa2",
+    "removed": true
+  },
+  "cds_2011-2012_part_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_e.pdf",
+    "retrieved": "Tue Dec 22 19:34:36 2026",
+    "md5": "855973fd5918bbe80e06c6dd07621ad1",
+    "removed": true
+  },
+  "cds_2011-2012_part_f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_f.pdf",
+    "retrieved": "Tue Dec 22 19:34:37 2026",
+    "md5": "a11e58a7264a72461ea3c2e0372409eb",
+    "removed": true
+  },
+  "cds_2011-2012_part_g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_g.pdf",
+    "retrieved": "Tue Dec 22 19:34:38 2026",
+    "md5": "96a4226418676e73fcbf63850bbc6b16",
+    "removed": false
+  },
+  "cds_2011-2012_part_h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_h.pdf",
+    "retrieved": "Tue Dec 22 19:34:39 2026",
+    "md5": "e6dc034510e2a2b475eadd2c41cda277",
+    "removed": false
+  },
+  "cds_2011-2012_part_i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_i.pdf",
+    "retrieved": "Tue Dec 22 19:34:39 2026",
+    "md5": "ff3791f2c96e63a3c45a6a56d02d48d1",
+    "removed": true
+  },
+  "cds_2011-2012_part_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_part_j.pdf",
+    "retrieved": "Tue Dec 22 19:34:41 2026",
+    "md5": "9f2ef59421a93d70173b1bd9df1645ef",
+    "removed": true
+  },
+  "cds_2011-2012_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2011/cds_2011-2012_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:34:42 2026",
+    "md5": "5208b341c09026bc580973a1db4ebb52",
+    "removed": true
+  },
+  "cds2010_2011_part_a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_a.pdf",
+    "retrieved": "Tue Dec 22 19:34:43 2026",
+    "md5": "3fdcd77d41234ce082b46e453f75a00e",
+    "removed": false
+  },
+  "cds2010_2011_part_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_b.pdf",
+    "retrieved": "Tue Dec 22 19:34:44 2026",
+    "md5": "fc5b797a4ad73521a7ee8b7253b37acb",
+    "removed": false
+  },
+  "cds2010_2011_part_c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_c.pdf",
+    "retrieved": "Tue Dec 22 19:34:45 2026",
+    "md5": "33c0887ce8c9bef5f4f77d603ddeb3e5",
+    "removed": true
+  },
+  "cds2010_2011_part_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_d.pdf",
+    "retrieved": "Tue Dec 22 19:34:46 2026",
+    "md5": "13eacb0bfa5d9d6cc38a4a95bc1ce66f",
+    "removed": true
+  },
+  "cds2010_2011_part_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_e.pdf",
+    "retrieved": "Tue Dec 22 19:34:47 2026",
+    "md5": "37d3f2bd9320e9dd1c07c77a29bbb849",
+    "removed": true
+  },
+  "cds2010_2011_part_f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_f.pdf",
+    "retrieved": "Tue Dec 22 19:34:47 2026",
+    "md5": "6acadba37bc90d3e7e1064408100f3cb",
+    "removed": true
+  },
+  "cds2010_2011_part_g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_g.pdf",
+    "retrieved": "Tue Dec 22 19:34:48 2026",
+    "md5": "901b468cce8c8c4e51fa6d0be802132b",
+    "removed": false
+  },
+  "cds2010_2011_part_h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_h.pdf",
+    "retrieved": "Tue Dec 22 19:34:49 2026",
+    "md5": "5d72332fd042f5656bfad6764dcef4a9",
+    "removed": false
+  },
+  "cds2010_2011_part_i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_i.pdf",
+    "retrieved": "Tue Dec 22 19:34:50 2026",
+    "md5": "d3b58f535b92bfa63daef9897452b058",
+    "removed": true
+  },
+  "cds2010_2011_part_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_part_j.pdf",
+    "retrieved": "Tue Dec 22 19:34:50 2026",
+    "md5": "824002209ed2fdc06a24e0b953f28ed2",
+    "removed": true
+  },
+  "cds2010_2011_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2010/cds2010_2011_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:34:51 2026",
+    "md5": "8ca558276d49f275e2a2c5c1b84a2011",
+    "removed": true
+  },
+  "cds_2009-2010_a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_a.pdf",
+    "retrieved": "Tue Dec 22 19:34:52 2026",
+    "md5": "e02502a0ce53b647f98345a93398af98",
+    "removed": false
+  },
+  "cds_2009-2010_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_b.pdf",
+    "retrieved": "Tue Dec 22 19:34:53 2026",
+    "md5": "93a038d05f9527ecb89f39add2113cb4",
+    "removed": false
+  },
+  "cds_2009-2010_c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_c.pdf",
+    "retrieved": "Tue Dec 22 19:34:53 2026",
+    "md5": "25cfa557cfb9043ddb2e3b2d64972ffa",
+    "removed": true
+  },
+  "cds_2009-2010_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_d.pdf",
+    "retrieved": "Tue Dec 22 19:34:54 2026",
+    "md5": "2247ce88cfe0a783bba73831f4f706c2",
+    "removed": true
+  },
+  "cds_2009-2010_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_e.pdf",
+    "retrieved": "Tue Dec 22 19:34:55 2026",
+    "md5": "38a8e0339fc9d55b796ec2d43dbd173f",
+    "removed": true
+  },
+  "cds_2009-2010_f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_f.pdf",
+    "retrieved": "Tue Dec 22 19:34:56 2026",
+    "md5": "0389f3282d127a5ac9f944a07e091c72",
+    "removed": true
+  },
+  "cds_2009-2010_g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_g.pdf",
+    "retrieved": "Tue Dec 22 19:34:56 2026",
+    "md5": "5e85f3124ac02ad585a0dbd339f7b0e6",
+    "removed": false
+  },
+  "cds_2009-2010_h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_h.pdf",
+    "retrieved": "Tue Dec 22 19:34:57 2026",
+    "md5": "5218a1726423f1f9b57fb057f553caa8",
+    "removed": false
+  },
+  "cds_2009_2010_i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009_2010_i.pdf",
+    "retrieved": "Tue Dec 22 19:34:58 2026",
+    "md5": "37dae5265ccc0eaa2bc993e9fb784b76",
+    "removed": true
+  },
+  "cds_2009-2010_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/cds_2009-2010_j.pdf",
+    "retrieved": "Tue Dec 22 19:34:59 2026",
+    "md5": "101e1a9a3f881831e693b5e45956ef60",
+    "removed": true
+  },
+  "2009-2010_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2009/2009-2010_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:35:00 2026",
+    "md5": "553c3932e0ac21bc2c78512fa7699c54",
+    "removed": true
+  },
+  "cds2008_2009_part_a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_a.pdf",
+    "retrieved": "Tue Dec 22 19:35:01 2026",
+    "md5": "f69fddb987d8fd47b2c9da348b1c5af8",
+    "removed": false
+  },
+  "cds2008_2009_part_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_b.pdf",
+    "retrieved": "Tue Dec 22 19:35:01 2026",
+    "md5": "1768500886a7396de6daca0a453aafa2",
+    "removed": false
+  },
+  "cds2008_2009_part_c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_c.pdf",
+    "retrieved": "Tue Dec 22 19:35:02 2026",
+    "md5": "e7730152bd0c3b94b43e4ff63d6a47f0",
+    "removed": true
+  },
+  "cds2008_2009_part_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_d.pdf",
+    "retrieved": "Tue Dec 22 19:35:03 2026",
+    "md5": "a5325aa9ae7cb9558af581246ed7c0c1",
+    "removed": true
+  },
+  "cds2008_2009_part_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_e.pdf",
+    "retrieved": "Tue Dec 22 19:35:03 2026",
+    "md5": "90bf9cd39c246b291fdef88fbc8ef577",
+    "removed": true
+  },
+  "cds2008_2009_part_f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_f.pdf",
+    "retrieved": "Tue Dec 22 19:35:04 2026",
+    "md5": "20ee0f25a9795fc0e6943d2c220f7f8a",
+    "removed": true
+  },
+  "cds2008_2009_part_g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_g.pdf",
+    "retrieved": "Tue Dec 22 19:35:05 2026",
+    "md5": "a3cb97cc40e5cbb0f8c5715ae933d2b4",
+    "removed": false
+  },
+  "cds2008_2009_part_h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_h.pdf",
+    "retrieved": "Tue Dec 22 19:35:05 2026",
+    "md5": "36b00391261973d2bca47f9354ac7801",
+    "removed": false
+  },
+  "cds2008_2009_part_i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_i.pdf",
+    "retrieved": "Tue Dec 22 19:35:06 2026",
+    "md5": "a6571bc11b16e674ed9c61015ceca017",
+    "removed": true
+  },
+  "cds2008_2009_part_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_part_j.pdf",
+    "retrieved": "Tue Dec 22 19:35:07 2026",
+    "md5": "9c788505136b4f6e3be71ed762442fc7",
+    "removed": true
+  },
+  "cds2008_2009_definitons.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2008/cds2008_2009_definitons.pdf",
+    "retrieved": "Tue Dec 22 19:35:07 2026",
+    "md5": "44c4baff72ea6a86de6123f39f3cb5ac",
+    "removed": true
+  },
+  "cds2007_2008_part_a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_a.pdf",
+    "retrieved": "Tue Dec 22 19:35:08 2026",
+    "md5": "e622176554ee47026c7b5cc1ea621c72",
+    "removed": false
+  },
+  "cds2007_2008_part_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_b.pdf",
+    "retrieved": "Tue Dec 22 19:35:09 2026",
+    "md5": "b5b9f8ee84bf434953fcbd0edb7a4c07",
+    "removed": false
+  },
+  "cds2007_2008_part_c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_c.pdf",
+    "retrieved": "Tue Dec 22 19:35:10 2026",
+    "md5": "b0082a38442281c0b5265e26dd6ca54c",
+    "removed": true
+  },
+  "cds2007_2008_part_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_d.pdf",
+    "retrieved": "Tue Dec 22 19:35:10 2026",
+    "md5": "97e47cff5e8233d13ef960ece31930c9",
+    "removed": true
+  },
+  "cds2007_2008_part_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_e.pdf",
+    "retrieved": "Tue Dec 22 19:35:11 2026",
+    "md5": "e7ae79df9c8ef53849e53398495fb42a",
+    "removed": true
+  },
+  "cds2007_2008_part_f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_f.pdf",
+    "retrieved": "Tue Dec 22 19:35:12 2026",
+    "md5": "1d6ebef30bd4a4c45552cb026e58de6a",
+    "removed": true
+  },
+  "cds2007_2008_part_g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_g.pdf",
+    "retrieved": "Tue Dec 22 19:35:12 2026",
+    "md5": "3974a7d19ee0add7a699a297b540d8ef",
+    "removed": false
+  },
+  "cds2007_08_part_h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_08_part_h.pdf",
+    "retrieved": "Tue Dec 22 19:35:13 2026",
+    "md5": "627dff23848f021ab65728b5ade024e3",
+    "removed": false
+  },
+  "cds2007_2008_part_i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_i.pdf",
+    "retrieved": "Tue Dec 22 19:35:14 2026",
+    "md5": "fa8341fd3dbb24808c32ddf069203efa",
+    "removed": true
+  },
+  "cds2007_2008_part_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_part_j.pdf",
+    "retrieved": "Tue Dec 22 19:35:15 2026",
+    "md5": "b67869722f051166d094a667f11ee096",
+    "removed": true
+  },
+  "cds2007_2008_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2007/cds2007_2008_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:35:16 2026",
+    "md5": "8d7518f5835a0b2606b8b9e39b63d00f",
+    "removed": true
+  },
+  "cds_200607_a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_a.pdf",
+    "retrieved": "Tue Dec 22 19:35:17 2026",
+    "md5": "1c2290e3d003ede6bed2ea6e07c4c8bc",
+    "removed": false
+  },
+  "cds_200607_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_b.pdf",
+    "retrieved": "Tue Dec 22 19:35:17 2026",
+    "md5": "d1f4788d058498a233f1bd3ad283e17d",
+    "removed": false
+  },
+  "cds_200607_c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_c.pdf",
+    "retrieved": "Tue Dec 22 19:35:18 2026",
+    "md5": "19ccaa808fee24945a95e37bb6f8bfae",
+    "removed": true
+  },
+  "cds_200607_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_d.pdf",
+    "retrieved": "Tue Dec 22 19:35:19 2026",
+    "md5": "aaa99d1799cadb15bf9cc87fb5a2415a",
+    "removed": true
+  },
+  "cds_200607_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_e.pdf",
+    "retrieved": "Tue Dec 22 19:35:19 2026",
+    "md5": "78d307fbcc101a8a100c0640f6ef030f",
+    "removed": true
+  },
+  "cds_200607_f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_f.pdf",
+    "retrieved": "Tue Dec 22 19:35:20 2026",
+    "md5": "1f68853eba70ba2a0431312a8880a420",
+    "removed": true
+  },
+  "cds_200607_g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_g.pdf",
+    "retrieved": "Tue Dec 22 19:35:21 2026",
+    "md5": "2cbfb763dae03012bfa0bcdd0d03e047",
+    "removed": false
+  },
+  "cds_200607_h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_h.pdf",
+    "retrieved": "Tue Dec 22 19:35:21 2026",
+    "md5": "8b5f8da5ba430c6c39db7fc043b297f9",
+    "removed": false
+  },
+  "cds_200607_i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_i.pdf",
+    "retrieved": "Tue Dec 22 19:35:22 2026",
+    "md5": "d335e700cbfcddae746cedfafa9d4506",
+    "removed": true
+  },
+  "cds_200607_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_j.pdf",
+    "retrieved": "Tue Dec 22 19:35:23 2026",
+    "md5": "874377f2aad1df9e7be8857cd72f8342",
+    "removed": true
+  },
+  "cds_200607_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2006/cds_200607_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:35:23 2026",
+    "md5": "46ef70a70ab74930fa81ef80a3662f80",
+    "removed": true
+  },
+  "cds_200506a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506a.pdf",
+    "retrieved": "Tue Dec 22 19:35:24 2026",
+    "md5": "7884f26408f4a97cfdcc040cec43f196",
+    "removed": false
+  },
+  "cds_200506b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506b.pdf",
+    "retrieved": "Tue Dec 22 19:35:25 2026",
+    "md5": "82587dc11ba0bee8dab4fb97add49a3f",
+    "removed": false
+  },
+  "cds_200506c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506c.pdf",
+    "retrieved": "Tue Dec 22 19:35:26 2026",
+    "md5": "9ef8411a3bc23092bb38de88e68e5452",
+    "removed": true
+  },
+  "cds_200506d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506d.pdf",
+    "retrieved": "Tue Dec 22 19:35:27 2026",
+    "md5": "f060794440c0af0bcee1e1e10f99f953",
+    "removed": true
+  },
+  "cds_200506e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506e.pdf",
+    "retrieved": "Tue Dec 22 19:35:27 2026",
+    "md5": "87a4d0c8cd0accd9debeb061692d29dc",
+    "removed": true
+  },
+  "cds_200506f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506f.pdf",
+    "retrieved": "Tue Dec 22 19:35:28 2026",
+    "md5": "e9f9e9060e7e6a18322767e3e75f9ea7",
+    "removed": true
+  },
+  "cds_200506g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506g.pdf",
+    "retrieved": "Tue Dec 22 19:35:29 2026",
+    "md5": "e4ad5e1f311fc7687369cea399277ad2",
+    "removed": false
+  },
+  "cds_200506h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506h.pdf",
+    "retrieved": "Tue Dec 22 19:35:30 2026",
+    "md5": "d5b7749cdd095c8adf013c3c3f8883f3",
+    "removed": false
+  },
+  "cds_200506i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506i.pdf",
+    "retrieved": "Tue Dec 22 19:35:30 2026",
+    "md5": "e4f79f9716601abc01ba813640135b59",
+    "removed": true
+  },
+  "cds_200506j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506j.pdf",
+    "retrieved": "Tue Dec 22 19:35:31 2026",
+    "md5": "27a2caead68e69cf0426ed86b04d7d28",
+    "removed": true
+  },
+  "cds_200506definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2005/cds_200506definitions.pdf",
+    "retrieved": "Tue Dec 22 19:35:32 2026",
+    "md5": "1e63d41334af13a0800d1e2720af60a3",
+    "removed": true
+  },
+  "a_general-information.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/a_general-information.pdf",
+    "retrieved": "Tue Dec 22 19:35:33 2026",
+    "md5": "b85179ff948f44fcf7e1dcb5a1dd9096",
+    "removed": false
+  },
+  "cds_200405_b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/cds_200405_b.pdf",
+    "retrieved": "Tue Dec 22 19:35:33 2026",
+    "md5": "5e76574c7a8fe09c9fff7a39058c12e9",
+    "removed": false
+  },
+  "c_freshman-admission.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/c_freshman-admission.pdf",
+    "retrieved": "Tue Dec 22 19:35:34 2026",
+    "md5": "c71123b0a15f63b06c9a2bedafe8a92f",
+    "removed": true
+  },
+  "cds_200405_d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/cds_200405_d.pdf",
+    "retrieved": "Tue Dec 22 19:35:35 2026",
+    "md5": "6e82498fdc573e577f49c551ed6b7855",
+    "removed": true
+  },
+  "cds_200405_e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/cds_200405_e.pdf",
+    "retrieved": "Tue Dec 22 19:35:35 2026",
+    "md5": "e09f467ef59e8cbd3e696cb2baacc0b0",
+    "removed": true
+  },
+  "f_student-life.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/f_student-life.pdf",
+    "retrieved": "Tue Dec 22 19:35:36 2026",
+    "md5": "f9d75922b403279a88ebd1886de1c1db",
+    "removed": true
+  },
+  "g_annual-expenses.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/g_annual-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:35:37 2026",
+    "md5": "bb8278b7a89f518bbabbdc86538bbe49",
+    "removed": false
+  },
+  "h_financial-aid.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/h_financial-aid.pdf",
+    "retrieved": "Tue Dec 22 19:35:37 2026",
+    "md5": "e15e48f79a39adb1bac91ab98a67abe9",
+    "removed": false
+  },
+  "i_instructional-faculty.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/i_instructional-faculty.pdf",
+    "retrieved": "Tue Dec 22 19:35:39 2026",
+    "md5": "861ad135a0b49785ec46833de3f151e2",
+    "removed": true
+  },
+  "cds_200405_j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/cds_200405_j.pdf",
+    "retrieved": "Tue Dec 22 19:35:40 2026",
+    "md5": "c5bbc4a3888eca880449114b909235ed",
+    "removed": true
+  },
+  "cds_200405_definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2004/cds_200405_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:35:41 2026",
+    "md5": "3e3bc09db7b18c85ab57b1063f1b7e02",
+    "removed": true
+  },
+  "cds2003_04a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04a.pdf",
+    "retrieved": "Tue Dec 22 19:35:41 2026",
+    "md5": "1e3117600863f15424b1ff42f382f835",
+    "removed": false
+  },
+  "cds2003_04b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04b.pdf",
+    "retrieved": "Tue Dec 22 19:35:42 2026",
+    "md5": "b6ad7b9c252a47955fcaa17ceaad99c3",
+    "removed": false
+  },
+  "cds2003_04c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04c.pdf",
+    "retrieved": "Tue Dec 22 19:35:43 2026",
+    "md5": "4b28fcb0745b59bac97c7b2037f053f1",
+    "removed": true
+  },
+  "cds2003_04d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04d.pdf",
+    "retrieved": "Tue Dec 22 19:35:44 2026",
+    "md5": "9849778c8e4961e25354cacdec44f6c1",
+    "removed": true
+  },
+  "cds2003_04e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04e.pdf",
+    "retrieved": "Tue Dec 22 19:35:45 2026",
+    "md5": "ee25f815d041f600ff23ea9e2c92e149",
+    "removed": true
+  },
+  "cds2003_04f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04f.pdf",
+    "retrieved": "Tue Dec 22 19:35:45 2026",
+    "md5": "9dbbcba320e42a80deadc2d2e8031937",
+    "removed": true
+  },
+  "cds2003_04g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04g.pdf",
+    "retrieved": "Tue Dec 22 19:35:46 2026",
+    "md5": "e3277fca0d911bb71932eb18d4d06a89",
+    "removed": false
+  },
+  "cds2003_04h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04h.pdf",
+    "retrieved": "Tue Dec 22 19:35:47 2026",
+    "md5": "2d647aa765d106cace8ad0400b9a83f0",
+    "removed": false
+  },
+  "cds2003_04i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04i.pdf",
+    "retrieved": "Tue Dec 22 19:35:48 2026",
+    "md5": "ba63e83d1dca34376e25d5edcffcb796",
+    "removed": true
+  },
+  "cds2003_04j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2003/cds2003_04j.pdf",
+    "retrieved": "Tue Dec 22 19:35:49 2026",
+    "md5": "7501cedd7f609701719f21e413afc71a",
+    "removed": true
+  },
+  "cds2002-03a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03a.pdf",
+    "retrieved": "Tue Dec 22 19:35:49 2026",
+    "md5": "c44df8535a205a376b1dfcf6bbec3b24",
+    "removed": false
+  },
+  "cds2002-03b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03b.pdf",
+    "retrieved": "Tue Dec 22 19:35:50 2026",
+    "md5": "9a9fd25543368184b5528e0076a281b2",
+    "removed": false
+  },
+  "cds2002-03c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03c.pdf",
+    "retrieved": "Tue Dec 22 19:35:51 2026",
+    "md5": "74938290e4b06ca6f5b35698ba4b1c7e",
+    "removed": true
+  },
+  "cds2002-03d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03d.pdf",
+    "retrieved": "Tue Dec 22 19:35:52 2026",
+    "md5": "b9c934527e0778360d146d2c93a0dbbd",
+    "removed": true
+  },
+  "cds2002-03e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03e.pdf",
+    "retrieved": "Tue Dec 22 19:35:53 2026",
+    "md5": "e7e63930ec2c0b877d905d9c35a96a32",
+    "removed": true
+  },
+  "cds2002-03f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03f.pdf",
+    "retrieved": "Tue Dec 22 19:35:54 2026",
+    "md5": "0ac41a5c5e646af8ed0b7915214dd23f",
+    "removed": true
+  },
+  "cds2002-03g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03g.pdf",
+    "retrieved": "Tue Dec 22 19:35:56 2026",
+    "md5": "439785d2737266176ba1108f8ad0d6b8",
+    "removed": false
+  },
+  "cds2002-03h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03h.pdf",
+    "retrieved": "Tue Dec 22 19:35:57 2026",
+    "md5": "c9fa6e99e93afad67f9f3c227d252a27",
+    "removed": false
+  },
+  "cds2002-03i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03i.pdf",
+    "retrieved": "Tue Dec 22 19:35:59 2026",
+    "md5": "2342cf648705b9759ffeb34c81fa7f00",
+    "removed": true
+  },
+  "cds2002-03j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2002/cds2002-03j.pdf",
+    "retrieved": "Tue Dec 22 19:36:00 2026",
+    "md5": "5d08fddabb481919c0f4499e15dd4975",
+    "removed": true
+  },
+  "cds2001-02a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02a.pdf",
+    "retrieved": "Tue Dec 22 19:36:01 2026",
+    "md5": "e98fc56f155c4d5a673914d3674be274",
+    "removed": false
+  },
+  "cds2001-02b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02b.pdf",
+    "retrieved": "Tue Dec 22 19:36:02 2026",
+    "md5": "5fc4b9f8f5161999edfb1bff9054cc79",
+    "removed": false
+  },
+  "cds2001-02c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02c.pdf",
+    "retrieved": "Tue Dec 22 19:36:02 2026",
+    "md5": "1d562db05f9d3b60404645dabc639a9e",
+    "removed": true
+  },
+  "cds2001-02d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02d.pdf",
+    "retrieved": "Tue Dec 22 19:36:04 2026",
+    "md5": "7ef6946613deb0930a5a70cda67ac325",
+    "removed": true
+  },
+  "cds2001-02e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02e.pdf",
+    "retrieved": "Tue Dec 22 19:36:04 2026",
+    "md5": "22c32fa0fb823d85eb805f0752f6a7c8",
+    "removed": true
+  },
+  "cds2001-02f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02f.pdf",
+    "retrieved": "Tue Dec 22 19:36:05 2026",
+    "md5": "6e49fb8660944bf777bd12f5191b50dd",
+    "removed": true
+  },
+  "cds2001-02g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02g.pdf",
+    "retrieved": "Tue Dec 22 19:36:06 2026",
+    "md5": "8ced11a5dc67a5bdc3147328b259c30e",
+    "removed": false
+  },
+  "cds2001-02h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02h.pdf",
+    "retrieved": "Tue Dec 22 19:36:07 2026",
+    "md5": "fbb1a2bfb19aff0200db861b2f7c9572",
+    "removed": false
+  },
+  "cds2001-02i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02i.pdf",
+    "retrieved": "Tue Dec 22 19:36:08 2026",
+    "md5": "faf0216c5e6d497e94861b8b049f2d26",
+    "removed": true
+  },
+  "cds2001-02j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02j.pdf",
+    "retrieved": "Tue Dec 22 19:36:09 2026",
+    "md5": "c8f2a2a29f4d43e20973241463d1c58d",
+    "removed": true
+  },
+  "cds2001-02definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2001/cds2001-02definitions.pdf",
+    "retrieved": "Tue Dec 22 19:36:10 2026",
+    "md5": "310abe2573b03cd2643297262f2b1b49",
+    "removed": true
+  },
+  "cds2000-01a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01a.pdf",
+    "retrieved": "Tue Dec 22 19:36:11 2026",
+    "md5": "21189d3abe80d8bcd2719e30f4713454",
+    "removed": false
+  },
+  "cds2000-01b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01b.pdf",
+    "retrieved": "Tue Dec 22 19:36:12 2026",
+    "md5": "6dd1aabb7917548ac82aaf7b177f3f52",
+    "removed": false
+  },
+  "cds2000-01c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01c.pdf",
+    "retrieved": "Tue Dec 22 19:36:12 2026",
+    "md5": "c00497dff617c2c97e09a68c688cddf7",
+    "removed": true
+  },
+  "cds2000-01d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01d.pdf",
+    "retrieved": "Tue Dec 22 19:36:13 2026",
+    "md5": "e5e51392c24e27e3f0b84e7b3a28831f",
+    "removed": true
+  },
+  "cds2000-01e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01e.pdf",
+    "retrieved": "Tue Dec 22 19:36:14 2026",
+    "md5": "93cb8c15af4d4657b4cf27077546fbfd",
+    "removed": true
+  },
+  "cds2000-01f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01f.pdf",
+    "retrieved": "Tue Dec 22 19:36:17 2026",
+    "md5": "5c1fdf5a902d9cb83c41fdfc9e61b28b",
+    "removed": true
+  },
+  "cds2000-01g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01g.pdf",
+    "retrieved": "Tue Dec 22 19:36:18 2026",
+    "md5": "3ddba42945e260cf391c790b2f1267b1",
+    "removed": false
+  },
+  "cds2000-01h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01h.pdf",
+    "retrieved": "Tue Dec 22 19:36:19 2026",
+    "md5": "e51fc68f4b484107956336684391bc25",
+    "removed": false
+  },
+  "cds2000-01i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01i.pdf",
+    "retrieved": "Tue Dec 22 19:36:20 2026",
+    "md5": "565681bdbb012850be372771193c4308",
+    "removed": true
+  },
+  "cds2000-01j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01j.pdf",
+    "retrieved": "Tue Dec 22 19:36:21 2026",
+    "md5": "41caafc2e589829add26308070985d60",
+    "removed": true
+  },
+  "cds2000-01definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2000/cds2000-01definitions.pdf",
+    "retrieved": "Tue Dec 22 19:36:22 2026",
+    "md5": "7def567e66796e384ea0a98d65cef13d",
+    "removed": true
+  },
+  "cds1999-00a.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00a.pdf",
+    "retrieved": "Tue Dec 22 19:36:23 2026",
+    "md5": "e1779ad4dad9571a669b7f5179447e31",
+    "removed": false
+  },
+  "cds1999-00b.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00b.pdf",
+    "retrieved": "Tue Dec 22 19:36:24 2026",
+    "md5": "e9ffec54ef6d79daf58dc19f63cf51dd",
+    "removed": false
+  },
+  "cds1999-00c.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00c.pdf",
+    "retrieved": "Tue Dec 22 19:36:25 2026",
+    "md5": "c2b8e99d9f69724d9584185f03c7354c",
+    "removed": true
+  },
+  "cds1999-00d.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00d.pdf",
+    "retrieved": "Tue Dec 22 19:36:26 2026",
+    "md5": "b90075fcac3e2f6642b22d5b2ee4ed6b",
+    "removed": true
+  },
+  "cds1999-00e.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00e.pdf",
+    "retrieved": "Tue Dec 22 19:36:27 2026",
+    "md5": "c31e15738024c9978c36ca092bfce703",
+    "removed": true
+  },
+  "cds1999-00f.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00f.pdf",
+    "retrieved": "Tue Dec 22 19:36:28 2026",
+    "md5": "e6a634f32928dcbf3d3b75346a8e3cde",
+    "removed": true
+  },
+  "cds1999-00g.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00g.pdf",
+    "retrieved": "Tue Dec 22 19:36:29 2026",
+    "md5": "334ded7549181011aeba0140bc725af9",
+    "removed": false
+  },
+  "cds1999-00h.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00h.pdf",
+    "retrieved": "Tue Dec 22 19:36:31 2026",
+    "md5": "31c9298018bea33c604f6063e61fd4fa",
+    "removed": false
+  },
+  "cds1999-00i.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00i.pdf",
+    "retrieved": "Tue Dec 22 19:36:32 2026",
+    "md5": "5cbe7073b64361ca6bbc75a37183769e",
+    "removed": true
+  },
+  "cds1999-00j.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00j.pdf",
+    "retrieved": "Tue Dec 22 19:36:33 2026",
+    "md5": "bcb897a0f881afc6ccfb664f041dd504",
+    "removed": true
+  },
+  "cds1999-00definitions.pdf": {
+    "url": "https://www.smu.edu/-/media/site/ir/commondatasets/1999/cds1999-00definitions.pdf",
+    "retrieved": "Tue Dec 22 19:36:34 2026",
+    "md5": "cf237b5b372cd2f91c6663b391a5dae8",
+    "removed": true
+  }
+}

@@ -1,0 +1,75 @@
+Boston University Common Data Set                                                                                                   17
+
+
+
+G. Annual Expenses
+
+G0. URL of your institution’s net price calculator
+
+Please provide the URL of your institution’s net price calculator:
+   https://www.bu.edu/finaid/families-counselors/college-cost-estimators/
+
+G1. Undergraduate full-time tuition, required fees, food and housing
+
+PRIVATE INSTITUTIONS                          First-Year      Undergraduates
+Tuition:                                        $69,870           $69,870
+
+PUBLIC INSTITUTIONS                           First-Year      Undergraduates
+Tuition: In-district
+Tuition: In-state (out-of-district):
+Tuition: Out-of-state:
+Tuition: Nonresident
+
+FOR ALL INSTITUTIONS                          First-Year      Undergraduates
+Required Fees:                                   $1,502            $1,502
+Food and housing (on-campus):                   $19,970           $19,970
+Housing Only (on-campus):                       $12,790           $12,790
+Food Only (on-campus meal plan                   $7,180            $7,180
+
+Comprehensive tuition and food and housing fee (if your college cannot provide separate tuition and food and housing fees):
+Other:                   3085
+
+G2. Number of credits per term a student can take for the stated full-time tuition.
+
+                                                                                        Minimum          Maximum
+Number of credits per term a student can take for the stated full-time tuition.
+                                                                                           12              18
+
+G3. Do tuition and fees vary by year of study (e.g., sophomore, junior, senior)?
+
+Do tuition and fees vary by year of study (e.g., sophomore, junior, senior)?               No
+
+G4. Do tuition and fees vary by undergraduate instructional program?
+
+Do tuition and fees vary by undergraduate instructional program?                       No
+If yes, what percentage of full-time undergraduates pay more than the tuition and fees reported in G1?
+
+G5. Estimated expenses for a typical full-time undergraduate student
+
+                                                                                       Commuters
+                                                                 Commuters
+                                              Residents                               (not living at
+                                                              (living at home)
+                                                                                         home)
+Books and supplies:                              $1,000            $1,000                 $1,000
+Housing only:                                Not Applicable    Not Applicable            $12,790
+Food only:                                   Not Applicable        $2,647                 $7,180
+Food and housing total*                      Not Applicable    Not Applicable            $19,970
+Transportation:                                   $630             $2,480                 $2,480
+Other expenses:                                  $1,455            $1,455                 $1,455
+
+G6. Undergraduate per-credit-hour charges (tuition only)
+
+PRIVATE INSTITUTIONS:
+PUBLIC INSTITUTIONS:                         Not Applicable
+In-district:
+In-state (out-of-district):
+Out-of-state:
+NONRESIDENTS:
+
+
+
+
+Boston University
+Analytical Services Institutional Research                                                                                    2025-2026
+

@@ -1,0 +1,80 @@
+{
+  "cds-2025-2026.pdf": {
+    "url": "https://ir.ucr.edu/sites/default/files/2026-05/cds-2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:33:49 2026",
+    "md5": "ede2510a40062b26066b237c75117314",
+    "removed": false
+  },
+  "cds-2024-2025.pdf": {
+    "url": "https://ir.ucr.edu/sites/default/files/2025-04/cds-2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:33:50 2026",
+    "md5": "7b0c78adba14494339b13d2b607293e9",
+    "removed": false
+  },
+  "cds-2023-2024.pdf": {
+    "url": "https://ir.ucr.edu/sites/default/files/2024-03/cds-2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:33:51 2026",
+    "md5": "2e5a1d139bf55311bd92955363bbfe62",
+    "removed": false
+  },
+  "cds-2022-2023.pdf": {
+    "url": "https://ir.ucr.edu/sites/default/files/2023-03/cds-2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:33:51 2026",
+    "md5": "269210c4bf24c4d880ad8be733903fe0",
+    "removed": false
+  },
+  "cds_2021-2022.pdf": {
+    "url": "https://ir.ucr.edu/sites/g/files/rcwecm1096/files/2022-04/cds_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:33:52 2026",
+    "md5": "5c47f45fbcf163f8994e98c14972910f",
+    "removed": false
+  },
+  "cds_2020-2021.pdf": {
+    "url": "https://ir.ucr.edu/sites/g/files/rcwecm1096/files/2022-05/cds_2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:33:54 2026",
+    "md5": "ab554da0b0b580ea1e5f513be9589762",
+    "removed": false
+  },
+  "cds_2019-2020.pdf": {
+    "url": "https://ir.ucr.edu/sites/g/files/rcwecm1096/files/2022-05/cds_2019-2020.pdf",
+    "retrieved": "Tue Dec 22 19:33:55 2026",
+    "md5": "2afd861e80061eff9bfb0aa644165a95",
+    "removed": false
+  },
+  "CDS_2018-2019.pdf": {
+    "url": "https://ir.ucr.edu/sites/g/files/rcwecm1096/files/2019-08/CDS_2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:33:56 2026",
+    "md5": "9b2db90bc427bc7deee34da423affaef",
+    "removed": false
+  },
+  "CDS_2017-2018.pdf": {
+    "url": "https://ir.ucr.edu/sites/default/files/2019-03/CDS_2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:33:57 2026",
+    "md5": "9ca27a308e26b0b359157fc19bac8961",
+    "removed": false
+  },
+  "UCR_CDS_2016-2017.pdf": {
+    "url": "https://ir.ucr.edu/sites/g/files/rcwecm1096/files/2019-03/UCR_CDS_2016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:33:57 2026",
+    "md5": "99426706dc114a45cb33c50d95b87508",
+    "removed": false
+  },
+  "CDS-2015-16.pdf": {
+    "url": "https://ir.ucr.edu/sites/g/files/rcwecm1096/files/2019-03/CDS-2015-16.pdf",
+    "retrieved": "Tue Dec 22 19:33:58 2026",
+    "md5": "8e120445123ceae9528ffe11f25a1d65",
+    "removed": false
+  },
+  "CDS-2014-15.pdf": {
+    "url": "https://ir.ucr.edu/sites/g/files/rcwecm1096/files/2019-03/CDS-2014-15.pdf",
+    "retrieved": "Tue Dec 22 19:33:59 2026",
+    "md5": "72c36f9626d1d6bdf10a49dc422597c5",
+    "removed": false
+  },
+  "ir.ucr.edu_CDS-2014-15.pdf": {
+    "url": "https://ir.ucr.edu/CDS-2014-15.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

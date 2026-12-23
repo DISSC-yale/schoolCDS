@@ -1,0 +1,329 @@
+Common Data Set
+Section H. Financial Aid
+Final - Academic Year 2026
+University of Kansas
+October 2026
+
+
+CDS H1. Total dollar amounts of aid awarded to enrolled full-time and part-time undergraduates:
+
+Which needs analysis methodology does the university use in awarding institutional aid?
+
+Yes Federal methodology
+No Institutional methodology
+No Both of the above
+
+
+
+
+                                                          Used to Meet       Not Used to            Total
+                                                             Need            Meet Need
+      Scholarships/Grants
+      Federal                                               $29,130,139             $3,772         $29,133,911
+      State                                                   $8,692,064          $165,957          $8,858,022
+      Institutional: Endowed scholarships, annual
+      gifts and tuition funded grants, awarded by the
+      university, excluding athletic aid and tuition
+      waivers.                                              $49,161,146        $77,982,868        $127,144,014
+      Scholarships/grants from external sources not
+      awarded by the university                               $5,075,325        $4,693,981          $9,769,306
+         Total Scholarships/Grants                          $92,058,675        $82,846,577        $174,905,252
+      Self-Help
+      Student loans from all sources (exclude Parent
+         Loans)                                             $36,037,324        $41,183,292         $77,220,616
+      Federal Work-Study                                      $2,288,777                  $0        $2,288,777
+      State and other work-study/employment                      $49,773          $151,682           $201,455
+         Total Self-Help                                    $38,375,874        $41,334,974         $79,710,848
+      Parent Loans                                          $15,756,999        $42,076,855         $57,833,854
+      Tuition Waivers                                         $2,550,641        $6,144,589          $8,695,230
+      Athletic Awards                                         $1,118,998        $9,754,925         $10,873,923
+      Grand Total                                          $149,861,187      $182,157,920         $332,019,106
+
+
+
+
+Note: Starting in Aid Year 2025, tuition waivers exclude computed discounts for students who are state residents by
+exemption for tuition purposes.
+
+
+
+
+                                                                                                                      1
+G:\KU FACTBOOK\CDS COMMON DATA SET\2026-2027\H.PDF
+
+    Common Data Set
+    Section H. Financial Aid
+    Final - Academic Year 2026
+    University of Kansas
+    October 2026
+
+    CDS H2. Number of enrolled full-time and part-time undergraduates who applied for and were awarded financial aid
+    from any source. Numbers should reflect the cohort receiving dollars in H1. (Aid that is non-need-based but was used
+    to meet need should be counted as need-based aid.)
+
+    Note: Students may be counted in more than one row; full-time freshmen should also be counted as undergraduates.
+                                                                            First-time       Full-time            Part-time
+                        Need-Based Awards                                    Full-time   Undergraduates       Undergraduates
+                                                                            Freshmen     (incl. Freshmen)     (incl. Freshmen)
+
+a) Number of degree-seeking undergraduate students (CDS B1)                     4,914               20,957                   2,886
+b) Number of students in line a who applied for need-based financial aid        4,046               13,991                   1,181
+c) Number of students in line b who were determined to have financial
+need                                                                            2,183                8,412                    923
+d) Number of students in line c who were awarded any financial aid              2,165                7,861                    534
+e) Number of students in line d who were awarded any need-based
+scholarship or grant aid                                                        2,084                7,304                    457
+f) Number of students in line d who were awarded any need-based self-
+help aid                                                                        1,198                4,410                    277
+g) Number of students in line d who were awarded any non-need-based
+scholarship or grant aid                                                          344                1,052                     15
+h) Number of students in line d whose need was fully met (exclude PLUS
+loans, unsubsidized loans, and private alternative loans)                         851                2,900                     63
+i) On average, the percentage of need that was met of students who
+were awarded any need-based aid. Exclude any aid that was awarded in
+excess of need as well as any resources awarded to replace EFC (PLUS
+loans, unsubsidized loans, and private alternative loans)                       78.4%               75.5%                   48.2%
+j) The average financial aid package of students in line d. Exclude any
+resources that were awarded to replace EFC (PLUS loans, unsubsidized
+loans, and private alternative loans)                                         $20,590             $19,623                  $10,530
+k) Average need-based scholarship or grant award of students in line e        $13,354             $12,055                   $5,811
+l) Average need-based self-help award of students in line f (excluding
+PLUS loans, unsubsidized loans, and private alternative loans)                 $3,652               $4,462                  $4,139
+m) Average need-based loan (excluding PLUS loans, unsubsidized
+loans, and private alternative loans) of those in line f who were awarded
+a need-based loan                                                              $3,263               $4,176                  $4,046
+          Non-Need-Based Scholarship and Grant Awards
+n) Number of students in line a who had no financial need and who were
+awarded institutional non-need-based scholarship or grant aid (exclude
+those were awarded athletic awards and tuition benefits)                        2,260                8,558                    175
+o) Average non-need-based scholarship and grant aid awarded to
+students in line n                                                             $8,023               $8,150                  $3,953
+p) Number of students in line a who were awarded an institutional non-
+need-based athletic scholarship or grant                                           73                  347                     13
+q) Average institutional non-need-based athletic scholarships and grants
+awarded to students in line p                                                 $26,431             $27,104                  $26,916
+
+
+
+
+                                                                                                                       2
+    G:\KU FACTBOOK\CDS COMMON DATA SET\2026-2027\H.PDF
+
+Common Data Set
+Section H. Financial Aid
+Final - Academic Year 2026
+University of Kansas
+October 2026
+
+CDS H3. Incorporated into H1.
+
+Note: These are the graduates and loan types to include and exclude in order to fill out CDS H4 and H5.
+Include:
+         *       2026 undergraduate class: all students who started at your institution as first-time students
+                 and received a bachelor's degree between July 1, 2025 and June 30, 2026.
+         *       Only loans made to students who borrowed while enrolled at your institution.
+         *       Co-signed loans.
+ Exclude:
+         *       Students who transferred in.
+         *       Money borrowed at other institutions.
+         *       Parent loans
+         *       Students who did not graduate or who graduated with another degree or certificate but no
+                 bachelor’s degree.
+
+CDS H4. Provide the number of students in the 2026 undergraduate class who started at your institution as first-time
+students and received a bachelor's degree between July 1, 2025 and June 30, 2026. Exclude students who transferred
+into your institution. 3,288
+
+CDS H5. Number and percent of students in class (defined in H4 above) borrowing from federal, non-federal, and any
+loan sources, and the average (or mean) amount borrowed
+
+                                       Number in the       Percent of   Average per-             Median per-
+                                       class (defined in   the class    undergraduate-           undergraduate-
+                                       H4 above) who       who          borrower cumulative      borrower cumulative
+                                       borrowed            borrowed     principal borrowed, of   principal borrowed, of
+                                                                        those in the first       those in the first
+                                                                        column                   column
+      a)   Any loan program:
+           Federal Perkins,
+           Federal Stafford
+           Subsidized and
+           Unsubsidized,
+           institutional, state,            1,555           47.3%              $ 26,514                  $23,250
+           private loans. Include
+           both Federal Direct
+           Student Loans and
+           Federal Family
+           Education Loans.
+      b)   Federal loan programs:
+           Federal Perkins,
+           Federal Stafford
+           Subsidized and
+           Unsubsidized. Include            1,510           45.9%              $19,740                   $20,500
+           both Federal Direct
+           Student Loans and
+           Federal Family
+           Education Loans.
+      c)   Institutional loan
+           programs (KUEA                    136             4.1%               $5,897                   $5,000
+           loans).
+      d)   State loan programs.
+      e)   Private alternative loans
+           made by a bank or                 267             8.1%              $39,775                   $31,040
+           lender.
+
+
+
+
+                                                                                                                          3
+G:\KU FACTBOOK\CDS COMMON DATA SET\2026-2027\H.PDF
+
+Common Data Set
+Section H. Financial Aid
+Final - Academic Year 2026
+University of Kansas
+October 2026
+
+Aid to Undergraduate International (Nonresident Alien) Students (Beginning AY 2011 this item includes athletic
+scholarships and tuition waivers.)
+
+CDS H6. Indicate the university’s policy regarding institutional scholarship and grant aid for undergraduate international
+students:
+No Institutional need-based scholarship or grant aid is available.
+Yes Institutional non-need-based scholarship or grant aid is available. (International Admissions Scholarships)
+No Institutional scholarship and grant aid is not available.
+
+If institutional financial aid is available for undergraduate international students, provide the number of students who
+received need-based or non-need-based aid: 303
+
+Average dollar amount awarded to undergraduate international students: $15,165
+Total dollar amount of institutional financial aid awarded to undergraduate international students: $4,595,050
+
+CDS H7. Check off all financial aid forms international first-time freshman financial aid applicants must submit:
+
+No Institution’s own financial aid form
+No CSS Profile
+Yes Other: Must submit financial documentation to prove they have enough funds to cover the first year of
+    estimated expenses. See https://iss.ku.edu/proof-finances for more information.
+
+Process for First-time Freshman Students
+CDS H8. Check off all financial aid forms domestic first-time freshman financial aid applicants must submit:
+
+Yes FAFSA
+No Institution’s own financial aid form
+No CSS Profile
+No State aid form
+No Business/Farm Supplement
+No Other:
+
+CDS H9. Indicate filing dates for first-time freshmen:
+Priority date for filing required financial aid forms: February 1
+Deadline for filing required financial aid forms:      Not Applicable
+No deadline for filing required forms (applications processed on a rolling basis): Yes
+
+CDS H10. Indicate notification dates for first-time freshmen:
+Students notified on or about (date): Not Applicable
+Students notified on a rolling basis: Yes        If yes, starting date Mid-February
+
+CDS H11. Students must reply within 4 weeks of notification.
+
+Types of Aid Available - Please check all types of aid available to undergraduates at the university:
+
+CDS H12. Loans
+ Yes Federal Direct Subsidized Stafford Loans
+ Yes Federal Direct Unsubsidized Stafford Loans
+ Yes Federal Direct PLUS Loans
+ Yes Federal Nursing Loans
+ No State Loans
+ Yes College/university loans from institutional funds
+ Yes Other (specify): Federal Health Professions Student Loan (HPLS); Federal Loan for Disadvantaged Students
+(LDS); private/alternative loans
+
+
+
+
+                                                                                                                             4
+G:\KU FACTBOOK\CDS COMMON DATA SET\2026-2027\H.PDF
+
+Common Data Set
+Section H. Financial Aid
+Final - Academic Year 2026
+University of Kansas
+October 2026
+
+CDS H13. Scholarships and Grants
+Need-Based:
+Yes Federal Pell Grants
+Yes Federal SEOG
+Yes State scholarships/grants
+Yes Private scholarships
+Yes College/university scholarship or grant aid from institutional funds
+No United Negro College Fund
+Yes Federal Nursing Scholarship
+Yes Other (specify): Bureau of Indian Affairs (BIA) Tribal Higher Education Grants
+
+CDS H14. Check all the criteria used in awarding institutional aid:
+
+Academics: Need Based and Non-Need Based
+Alumni Affiliation: Need Based and Non-Need Based
+Art: Need Based and Non-Need Based
+Athletics: Non-Need Based
+Job Skills: Need Based
+ROTC: Non-Need Based
+Leadership: Need Based and Non-Need Based
+Minority Status: Need Based and Non-Need Based
+Music/Drama: Need Based and Non-Need Based
+Religious Affiliation: Not Applicable
+State/District Residency: Need Based and Non-Need Based
+
+
+CDS H15. If the university has recently implemented any major financial aid policy, program, or initiative to make the
+institution more affordable to incoming students such as replacing loans with grants, or waiving costs for families below a
+certain income level please provide details below:
+
+
+The University of Kansas offers 4 year renewable scholarships to first-time freshmen and 2 year renewable scholarships
+to transfer students. These are merit-based scholarships awarded based on students’ high school GPA for first-time
+freshmen and transfer GPA for transfer students. More information is available at
+https://admissions.ku.edu/afford/scholarships.
+
+
+
+
+                                                                                                                          5
+G:\KU FACTBOOK\CDS COMMON DATA SET\2026-2027\H.PDF
+
+Common Data Set
+Section H. Financial Aid
+Final - Academic Year 2026
+University of Kansas
+October 2026
+
+
+                          For further financial aid information contact the following offices:
+
+
+Financial Aid & Scholarships                                Office of Admissions
+1502 Building                                               Jayhawk Welcome Center
+1502 Iowa St.                                               1266 Oread Ave.
+Lawrence, Kansas 66045-7576                                 Lawrence, Kansas 66045-3100
+
+Director: Angela Karlin                                     Director: Lisa Pinamonti Kress
+
+E-mail: financialaid@ku.edu                                 E-mail: adm@ku.edu
+Website: https://financialaid.ku.edu/                       Website: https://admissions.ku.edu/
+
+Phone: 785-864-4700                                         Phone: 785-864-3911
+
+Net Price Calculator: https://ku.studentaidcalculator.com
+
+
+
+
+Sources: Office of Financial Aid and Scholarships; Analytics, Institutional Research, & Effectiveness
+
+
+
+
+                                                                                                        6
+G:\KU FACTBOOK\CDS COMMON DATA SET\2026-2027\H.PDF
+

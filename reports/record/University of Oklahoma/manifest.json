@@ -1,0 +1,86 @@
+{
+  "CDS-PDF-2026-2027-Definitions.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2026-27-nc/CDS-PDF-2026-2027-Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:35:37 2026",
+    "md5": "84f404811725ac28ea9a46a3a13a4ace",
+    "removed": true
+  },
+  "IRR%20CDS-A.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2026-27-nc/IRR%20CDS-A.pdf",
+    "retrieved": "Tue Dec 22 19:35:37 2026",
+    "md5": "2826dd6cd853ecaa3ab797e51d65fd5b",
+    "removed": false
+  },
+  "IRR%20CDS-E.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2026-27-nc/IRR%20CDS-E.pdf",
+    "retrieved": "Tue Dec 22 19:35:38 2026",
+    "md5": "7fa7c6c45c378e3ac8f422c0035935f9",
+    "removed": true
+  },
+  "IRR%20CDS-J.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2026-27-nc/IRR%20CDS-J.pdf",
+    "retrieved": "Tue Dec 22 19:35:39 2026",
+    "md5": "b564c1fa5106559a91176f8263843302",
+    "removed": true
+  },
+  "University%20of%20Oklahoma,%202025-26%20CDS.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2025-26-nc/University%20of%20Oklahoma,%202025-26%20CDS.pdf",
+    "retrieved": "Tue Dec 22 19:35:39 2026",
+    "md5": "caa344725040c69f54eaf3f4ce29e910",
+    "removed": false
+  },
+  "CDS-2024-2025-Combined.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2024-25-nc/CDS-2024-2025-Combined.pdf",
+    "retrieved": "Tue Dec 22 19:35:41 2026",
+    "md5": "94973a40982fc9464ae0af5e2e97a419",
+    "removed": false
+  },
+  "CDS%202023-2024%20Combined.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2023-24-nc/CDS%202023-2024%20Combined.pdf",
+    "retrieved": "Tue Dec 22 19:35:43 2026",
+    "md5": "4f3c5151625c2dea157f256e5649348d",
+    "removed": false
+  },
+  "CDS_2022-2023%20-%20OUNC.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2022-23-nc/CDS_2022-2023%20-%20OUNC.pdf",
+    "retrieved": "Tue Dec 22 19:35:45 2026",
+    "md5": "205d88168c933e6be073d310b42fa3da",
+    "removed": false
+  },
+  "CDS_2021-2022_NC%20-%20REVISED.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2021-22-nc/CDS_2021-2022_NC%20-%20REVISED.pdf",
+    "retrieved": "Tue Dec 22 19:35:47 2026",
+    "md5": "0a406be17da4b119fea9e78f8cdd9282",
+    "removed": false
+  },
+  "CDS_2020-2021_NC_REVISED.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2020-21-nc/CDS_2020-2021_NC_REVISED.pdf",
+    "retrieved": "Tue Dec 22 19:35:50 2026",
+    "md5": "a2cbec559ae1d6d4b18f927621de4f7e",
+    "removed": false
+  },
+  "Full-CDS-1920-NC.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/Current%20Year/Full-CDS-1920-NC.pdf",
+    "retrieved": "Tue Dec 22 19:35:52 2026",
+    "md5": "ff2e527a472573409008d010c326f833",
+    "removed": false
+  },
+  "CDS%201819%20NC%20revised%20v2.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/CDS%201819%20NC%20revised%20v2.pdf",
+    "retrieved": "Tue Dec 22 19:35:54 2026",
+    "md5": "4351c2c839096c0c4e6640ea13a007ed",
+    "removed": false
+  },
+  "CDS%201718%20NC%20-%20T&F%20Updated.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/CDS%201718%20NC%20-%20T&F%20Updated.pdf",
+    "retrieved": "Tue Dec 22 19:35:55 2026",
+    "md5": "1269e23d2eb59ffb9e1144dcb25cc8a1",
+    "removed": false
+  },
+  "CDS%201617%20NC.pdf": {
+    "url": "https://www.ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/CDS%201617%20NC.pdf",
+    "retrieved": "Tue Dec 22 19:35:58 2026",
+    "md5": "e1ca93be2b4a60ef8bdcc0d9a10c5b5d",
+    "removed": false
+  }
+}

@@ -28,5 +28,161 @@
     "url": "https://www.ir.colostate.edu/wp-content/uploads/sites/21/2024/02/CDS_2018-2019.pdf",
     "retrieved": "Wed Oct  9 07:42:59 2024",
     "md5": "0988a67f8532aed31d349406c9d0d114"
+  },
+  "CSU_CDS_FY2026_Access.pdf": {
+    "url": "https://www.ir.colostate.edu/wp-content/uploads/sites/21/2026/03/CSU_CDS_FY2026_Access.pdf",
+    "retrieved": "Tue Dec 22 18:43:56 2026",
+    "md5": "9695e82b74b149fed4796bfe28d06372",
+    "removed": false
+  },
+  "ucsu23717202425internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717202425internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:40 2026",
+    "md5": "1ef565d4ea2e5fb2442be6a638ab7f41",
+    "removed": false
+  },
+  "ucsu23717202324internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717202324internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:41 2026",
+    "md5": "57b2b304076e63b96e550545eeb409d4",
+    "removed": false
+  },
+  "ucsu23717202223internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717202223internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:42 2026",
+    "md5": "85770eddedc6180ef2044bbaf3204da7",
+    "removed": false
+  },
+  "ucsu23717202122internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717202122internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:43 2026",
+    "md5": "1c742cc5c13994b9535cfdd5fd76ca34",
+    "removed": false
+  },
+  "ucsu23717202021internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717202021internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:43 2026",
+    "md5": "1d99d11ba3faa22aecd091d7056d130d",
+    "removed": false
+  },
+  "ucsu23717201920internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201920internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:44 2026",
+    "md5": "23fe9cc9dcfbb2c722971bc9b0a48e2c",
+    "removed": false
+  },
+  "ucsu23717201819internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201819internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:46 2026",
+    "md5": "0988a67f8532aed31d349406c9d0d114",
+    "removed": false
+  },
+  "ucsu23717201718internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201718internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:47 2026",
+    "md5": "ec71b77d29d54e936a30b43f9a4654f6",
+    "removed": false
+  },
+  "ucsu23717201617internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201617internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:48 2026",
+    "md5": "fa7469714e43d064902cb302c23a5293",
+    "removed": false
+  },
+  "ucsu23717201516internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201516internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:49 2026",
+    "md5": "ee460e739c2dd9e19c14b60f847b7b09",
+    "removed": false
+  },
+  "ucsu23717201415internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201415internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:50 2026",
+    "md5": "5a89e48d4cbf928ee86fd541e6070342",
+    "removed": false
+  },
+  "ucsu23717201314internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201314internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:52 2026",
+    "md5": "48e79a004929446b11fa23460ea75dac",
+    "removed": false
+  },
+  "ucsu23717201213internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201213internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:53 2026",
+    "md5": "cd790a0576b6abfa42e24022bbe542d1",
+    "removed": false
+  },
+  "ucsu23717201112internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201112internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:54 2026",
+    "md5": "16cfbce767b5dc0b865292a1dd4d70de",
+    "removed": false
+  },
+  "ucsu23717201011internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717201011internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:56 2026",
+    "md5": "76371618f93095ab61d69b3ab9a27d8b",
+    "removed": false
+  },
+  "ucsu23717200910internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200910internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:58 2026",
+    "md5": "ae270ce60729b2d27b08a7988e8791e2",
+    "removed": false
+  },
+  "ucsu23717200809internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200809internet.pdf",
+    "retrieved": "Tue Dec 22 19:25:59 2026",
+    "md5": "0bc3a8ff4377a7c853a3f344b3cef0ae",
+    "removed": false
+  },
+  "ucsu23717200708internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200708internet.pdf",
+    "retrieved": "Tue Dec 22 19:26:00 2026",
+    "md5": "98c4c5195dc287c336c58f56af12490a",
+    "removed": false
+  },
+  "ucsu23717200607internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200607internet.pdf",
+    "retrieved": "Tue Dec 22 19:26:01 2026",
+    "md5": "c7142a1ade0ee1fc76d189e3b2529273",
+    "removed": false
+  },
+  "ucsu23717200506internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200506internet.pdf",
+    "retrieved": "Tue Dec 22 19:26:03 2026",
+    "md5": "f8f61b7aba0bd9a4c902176316e962c8",
+    "removed": false
+  },
+  "ucsu23717200405internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200405internet.pdf",
+    "retrieved": "Tue Dec 22 19:26:04 2026",
+    "md5": "76eecdf82cdd20b51716a92f955eef16",
+    "removed": false
+  },
+  "ucsu23717200304internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200304internet.pdf",
+    "retrieved": "Tue Dec 22 19:26:05 2026",
+    "md5": "2968e52d36a82404848aa8b7adb7fe6c",
+    "removed": false
+  },
+  "ucsu23717200203internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200203internet.pdf",
+    "retrieved": "Tue Dec 22 19:26:06 2026",
+    "md5": "90212c2fad6cdfe16602be2c609ee797",
+    "removed": false
+  },
+  "ucsu23717200102internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200102internet.pdf",
+    "retrieved": "Tue Dec 22 19:26:07 2026",
+    "md5": "eba5ae5bb1653a32b0f07af2d479881a",
+    "removed": false
+  },
+  "ucsu23717200001internet.pdf": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu23717internet/ucsu23717200001internet.pdf",
+    "retrieved": "Tue Dec 22 19:26:08 2026",
+    "md5": "e970048e978b24f324014fc0dc52a6a1",
+    "removed": false
   }
 }

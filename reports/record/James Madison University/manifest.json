@@ -1,0 +1,38 @@
+{
+  "cds_2018-19.pdf": {
+    "url": "https://www.jmu.edu/pair/ir/common-data-set/cds_2018-19.pdf",
+    "retrieved": "Tue Dec 22 19:27:51 2026",
+    "md5": "9cec216bdcf8791ab26b6ddb9b6a32b9",
+    "removed": false
+  },
+  "cds2019.pdf": {
+    "url": "https://www.jmu.edu/pair/ir/common-data-set/cds2019.pdf",
+    "retrieved": "Tue Dec 22 19:27:52 2026",
+    "md5": "91758bd07b9683ea27e1c46848e520f4",
+    "removed": false
+  },
+  "cds2020.pdf": {
+    "url": "https://www.jmu.edu/pair/ir/common-data-set/cds2020.pdf",
+    "retrieved": "Tue Dec 22 19:27:53 2026",
+    "md5": "52fb39a3f25e7bfd2cbdfdbeffab9e8c",
+    "removed": false
+  },
+  "cds-2021-22.pdf": {
+    "url": "https://www.jmu.edu/pair/ir/common-data-set/cds-2021-22.pdf",
+    "retrieved": "Tue Dec 22 19:27:53 2026",
+    "md5": "1664f48e1659f69691903af806c51c90",
+    "removed": false
+  },
+  "cds-2022-2023.pdf": {
+    "url": "https://www.jmu.edu/pair/ir/common-data-set/cds-2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:27:54 2026",
+    "md5": "0cf464c91f4803c43513ab1cdd719331",
+    "removed": false
+  },
+  "cds_2023-2024.pdf": {
+    "url": "https://www.jmu.edu/pair/ir/common-data-set/cds_2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:27:55 2026",
+    "md5": "6e0fe92e426b38b55722a3f80e9a745e",
+    "removed": false
+  }
+}

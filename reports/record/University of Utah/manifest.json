@@ -1,0 +1,128 @@
+{
+  "CDS-A.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-A.pdf",
+    "retrieved": "Tue Dec 22 19:36:37 2026",
+    "md5": "450ce81a42f6b4f823d25d5554a8ab74",
+    "removed": false
+  },
+  "CDS-B.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-B.pdf",
+    "retrieved": "Tue Dec 22 19:36:38 2026",
+    "md5": "ca556f05a4154e41c599d7c74280d137",
+    "removed": false
+  },
+  "CDS-C.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-C.pdf",
+    "retrieved": "Tue Dec 22 19:36:39 2026",
+    "md5": "0372e1db46b80ae8fe5dd6a54ecc9b85",
+    "removed": true
+  },
+  "CDS-D.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-D.pdf",
+    "retrieved": "Tue Dec 22 19:36:40 2026",
+    "md5": "d1a849f3718f86df772380b1a5b23be8",
+    "removed": true
+  },
+  "CDS-E.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-E.pdf",
+    "retrieved": "Tue Dec 22 19:36:41 2026",
+    "md5": "295bab6b4ec8e34bc6d1c446afa59951",
+    "removed": true
+  },
+  "CDS-F.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-F.pdf",
+    "retrieved": "Tue Dec 22 19:36:41 2026",
+    "md5": "7387072d9fefc480ab9126a31284ce42",
+    "removed": true
+  },
+  "CDS-G.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-G.pdf",
+    "retrieved": "Tue Dec 22 19:36:42 2026",
+    "md5": "16f063fd78bb39674c9c6c36d1147c3a",
+    "removed": false
+  },
+  "CDS-H.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-H.pdf",
+    "retrieved": "Tue Dec 22 19:36:43 2026",
+    "md5": "20b14db6e47ea3b4ca285929c6649969",
+    "removed": false
+  },
+  "CDS-I.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-I.pdf",
+    "retrieved": "Tue Dec 22 19:36:44 2026",
+    "md5": "91ff300bdd8ee249266bdae698214945",
+    "removed": true
+  },
+  "CDS-J.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-J.pdf",
+    "retrieved": "Tue Dec 22 19:36:45 2026",
+    "md5": "8246989ea8bde58334208cb312f21d64",
+    "removed": true
+  },
+  "CDS_2025-2026.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS_2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:36:45 2026",
+    "md5": "4dd10d517dc8b65b03aafd10a5dea7f1",
+    "removed": false
+  },
+  "CDS-2024-2025-Template-for-Website.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-2024-2025-Template-for-Website.pdf",
+    "retrieved": "Tue Dec 22 19:36:47 2026",
+    "md5": "3ef443c935ccfc92dea61a685f20dbb3",
+    "removed": false
+  },
+  "CDS-2023_2024-Final-03142025.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS-2023_2024-Final-03142025.pdf",
+    "retrieved": "Tue Dec 22 19:36:49 2026",
+    "md5": "27083f0998867a59519ca86a6653c535",
+    "removed": false
+  },
+  "CDS_2022-2023-Final.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS_2022-2023-Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:50 2026",
+    "md5": "4b169635bf3681f3e7c3ddf1ee77e902",
+    "removed": false
+  },
+  "CDS_2021-2022-May-2023-Update-for-Fin-Aid.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/CDS_2021-2022-May-2023-Update-for-Fin-Aid.pdf",
+    "retrieved": "Tue Dec 22 19:36:50 2026",
+    "md5": "22d3c2d7359e1d606fc6143ca9f264f1",
+    "removed": false
+  },
+  "cdsSubmission_Full_2020.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/cdsSubmission_Full_2020.pdf",
+    "retrieved": "Tue Dec 22 19:36:51 2026",
+    "md5": "b6a1e7b00edc5cbd0a7511ef88b4b6de",
+    "removed": false
+  },
+  "cdsFull_2019.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/cdsFull_2019.pdf",
+    "retrieved": "Tue Dec 22 19:36:53 2026",
+    "md5": "925857d30027960b22f18513d4eb499d",
+    "removed": false
+  },
+  "cds_Full_2018.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/cds_Full_2018.pdf",
+    "retrieved": "Tue Dec 22 19:36:54 2026",
+    "md5": "f8404ea4f31c52e7329cd93883c920b6",
+    "removed": false
+  },
+  "cdsFull_2017.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/cdsFull_2017.pdf",
+    "retrieved": "Tue Dec 22 19:36:55 2026",
+    "md5": "200b1adf3e17527671427d40446b0211",
+    "removed": false
+  },
+  "cdsFull_2016.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/cdsFull_2016.pdf",
+    "retrieved": "Tue Dec 22 19:36:56 2026",
+    "md5": "7a79417404a95de39566b098e1a3f483",
+    "removed": false
+  },
+  "cdsFull_2015.pdf": {
+    "url": "https://data.utah.edu/wp-content/uploads/2026/08/cdsFull_2015.pdf",
+    "retrieved": "Tue Dec 22 19:36:57 2026",
+    "md5": "65ff0a59f6ed7a30d2704abf41735c4a",
+    "removed": false
+  }
+}

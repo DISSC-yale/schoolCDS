@@ -1,0 +1,128 @@
+{
+  "TTU_CDS_2025-2026-10-2-26.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/TTU_CDS_2025-2026-10-2-26.pdf",
+    "retrieved": "Tue Dec 22 19:33:23 2026",
+    "md5": "95e963a113798b3100539c4c9a1f8032",
+    "removed": false
+  },
+  "TTU_CDS_2024-2025-06-03-25.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/TTU_CDS_2024-2025-06-03-25.pdf",
+    "retrieved": "Tue Dec 22 19:33:25 2026",
+    "md5": "85fce70f670c70be6bfd79f733d0cbcc",
+    "removed": false
+  },
+  "TTU_CDS_2023-2024-07-08-24.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/TTU_CDS_2023-2024-07-08-24.pdf",
+    "retrieved": "Tue Dec 22 19:33:27 2026",
+    "md5": "33a609282de5cc98696026ba86fbcce9",
+    "removed": false
+  },
+  "TTU_CDS_2022-2023_0601_new.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/TTU_CDS_2022-2023_0601_new.pdf",
+    "retrieved": "Tue Dec 22 19:33:29 2026",
+    "md5": "cb462da7017dd0e01f3383711b6cc3ac",
+    "removed": false
+  },
+  "TTU_CDS_2021-2022.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/TTU_CDS_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:33:30 2026",
+    "md5": "fbaa6abce76b6048e7519b91f18d1416",
+    "removed": false
+  },
+  "TTU_CDS_2020-2021.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/TTU_CDS_2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:33:31 2026",
+    "md5": "70a63faa350aed513ba4b3f34c65bd30",
+    "removed": false
+  },
+  "CDS_2019-2020.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS_2019-2020.pdf",
+    "retrieved": "Tue Dec 22 19:33:32 2026",
+    "md5": "1fcf84207ffb3f046e02d89f83480916",
+    "removed": false
+  },
+  "CDS_2018-2019.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS_2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:33:33 2026",
+    "md5": "b2064d76e9c965e90d7bb12694086c4a",
+    "removed": false
+  },
+  "CDS_2017-2018.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS_2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:33:34 2026",
+    "md5": "251a91caa1871929f10886c057fbc63b",
+    "removed": false
+  },
+  "CDS_2016-2017.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS_2016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:33:35 2026",
+    "md5": "2251af9e846602ce4c0b6e57fe640cfb",
+    "removed": false
+  },
+  "CDS_2015-2016.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS_2015-2016.pdf",
+    "retrieved": "Tue Dec 22 19:33:35 2026",
+    "md5": "a3e6a61aad57918c25de2bbaf5d1bb21",
+    "removed": false
+  },
+  "CDS2014-2015.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2014-2015.pdf",
+    "retrieved": "Tue Dec 22 19:33:36 2026",
+    "md5": "8f3a5eaa1837bf670927fe46ea274589",
+    "removed": false
+  },
+  "CDS2013-2014.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:33:37 2026",
+    "md5": "1947cca401263b591517660b041d461c",
+    "removed": false
+  },
+  "CDS2012-2013.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2012-2013.pdf",
+    "retrieved": "Tue Dec 22 19:33:38 2026",
+    "md5": "fd603e1ae1d7c2823153a5f401f109b0",
+    "removed": false
+  },
+  "CDS2011-2012.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2011-2012.pdf",
+    "retrieved": "Tue Dec 22 19:33:39 2026",
+    "md5": "d75cd1933a998cab8b773661a8d4de40",
+    "removed": false
+  },
+  "CDS2010-2011.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2010-2011.pdf",
+    "retrieved": "Tue Dec 22 19:33:40 2026",
+    "md5": "81fb7840f4a653cbd9aa107df1c573d7",
+    "removed": false
+  },
+  "CDS2009-2010.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2009-2010.pdf",
+    "retrieved": "Tue Dec 22 19:33:41 2026",
+    "md5": "f44eafc954531d4a6456169e2e7e7a32",
+    "removed": false
+  },
+  "CDS2008-2009.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2008-2009.pdf",
+    "retrieved": "Tue Dec 22 19:33:42 2026",
+    "md5": "2f68e770a30b4316e212e2b7e46c1286",
+    "removed": false
+  },
+  "CDS2007_2008.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2007_2008.pdf",
+    "retrieved": "Tue Dec 22 19:33:43 2026",
+    "md5": "4053c0eaaa4c992830ba8a9e0ec1d0d5",
+    "removed": false
+  },
+  "CDS2006-2007.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2006-2007.pdf",
+    "retrieved": "Tue Dec 22 19:33:44 2026",
+    "md5": "85a2269b21340dcdc3c70d9ed011bcfb",
+    "removed": false
+  },
+  "CDS2005-06.pdf": {
+    "url": "https://www.depts.ttu.edu/irim/CommonDataSets/CDS2005-06.pdf",
+    "retrieved": "Tue Dec 22 19:33:45 2026",
+    "md5": "15dbdc07aa40db68323a713d4f7bd65a",
+    "removed": false
+  }
+}

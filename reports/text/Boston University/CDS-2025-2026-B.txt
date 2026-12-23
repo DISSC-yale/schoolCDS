@@ -1,0 +1,217 @@
+Boston University Common Data Set                                               2
+
+
+
+B. Enrollment and Persistence
+
+B1. Institutional Enrollment - Males and Females
+
+Undergraduate Students: Full-Time                     Males    Females
+Degree-seeking, first-time first-year students        1,355     2,091
+Other first-year, degree-seeking                        13        12
+All other degree-seeking                              5,715     8,237
+Total degree-seeking                                  7,083     10,340
+All other undergraduates enrolled in credit courses    170       225
+Total Undergraduate Full-Time Students                7,253     10,565
+
+
+
+Undergraduate Students: Part-Time                     Males    Females
+Degree-seeking, first-time first-year students          1         2
+Other first-year, degree-seeking                        6         1
+All other degree-seeking                                93       102
+Total degree-seeking                                   100       105
+All other undergraduates enrolled in credit courses     99       167
+Total Undergraduate Part-Time Students                 199       272
+
+
+
+Undergraduate Students: All                           Males    Females
+Total Undergraduate Students                          7,452     10,837
+
+
+Graduate Students: Full-Time                          Males    Females
+Degree-seeking, first-time                            1,722     2,552
+All other degree-seeking                              2,492     3,724
+All other graduates enrolled in credit courses         12        29
+Total Graduate Full-Time Students                     4,226     6,305
+
+
+
+Graduate Students: Part-Time                          Males    Females
+Degree-seeking, first-time                             941      1,147
+All other degree-seeking                              2,637     3,139
+All other graduates enrolled in credit courses         94        199
+Total Graduate Part-Time Students                     3,672     4,485
+
+
+
+Graduate Students: All                                Males    Females
+Total Graduate Students                               7,898     10,790
+
+
+All Students: Total                                   Males    Females
+Total Full-Time Students                              11,479    16,870
+Total Part-Time Students                               3,871     4,757
+Total All students                                    15,350    21,627
+
+
+Total all undergraduates                              18,289
+Total all graduate                                    18,688
+GRAND TOTAL ALL STUDENTS                              36,977
+
+
+
+
+Boston University
+Analytical Services Institutional Research                               2025-2026
+
+Boston University Common Data Set                                                                                                              3
+
+
+
+B2. Enrollment by Racial/Ethnic Category
+
+                                                                                                            Total
+                                                                                  Degree-Seeking
+                                                                  Degree-Seeking                       Undergraduates
+                                                                                   Undergraduates
+                                                                    First-Time                         (both degree &
+                                                                                 (include first-time
+                                                                     First Year                         non-degree-
+                                                                                     first-year)
+                                                                                                          seeking)
+Nonresidents                                                            714               3,618             3,676
+Hispanic/Latino                                                         417               2,166             2,181
+Black or African American, non-Hispanic                                 127               1,020             1,029
+White, non-Hispanic                                                     986               5,355             5,430
+American Indian or Alaska Native, non-Hispanic                           2                   9                 9
+Asian, non-Hispanic                                                     834               3,755             3,783
+Native Hawaiian or other Pacific Islander, non-Hispanic                  1                  10                10
+Two or more races, non-Hispanic                                         211                922               927
+Race and/or ethnicity unknown                                           157                773              1,244
+TOTAL                                                                  3,449             17,628            18,289
+
+B3. Persistence
+Number of degrees awarded by your institution from July 1, 2024, to June 30, 2025.
+Certificate/diploma                                            106
+Associate degrees                                                0
+Bachelor's degrees                                            5,525
+Postbachelor's certificates                                    145
+Master's degrees                                              6,522
+Post-Master's certificates                                      72
+Doctoral degrees – research/scholarship                        618
+Doctoral degrees – professional practice                       591
+Doctoral degrees – other                                         0
+
+B4-B21. Graduation Rates
+For Bachelor’s or Equivalent Programs
+Fall 2019 Cohort
+
+                                                                                    Recipients of a   Students who did
+                                                                                                                                Total
+                                                                  Recipients of a     Subsidized     not receive either a
+                                                                                                                              (sum of 3
+                                                                   Federal Pell   Stafford Loan who    Pell Grant or a
+                                                                                                                            columns to the
+                                                                      Grant        did not receive a     subsidized
+                                                                                                                                 left)
+                                                                                      Pell Grant        Stafford Loan
+
+A. Initial 2019 cohort of first-time, full-time, bachelor's (or
+equivalent) degree-seeking undergraduate students                      528                498                2,130              3,156
+
+B. Of the initial 2019 cohort, how many did not persist and
+did not graduate for the following reasons:
+• Deceased
+• Permanently Disabled
+                                                                         0                 1                  11                 12
+• Armed Forces
+• Foreign Aid Service of the Federal Government
+• Official church missions
+• Report Total Allowable Exclusions
+C. Final 2019 cohort, after adjusting for allowable exclusions         528                497                2,119              3,144
+D. Of the initial 2019 cohort, how many completed the
+                                                                       435                417                1,714              2,566
+program in four years or less (by Aug. 31, 2023)
+E. Of the initial 2019 cohort, how many completed the
+program in more than four years but in five years or less               47                 25                136                 208
+(after Aug. 31, 2023 and by Aug. 31, 2024)
+F. Of the initial 2019 cohort, how many completed the
+program in more than five years but in six years or less (after          3                 5                  33                 41
+Aug. 31, 2024 and by Aug. 31, 2025)
+G. Total graduating within six years (sum of lines D, E, and           485                447                1,883              2,815
+H. Six-year graduation rate for 2019 cohort (G divided by C)
+                                                                       92%                90%                89%                90%
+
+
+
+
+Boston University
+Analytical Services Institutional Research                                                                                              2025-2026
+
+Boston University Common Data Set                                                                                                              4
+
+
+
+Fall 2018 Cohort
+
+                                                                                    Recipients of a   Students who did
+                                                                                                                                Total
+                                                                  Recipients of a     Subsidized     not receive either a
+                                                                                                                              (sum of 3
+                                                                   Federal Pell   Stafford Loan who    Pell Grant or a
+                                                                                                                            columns to the
+                                                                      Grant        did not receive a     subsidized
+                                                                                                                                 left)
+                                                                                      Pell Grant        Stafford Loan
+
+A. Initial 2018 cohort of first-time, full-time, bachelor's (or
+                                                                       629                597                2,385              3,611
+equivalent) degree-seeking undergraduate students
+B. Of the initial 2018 cohort, how many did not persist and
+did not graduate for the following reasons:
+• Deceased
+• Permanently Disabled
+                                                                        2                  0                  10                 12
+• Armed Forces
+• Foreign Aid Service of the Federal Government
+• Official church missions
+• Report Total Allowable Exclusions
+C. Final 2018 cohort, after adjusting for allowable exclusions
+                                                                       627                597                2,375              3,599
+D. Of the initial 2018 cohort, how many completed the
+                                                                       516                509                1,884              2,909
+program in four years or less (by Aug. 31, 2022)
+E. Of the initial 2018 cohort, how many completed the
+program in more than four years but in five years or less               31                 22                172                 225
+(after Aug. 31, 2022 and by Aug. 31, 2023)
+F. Of the initial 2018 cohort, how many completed the
+program in more than five years but in six years or less (after         11                 5                  41                 57
+Aug. 31, 2023 and by Aug. 31, 2024)
+G. Total graduating within six years (sum of lines D, E, and           558                536                2,097              3,191
+H. Six-year graduation rate for 2018 cohort (G divided by C)
+                                                                       89%                90%                88%                89%
+
+
+
+B22. Retention Rates
+
+Report the number of all first-time, full-time, bachelor’s (or
+equivalent) degree-seeking undergraduate students who                 3,260
+entered in Fall 2024 (or the preceding summer term).
+
+From this group, identify how many were still enrolled at your
+                                                                      3,072
+institution as of the official enrollment date in Fall 2025.
+
+Calculate the percentage of the Fall 2024 entering cohort
+                                                                       94%
+who remained enrolled on the official census date.
+
+
+
+
+Boston University
+Analytical Services Institutional Research                                                                                              2025-2026
+

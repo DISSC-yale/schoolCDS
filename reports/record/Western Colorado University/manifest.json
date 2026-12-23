@@ -1,0 +1,38 @@
+{
+  "CDS_2020-2021.xlsx": {
+    "url": "https://western.edu/wp-content/uploads/CDS_2020-2021.xlsx",
+    "retrieved": "Tue Dec 22 19:37:28 2026",
+    "md5": "8560131eb200e124fc4b4a4d0a5e9c4c",
+    "removed": false
+  },
+  "CDS_2021-2022.xlsx": {
+    "url": "https://western.edu/wp-content/uploads/CDS_2021-2022.xlsx",
+    "retrieved": "Tue Dec 22 19:37:30 2026",
+    "md5": "cd1fcebaceaa3547390db9f69238a543",
+    "removed": false
+  },
+  "CDS_2022-2023-2.xlsx": {
+    "url": "https://western.edu/wp-content/uploads/CDS_2022-2023-2.xlsx",
+    "retrieved": "Tue Dec 22 19:37:33 2026",
+    "md5": "2dd1158ae00250d833031f0dd33d2763",
+    "removed": false
+  },
+  "CDS_2023-2024-1.xlsx": {
+    "url": "https://western.edu/wp-content/uploads/CDS_2023-2024-1.xlsx",
+    "retrieved": "Tue Dec 22 19:37:36 2026",
+    "md5": "3e82bbae23a6e98839b58e0c3cb06fe6",
+    "removed": false
+  },
+  "CDS_2024-2025.xlsx": {
+    "url": "https://western.edu/wp-content/uploads/CDS_2024-2025.xlsx",
+    "retrieved": "Tue Dec 22 19:37:39 2026",
+    "md5": "d7e7b45a1b10ceaba71704045fd971d5",
+    "removed": false
+  },
+  "CDS-2025-26.xlsx": {
+    "url": "https://western.edu/wp-content/uploads/CDS-2025-26.xlsx",
+    "retrieved": "Tue Dec 22 19:37:42 2026",
+    "md5": "9d8e8e5dc3dceb945938b32d5e0d8268",
+    "removed": false
+  }
+}

@@ -83,5 +83,119 @@
     "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2010/12/CDS2007_2008.pdf",
     "retrieved": "Wed Oct  9 07:43:34 2024",
     "md5": "de972fdbbcd2393fad87d4bb2e1f1df1"
+  },
+  "CDS2026-2027.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/12/CDS2026-2027.pdf",
+    "retrieved": "Tue Dec 22 18:43:56 2026",
+    "md5": "691f2dc379229c3345ded5a2b80ed26f",
+    "removed": false
+  },
+  "CDS2025-2026.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/01/CDS2025-2026.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "f6f89bc828a3fa02c259d1fc77cc0bcf",
+    "removed": false
+  },
+  "CDS2024-2025.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2025/10/CDS2024-2025.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "f2901773d8a37f6d6a95dab8e0bfa7af",
+    "removed": false
+  },
+  "SCDS2026-2027.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/12/SCDS2026-2027.pdf",
+    "retrieved": "Tue Dec 22 18:45:28 2026",
+    "md5": "5f501d4a841eefba6236250ab139bf7b",
+    "removed": true
+  },
+  "SCDS2025-2026.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/05/SCDS2025-2026.pdf",
+    "retrieved": "Tue Dec 22 18:45:28 2026",
+    "md5": "f808d4ecb089b2415f3445d996b72bad",
+    "removed": true
+  },
+  "SCDS2024-2025.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2025/04/SCDS2024-2025.pdf",
+    "retrieved": "Tue Dec 22 18:45:29 2026",
+    "md5": "f9d939f476974e7bbbc579ad9518b94f",
+    "removed": true
+  },
+  "SCDS2023-2024.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2024/04/SCDS2023-2024.pdf",
+    "retrieved": "Tue Dec 22 18:45:30 2026",
+    "md5": "f66e8f3d8c7ef3eeefa3d0cd0f0e77f8",
+    "removed": true
+  },
+  "SCDS2022-2023.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2023/04/SCDS2022-2023.pdf",
+    "retrieved": "Tue Dec 22 18:45:30 2026",
+    "md5": "1d3ef593e3b487ed90c917aa6fa36bb6",
+    "removed": true
+  },
+  "SCDS2021-2022.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2022/05/SCDS2021-2022.pdf",
+    "retrieved": "Tue Dec 22 18:45:31 2026",
+    "md5": "8ce838949765ecefabbb1855741459e7",
+    "removed": true
+  },
+  "SCDS2020-2021.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2021/04/SCDS2020-2021.pdf",
+    "retrieved": "Tue Dec 22 18:45:32 2026",
+    "md5": "f601a011c6937bf8f58bdd534e4f5cc4",
+    "removed": true
+  },
+  "SCDS2019-2020.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2020/04/SCDS2019-2020.pdf",
+    "retrieved": "Tue Dec 22 18:45:32 2026",
+    "md5": "c0f152add00db2f620a91c8ec8fd5152",
+    "removed": true
+  },
+  "SCDS2018-2019.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2019/04/SCDS2018-2019.pdf",
+    "retrieved": "Tue Dec 22 18:45:33 2026",
+    "md5": "4388d7c74386ae65a19e3fb52bd219a8",
+    "removed": true
+  },
+  "SCDS2017-2018.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2018/04/SCDS2017-2018.pdf",
+    "retrieved": "Tue Dec 22 18:45:34 2026",
+    "md5": "f1af9fb7e7fc47648e10991acb78c6fc",
+    "removed": true
+  },
+  "SCDS2016-2017.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2017/04/SCDS2016-2017.pdf",
+    "retrieved": "Tue Dec 22 18:45:34 2026",
+    "md5": "b66a89c917927d9f00c24aa9d3ab0e1a",
+    "removed": true
+  },
+  "SCDS2015-2016.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2016/04/SCDS2015-2016.pdf",
+    "retrieved": "Tue Dec 22 18:45:35 2026",
+    "md5": "d9f61f7b561c0576726d959f6d4ef963",
+    "removed": true
+  },
+  "SCDS2014-2015.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2015/06/SCDS2014-2015.pdf",
+    "retrieved": "Tue Dec 22 18:45:35 2026",
+    "md5": "bb875ab2d31f6196ceae44f8405c4da1",
+    "removed": true
+  },
+  "SCDS2013-2014.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2015/06/SCDS2013-2014.pdf",
+    "retrieved": "Tue Dec 22 18:45:36 2026",
+    "md5": "aa5756480d25dde36cc313b19ceedb98",
+    "removed": true
+  },
+  "SCDS2012-2013.pdf": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2015/06/SCDS2012-2013.pdf",
+    "retrieved": "Tue Dec 22 18:45:37 2026",
+    "md5": "ff0e0bf3f2973f2ce09c60a40f609642",
+    "removed": true
+  },
+  "Supplemental_CDS_Template_2026-2027.xlsx": {
+    "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/12/Supplemental_CDS_Template_2026-2027.xlsx",
+    "retrieved": "Tue Dec 22 19:28:04 2026",
+    "md5": "02a732952d4f8a10d89b343b09e4b16a",
+    "removed": true
   }
 }

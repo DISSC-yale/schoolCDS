@@ -1,0 +1,32 @@
+{
+  "common-data-set-2021-22.pdf": {
+    "url": "https://rcu.edu/wp-content/uploads/2025/01/common-data-set-2021-22.pdf",
+    "retrieved": "Tue Dec 22 19:31:10 2026",
+    "md5": "f78ce92f290cfb0b058a0cf0a054ef08",
+    "removed": false
+  },
+  "common-data-set-2020-21.pdf": {
+    "url": "https://rcu.edu/wp-content/uploads/2025/01/common-data-set-2020-21.pdf",
+    "retrieved": "Tue Dec 22 19:31:11 2026",
+    "md5": "d80e827db21e72bb1a8b3a457b3ada07",
+    "removed": false
+  },
+  "common-data-set-2019-20.3.pdf": {
+    "url": "https://rcu.edu/wp-content/uploads/2025/01/common-data-set-2019-20.3.pdf",
+    "retrieved": "Tue Dec 22 19:31:12 2026",
+    "md5": "1bd967b5a8f127364bbf9d06924ea35c",
+    "removed": false
+  },
+  "2018-19-common-data-set.pdf": {
+    "url": "https://rcu.edu/wp-content/uploads/2025/01/2018-19-common-data-set.pdf",
+    "retrieved": "Tue Dec 22 19:31:13 2026",
+    "md5": "7a3aabac167a3968bbd74f32f73ae2fd",
+    "removed": false
+  },
+  "2017-18-common-data-set.pdf": {
+    "url": "https://rcu.edu/wp-content/uploads/2025/01/2017-18-common-data-set.pdf",
+    "retrieved": "Tue Dec 22 19:31:14 2026",
+    "md5": "e65a5df707321ce004e2a4a4189fa311",
+    "removed": false
+  }
+}

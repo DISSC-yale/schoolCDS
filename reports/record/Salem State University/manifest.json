@@ -1,0 +1,722 @@
+{
+  "CDS-2024-2025.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2026-04/CDS-2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:31:28 2026",
+    "md5": "22ed867192608f2c10797b94325615c0",
+    "removed": false
+  },
+  "CDS_2023-2024.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2024-04/CDS_2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:31:30 2026",
+    "md5": "573836e5f575b2d7ede0f15d2b4a0800",
+    "removed": false
+  },
+  "CDS_2022-2023.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2023-07/CDS_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:31:31 2026",
+    "md5": "c5b3034e73cb39fb423386c3f9bcca7c",
+    "removed": false
+  },
+  "CDS_2021-2022.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2023-04/CDS_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:31:32 2026",
+    "md5": "7fd8f1e97a26dcf9a36ae06aa3607e79",
+    "removed": false
+  },
+  "CDS_2020-2021.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2022-03/CDS_2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:31:34 2026",
+    "md5": "d1dda8b4a1ff222c8efc20bc005115d5",
+    "removed": false
+  },
+  "CDS_2019-2020.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2022-03/CDS_2019-2020.pdf",
+    "retrieved": "Tue Dec 22 19:31:35 2026",
+    "md5": "279965deba6fb9929e4f5f4e1bae78e8",
+    "removed": false
+  },
+  "CDS_2018-2019_0.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2022-03/CDS_2018-2019_0.pdf",
+    "retrieved": "Tue Dec 22 19:31:36 2026",
+    "md5": "47395672eee01e95f8f3baff75f9a30c",
+    "removed": false
+  },
+  "CDS_2017-2018.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2022-03/CDS_2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:31:37 2026",
+    "md5": "fbb6f06a0825abe0f2e46e6214baad8d",
+    "removed": false
+  },
+  "CDS-2016-2017.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2018-06/CDS-2016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:31:37 2026",
+    "md5": "4689eef2d157270f04d1dd33ad1107b9",
+    "removed": false
+  },
+  "CDS_2015-2016.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-06/CDS_2015-2016.pdf",
+    "retrieved": "Tue Dec 22 19:31:39 2026",
+    "md5": "9c41f802c33eea97316424f5c457203b",
+    "removed": false
+  },
+  "CDS_2014-2015.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2022-03/CDS_2014-2015.pdf",
+    "retrieved": "Tue Dec 22 19:31:40 2026",
+    "md5": "0493b305917ab8fbeae9bd8f0b03bb77",
+    "removed": false
+  },
+  "CDS_2013-2014.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-06/CDS_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:31:41 2026",
+    "md5": "c536024851706c9a9d31ffd91f584341",
+    "removed": false
+  },
+  "CDS_2012-2013.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2012-2013.pdf",
+    "retrieved": "Tue Dec 22 19:31:42 2026",
+    "md5": "850965443c6e91574868d269cbc89949",
+    "removed": false
+  },
+  "CDS_2011-2012.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2011-2012.pdf",
+    "retrieved": "Tue Dec 22 19:31:43 2026",
+    "md5": "f6fddfaedf733620527be540fc503f1f",
+    "removed": false
+  },
+  "CDS_2010-2011.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2010-2011.pdf",
+    "retrieved": "Tue Dec 22 19:31:44 2026",
+    "md5": "026322c1a6a50ab8552e1aee67de29b2",
+    "removed": false
+  },
+  "CDS_2009-2010.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2009-2010.pdf",
+    "retrieved": "Tue Dec 22 19:31:46 2026",
+    "md5": "6397553de7f98e7b281e0b4826103af9",
+    "removed": false
+  },
+  "CDS_2008-2009_1.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2008-2009_1.pdf",
+    "retrieved": "Tue Dec 22 19:31:47 2026",
+    "md5": "c65eacfda047b49388e95d4a07caf561",
+    "removed": false
+  },
+  "CDS_2007-2008_0.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2007-2008_0.pdf",
+    "retrieved": "Tue Dec 22 19:31:48 2026",
+    "md5": "57b3e57439d2260634b57632610f065f",
+    "removed": false
+  },
+  "CDS_2006-2007_0.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2006-2007_0.pdf",
+    "retrieved": "Tue Dec 22 19:31:49 2026",
+    "md5": "ce1449038f072ee623219b00720e4215",
+    "removed": false
+  },
+  "CDS_2005-2006_0.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2005-2006_0.pdf",
+    "retrieved": "Tue Dec 22 19:31:50 2026",
+    "md5": "74f9ed4686b7b5444bfd49a8db7a7749",
+    "removed": false
+  },
+  "CDS_2004-2005_0.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2004-2005_0.pdf",
+    "retrieved": "Tue Dec 22 19:31:51 2026",
+    "md5": "1ad4e5b30cf138667908af60d1d940b6",
+    "removed": false
+  },
+  "CDS_2003-2004_0.pdf": {
+    "url": "https://records.salemstate.edu/sites/default/files/reports/2017-04/CDS_2003-2004_0.pdf",
+    "retrieved": "Tue Dec 22 19:31:52 2026",
+    "md5": "08d5865eeebf62772a51327666f92a36",
+    "removed": false
+  },
+  "Salem%20State%20University%20FY2026%20(2ac16e79-38d0-4971-a926-a5b018d0bac2).pdf": {
+    "url": "https://records.salemstate.edu/Salem%20State%20University%20FY2026%20(2ac16e79-38d0-4971-a926-a5b018d0bac2).pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2024%20June%2030,%202024%20Uniform%20Guidance%20Report.pdf": {
+    "url": "https://records.salemstate.edu/FY2024%20June%2030,%202024%20Uniform%20Guidance%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2024%20June%2030,%202024%20MOSFA%20Audit%20of%20Financial%20Aid.pdf": {
+    "url": "https://records.salemstate.edu/FY2024%20June%2030,%202024%20MOSFA%20Audit%20of%20Financial%20Aid.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2024%20July%201,%202023%20-%20June%2030,%202024%20Audited%20Financial%20Statements.pdf": {
+    "url": "https://records.salemstate.edu/FY2024%20July%201,%202023%20-%20June%2030,%202024%20Audited%20Financial%20Statements.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Salem%20State%20University%20FY2022%20Uniform%20Guidance%20Report.pdf": {
+    "url": "https://records.salemstate.edu/Salem%20State%20University%20FY2022%20Uniform%20Guidance%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Salem%20State%20University%20FY2022%20Financial%20Statements.pdf": {
+    "url": "https://records.salemstate.edu/Salem%20State%20University%20FY2022%20Financial%20Statements.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "SSU%20FY2021%20Uniform%20Guidance%20Audit%20Report.pdf": {
+    "url": "https://records.salemstate.edu/SSU%20FY2021%20Uniform%20Guidance%20Audit%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "6-30-21%20Financial%20Statements.pdf": {
+    "url": "https://records.salemstate.edu/6-30-21%20Financial%20Statements.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "6-30-21%20MOSFA%20Report.pdf": {
+    "url": "https://records.salemstate.edu/6-30-21%20MOSFA%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "6-30-20%20Single%20Audit%20Report.pdf": {
+    "url": "https://records.salemstate.edu/6-30-20%20Single%20Audit%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2020%20July%201,%202019%20%E2%80%93%20June%2030,%202020%20Audited%20Financial%20Statements_0.pdf": {
+    "url": "https://records.salemstate.edu/FY2020%20July%201,%202019%20%E2%80%93%20June%2030,%202020%20Audited%20Financial%20Statements_0.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Salem%20State%202019%20Financial%20Statements.pdf": {
+    "url": "https://records.salemstate.edu/Salem%20State%202019%20Financial%20Statements.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2019%20SSU%20Uniform%20Guidance%20Report.pdf": {
+    "url": "https://records.salemstate.edu/2019%20SSU%20Uniform%20Guidance%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "SSU%202018%20Uniform%20Guidance%20Report%20.pdf": {
+    "url": "https://records.salemstate.edu/SSU%202018%20Uniform%20Guidance%20Report%20.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Final%20MOSFA%20Report%20FY2017.pdf": {
+    "url": "https://records.salemstate.edu/Final%20MOSFA%20Report%20FY2017.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2017%20July%201%202016%20%E2%80%93%20June%2030%202017%20Audited%20Financial%20Statements.pdf": {
+    "url": "https://records.salemstate.edu/FY2017%20July%201%202016%20%E2%80%93%20June%2030%202017%20Audited%20Financial%20Statements.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2017%20June%2030,%202017%20Uniform%20Guidance%20Report.pdf": {
+    "url": "https://records.salemstate.edu/FY2017%20June%2030,%202017%20Uniform%20Guidance%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2016%20July%201%202015%20%20June%2030%202016%20Audited%20Financial%20Statements%20(1).pdf": {
+    "url": "https://records.salemstate.edu/FY2016%20July%201%202015%20%20June%2030%202016%20Audited%20Financial%20Statements%20(1).pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2016%20%20June%2030%202016%20Uniform%20Guidance%20formerly%20A133%20report.pdf": {
+    "url": "https://records.salemstate.edu/FY2016%20%20June%2030%202016%20Uniform%20Guidance%20formerly%20A133%20report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2015%20July%201%202014%20%20June%2030%202015%20Audited%20Financial%20Statements.pdf": {
+    "url": "https://records.salemstate.edu/FY2015%20July%201%202014%20%20June%2030%202015%20Audited%20Financial%20Statements.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2015%20%20June%2030%202015%20A133%20Report.pdf": {
+    "url": "https://records.salemstate.edu/FY2015%20%20June%2030%202015%20A133%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2014%20July%201%202013%20%20June%2030%202014%20Audited%20Financial%20Statements.pdf": {
+    "url": "https://records.salemstate.edu/FY2014%20July%201%202013%20%20June%2030%202014%20Audited%20Financial%20Statements.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2014%20%20June%2030%202014%20A133%20Report.pdf": {
+    "url": "https://records.salemstate.edu/FY2014%20%20June%2030%202014%20A133%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2014%20MOSFA%20Report.pdf": {
+    "url": "https://records.salemstate.edu/2014%20MOSFA%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2013%20July%201%202012%20%20June%2030%202013%20Audited%20Financial%20Statements.pdf": {
+    "url": "https://records.salemstate.edu/FY2013%20July%201%202012%20%20June%2030%202013%20Audited%20Financial%20Statements.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2013%20%20June%2030%202013%20A133%20Report.pdf": {
+    "url": "https://records.salemstate.edu/FY2013%20%20June%2030%202013%20A133%20Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Clery%20Act%202025-26_WEB.pdf": {
+    "url": "https://records.salemstate.edu/Clery%20Act%202025-26_WEB.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Clery%20Act%202024-25_WEB.pdf": {
+    "url": "https://records.salemstate.edu/Clery%20Act%202024-25_WEB.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Clery%20Act%202023-24_WEB.pdf": {
+    "url": "https://records.salemstate.edu/Clery%20Act%202023-24_WEB.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Clery%20Act%202022-23_PRINT.pdf": {
+    "url": "https://records.salemstate.edu/Clery%20Act%202022-23_PRINT.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Clery%20Act%202021-22_WEB.pdf": {
+    "url": "https://records.salemstate.edu/Clery%20Act%202021-22_WEB.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2020-21_Annual_Security_Fire_Safety_Report.pdf": {
+    "url": "https://records.salemstate.edu/2020-21_Annual_Security_Fire_Safety_Report.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Clery%20Act%202019-20.pdf": {
+    "url": "https://records.salemstate.edu/Clery%20Act%202019-20.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Clery%20Annual%20Security%20Report%20Calendar%20Year%202017.pdf": {
+    "url": "https://records.salemstate.edu/Clery%20Annual%20Security%20Report%20Calendar%20Year%202017.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY%202024%20Revised%20All%20Funds%20Budget_0.pdf": {
+    "url": "https://records.salemstate.edu/FY%202024%20Revised%20All%20Funds%20Budget_0.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY24%20Provisional%20Budget%20approved%202023%2006%2007.pdf": {
+    "url": "https://records.salemstate.edu/FY24%20Provisional%20Budget%20approved%202023%2006%2007.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY23%20All%20Funds%20Budget%20approved%20by%20BOT%202022%2006%2008.pdf": {
+    "url": "https://records.salemstate.edu/FY23%20All%20Funds%20Budget%20approved%20by%20BOT%202022%2006%2008.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY%202022%20Budget%20Package%20approved%20by%20BOT%202021%2006%2009.pdf": {
+    "url": "https://records.salemstate.edu/FY%202022%20Budget%20Package%20approved%20by%20BOT%202021%2006%2009.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY%202021%20Budget%20Package%202020.06.05%20for%20Website%20(1)_0.pdf": {
+    "url": "https://records.salemstate.edu/FY%202021%20Budget%20Package%202020.06.05%20for%20Website%20(1)_0.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY%202020%20University%20All%20Funds%20Budget.pdf": {
+    "url": "https://records.salemstate.edu/FY%202020%20University%20All%20Funds%20Budget.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "FY2017%20All%20Funds%20Budget%20(6).pdf": {
+    "url": "https://records.salemstate.edu/FY2017%20All%20Funds%20Budget%20(6).pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS-2024-2025.pdf": {
+    "url": "https://records.salemstate.edu/CDS-2024-2025.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2022-2023.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2022-2023.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2021-2022.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2021-2022.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2020-2021.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2020-2021.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2019-2020.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2019-2020.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2018-2019_0.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2018-2019_0.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2017-2018.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2017-2018.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS-2016-2017.pdf": {
+    "url": "https://records.salemstate.edu/CDS-2016-2017.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2015-2016.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2015-2016.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2014-2015.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2014-2015.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2013-2014.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2013-2014.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2012-2013.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2012-2013.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2011-2012.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2011-2012.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2010-2011.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2010-2011.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "records.salemstate.edu_CDS_2009-2010.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2009-2010.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "CDS_2008-2009.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2008-2009.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "CDS_2007-2008.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2007-2008.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "CDS_2006-2007.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2006-2007.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "CDS_2005-2006.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2005-2006.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "CDS_2004-2005.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2004-2005.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "CDS_2003-2004.pdf": {
+    "url": "https://records.salemstate.edu/CDS_2003-2004.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Fall%202021-2025_Fact_Book_Admission.pdf": {
+    "url": "https://records.salemstate.edu/Fall%202021-2025_Fact_Book_Admission.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Fall%202021-2025_Fact_Book_Enrollment.pdf": {
+    "url": "https://records.salemstate.edu/Fall%202021-2025_Fact_Book_Enrollment.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Fall%202021-2025_Fact_Book_Retention%20&%20Completion.pdf": {
+    "url": "https://records.salemstate.edu/Fall%202021-2025_Fact_Book_Retention%20&%20Completion.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Fall%202021-2025_Fact_Book_Employment.pdf": {
+    "url": "https://records.salemstate.edu/Fall%202021-2025_Fact_Book_Employment.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Salem%20State%20University%20-%20Campus%20Master%20Plan%20Report%20-%202025_CannonDesign_0624.pdf": {
+    "url": "https://records.salemstate.edu/Salem%20State%20University%20-%20Campus%20Master%20Plan%20Report%20-%202025_CannonDesign_0624.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Strategic%20Plan%202023-28%20F.pdf": {
+    "url": "https://records.salemstate.edu/Strategic%20Plan%202023-28%20F.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "45%20_Day_report_07062020_.pdf": {
+    "url": "https://records.salemstate.edu/45%20_Day_report_07062020_.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Final%20Quarterly%20CRRSA%20(HEERF%20II)%20report%20June%2030%202021_0.pdf": {
+    "url": "https://records.salemstate.edu/Final%20Quarterly%20CRRSA%20(HEERF%20II)%20report%20June%2030%202021_0.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "12.31.2020%20Quarterly%20Report%20Final.pdf": {
+    "url": "https://records.salemstate.edu/12.31.2020%20Quarterly%20Report%20Final.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "9.30.2020%20Quarterly%20Report%20Revised.pdf": {
+    "url": "https://records.salemstate.edu/9.30.2020%20Quarterly%20Report%20Revised.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "00218800_HEERF_Q32021_101021.pdf": {
+    "url": "https://records.salemstate.edu/00218800_HEERF_Q32021_101021.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "00218800%20HEERF%20Q12022%20REVISED%207.20.2022%20(1).pdf": {
+    "url": "https://records.salemstate.edu/00218800%20HEERF%20Q12022%20REVISED%207.20.2022%20(1).pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "Salem_State_Economic_Impact_Report_06_15.pdf": {
+    "url": "https://records.salemstate.edu/Salem_State_Economic_Impact_Report_06_15.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "EconomicImpact_Report_Single_6_22_2015_FINAL.pdfAL_.pdf": {
+    "url": "https://records.salemstate.edu/EconomicImpact_Report_Single_6_22_2015_FINAL.pdfAL_.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "NEASC_Report_for_Salem_State_University_01.19.2016.pdf": {
+    "url": "https://records.salemstate.edu/NEASC_Report_for_Salem_State_University_01.19.2016.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS-2024-2025.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS-2024-2025.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2022-2023.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2022-2023.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2021-2022.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2021-2022.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2020-2021.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2020-2021.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2019-2020.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2019-2020.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2018-2019_0.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2018-2019_0.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2017-2018.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2017-2018.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS-2016-2017.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS-2016-2017.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2015-2016.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2015-2016.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2014-2015.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2014-2015.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2013-2014.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2013-2014.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2012-2013.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2012-2013.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2011-2012.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2011-2012.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2010-2011.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2010-2011.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2009-2010.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2009-2010.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2008-2009.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2008-2009.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2007-2008.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2007-2008.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2006-2007.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2006-2007.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2005-2006.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2005-2006.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2004-2005.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2004-2005.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "reports_CDS_2003-2004.pdf": {
+    "url": "https://records.salemstate.edu/reports/CDS_2003-2004.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

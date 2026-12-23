@@ -134,5 +134,17 @@
     "retrieved": "Tue Oct 29 16:37:13 2024",
     "md5": "0f712583d32e66e84154f09eec61df84",
     "removed": true
+  },
+  "20260113_CDS%202025%20FINAL.pdf": {
+    "url": "https://www.sjsu.edu/irsa/docs/cds/20260113_CDS%202025%20FINAL.pdf",
+    "retrieved": "Tue Dec 22 18:43:58 2026",
+    "md5": "86af008864ae4fbb522751da334c42e8",
+    "removed": false
+  },
+  "20250411_CDS_2024-2025%20FINAL.pdf": {
+    "url": "https://www.sjsu.edu/irsa/docs/cds/20250411_CDS_2024-2025%20FINAL.pdf",
+    "retrieved": "Tue Dec 22 18:44:00 2026",
+    "md5": "8b5e06cf105d3536dcaf612b64bbef11",
+    "removed": false
   }
 }

@@ -1,0 +1,164 @@
+{
+  "full_degree_program_inventory.xls": {
+    "url": "https://aim.fiu.edu/bog-inventory/full_degree_program_inventory.xls",
+    "retrieved": "Tue Dec 22 19:26:41 2026",
+    "md5": "a377636b7b5787ac9955b49994e2501b",
+    "removed": true
+  },
+  "CDS2025.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2025.pdf",
+    "retrieved": "Tue Dec 22 19:26:43 2026",
+    "md5": "35d3e600332b882402dd4617df5e3392",
+    "removed": false
+  },
+  "CDS2024.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2024.pdf",
+    "retrieved": "Tue Dec 22 19:26:45 2026",
+    "md5": "c3cdd61b9f28e2145fe58c57af578dbb",
+    "removed": false
+  },
+  "CDS2023.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2023.pdf",
+    "retrieved": "Tue Dec 22 19:26:47 2026",
+    "md5": "837b9c5f01d63714b70487a6428cbb4e",
+    "removed": false
+  },
+  "CDS2022.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2022.pdf",
+    "retrieved": "Tue Dec 22 19:26:48 2026",
+    "md5": "78ca1914df14a834d1e71b62ebf4c351",
+    "removed": false
+  },
+  "CDS2021.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2021.pdf",
+    "retrieved": "Tue Dec 22 19:26:49 2026",
+    "md5": "c7306fd19b413793f2261471cbc11395",
+    "removed": false
+  },
+  "CDS2020.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2020.pdf",
+    "retrieved": "Tue Dec 22 19:26:50 2026",
+    "md5": "217c37794f37c2a008f5989283fe4501",
+    "removed": false
+  },
+  "CDS2019.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2019.pdf",
+    "retrieved": "Tue Dec 22 19:26:51 2026",
+    "md5": "c27f2da4a92723c587642df7cc9f902a",
+    "removed": false
+  },
+  "CDS2018.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2018.pdf",
+    "retrieved": "Tue Dec 22 19:26:52 2026",
+    "md5": "75d09d67c24c7ceeaaa947c2bd9c725a",
+    "removed": false
+  },
+  "CDS2017.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2017.pdf",
+    "retrieved": "Tue Dec 22 19:26:52 2026",
+    "md5": "050c408103cf7a13c2073fc6b1c972dc",
+    "removed": false
+  },
+  "CDS2016.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2016.pdf",
+    "retrieved": "Tue Dec 22 19:26:53 2026",
+    "md5": "e06aca4ef69c87f7b42590de1f9165ee",
+    "removed": false
+  },
+  "CDS2015.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2015.pdf",
+    "retrieved": "Tue Dec 22 19:26:54 2026",
+    "md5": "c0d99aeb6b67a3ab99b0574edafd2d86",
+    "removed": false
+  },
+  "CDS2014.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2014.pdf",
+    "retrieved": "Tue Dec 22 19:26:55 2026",
+    "md5": "34408c09f04bb3db02814db429baf96f",
+    "removed": false
+  },
+  "CDS2013.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2013.pdf",
+    "retrieved": "Tue Dec 22 19:26:56 2026",
+    "md5": "70a2b3c7a2b314fa0b6abd7cbf4d7962",
+    "removed": false
+  },
+  "CDS2012.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2012.pdf",
+    "retrieved": "Tue Dec 22 19:26:57 2026",
+    "md5": "195cff1da9e73e39dbeab6d6358efff9",
+    "removed": false
+  },
+  "CDS2011.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2011.pdf",
+    "retrieved": "Tue Dec 22 19:26:58 2026",
+    "md5": "69391347aabe9950a6edbe56d7f6ee61",
+    "removed": false
+  },
+  "CDS2010.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2010.pdf",
+    "retrieved": "Tue Dec 22 19:26:59 2026",
+    "md5": "3edaf82c7b7bda9fb2943b59f9f533f6",
+    "removed": false
+  },
+  "CDS2009.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2009.pdf",
+    "retrieved": "Tue Dec 22 19:27:00 2026",
+    "md5": "428b9358ac38341dd7eda3984704f9b5",
+    "removed": false
+  },
+  "CDS2008.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2008.pdf",
+    "retrieved": "Tue Dec 22 19:27:01 2026",
+    "md5": "aa4230df5a7ce4221ab4e44d1cb7f9ac",
+    "removed": false
+  },
+  "CDS2007.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2007.pdf",
+    "retrieved": "Tue Dec 22 19:27:02 2026",
+    "md5": "31744801327612476e8e6c933bf556ca",
+    "removed": false
+  },
+  "CDS2006.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2006.pdf",
+    "retrieved": "Tue Dec 22 19:27:03 2026",
+    "md5": "ac7da3edf6644a46c402139b5dd13928",
+    "removed": false
+  },
+  "CDS2005.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2005.pdf",
+    "retrieved": "Tue Dec 22 19:27:04 2026",
+    "md5": "b436716f28b236118020ff6cb952c2ef",
+    "removed": false
+  },
+  "CDS2004.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2004.pdf",
+    "retrieved": "Tue Dec 22 19:27:05 2026",
+    "md5": "3ebde60babe76fa8730f6cde05ef595b",
+    "removed": false
+  },
+  "CDS2003.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2003.pdf",
+    "retrieved": "Tue Dec 22 19:27:06 2026",
+    "md5": "44cf642aa879b4f467b3deeda375b7a5",
+    "removed": false
+  },
+  "CDS2002.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2002.pdf",
+    "retrieved": "Tue Dec 22 19:27:07 2026",
+    "md5": "e202ca079c8f91df3a83da191713f1c1",
+    "removed": false
+  },
+  "CDS2001.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2001.pdf",
+    "retrieved": "Tue Dec 22 19:27:08 2026",
+    "md5": "4a7c52dfc0c94909b43d6515c8bf853b",
+    "removed": false
+  },
+  "CDS2000.pdf": {
+    "url": "https://aim.fiu.edu/cds/CDS2000.pdf",
+    "retrieved": "Tue Dec 22 19:27:08 2026",
+    "md5": "0a3b1afbd388c0bf9da25c731ad3eb00",
+    "removed": false
+  }
+}

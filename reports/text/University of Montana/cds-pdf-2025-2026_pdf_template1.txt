@@ -1,0 +1,1654 @@
+Common Data Set 2025-2026
+
+
+
+Welcome to the 2025-2026 Common Data Set collection!
+
+
+The Common Data Set (CDS) initiative is a collaborative effort among data providers in
+the higher education community and publishers as represented by the College Board,
+Peterson’s, and U.S. News & World Report. The combined goal of this collaboration is
+to improve the quality and accuracy of information provided to all involved in a student’s
+transition into higher education, as well as to reduce the reporting burden on data
+providers.
+
+The CDS is a set of standards and definitions of data items rather than a survey
+instrument or set of data represented in a database. Each of the higher education surveys
+conducted by the participating publishers incorporates items from the CDS as well as
+unique items proprietary to each publisher. Consequently, the publishers’ surveys differ in
+that they utilize varying numbers of items from the CDS.
+
+Those who report data for their colleges are urged to abide by the definitions and the
+cohorts specified when answering CDS items. They are also urged to use the answers to
+CDS items when responding to the numerous survey requests they receive, by
+distributing photocopies of their answers, posting them on their websites, or by other
+effective means.
+
+Further information about the CDS initiative can be found at https://commondataset.org/.
+
+Please contact Peterson's Research at research@petersons.com should you have any
+questions about this PDF template.
+
+                                              Common Data Set 2025-2026
+
+
+
+
+A0. Respondent Information (Not for Publication)
+
+    First Name                 Pope
+
+    Last Name                  Ashworth
+
+    Title                      Director
+    Office                     Institutional Research
+
+    Address                    32 Campus Drive
+
+                               University Hall 309
+
+
+
+    City                       Missoula
+
+    State                      Montana
+
+    Zip                        59812
+
+    Country                    USA
+
+    Phone Number               406-243-5661
+
+    E-mail Address             pope. ashworth@umontana.edu
+
+
+    Are your responses to the CDS posted for                         Yes               No             N/A
+    reference on your institution’s Web site?
+    If yes, please provide the URL of
+                                              https://www.umt.edu/institutional-research/data_reports/common_data_set.php
+    the corresponding Web page
+
+
+    A0A. We invite you to indicate if there are items on the CDS for which you cannot use the requested
+    analytic convention, cannot provide data for the cohort requested, whose methodology is unclear, or about
+    which you have questions or comments in general. This information will not be published but will help the
+    publishers further refine CDS items.
+
+                                                   Common Data Set 2025-2026
+
+
+A1. Address Information
+
+
+     Name of College/University          The University of Montana
+
+     Street Address                      32 Campus Drive
+
+
+
+
+     City                                Missoula
+
+     State                               Montana
+
+     Zip                                  59812
+
+     Country                             USA
+
+     Main Institution Phone Number 406                         243-1244
+                                               Area Code                  Phone Number            Extension
+
+     Main Institution Website            https://www.umt.edu
+
+     Main Institution E-mail
+
+Please enter Admissions Office information below:
+
+     Street Address (if different)       The University of Montana
+                                         Gilkey Building
+
+
+     City                                Missoula
+
+     State                               Montana
+
+     Zip                                 59812
+     Country                              USA
+
+     Admissions Phone Number             406                   243-6266
+                                               Area Code                  Phone Number            Extension
+
+     Admissions Toll-Free
+     Phone Number                        800                   462-8636                    8
+                                               Area Code                  Phone Number            Extension
+
+
+
+
+     Admissions E-mail Address          BeAGriz@umontana.edu
+
+
+     If there is a separate URL for your school’s online application, please specify:
+
+           https://www.umt.edu/admissions/apply/
+
+
+     If you have a mailing address other than the one listed above to which applications should be sent,
+     please provide:
+
+                                            Common Data Set 2025-2026
+
+
+
+
+A2. Source of institutional control (select one only)
+          Public
+
+          Private (nonprofit)                 N/A
+
+          Proprietary
+
+
+A3. Classify your undergraduate institution
+
+          Coeducational college
+
+          Men's college                         N/A
+          Women's college
+
+
+A4. Academic year calendar
+
+
+          Semester                          Continuous
+
+          Quarter                           Differs by program (describe):
+
+          Trimester
+          4-1-4                             Other (describe):
+
+
+
+A5. Degrees offered by your institution
+      ✔   Certificate                   ✔    Post-bachelor's certificate
+
+          Diploma                       ✔    Master's
+      ✔   Associate                    ✔     Post-master's certificate
+      ✔   Transfer Associate            ✔    Doctoral degree research/scholarship
+      ✔   Terminal Associate            ✔    Doctoral degree -- professional practice
+      ✔   Bachelor's                         Doctoral degree -- other
+
+
+ A6. Campus Belonging Webpage
+     If your institution has an office or department dedicated to fostering a welcoming and supportive campus
+     climate for individuals from all backgrounds, please provide the URL of the corresponding Web page:
+
+                                                          Common Data Set 2025-2026
+
+
+
+                                                B. ENROLLMENT AND PERSISTENCE
+
+      B1. Institutional Enrollment - Men and Women
+      Provide numbers of students for each of the following categories as of the institution's official fall reporting date or as of
+      October 15, 2025.
+
+            Note: Report students formerly designated as “first professional” in the graduate cells.
+            For information on reporting study abroad students please see: https://nces.ed.gov/ipeds/pdf/
+             Reporting_Study_Abroad_Students.pdf
+            In cases where gender information is not provided, IPEDS recommends distributing across the two-binary categories.
+             However, the "Other" category can be used to report non-binary or missing data.
+               Dual Enrollment: If your institution enrolls high school students in college courses for credit either within a dual
+           
+               enrollment program or outside of a dual enrollment program, you may report the unduplicated count as part of the full-
+               or part-time “All other undergraduates” section.
+
+
+
+                                                       FULL-TIME                                 PART-TIME
+
+                                          Men          Women          Unknown            Men            Women           Unknown
+
+  Undergraduate Students                                              Undergraduate Students
+   Degree-seeking, first-
+   time, first-year students              588              806             0              43             70                 0
+    Other first-year, degree-                              245                                                              0
+                                          246                              0              77             94
+    seeking students
+   All other degree-seeking
+   undergraduate students
+                                         1852             2492             0             245             520                0
+Total degree-seeking
+undergraduate students                   2686             3543             0             365             684                0
+    All other undergraduates
+    enrolled in credit courses             15               5              0             238             338                0
+Total Undergraduate Students             2701             3548             0             603            1022                0
+  Graduate Students                                                      Graduate Students
+    Degree-seeking, first-time            155              282             0             136             305                0
+    All other degree-seeking              229              459             0             485            1094                0
+    All other graduates enrolled in
+                                            2               6              0              15             22                 0
+    credit courses
+Total Graduate Students                   386              747             0             636            1421                0
+Total All Students                       3087             4295             0             1239           2443                0
+
+
+    Total All Undergraduates                       7874
+
+    Total All Graduate Students                    3190
+
+    Grand Total All Students                      11064
+
+                                            Common Data Set 2025-2026
+
+
+
+B2. Enrollment by Racial/Ethnic Category
+Provide numbers of undergraduate students for each of the following categories as of the institution's
+official fall reporting date or as of October 15, 2025.
+      Include international students only in the category "Nonresidents."
+      Complete the “Total Undergraduates” column only if you cannot provide data for the first two columns.
+      Report as your institution reports to IPEDS: persons who are Hispanic should be reported only on the
+       Hispanic line, not under any race, and persons who are non-Hispanic multi-racial should be reported only
+       under "Two or more races."
+    New guidance from IPEDS for reporting aggregate data:
+   Racial/ethnic destinations are requested only for United States citizens, residents, and other eligible non-citizens.
+   Eligible non-citizens include all students who completed high school or a GED equivalency within the United
+   States (including DACA and undocumented students) and who were not an F-1 non-immigrant student visa at
+   the time of high school graduation.
+   More information about other eligible (for financial aid purposes) non-citizens is available at
+   https://studentaid.gov/understandaid/eligibility/requirements/non-us-citizens.
+   Nonresident – A person who is not a citizen or national of the United States and who is in this country on a
+   student visa or temporary basis and does not have the right to remain indefinitely. Do not include DACA,
+   undocumented, or other eligible noncitizens in this category.
+   NOTE – Nonresidents are to be reported separately, in the boxes provided, rather than included in any of the
+   seven racial/ethnic categories or in race/ethnicity unknown.
+   NOTE – Nonresidents are to be reported separately, in the boxes provided, rather than included in any of the seven
+   racial/ethnic categories or in race/ethnicity unknown.
+
+   Dual Enrollment: If your institution enrolls high school students in college courses for credit either within a dual
+   enrollment program or outside of a dual enrollment program, you may report the unduplicated count as part of the
+   non-degree-seeking students included in the “Total Undergraduates (both degree & non-degree-seeking)” section.
+
+                                                                                                           Total
+                                                                              Degree-seeking
+            Racial/Ethnic Category                     Degree-seeking                                Undergraduates
+                                                                              Undergraduates
+                                                       First-time First                              (both degree- and
+                                                                              (include first-time
+                                                             year                                       non-degree-
+                                                                                  first-year)
+                                                                                                          seeking)
+
+   Nonresidents                                                5                      44                     64
+
+   Hispanic/Latino                                            101                    464                     485
+
+   Black or African American, non-Hispanic                     24                     72                     74
+
+   White, non-Hispanic                                        1163                   5197                   5645
+   American Indian or Alaska Native, non-                                             237                    251
+                                                               54
+   Hispanic
+   Asian, non-Hispanic                                         15                     85                     89
+   Native Hawaiian or other Pacific Islander,                  1                       7                      9
+   non-Hispanic
+   Two or more races, non-Hispanic                            141                    1059                   1119
+
+   Race and/or ethnicity unknown                               3                       3                      8
+
+   Total                                                      1507                   7168                   7744
+
+                                       Common Data Set 2025-2026
+
+
+
+B3. Persistence
+Number of degrees awarded by your institution from July 1, 2024, to June 30, 2025.
+
+                                     AWARD TYPE                    # AWARDED
+                         Certificate/diploma:                         82
+
+                         Associate degrees:                           318
+
+                         Bachelor’s degrees:                          1241
+
+                         Post-bachelor’s certificates:                111
+
+                         Master’s degrees:                            576
+
+                         Post-master’s certificates:                  23
+                         Doctoral degrees –
+                                                                      116
+                         research/scholarship:
+                         Doctoral degrees – professional              430
+                         practice:
+                         Doctoral degrees – other:                     0
+
+                                                             Common Data Set 2025-2026
+
+
+
+B4-B21: Graduation Rates
+The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+System’s Graduation Rate Survey (GRS).
+
+            For complete instructions and definitions of data elements, see the IPEDS GRS Forms and Instructions
+             for the 2025-2026 Survey. https://nces.ed.gov/ipeds/use-the-data/survey-components/9/graduation-rates
+
+In the following section for bachelor’s or equivalent programs, please disaggregate the Fall 2018 and Fall
+2019 cohorts (formerly CDS B4-B11) into four groups:
+
+     •       Students who received a Federal Pell Grant*
+     •       Recipients of a subsidized Stafford Loan who did not receive a Pell Grant
+     •       Students who did not receive either a Pell Grant or a subsidized Stafford Loan
+     •       Total (all students, regardless of Pell Grant or subsidized loan status)
+             *     Students who received both a Federal Pell Grant and a subsidized Stafford Loan should be reported
+                   in the "Recipients of a Federal Pell Grant" column.
+
+For each graduation rate grid below, the numbers in the first three columns for Questions A-G should sum to the
+cohort total in the fourth column (formerly CDS B4-B11).
+
+                                                   For Bachelor’s or Equivalent Programs
+Please provide data for the Fall 2019 cohort if available. If Fall 2019 cohort data are not available, provide data for
+the Fall 2018 cohort.
+                                                                 Fall 2019 Cohort
+
+                                                                                  Recipients of a   Students who
+                                                                                                                          Total
+                                                                                   Subsidized       did not receive
+                                                                Recipients of a
+                                                                                  Stafford Loan      either a Pell
+                                                                 Federal Pell                                           (sum of 3
+                                                                                   who did not        Grant or a
+                                                                    Grant                                             columns to the
+                                                                                  receive a Pell      subsidized
+                                                                                                                           left)
+                                                                                      Grant         Stafford Loan
+
+         Initial 2019 cohort of first-time, full-time,
+ A       bachelor's (or equivalent) degree-                          291               335               441              1067
+         seeking undergraduate students
+
+
+         Of the initial 2019 cohort, how many did
+         not persist and did not graduate for the
+         following reasons:
+         •   Deceased
+ B       •   Permanently Disabled                                     0                  0                 0                0
+         •   Armed Forces
+         •   Foreign Aid Service of the Federal Government
+         •   Official church missions
+         •   Report Total Allowable Exclusions
+
+
+
+         Final 2019 cohort, after adjusting
+ C       for allowable exclusions
+                                                                     291               335               441              1067
+
+
+         Of the initial 2019 cohort, how many
+ D       completed the program in four years or                      118               172               280               570
+         less (by Aug. 31, 2023)
+
+                                             Common Data Set 2025-2026
+
+
+
+                                                                  Recipients of a   Students who
+                                                                                                          Total
+                                                                   Subsidized       did not receive
+                                                Recipients of a
+                                                                  Stafford Loan      either a Pell
+                                                 Federal Pell                                           (sum of 3
+                                                                   who did not        Grant or a
+                                                    Grant                                             columns to the
+                                                                  receive a Pell      subsidized
+                                                                                                           left)
+                                                                      Grant         Stafford Loan
+
+    Of the initial 2019 cohort, how many
+    completed the program in more than
+E   four years but in five years or less              41                26                63               130
+    (after Aug. 31, 2023 and by Aug. 31,
+    2024)
+    Of the initial 2019 cohort, how many
+    completed the program in more than
+F   five years but in six years or less               12                 9                27               48
+    (after Aug. 31, 2024 and by Aug. 31,
+    2025)
+
+    Total graduating within six years (sum
+G   of lines D, E, and F)
+                                                     129                99               326               554
+
+
+
+    Six-year graduation rate for
+H   2019 cohort (G divided by C)
+                                                    33.80             43.60             53.40             45.40
+
+                                                        Common Data Set 2025-2026
+
+
+
+                                                            Fall 2018 Cohort
+
+                                                                             Recipients of a   Students who
+                                                                                                                     Total
+                                                                              Subsidized       did not receive
+                                                           Recipients of a
+                                                                             Stafford Loan      either a Pell
+                                                            Federal Pell                                           (sum of 3
+                                                                              who did not        Grant or a
+                                                               Grant                                             columns to the
+                                                                             receive a Pell      subsidized
+                                                                                                                      left)
+                                                                                 Grant         Stafford Loan
+
+    Initial 2018 cohort of first-time, full-time,
+A   bachelor's (or equivalent) degree-                                                                                 0
+    seeking undergraduate students
+
+
+    Of the initial 2018 cohort, how many did
+    not persist and did not graduate for the
+    following reasons:
+    •   Deceased
+B   •   Permanently Disabled                                                                                           0
+    •   Armed Forces
+    •   Foreign Aid Service of the Federal Government
+    •   Official church missions
+    •   Report Total Allowable Exclusions
+
+
+
+    Final 2018 cohort, after adjusting for
+C   allowable exclusions
+                                                                                                                       0
+
+
+    Of the initial 2018 cohort, how many
+D   completed the program in four years or                                                                             0
+    less (by Aug. 31, 2022)
+
+    Of the initial 2018 cohort, how many
+    completed the program in more than
+E   four years but in five years or less                                                                               0
+    (after Aug. 31, 2022 and by Aug. 31,
+    2023)
+    Of the initial 2018 cohort, how many
+    completed the program in more than
+F   five years but in six years or less                                                                                0
+    (after Aug. 31, 2023 and by Aug. 31,
+    2024)
+
+    Total graduating within six years (sum
+G   of lines D, E, and F)
+                                                                                                                       0
+
+
+
+    Six-year graduation rate for
+H   2018 cohort (G divided by C)
+
+                                                 Common Data Set 2025-2026
+
+
+
+                                             For Two-Year Institutions
+Please provide data for the 2022 cohort if available. If 2022 cohort data are not available, provide data for the
+2021 cohort.
+
+
+
+
+                                                                     2022 Cohort            2021 Cohort
+
+
+
+       B12
+              Initial cohort, total of first-time, full-time
+              degree/certificate-seeking students:
+
+              Of the initial cohort, how many did not persist
+              and did not graduate for the following reasons:
+                       • Death
+                       • Permanently Disability
+       B13             • Service in the armed forces,
+                       • Foreign aid service of the federal
+                            government
+                       • Official church missions
+                       • Report total allowable exclusions
+
+              Final cohort, after adjusting for allowable
+       B14
+              exclusions:
+
+              Completers of programs of less than two years
+       B15
+              duration (total):
+
+              Completers of programs of less than two years
+       B16
+              within 150 percent of normal time:
+
+              Completers of programs of at least two but
+       B17
+              less than four years (total):
+              Completers of programs of at least two but
+       B18    less than four-years within 150 percent of
+              normal time:
+              Total transfers-out (within three years) to other
+       B19
+              institutions:
+
+       B20    Total transfers to two-year institutions:
+
+
+       B21    Total transfers to four-year institutions:
+
+                                               Common Data Set 2025-2026
+
+
+
+B22. Retention Rates
+Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+students who entered in Fall 2024 (or the preceding summer term).
+
+       The initial cohort may be adjusted for students who departed for the following reasons:
+            *    Death
+            *    Permanent Disability
+            *    Service in the armed forces
+            *    Foreign aid service of the federal government
+            *    Official church missions
+            *    No other adjustments to the initial cohort should be made.
+
+Report the number of all first-time, full-time, bachelor’s (or equivalent) degree-seeking
+                                                                                                             1362
+undergraduate students who entered in Fall 2024 (or the preceding summer term).
+
+
+From this group, identify how many were still enrolled at your institution as of the official
+                                                                                                             1052
+enrollment date in Fall 2025.
+
+Calculate the percentage of the Fall 2024 entering cohort who remained enrolled on the
+official census date.                                                                                        77
+
+
+
+
+Total students retained = students from the Fall 2024 cohort who are still enrolled as of Fall 2025 +
+students from Fall 2024 cohort who completed their bachelor’s program as of Fall 2025
+
+(Students from the Fall 2024 cohort still enrolled as of Fall 2025 + Students from Fall 2024 cohort who
+completed their bachelor’s program as of Fall 2025)/(Adjusted Fall 2024 cohort) *100
+
+Note: The number of first-time students seeking a bachelor’s degree (or equivalent) who attain a
+bachelor’s degree (or equivalent) by their second fall term is expected to be zero or very small. In
+exceptional cases when a first-time student does satisfy all degree requirements including full credit
+completion (e.g., typically 120 credit hours) and is awarded a bachelor’s degree (or equivalent) by their
+second fall term, they are to be considered “retained” for EF reporting purposes.
+
+                                                Common Data Set 2025-2026
+
+
+                                      C. FIRST-TIME, FIRST-YEAR ADMISSION
+C1-C2: Applications
+C1. First-time, first-year students: Provide the number of degree-seeking, first-time, first-year students
+who applied, were admitted, and enrolled (full- or part-time) in Fall 2025.
+
+   Include early decision, early action, and students who began studies during summer in this cohort.
+
+
+   Applicants should include only those students who fulfilled the requirements for consideration for admission (i.e., who
+     completed actionable applications) and who have been notified of one of the following actions: admission, non- admission,
+     placement on waiting list, or application withdrawn (by applicant or institution).
+
+
+   Admitted applicants should include wait-listed students who were subsequently offered admission.
+
+
+   Since the total may include students who did not provide gender data, the detail need not sum to the total.
+
+
+   In cases where gender information is not provided, IPEDS recommends distributing across the two-binary categories.
+    However, the "Other" category can be used to report non-binary or missing data.
+
+
+   Note that recent high school graduates and other students without prior postsecondary experience will still be considered
+    “first-time students” for fall enrollment reporting purposes even if they enrolled in the summer prior to fall enrollment.
+     Provide numbers of students for each of the following categories as of the institution’s official fall reporting date or as of
+     October 15, 2025.
+
+                         FIRST-TIME, FIRST-YEAR STUDENT APPLICANTS                                        TOTAL
+             Total first-time, first-year men who applied                                                  3900
+             Total first-time, first-year women who applied                                                5180
+             Total first-time, first-year unknown sex who applied                                            0
+
+                         FIRST-TIME, FIRST-YEAR STUDENT ADMITS                                           TOTAL
+             Total first-time, first-year men who were admitted                                            3643
+             Total first-time, first-year women who were admitted                                          5000
+             Total first-time, first-year unknown sex who were admitted                                      0
+
+                         FIRST-TIME, FIRST-YEAR STUDENT ENROLLEES                                        TOTAL
+             Total first-time, first-year men who enrolled
+             Total first-time, first-year women who enrolled
+             Total first-time, first-year unknown sex who enrolled                                           0
+
+                  FIRST-TIME, FIRST-YEAR STUDENT ENROLLEES BY STATUS                                     TOTAL
+             Total full-time, first-time, first-year men who enrolled                                       586
+             Total part-time, first-time, first-year men who enrolled                                       50
+             Total full-time, first-time, first-year women who enrolled                                     803
+             Total part-time, first-time, first-year women who enrolled                                     63
+             Total full-time, first-time, first-year unknown sex who enrolled                                0
+             Total part-time, first-time, first-year unknown sex who enrolled                                0
+
+                                                         Common Data Set 2025-2026
+
+
+If available, please provide residency breakdowns for total applicants, admits, and enrolled students: Fall 2025
+
+
+ FIRST-TIME, FIRST-YEAR STUDENT APPLICANTS                         IN-STATE OUT-OF- INTERNATIONAL UNKNOWN          TOTAL
+                                                                             STATE
+Total first-time, first-year (degree-seeking) who applied                                                            0
+Total first-time, first-year (degree-seeking) who were admitted                                                      0
+Total first-time, first-year (degree-seeking) enrolled                                                               0
+
+
+      C2. First time, first-year wait-listed students
+           Students who met admission requirements but whose final admission was contingent on space
+
+               availability) Do you have a policy of placing students on a waiting list? ☐ Yes ☐
+                                                                                               ✔ No   N/A
+
+
+
+          If yes, please answer the questions below for Fall 2025 admissions:
+
+                                                         WAITING LIST                                   TOTAL
+                     Number of qualified applicants offered a place on waiting list:
+                     Number accepting a place on the waiting list:
+                     Number of wait-listed students admitted:
+
+
+
+
+         Is your waiting list ranked?   ☐ Yes     ☐ No       N/A
+
+
+                   ⇒ If yes, do you release that information to students?        ☐ Yes ☐ No ☐ N/A
+
+                  ⇒ Do you release that information to school counselors? ☐ Yes ☐ No ☐ N/A
+
+                                           Common Data Set 2025-2026
+
+
+
+C3-C5: Admission Requirements
+C3. High school completion requirement
+
+Check the appropriate box to identify your high school completion requirement for degree-seeking entering
+students:
+
+      ☐
+      ✔
+        High school diploma is required and GED is accepted
+      ☐ High school diploma is required and GED is not accepted             N/A
+      ☐ High school diploma or equivalent is not required
+
+C4. Does your institution require or recommend a general college-preparatory program for degree-seeking
+students?
+
+      ☐ Require
+      ☐
+      ✔
+        Recommend                                       N/A
+      ☐ Neither require nor recommend
+
+C5. Distribution of high school units required and/or recommended. Specify the distribution of academic high
+school course units required and/or recommended of all or most degree-seeking students using Carnegie units (one unit
+equals one year of study or its equivalent). If you use a different system for calculating units, please convert.
+
+
+
+                                                     Units Required       Units Recommended
+
+                Total academic units
+
+                English                                    4.00
+                Mathematics                                3.00
+                Science                                    2.00
+                  Of these, units that must be lab         2.00
+
+                Foreign language                                                  2.00
+                Social studies                             3.00
+                History                                    2.00
+                Academic electives
+                Computer Science                                                  2.00
+                Visual/Performing Arts                                            2.00
+                Other (specify)                                                   2.00
+
+                                            Common Data Set 2025-2026
+
+
+
+C6-C7: Basis for Selection
+C6. Do you have an open admission policy, under which virtually all secondary school graduates or students with GED
+equivalency diplomas are admitted without regard to academic record, test scores, or other qualifications?
+
+If so, check which applies:
+
+      ☐ Open admission policy as described above for all students           N/A
+
+      Open admission policy as described above for most students, but
+
+            ☐ Selective admission for out-of-state students
+                                                                            N/A
+            ☐ Selective admission to some programs
+            ☐ Other (explain):                                                                      N/A
+
+C7. Relative importance of each of the following academic and nonacademic factors in your first-time, first-
+    year, degree-seeking general (not including programs with specific criteria) admission decisions.
+
+                                                                                                       Not
+                                            Very Important          Important     Considered
+                                                                                                    Considered
+ Academic
+      Rigor of secondary school record             ☐
+                                                   ✔                    ☐              ☐                  ☐
+      Class rank                                   ☐                    ☐              ☐
+                                                                                       ✔                  ☐
+      Academic GPA                                 ☐
+                                                   ✔                    ☐              ☐                  ☐
+      Standardized test scores                     ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Application Essay                            ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Recommendation(s)                            ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+ Nonacademic
+      Interview                                    ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Extracurricular activities                   ☐                    ☐
+                                                                        ✔              ☐                  ☐
+      Talent/ability                               ☐                    ☐
+                                                                        ✔              ☐                  ☐
+      Character/personal qualities                 ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      First generation                             ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Alumni/ae relation                           ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Geographical residence                       ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      State residency                              ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Religious affiliation/commitment             ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Volunteer work                               ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Work experience                              ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+      Level of applicant’s interest                ☐                    ☐              ☐                  ☐
+                                                                                                          ✔
+
+                                                Common Data Set 2025-2026
+
+
+   Please provide additional information if the importance of any specific academic or nonacademic
+   factors differ by academic program.
+
+
+
+
+C8: SAT and ACT Policies
+C8A. Entrance exams
+
+   Does your institution make use of SAT or ACT scores in admission decisions for first-time, first-year,
+   degree-seeking applicants:
+
+          ☐ Yes            ☐
+                           ✔ No         ☐ N/A
+
+
+  If yes, place check marks in the appropriate boxes below to reflect your institution’s policies for use in admission
+  for Fall 2027.
+
+                                                                                   Not required for
+                              Required to be                                       admission, but      Not considered
+                              considered for     Required for    Recommended         consider if       for admission,
+                                admission           some                             submitted        even if submitted
+
+   SAT or ACT                                                                             ✔
+
+
+   ACT Only
+   SAT Only
+
+
+
+C8B. Has been removed from the CDS.
+
+C8C. Has been removed from the CDS.
+
+C8D. In addition, does your institution use applicants' test scores for academic advising?
+
+         Yes          No          N/A
+
+
+C8E.                                                                                          Month      Day
+
+       Latest date by which SAT or ACT scores must be received for fall-
+       term admission:
+
+
+
+ C8F. If necessary, use this space to clarify your test policies (e.g., if tests are recommended for some students,
+ or if tests are not required of some students due to differences by academic program, student academic
+ background, or if other examinations may be considered in lieu of the SAT and ACT.)
+
+                                              Common Data Set 2025-2026
+
+
+
+C8G. Please indicate which tests your institution uses for placement (e.g., state tests):
+
+                    ☐ SAT
+                    ☐ ACT
+                    ☐ AP
+                    ☐ CLEP
+                    ☐ Institutional Exam
+                    ☐ State Exam (specify):
+
+                                           Common Data Set 2025-2026
+
+
+
+C9-C12: First-time, first-year Profile
+Provide information for ALL enrolled, degree-seeking, full-time and part-time, first-time, first-year students
+enrolled in Fall 2025, including students who began studies during summer, international students/
+nonresident, and students admitted under special arrangements.
+
+C9. Percent and number of first-time, first-year students enrolled in Fall 2025 who submitted national
+standardized (SAT/ACT) test scores.
+
+      Include information for ALL enrolled, degree-seeking, first-time, first-year students who submitted
+       test scores.
+
+      Do not include partial test scores (e.g., mathematics scores but not critical reading for a category of
+       students) or combine other standardized test results (such as TOEFL) in this item.
+
+      Do not convert SAT scores to ACT scores and vice versa.
+
+      If a student submitted multiple sets of scores for a single test, report this information according to how you
+       use the data. For example:
+
+       •   If you consider the highest scores from either submission, use the highest combination of scores (e.g.,
+           verbal from one submission, math from the other).
+
+       •   If you average the scores, use the average to report the scores.
+
+                                                                                Percent                Number
+
+            Submitting SAT Scores                                                 10.00                 133
+
+            Submitting ACT Scores                                                 45.00                 611
+
+
+For each assessment listed below, report the score that represents the 25th percentile (the score that
+25 percent of the first-time, first-year population scored at or below) and the 75th percentile score (the
+score that 25 percent scored at or above).
+
+
+                                    25th Percentile           50th Percentile             75th Percentile
+            Assessment
+                                        Score                     Score                       Score
+        SAT Composite                     1110                      1190                       1280
+
+        SAT Evidence-Based                 550                       600                       650
+        Reading and Writing
+
+        SAT Math                           530                       580                       628
+
+        ACT Composite                      19                        22                         26
+
+        ACT Math                           17                        21                         25
+
+        ACT English                        18                        22                         26
+
+        ACT Writing
+
+        ACT Science
+
+        ACT Reading
+
+                                                    Common Data Set 2025-2026
+
+
+
+Percent of first-time, first-year students with scores in each range:
+
+                         SAT Evidence-
+ Score Range           Based Reading and                 SAT Math
+                            Writing
+     700-800                     6.00                      4.00
+
+     600-699                 38.00                         24.00
+
+     500-599                 40.00                         46.00
+
+     400-499                 16.00                         20.00
+
+     300-399                     0.00                      0.00
+
+     200-299                     0.00                      0.00
+Total should be 100%             100                        94
+
+
+
+      Score Range            SAT Composite
+        1400-1600                        0.00
+        1200-1399                       36.00
+        1000-1199                       46.00
+         800-999                        18.00
+         600-799                         0.00
+         400-599                         0.00
+ Total should be 100%                   100.00
+
+     Score               ACT
+                                            ACT English            ACT Math     ACT Reading   ACT Science
+     Range             Composite
+     30-36               15.00                   18.00               11.00
+
+     24-29               34.00                   29.00               37.00
+
+     18-23               44.00                   40.00               33.00
+
+     12-17                8.00                   13.00               19.00
+
+      6-11                0.00                   1.00                1.00
+
+    Below 6               0.00                   0.00                0.00
+
+                         100%                    100%               100%           100%          100%
+
+
+
+
+C10. Percent of all degree-seeking, first-time, first-year students who had high school class rank
+within each of the following ranges (report information for those students from whom you
+collected high school rank information)
+
+                                                  Common Data Set 2025-2026
+
+
+                                 Assessment                                 Percent
+
+      Percent in top tenth of high school graduating class                    22.00
+
+
+      Percent in top quarter of high school graduating class                  44.00
+
+
+      Percent in top half of high school graduating class                     73.00
+
+
+      Percent in bottom half of high school graduating class                  27.00     } Top half + bottom half =
+                                                                                        100%.
+
+      Percent in bottom quarter of high school graduating class               11.00
+
+      Percent of total first-time, first-year students who submitted
+                                                                              51.00
+      high school class rank:
+
+
+    C11. Percentage of all enrolled, degree-seeking, first-time, first-year students who had high school
+               grade-point averages within each of the following ranges (using 4.0 scale).
+
+         Report information only for those students from whom you collected high school GPA.
+         If you are able to report GPA ranges separately for students that also submitted at least one test score
+             versus those who did not submit a test score, please do so in the respective columns. If you are unable
+             to report these data, please report the ranges for all students.
+
+
+                                                            Percent                Percent                   Percent
+                 Score Range                             (Students who        (Students who did            (All enrolled
+                                                       submitted scores)      not submit scores)            students)
+Percent who had GPA of 4.0                                     13.00
+Percent who had GPA between 3.75 and 3.99                      22.00
+Percent who had GPA between 3.50 and 3.74                      19.00
+Percent who had GPA between 3.25 and 3.49                      13.00
+Percent who had GPA between 3.00 and 3.24                      12.00
+Percent who had GPA between 2.50 and 2.99                      13.00
+Percent who had GPA between 2.0 and 2.49                       7.00
+Percent who had GPA between 1.0 and 1.99                       1.00
+Percent who had GPA below 1.0                                  0.00
+Totals should = 100%                                          100.00                    0.00                    0.00
+
+
+
+
+    C12. Average high school GPA of all degree-seeking, first-time, first-year students who
+       submitted GPA:
+
+
+                                       Average High School GPA                   3.41
+
+
+    Percent of total first-time, first-year students who submitted high school GPA:
+                                                                                  %
+                                       Percent Submitting GPA                   95.00
+
+                                             Common Data Set 2025-2026
+
+
+
+C13-C20: Admission Policies
+C13.Application fee
+
+        If your institution has waiv ed its application fee for the Fall 2027 admission cycle please select no.
+                                                    ☐ Yes ☐ No
+    Does your institution have an app lication fee? ✔                    N/A
+
+    Amount of application fee: $30.00
+
+    Can it be waived for applicants with financial need? ☐ Yes ✔
+                                                               ☐ No              N/A
+
+If you have an application fee and an on-line application option, please indicate policy for students who
+apply on-line:
+        ☐ Same Fee
+                                 N/A
+        ☐ Free
+        ☐ Reduced
+
+Can on-line application fee be waived for applicants with financial need? ☐ Yes ☐ No                 N/A
+
+C14. Application closing date
+    Does your institution have an application closing date? ☐
+                                                            ✔ Yes ☐ No             N/A
+
+                                                                                 Month         Day
+                                  Application closing date (fall)            8            31
+
+                                  Priority Date                              3            1
+
+C15. Are first-time, first-year students accepted for terms other than the fall? ☐
+                                                                                 ✔ Yes ☐ No            N/A
+
+C16.Notification to applicants of admission decision sent (fill in one only)
+                                                       Month       Day
+
+        ☐ On a rolling basis beginning (date):
+        ✔
+        ☐ By (date):                              7            1
+        ☐ Other:
+
+C17. Reply policy for admitted applicants (fill in one only)
+                                                       Month       Day
+
+        ☐ Must reply by (date):
+        ☐
+        ✔ No set date
+
+        ☐ Must reply by May 1st or within                  weeks if notified thereafter
+        ☐ Other:
+                                                       Month       Day
+
+    Deadline for housing deposit:                  9           1
+
+    Amount of housing deposit: $225.00
+
+   Refundable if student does not enroll?
+
+        ☐ Yes, in full
+        ☐
+        ✔
+          Yes, in part              N/A
+        ☐ No
+
+                                               Common Data Set 2025-2026
+
+
+
+C18. Deferred admission: Does your institution allow students to postpone enrollment after admission?
+
+    ☐ Yes ☐ No
+    ✔                 N/A
+
+    If yes, maximum period
+                        Oneofyear
+                              postponement:
+                                  and then the student must reapply including application fee and documentation.
+
+C19. Early admission of high school students: Does your institution allow high school students to enroll as full-
+   time, first-time, first-year students one year or more before high school graduation?
+    ☐ Yes ✔
+          ☐ No       N/A
+
+C20. Common Application: Question removed from CDS. (Initiated during 2006-2007 cycle)
+
+C21-C22: Early Decision and Early Action Plans
+
+C21. Early decision: Does your institution offer an early decision plan (an admission plan that permits students to
+   apply and be notified of an admission decision well in advance of the regular notification date and that asks
+   students to commit to attending if accepted) for first-time, first-year applicants for fall enrollment?
+    ☐ Yes ✔
+          ☐ No       N/A
+    If “yes,” please complete the following:                      Month      Day
+         First or only early decision plan closing date:
+         First or only early decision plan notification date:
+         Other early decision plan closing date:
+         Other early decision plan notification date:
+
+    For the Fall 2024 entering class:
+        Number of early decision applications received by your institution:
+
+        Number of applicants admitted under early decision plan:
+
+        Please provide significant details about your early decision plan:
+
+
+
+
+C22. Early action: Do you have a nonbinding early action plan whereby students are notified of an admission
+    decision well in advance of the regular notification date but do not have to commit to attending your college?
+     ☐ Yes ☐
+           ✔ No        N/A
+
+    If “yes,” please complete the following:                      Month      Day
+
+         Early action closing date:
+         Early action notification date:
+
+
+Is your early action plan a “restrictive” plan under which you limit students from applying to other early plans?
+
+     ☐ Yes ☐ No       N/A
+
+                                                       Common Data Set 2025-2026
+
+
+
+                                                     D. TRANSFER ADMISSION
+
+D1-D2: Fall Applicants
+                                                    ☐ Yes ☐ No
+D1. Does your institution enroll transfer students? ✔
+    (If no, please skip to Section E)
+     If yes, may transfer students earn advanced standing credit by transferring credits earned from course work
+     completed at other colleges/universities?
+
+        ☐
+        ✔ Yes ☐ No
+
+D2. Provide the number of students who applied, were admitted, and enrolled as degree-seeking transfer
+    students in Fall 2025.
+
+
+                                          Applicants           Admitted Applicants      Enrolled Applicants
+               Men                               609                      505                  276
+               Women                             969                      773                  363
+               Unknown                            0                        0                    0
+               Total                             1578                     1278                 639
+
+
+
+D3-D11: Application for Admission
+D3. Indicate terms for which transfers may enroll:
+
+      ☐
+      ✔
+        Fall             ☐ Winter                ☐ Spring             ☐ Summer
+
+D4. Must a transfer applicant have a minimum number of credits completed or else must apply as an
+entering first-year student?
+     ☐ Yes
+     ✔         ☐ No
+
+     If yes, what is the minimum number of credits and the unit of measure?
+                             Number of credits            Unit Type
+
+                        12
+
+
+D5. Indicate all items required of transfer students to apply for admission:
+
+                                                             Recommended         Recommended   Required of
+                                       Required of All                                                        Not Required
+                                                                 of All             of Some      Some
+
+High school transcript                                                                                             ✔
+
+College transcript(s)                            ✔
+
+Essay or personal statement                                                                                        ✔
+
+Interview                                                                                                          ✔
+
+Standardized test scores                                                                                           ✔
+
+Statement of good standing                                                                                         ✔
+from prior institution(s)
+
+D6. If a minimum high school grade point average is required of
+    transfer applicants, specify (on a 4.0 scale):
+
+                                                Common Data Set 2025-2026
+
+
+
+D7. If a minimum college grade point average is required of                         2.00
+     transfer applicants, specify on a 4.0 scale:
+
+
+
+D8. List any other application requirements specific to
+    transfer applicants:
+
+D9. List application priority, closing, notification, and candidate reply dates for transfer students. If applications are
+    reviewed on a continuous or rolling basis, place a check mark in the “Rolling admission” column.
+
+                        Priority Date       Closing Date       Notification Date      Reply Date           Rolling
+                     Month           Day   Month       Day       Month       Day     Month       Day      admission
+         Fall       3           1                                                                              ✔
+
+         Winter
+         Spring     11           15                                                                            ✔
+
+         Summer 5                1                                                                             ✔
+
+
+
+D10. Does an open admission policy, if reported, apply to transfer students? ☐ Yes ☐
+                                                                                   ✔ No                  N/A
+
+D11. Describe additional requirements for transfer admission, if applicable:
+
+
+
+
+D12-D17: Transfer Credit Policies
+D12. Report the lowest grade earned for any course that may be transferred for credit:                         D
+
+                                                                                        Number             Unit Type
+
+D13. Maximum number of credits or courses that may
+be transferred from a two-year institution:
+
+D14. Maximum number of credits or courses that may
+be transferred from a four-year institution:
+
+D15. Minimum number of credits that transfers must
+                                                                                           30
+complete at your institution to earn an associate degree:
+
+D16. Minimum number of credits that transfers must
+                                                                                           30
+complete at your institution to earn a bachelor’s degree:
+
+D17. Describe other transfer credit policies:
+                    Transfer students must earn 39 upper division credits and at least 30 credits from
+                    UM.
+
+                                              Common Data Set 2025-2026
+
+
+
+
+D18-D22: Military Service Transfer Credit Policies
+D18. Does your institution accept the following military/veteran transfer credits:
+
+                                                                       Yes             No        N/A
+
+     American Council on Education (ACE)                                ✔
+
+
+     College Level Examination Program (CLEP)                           ✔
+
+
+     DANTES Subject Standardized Tests (DSST)                           ✔
+
+
+                                                                                              Number         Unit Type
+
+D19. Maximum number of credits or courses that may be transferred based
+on military education evaluated by the American Council on Education (ACE):
+
+
+D20. Maximum number of credits or courses that may be transferred based on
+Department of Defense supported prior learning assessments (College Level
+Examination Program (CLEP) or DANTES Subject Standardized Tests (DSST)):
+
+
+
+D21. Are the military/veteran credit transfer policies published on your website?     ✔ Yes       No   N/A
+
+     If yes, please provide the URL where the policy can be located:
+
+                    https://www.umt.edu/veterans/getting_started.php
+
+
+
+
+D22. Describe other military/veteran transfer credit policies unique to your institution:
+
+                                              Common Data Set 2025-2026
+
+
+
+                                E. ACADEMIC OFFERINGS AND POLICIES
+
+E1. Special study options: Identify those programs available at your institution. Refer to the glossary for
+definitions.
+        ☐ Accelerated program                        ☐✔
+                                                        Honors program
+        ☐ Comprehensive transition and
+        ✔
+                                                     ☐✔
+                                                        Independent study
+          postsecondary program for students         ☐✔
+                                                        Internships
+          with intellectual disabilities             ☐ Liberal arts/career combination
+        ☐
+        ✔
+          Cross-registration                         ☐ Student-designed major
+        ☐ Distance learning
+        ✔                                            ☐✔
+                                                        Study abroad
+        ☐ Double major
+        ✔                                            ☐ Teacher certification program
+                                                      ✔
+
+
+
+        ☐
+        ✔
+          Dual enrollment                            ☐ Undergraduate Research
+        ☐ English as a Second Language (ESL)
+        ✔                                            ☐ Weekend college
+        ☐
+        ✔ Exchange student program (domestic)
+
+
+        ☐
+        ✔
+          External degree program
+        ☐ Other (specify): Bachelor of Nursing in Missoula in cooperation with Montana State University Bozeman
+        ✔
+
+
+
+
+E2. Has been removed from the CDS.
+
+E3. Areas in which all or most students are required to complete some course work prior to graduation:
+
+
+        ☐
+        ✔
+          Arts/fine arts                                  ☐ Physical Education
+        ☐ Computer literacy                               ☐ Intensive writing
+        ☐
+        ✔ English (including composition)
+
+
+        ☐ Foreign languages
+        ✔
+
+
+        ☐
+        ✔
+          History
+        ☐ Humanities
+        ✔
+
+
+        ☐ Mathematics
+        ✔
+
+
+
+        ☐ Philosophy
+        ☐
+        ✔
+          Sciences (biological or physical)
+        ☐ Social science
+        ✔
+
+
+
+        ☐
+        ✔
+          Other (specify):   Ethical and human values, foreign language and symbolic systems, historical and cultural studies
+
+                                             Common Data Set 2025-2026
+
+                                                 F. STUDENT LIFE
+F1. Percentages of first-time, first-year degree-seeking students and degree-seeking undergraduates
+enrolled in Fall 2025 who fit the following categories:
+
+                                                                                   First-time, first-
+                                                                                    year students         Undergraduates
+
+
+ Percent who are from out of state (exclude international/nonresident                    41.00                   36.00
+ from the numerator and denominator)
+ Percent of men who join fraternities                                                     6.00                    6.00
+
+ Percent of women who join sororities                                                     6.00                    6.00
+
+ Percent who live in college-owned, -operated, or -affiliated housing                    85.00                   42.00
+
+ Percent who live off campus or commute                                                  15.00                   58.00
+
+ Percent of students age 25 and older                                                     9.00                   17.00
+
+ Average age of full-time students                                                       19.00                   21.00
+
+ Average age of all students (full- and part-time)                                       19.00                   22.00
+
+
+F2. Activities offered Identify those programs available at your institution.
+      ☐
+      ✔ Campus Ministries                            ☐
+                                                     ✔ Literary magazine                  ☐ Radio station
+                                                                                          ✔
+
+      ☐
+      ✔ Choral groups                                ☐
+                                                     ✔ Marching band                      ☐
+                                                                                          ✔ Student government
+
+      ☐
+      ✔ Concert band                                 ☐
+                                                     ✔ Model UN                           ☐ Student newspaper
+                                                                                          ✔
+      ☐
+      ✔ Dance                                        ☐
+                                                     ✔ Music ensembles                    ☐ Student-run film society
+      ☐
+      ✔ Drama/theater                                ☐
+                                                     ✔ Musical theater                    ☐ Symphony orchestra
+                                                                                          ✔
+      ☐
+      ✔ International Student Organization           ☐
+                                                     ✔ Opera                              ☐ Television station
+                                                                                          ✔
+
+      ☐
+      ✔ Jazz band                                    ☐
+                                                     ✔ Pep band                           ☐ Yearbook
+
+F3. ROTC (program offered in cooperation with Reserve Officers’ Training Corps)
+     Army ROTC is offered:
+            ☐
+            ✔ On campus
+            ☐ At cooperating institution (name):
+     Naval ROTC is offered:
+            ☐ Marine Option
+            ☐ On campus
+            ☐ At cooperating institution (name):
+     Air Force ROTC is offered:
+            ☐ On campus
+            ☐ At cooperating institution (name):
+F4. Housing: Check all types of college-owned, -operated, or -affiliated housing available for undergraduates at
+    your institution.
+  ☐
+  ✔ Coed residence halls                             ☐
+                                                     ✔ Fraternity/sorority housing
+
+  ☐
+  ✔ Men’s residence halls                            ☐ Cooperative housing
+  ☐ Women’s residence dorms
+  ✔                                                  ☐ Theme housing
+                                                     ✔
+
+  ☐ Apartments for married students
+  ✔                                                  ☐ Wellness Housing
+  ☐
+  ✔ Apartments for single students                   ☐ Living Learning Communities
+  ☐
+  ✔ Special housing for disabled students            ☐ Other housing options (specify):
+                                                     ✔
+
+  ☐ Special housing for international students
+  ✔                                                    Apartments for students & families, Honrs floors, international floors, quiet floors, a
+
+                                                   Common Data Set 2025-2026
+
+
+
+                                                  G. ANNUAL EXPENSES
+G0. Please provide the URL of your institution’s net price calculator:
+
+                 http://www.umt.edu/finaid/costofattendance/netpricecalculator/default.php
+
+Provide 2026-2027 academic year costs of attendance for the following categories that are applicable to
+your institution.
+
+☐
+✔
+  Check here if your institution's 2026-2027 academic year costs of attendance are not available at this time and
+  provide an approximate date (i.e., month/day) when your institution's final 2026-2027 academic year costs of
+  attendance will be available:
+
+                 June 2026
+
+G1. Undergraduate full-time tuition, required fees, food and housing
+
+   List the typical tuition, required fees, and food and housing for a full-time undergraduate student for the
+   FULL 2026-2027 academic year. (30 semester hours or 45 quarter hours for institutions that derive annual
+   tuition by multiplying credit hour cost by number of credits).
+
+        A full academic year refers to the period of time generally extending from September to June; usually
+         equated to two semesters, two trimesters, three quarters, or the period covered by a four-one-four plan.
+        Food and housing is defined as double occupancy and 19 meals per week or the maximum meal plan.
+        Required fees include only charges that all full-time students must pay that are not included in tuition (e.g.,
+         registration, health, or activity fees.)
+        Do not include optional fees (e.g., parking, laboratory use).
+
+
+                                                                                FIRST-YEAR     UNDERGRADUATES
+
+ PRIVATE INSTITUTION
+    Tuition:
+ PUBLIC INSTITUTION
+    Tuition: In-district:                                                          $9694.00           $9694.00
+
+     Tuition: In-state (out-of-district):                                          $9694.00           $9694.00
+
+     Tuition: Out-of-state:                                                       $34838.00           $34838.00
+
+    Tuition: Non-resident                                                         $34838.00           $34838.00
+
+ FOR ALL INSTITUTIONS
+    Required Fees
+    Food and Housing (on-campus):                                                 $14120.00           $14120.00
+
+    Housing Only (on-campus):
+
+    Food Only (on-campus meal plan):
+
+        Comprehensive tuition and food and housing fees (if your
+        college cannot provide separate tuition and food and housing
+        fees):
+
+        Other:
+
+                                            Common Data Set 2025-2026
+
+
+                                                                             Minimum              Maximum
+
+G2. Number of credits per term a student can take for                            12
+the stated full-time tuition.
+
+
+
+G3. Do tuition and fees vary by year of study (e.g., sophomore, junior, senior)?
+
+   ☐ Yes    ☐
+            ✔ No         N/A
+
+
+
+G4. Do tuition and fees vary by undergraduate instructional program?
+
+    ☐ Yes   ☐ No         N/A
+
+   If yes, what percentage of full-time undergraduates pay more than the tuition and fees reported in G1?
+
+        ⇒
+
+
+G5. Provide the estimated expenses for a typical full-time undergraduate student:
+
+                                                                                        Commuters
+                                                                       Commuters
+                                                Residents                              (not living at
+                                                                    (living at home)
+                                                                                          home)
+         Books and supplies:                     $2046.00              $2046.00           $2046.00
+
+         Housing only:                         Not Applicable        Not Applicable
+
+         Food only:                            Not Applicable
+
+         Food and housing total*               Not Applicable         Not Applicable
+
+         Transportation:                         $3552.00              $3552.00           $3552.00
+
+         Other expenses:                         $3578.00              $3578.00           $3578.00
+
+
+       * If your college cannot provide separate food and housing figures for commuters not living at home
+G6. Undergraduate per-credit-hour charges (tuition only):
+
+          PRIVATE INSTITUTIONS:
+          PUBLIC INSTITUTIONS:
+              In-district:                               $285.00
+
+              In-state (out-of-district):                $285.00
+
+              Out-of-state:                              $1023.00
+
+          NONRESIDENTS:                                  $1023.00
+

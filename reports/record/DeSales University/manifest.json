@@ -48,5 +48,17 @@
     "retrieved": "Tue Oct 29 16:37:10 2024",
     "md5": "a3976a527cac91e76a4d09afecc381c2",
     "removed": true
+  },
+  "Common-Data-Set-2025-2026.pdf": {
+    "url": "https://www.desales.edu/_files/pdfs/ier/Common-Data-Set-2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:26:04 2026",
+    "md5": "e01df2e2a7d4768ac413774d35559b9f",
+    "removed": false
+  },
+  "CDS_2024-2025_FINAL.pdf": {
+    "url": "https://www.desales.edu/_files/pdfs/ier/CDS_2024-2025_FINAL.pdf",
+    "retrieved": "Tue Dec 22 19:26:07 2026",
+    "md5": "540e24a94d45be0d0e8e38b8c4c9bd2c",
+    "removed": false
   }
 }

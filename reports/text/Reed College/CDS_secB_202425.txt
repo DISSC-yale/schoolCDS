@@ -1,0 +1,617 @@
+Reed College Common Data Set 2024-25
+
+
+                                        B. ENROLLMENT AND PERSISTENCE
+
+
+ B1     Institutional Enrollment - Men and Women
+        Provide numbers of students for each of the following categories as of the institution's official fall
+        reporting date or as of October 15, 2024.
+
+        • Note: Report students formerly designated as “first professional” in the graduate cells.
+        • For information on reporting study abroad students please see:
+        https://nces.ed.gov/ipeds/pdf/Reporting_Study_Abroad_Students.pdf.
+        • Dual Enrollment: If your institution enrolls high school students in college courses for credit either
+           within a dual enrollment program or outside of a dual enrollment program, you may report the
+           unduplicated count as part of the full- or part-time “All other undergraduates” section.
+
+
+
+       Undergraduate Students: Full-Time                                        Total
+B101 Degree-seeking, first-time first-year students: men                                                           101
+B102 Degree-seeking, first-time first-year students: women                                                         142
+B103 Degree-seeking, first-time first-year students: another gender                                                 60
+B104 Degree-seeking, first-time first-year students: unknown                                                         0
+
+B105 Other first-year, degree-seeking: men                                                                           6
+B106 Other first-year, degree-seeking: women                                                                         4
+B107 Other first-year, degree-seeking: another gender                                                                3
+B108 Other first-year, degree-seeking: unknown                                                                       0
+
+B109 All other degree-seeking: men                                                                                 325
+B110 All other degree-seeking: women                                                                               435
+B111 All other degree-seeking: another gender                                                                      236
+B112 All other degree-seeking: unknown                                                                               0
+
+B113 Total degree-seeking: men                                                                                     432
+B114 Total degree-seeking: women                                                                                   581
+B115 Total degree-seeking: another gender                                                                          299
+B116 Total degree-seeking: unknown                                                                                   0
+
+B117 All other undergraduates enrolled in credit courses: men                                                        2
+B118 All other undergraduates enrolled in credit courses: women                                                      3
+B119 All other undergraduates enrolled in credit courses: another gender                                             0
+B120 All other undergraduates enrolled in credit courses: unknown                                                    0
+
+B121 Total undergraduate Full-Time Students: men                                                                   434
+B122 Total undergraduate Full-Time Students: women                                                                 584
+B123 Total undergraduate Full-Time Students: another gender                                                        299
+B124 Total undergraduate Full-Time Students: unknown                                                                 0
+
+Reed College Common Data Set 2024-25
+
+
+
+      Undergraduate Students: Part-Time                                    Total
+B125 Degree-seeking, first-time first-year students: men                             0
+B126 Degree-seeking, first-time first-year students: women                           0
+B127 Degree-seeking, first-time first-year students: another gender                  0
+B128 Degree-seeking, first-time first-year students: unknown                         0
+
+B129 Other first-year, degree-seeking: men                                           0
+B130 Other first-year, degree-seeking: women                                         1
+B131 Other first-year, degree-seeking: another gender                                0
+B132 Other first-year, degree-seeking: unknown                                       0
+
+B133 All other degree-seeking: men                                                   2
+B134 All other degree-seeking: women                                                 3
+B135 All other degree-seeking: another gender                                        2
+B136 All other degree-seeking: unknown                                               0
+
+B137 Total degree-seeking: men                                                       2
+B138 Total degree-seeking: women                                                     4
+B139 Total degree-seeking: another gender                                            2
+B140 Total degree-seeking: unknown                                                   0
+
+B141 All other undergraduates enrolled in credit courses: men                        8
+B142 All other undergraduates enrolled in credit courses: women                     13
+B143 All other undergraduates enrolled in credit courses: another gender             0
+B144 All other undergraduates enrolled in credit courses: unknown                    0
+
+B145 Total undergraduate Part-Time Students: men                                    10
+B146 Total undergraduate Part-Time Students: women                                  17
+B147 Total undergraduate Part-Time Students: another gender                          2
+B148 Total undergraduate Part-Time Students: unknown                                 0
+
+        Undergraduate Students: All                                        Total
+B149 Total undergraduate students: men                                             444
+B150 Total undergraduate students: women                                           601
+B151 Total undergraduate students: another gender                                  301
+B152 Total undergraduate students: unknown                                           0
+
+        Graduate Students: Full-Time                                       Total
+
+Reed College Common Data Set 2024-25
+
+
+        Graduate Students: Full-Time                                  Total
+B153 Degree-seeking, first-time: men                                          0
+B154 Degree-seeking, first-time: women                                        0
+B155 Degree-seeking, first-time: another gender                               0
+B156 Degree-seeking, first-time: unknown                                      0
+
+B157 All other degree-seeking: men                                            0
+B158 All other degree-seeking: women                                          0
+B159 All other degree-seeking: another gender                                 0
+B160 All other degree-seeking: unknown                                        0
+
+B161 All other graduates enrolled in credit courses: men                      0
+B162 All other graduates enrolled in credit courses: women                    0
+B163 All other graduates enrolled in credit courses: another gender           0
+B164 All other graduates enrolled in credit courses: unknown                  0
+
+B165 Total graduate Full-Time Students: men                                   0
+B166 Total graduate Full-Time Students: women                                 0
+B167 Total graduate Full-Time Students: another gender                        0
+B168 Total graduate Full-Time Students: unknown                               0
+
+      Graduate Students: Part-Time                                    Total
+B169 Degree-seeking, first-time: men                                          0
+B170 Degree-seeking, first-time: women                                        0
+B171 Degree-seeking, first-time: another gender                               0
+B172 Degree-seeking, first-time: unknown                                      0
+
+B173 All other degree-seeking: men                                            7
+B174 All other degree-seeking: women                                          3
+B175 All other degree-seeking: another gender                                 0
+B176 All other degree-seeking: unknown                                        0
+
+B177 All other graduates enrolled in credit courses: men                      0
+B178 All other graduates enrolled in credit courses: women                    0
+B179 All other graduates enrolled in credit courses: another gender           0
+B180 All other graduates enrolled in credit courses: unknown                  0
+
+B181 Total graduate Part-Time Students: men                                   7
+B182 Total graduate Part-Time Students: women                                 3
+B183 Total graduate Part-Time Students: another gender                        2
+B184 Total graduate Part-Time Students: unknown                               0
+
+       Graduate Students: All                                         Total
+
+Reed College Common Data Set 2024-25
+
+
+       Graduate Students: All                  Total
+B185 Total Graduate Students: men                         7
+B186 Total Graduate Students: women                       3
+B187 Total Graduate Students: another gender              2
+B188 Total Graduate Students: unknown                     0
+
+      All Students: Total                      Total
+B189 Total All Students: men                            451
+B190 Total All Students: women                          604
+B191 Total All Students: another gender                 303
+B192 Total All Students: unknown                          0
+
+B193 Total all undergraduates                          1346
+B194 Total all graduate                                  12
+B195 Grand Total All Students                          1358
+
+ B2    Enrollment by Racial/Ethnic Category.
+
+Reed College Common Data Set 2024-25
+
+
+ B2    Enrollment by Racial/Ethnic Category.
+
+       Provide numbers of undergraduate students for each of the following categories as of the institution’s
+       official fall reporting date or as of October 15, 2024.
+
+       • Include international students only in the category "Nonresidents."
+       • Complete the “Total Undergraduates” column only if you cannot provide data for the first two
+       columns.
+       • Report as your institution reports to IPEDS: persons who are Hispanic should be reported only on the
+       Hispanic line, not under any race, and persons who are non-Hispanic multi-racial should be reported
+       only under "Two or more races."
+       • New guidance from IPEDS for reporting aggregate data: Racial/ethnic designations are requested only
+       for United States citizens, residents, and other eligible non-citizens.
+
+       Eligible non-citizens include all students who completed high school or a GED equivalency within the
+       United States (including DACA and undocumented students) and who were not on an F-1 non-immigrant
+       student visa at the time of high school graduation.
+
+       More information about other eligible (for financial aid purposes) non-citizens is available at
+       https://studentaid.gov/understand-aid/eligibility/requirements/non-us-citizens
+
+       Nonresident - A person who is not a citizen or national of the United States and who is in this country on a
+       student visa or temporary basis and does not have the right to remain indefinitely. Do not include DACA,
+       undocumented, or other eligible noncitizens in this category.
+
+       NOTE - Nonresidents are to be reported separately, in the boxes provided, rather than included in any of
+       the seven racial/ethnic categories or in race/ethnicity unknown.
+
+       Dual Enrollment: If your institution enrolls high school students in college courses for credit either within
+       a dual enrollment program or outside of a dual enrollment program, you may report the unduplicated
+
+      Degree-Seeking First-Time First Year                                    Total
+B201 Nonresidents                                                                                                 30
+B202 Hispanic/Latino                                                                                              43
+B203 Black or African American, non-Hispanic                                                                      10
+B204 White, non-Hispanic                                                                                         157
+B205 American Indian or Alaska Native, non-Hispanic                                                                0
+B206 Asian, non-Hispanic                                                                                          22
+B207 Native Hawaiian or other Pacific Islander, non-Hispanic                                                       0
+B208 Two or more races, non-Hispanic                                                                              41
+B209 Race and/or ethnicity unknown                                                                                 0
+B210 TOTAL                                                                                                       303
+
+        Degree-Seeking Undergraduates (include first-time first-year)         Total
+
+Reed College Common Data Set 2024-25
+
+
+        Degree-Seeking Undergraduates (include first-time first-year)   Total
+
+
+B211 Nonresidents                                                                111
+B212 Hispanic/Latino                                                             162
+B213 Black or African American, non-Hispanic                                      22
+B214 White, non-Hispanic                                                         769
+B215 American Indian or Alaska Native, non-Hispanic                                4
+B216 Asian, non-Hispanic                                                         107
+B217 Native Hawaiian or other Pacific Islander, non-Hispanic                       0
+B218 Two or more races, non-Hispanic                                             137
+B219 Race and/or ethnicity unknown                                                 8
+B220 TOTAL                                                                      1320
+
+       Total Undergraduates (both degree & non-degree-seeking)          Total
+
+
+B221 Nonresidents                                                                124
+B222 Hispanic/Latino                                                             163
+B223 Black or African American, non-Hispanic                                      22
+B224 White, non-Hispanic                                                         773
+B225 American Indian or Alaska Native, non-Hispanic                                4
+B226 Asian, non-Hispanic                                                         110
+B227 Native Hawaiian or other Pacific Islander, non-Hispanic                       0
+B228 Two or more races, non-Hispanic                                             137
+B229 Race and/or ethnicity unknown                                                13
+B230 TOTAL                                                                      1346
+
+ B3    Persistence
+
+Reed College Common Data Set 2024-25
+
+
+ B3    Persistence
+
+
+
+
+       Number of degrees awarded by your institution from July 1,   Total
+       2023, to June 30, 2024.
+
+B301 Certificate/diploma                                                      0
+B302 Associate degrees                                                        0
+B303 Bachelor's degrees                                                     313
+B304 Postbachelor's certificates                                              0
+B305 Master's degrees                                                         2
+B306 Post-Master's certificates                                               0
+B307 Doctoral degrees – research/scholarship                                  0
+B308 Doctoral degrees – professional practice                                 0
+B309 Doctoral degrees – other                                                 0
+
+
+
+ B4    B4-B21: Graduation Rates
+
+Reed College Common Data Set 2024-25
+
+
+ B4     B4-B21: Graduation Rates
+
+        The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+        System’s Graduation Rate Survey (GRS).
+
+        • For complete instructions and definitions of data elements, see the IPEDS GRS Forms and
+        Instructions for the 2024-2025 Survey. https://nces.ed.gov/ipeds/use-the-data/survey-
+        components/9/graduation-rates
+
+        In the following section for bachelor’s or equivalent programs, please disaggregate the Fall 2017 and
+        Fall 2018 cohorts (formerly CDS B4-B11) into four groups:
+        • Students who received a Federal Pell Grant*
+        • Recipients of a subsidized Stafford Loan who did not receive a Pell Grant
+        • Students who did not receive either a Pell Grant or a subsidized Stafford Loan
+        • Total (all students, regardless of Pell Grant or subsidized loan status)
+
+        *Students who received both a Federal Pell Grant and a subsidized Stafford Loan should be reported in
+        the "Recipients of a Federal Pell Grant" column.
+
+        For each graduation rate grid below, the numbers in the first three columns for Questions A-G should sum
+
+
+
+                                         For Bachelor’s or Equivalent Programs
+
+        Please provide data for the Fall 2018 cohort if available. If Fall 2018 cohort data are not available, provide
+        data for the Fall 2017 cohort.
+
+
+
+
+                                                     Fall 2018 Cohort
+
+
+ A      Initial 2018 cohort of first-time, full-time, bachelor's (or           Total
+        equivalent) degree-seeking undergraduate students
+
+B401 Recipients of a Federal Pell Grant                                                                             43
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B402 Grant                                                                                                          72
+     Students who did not receive either a Pell Grant or a subsidized
+B403 Stafford Loan                                                                                                248
+B404 Total                                                                                                        363
+
+ B     Of the initial 2018 cohort, how many did not persist and did not        Total
+
+Reed College Common Data Set 2024-25
+
+
+ B     Of the initial 2018 cohort, how many did not persist and did not    Total
+       graduate for the following reasons:
+       • Deceased
+       • Permanently Disabled
+       • Armed Forces
+       • Foreign Aid Service of the Federal Government
+       • Official church missions
+
+B405 Recipients of a Federal Pell Grant                                              1
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B406 Grant                                                                           0
+     Students who did not receive either a Pell Grant or a subsidized
+B407 Stafford Loan                                                                   1
+B408 Total                                                                           2
+
+ C     Final 2018 cohort, after adjusting for allowable exclusions         Total
+
+
+B409 Recipients of a Federal Pell Grant                                             42
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B410 Grant                                                                          72
+     Students who did not receive either a Pell Grant or a subsidized
+B411 Stafford Loan                                                                 247
+B412 Total                                                                         361
+
+ D      Of the initial 2018 cohort, how many completed the program in      Total
+        four years or less (by Aug. 31, 2022)
+
+B413 Recipients of a Federal Pell Grant                                             26
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B414 Grant                                                                          46
+     Students who did not receive either a Pell Grant or a subsidized
+B415 Stafford Loan                                                                 135
+B416 Total                                                                         207
+
+ E      Of the initial 2018 cohort, how many completed the program in      Total
+        more than four years but in five years or less (after Aug. 31,
+
+B417 Recipients of a Federal Pell Grant                                              3
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B418 Grant                                                                           5
+     Students who did not receive either a Pell Grant or a subsidized
+B419 Stafford Loan                                                                  31
+B420 Total                                                                          39
+
+ F      Of the initial 2018 cohort, how many completed the program in      Total
+
+Reed College Common Data Set 2024-25
+
+
+ F      Of the initial 2018 cohort, how many completed the program in        Total
+        more than five years but in six years or less (after Aug. 31, 2023
+        and by Aug. 31, 2024)
+
+B421 Recipients of a Federal Pell Grant                                                        3
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B422 Grant                                                                                     2
+     Students who did not receive either a Pell Grant or a subsidized
+B423 Stafford Loan                                                                            7
+B424 Total                                                                                   12
+
+ G      Total graduating within six years (sum of lines D, E, and F)         Total
+
+
+
+B425 Recipients of a Federal Pell Grant                                                      32
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B426 Grant                                                                                   53
+     Students who did not receive either a Pell Grant or a subsidized
+B427 Stafford Loan                                                                          173
+B428 Total                                                                                  258
+
+ H      Six-year graduation rate for 2018 cohort (G divided by C)            Total
+
+
+
+B429 Recipients of a Federal Pell Grant                                              0.761904762
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B430 Grant                                                                           0.736111111
+     Students who did not receive either a Pell Grant or a subsidized
+B431 Stafford Loan                                                                   0.700404858
+B432 Total                                                                            0.71468144
+
+
+
+
+                                                   Fall 2017 Cohort
+
+Reed College Common Data Set 2024-25
+
+
+                                                    Fall 2017 Cohort
+
+
+ A      Initial 2017 cohort of first-time, full-time, bachelor's (or       Total
+        equivalent) degree-seeking undergraduate students
+
+B501 Recipients of a Federal Pell Grant                                             55
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B502 Grant                                                                          63
+     Students who did not receive either a Pell Grant or a subsidized
+B503 Stafford Loan                                                                 293
+B504 Total                                                                         411
+
+ B      Of the initial 2017 cohort, how many did not persist and did not   Total
+        graduate for the following reasons:
+        • Deceased
+        • Permanently Disabled
+        • Armed Forces
+        • Foreign Aid Service of the Federal Government
+        • Official church missions
+
+B505 Recipients of a Federal Pell Grant                                              0
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B506 Grant                                                                           0
+     Students who did not receive either a Pell Grant or a subsidized
+B507 Stafford Loan                                                                   0
+B508 Total                                                                           0
+
+ C      Final 2017 cohort, after adjusting for allowable exclusions        Total
+
+
+B509 Recipients of a Federal Pell Grant                                             55
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B510 Grant                                                                          63
+     Students who did not receive either a Pell Grant or a subsidized
+B511 Stafford Loan                                                                 293
+B512 Total                                                                         411
+
+ D      Of the initial 2017 cohort, how many completed the program in      Total
+        four years or less (by Aug. 31, 2021)
+
+B513 Recipients of a Federal Pell Grant                                             28
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B514 Grant                                                                          40
+     Students who did not receive either a Pell Grant or a subsidized
+B515 Stafford Loan                                                                 184
+B516 Total                                                                         252
+
+Reed College Common Data Set 2024-25
+
+
+
+ E      Of the initial 2017 cohort, how many completed the program in        Total
+        more than four years but in five years or less (after Aug. 31,
+
+B517 Recipients of a Federal Pell Grant                                                6
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B518 Grant                                                                             6
+     Students who did not receive either a Pell Grant or a subsidized
+B519 Stafford Loan                                                                    34
+B520 Total                                                                            46
+
+ F      Of the initial 2017 cohort, how many completed the program in        Total
+        more than five years but in six years or less (after Aug. 31, 2022
+
+B521 Recipients of a Federal Pell Grant                                                2
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B522 Grant                                                                             1
+     Students who did not receive either a Pell Grant or a subsidized
+B523 Stafford Loan                                                                    11
+B524 Total                                                                            14
+
+ G      Total graduating within six years (sum of lines D, E, and F)         Total
+
+
+
+B525 Recipients of a Federal Pell Grant                                               36
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B526 Grant                                                                            47
+     Students who did not receive either a Pell Grant or a subsidized
+B527 Stafford Loan                                                                   229
+B528 Total                                                                           312
+
+ H      Six-year graduation rate for 2017 cohort (G divided by C)            Total
+
+
+
+B529 Recipients of a Federal Pell Grant                                              65%
+     Recipients of a Subsidized Stafford Loan who did not receive a Pell
+B530 Grant                                                                           75%
+     Students who did not receive either a Pell Grant or a subsidized
+B531 Stafford Loan                                                                   78%
+B532 Total                                                                           76%
+
+
+
+        For Two-Year Institutions
+
+Reed College Common Data Set 2024-25
+
+
+       For Two-Year Institutions
+       Please provide data for the 2021 cohort if available. If 2021 cohort data are not available, provide data for
+       the 2020 cohort.
+
+
+ B1    Initial cohort, total of first-time, full-time degree/certificate-     Total
+
+B1201 2021 Cohort
+B1202 2020 Cohort
+
+ B13   Of the initial cohort, how many did not persist and did not            Total
+       graduate for the following reasons:
+       • Death
+       • Permanently Disability
+       • Service in the armed forces,
+       • Foreign aid service of the federal government
+       • Official church missions
+
+B1301 2021 Cohort
+B1302 2020 Cohort
+
+ B1    Final cohort, after adjusting for allowable exclusions:                Total
+ 4
+B1401 2021 Cohort                                                                                                      0
+B1402 2020 Cohort                                                                                                      0
+
+ B15   Completers of programs of less than two years duration (total):        Total
+
+B1501 2021 Cohort
+B1502 2020 Cohort
+
+ B1    Completers of programs of less than two years within 150               Total
+ 6
+B1601 2021 Cohort
+B1602 2020 Cohort
+
+ B1    Completers of programs of at least two but less than four years        Total
+
+B1701 2021 Cohort
+B1702 2020 Cohort
+
+ B1    Completers of programs of at least two but less than four-years        Total
+
+B1801 2021 Cohort
+B1802 2020 Cohort
+
+Reed College Common Data Set 2024-25
+
+
+
+ B19   Total transfers-out (within three years) to other institutions:   Total
+
+
+B1901 2021 Cohort
+B1902 2020 Cohort
+
+
+ B20   Total transfers to two-year institutions:                         Total
+
+
+B2001 2021 Cohort
+B2002 2020 Cohort
+
+
+ B21   Total transfers to four-year institutions:                        Total
+
+
+B2101 2021 Cohort
+B2102 2020 Cohort
+
+ B2    B22. Retention Rates
+
+Reed College Common Data Set 2024-25
+
+
+ B2     B22. Retention Rates
+        Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+        students who entered in Fall 2023 (or the preceding summer term).
+        • The initial cohort may be adjusted for students who departed for the following reasons:
+        * Death
+        * Permanent Disability
+        * Service in the armed forces
+        * Foreign aid service of the federal government
+        * Official church missions
+
+
+
+                                                                               Percentage
+
+      For the cohort of all full-time bachelor’s (or equivalent) degree-
+      seeking undergraduate students who entered your institution as first-
+      year students in Fall 2023 (or the preceding summer term), what
+      percentage was enrolled at your institution as of the date your
+B2201 institution calculates its official enrollment in Fall 2024.                                              87%
+
+        Total students retained = students from the Fall 2023 cohort who are still enrolled as of Fall 2024 +
+        students from Fall 2023 cohort who completed their bachelor’s program as of Fall 2024
+
+        (Students from the Fall 2023 cohort still enrolled as of Fall 2024 + Students from Fall 2023 cohort who
+        completed their bachelor’s program as of Fall 2024)/(Adjusted Fall 2023 cohort) *100
+
+        Note: The number of first-time students seeking a bachelor’s degree (or equivalent) who attain a
+        bachelor’s degree (or equivalent) by their second fall term is expected to be zero or very small. In
+        exceptional cases when a first-time student does satisfy all degree requirements including full credit
+        completion (e.g., typically 120 credit hours) and is awarded a bachelor’s degree (or equivalent) by
+

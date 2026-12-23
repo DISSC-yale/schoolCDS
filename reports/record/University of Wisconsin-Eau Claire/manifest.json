@@ -1,0 +1,50 @@
+{
+  "CDS2025-2026.pdf": {
+    "url": "https://www.uwec.edu/sites/default/files/2025-11/CDS2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:36:43 2026",
+    "md5": "45dfddbf5b4edf8ed82d5b75cfce76c2",
+    "removed": false
+  },
+  "CDS2024-2025.pdf": {
+    "url": "https://www.uwec.edu/sites/default/files/2025-10/CDS2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:36:44 2026",
+    "md5": "e14d53eda68457a687008854348d21b3",
+    "removed": false
+  },
+  "CDS2022-2023.pdf": {
+    "url": "https://www.uwec.edu/sites/default/files/2025-10/CDS2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:36:45 2026",
+    "md5": "f2a38173395ba6e9bd221fbf7cfc47a7",
+    "removed": false
+  },
+  "CDS2021-2022.pdf": {
+    "url": "https://www.uwec.edu/sites/default/files/2025-10/CDS2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:36:46 2026",
+    "md5": "7f6bd34043af96fcd11f223f387e2dfe",
+    "removed": false
+  },
+  "CDS2020-2021.pdf": {
+    "url": "https://www.uwec.edu/sites/default/files/2025-10/CDS2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:36:47 2026",
+    "md5": "5f1bf59680a56db250c3993e3a29d183",
+    "removed": false
+  },
+  "institutional-research_CDS2022-2023.pdf": {
+    "url": "https://www.uwec.edu/offices-services/institutional-research/CDS2022-2023.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "institutional-research_CDS2021-2022.pdf": {
+    "url": "https://www.uwec.edu/offices-services/institutional-research/CDS2021-2022.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "CDS2020-2021-Web-Version.pdf": {
+    "url": "https://www.uwec.edu/offices-services/institutional-research/CDS2020-2021-Web-Version.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

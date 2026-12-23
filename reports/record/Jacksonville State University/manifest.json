@@ -1,0 +1,32 @@
+{
+  "2025_2026-cds-jacksonville-state-university.pdf": {
+    "url": "https://www.jsu.edu/ire/common-data-set/2025_2026-cds-jacksonville-state-university.pdf",
+    "retrieved": "Tue Dec 22 19:27:48 2026",
+    "md5": "9b8f092c96ac54957586dabdc33a4b6b",
+    "removed": false
+  },
+  "cds_2024-2025.v2.pdf": {
+    "url": "https://www.jsu.edu/ire/common-data-set/cds_2024-2025.v2.pdf",
+    "retrieved": "Tue Dec 22 19:27:50 2026",
+    "md5": "81bfd9aded76c0393b9b190984a800a0",
+    "removed": false
+  },
+  "cds_2023-2024.pdf": {
+    "url": "https://www.jsu.edu/ire/common-data-set/cds_2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:27:52 2026",
+    "md5": "fd305273ecf9964144736cb01edb8842",
+    "removed": false
+  },
+  "cds_2022-2023.pdf": {
+    "url": "https://www.jsu.edu/ire/common-data-set/cds_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:27:54 2026",
+    "md5": "4d1d663117db337307d4dec533c4da72",
+    "removed": false
+  },
+  "cds_2021-2022.pdf": {
+    "url": "https://www.jsu.edu/ire/common-data-set/cds_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:27:54 2026",
+    "md5": "6366f2b71e60d2b017adb01e0520aed3",
+    "removed": false
+  }
+}

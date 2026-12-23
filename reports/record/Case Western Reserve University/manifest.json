@@ -82,7 +82,8 @@
   "2008-09-CDS.pdf": {
     "url": "https://case.edu/ir/2008-09-CDS.pdf",
     "retrieved": "",
-    "md5": ""
+    "md5": "",
+    "removed": true
   },
   "2007-08-CDS.pdf": {
     "url": "https://case.edu/ir/2007-08-CDS.pdf",
@@ -113,5 +114,119 @@
     "url": "https://case.edu/ir/2002-03-CDS.pdf",
     "retrieved": "Thu Oct 10 03:23:45 2024",
     "md5": "07893d212d35395a8c582d8e56a5aabc"
+  },
+  "CDS%202025-26%20Adjusted%20Final.pdf": {
+    "url": "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf",
+    "retrieved": "Tue Dec 22 18:43:56 2026",
+    "md5": "62fdae2ad06ed18c4ce8356e2fc5c3d1",
+    "removed": false
+  },
+  "CWRU%202024%20-%2025%20CDS%20ADJ.pdf": {
+    "url": "https://case.edu/ir/sites/default/files/2025-05/CWRU%202024%20-%2025%20CDS%20ADJ.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "4f20db5b35dc7c3c2dfb81bbee17a869",
+    "removed": false
+  },
+  "2018-19 cds.pdf": {
+    "url": "https://case.edu/ir/media/1261#2018-19%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2017-18 cds.pdf": {
+    "url": "https://case.edu/ir/media/1066#2017-18%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2016-17 cds.pdf": {
+    "url": "https://case.edu/ir/media/86#2016-17%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2015-16 cds.pdf": {
+    "url": "https://case.edu/ir/media/76#2015-16%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2014-15 cds.pdf": {
+    "url": "https://case.edu/ir/media/56#2014-15%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2013-14 cds.pdf": {
+    "url": "https://case.edu/ir/media/116#2013-14%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2012-13 cds.pdf": {
+    "url": "https://case.edu/ir/media/111#2012-13%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2011-12 cds.pdf": {
+    "url": "https://case.edu/ir/media/46#2011-12%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2010-11 cds.pdf": {
+    "url": "https://case.edu/ir/media/41#2010-11%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2009-10 cds.pdf": {
+    "url": "https://case.edu/ir/media/36#2009-10%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2008-09 cds.pdf": {
+    "url": "https://case.edu/ir/media/31#2008-09%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2007-08 cds.pdf": {
+    "url": "https://case.edu/ir/media/26#2007-08%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2006-07 cds.pdf": {
+    "url": "https://case.edu/ir/media/21#2006-07%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2005-06 cds.pdf": {
+    "url": "https://case.edu/ir/media/16#2005-06%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2004-05 cds.pdf": {
+    "url": "https://case.edu/ir/media/11#2004-05%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2003-04 cds.pdf": {
+    "url": "https://case.edu/ir/media/6#2003-04%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2002-03 cds.pdf": {
+    "url": "https://case.edu/ir/media/1#2002-03%20cds",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
   }
 }

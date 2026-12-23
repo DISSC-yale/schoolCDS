@@ -1,0 +1,1065 @@
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+
+A. GENERAL INFORMATION
+A1.      Address Information:
+            Name of College or University:               New Mexico Institute of Mining & Technology
+            Mailing Address:                             801 Leroy Place, Socorro, NM 87801
+            Street Address:                              same as above
+            Main Phone Number:                           1-800-428-TECH (1-800-428-8324)
+            WWW Home Page Address:                       www.nmt.edu
+            Admissions Phone Number:                     575-835-5424
+            Admissions Toll-free Number:                 1-800-428-TECH (1-800-428-8324)
+            Admissions Office Mailing Address:           801 Leroy Place, Socorro, NM 87801
+            Admissions Fax Number:                       575-835-5989
+            Admissions E-mail Address:                   admission@nmt.edu
+            Separate URL Application Site on the
+                                                         https://www.nmt.edu/apply.php
+            Internet
+
+
+A2.      Source of institutional control:              Public
+A3.      Classify your undergraduate institution:      Coeducational College
+A4.      Academic year calendar:                       Semester
+A5.      Degrees offered by your institution:
+                                                         Certificate
+                                                         Associate (terminal degree)
+                                                         Bachelor’s
+                                                         Post-Baccalaureate Certificate
+                                                         Master’s
+                                                         Doctoral – Research/Scholarship
+
+
+
+
+Version FINAL                                       Version Date: MARCH 3, 2023                        Page 1 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+B. ENROLLMENT AND PERSISTENCE
+B1.      Institutional Enrollment—Men and Women: Numbers of students for each of the following categories as of
+         the institution’s official fall reporting date (third Friday of Fall Semester).
+
+                   FALL 2022                                   FULL-TIME                                      PART-TIME
+                UNDERGRADUATES                  MALE       FEMALE    UNKNOWN         TOTAL    MALE        FEMALE    UNKNOWN        TOTAL
+   Degree-seeking, first-time freshmen              230         69          0           299           1           1            0         2
+   Other first-year, degree-seeking                  28         10          0            38           5           2            0         7
+   All other degree-seeking undergrad               521        235          0           756          40          18            0        58
+                         TOTAL DEGREE-SEEKING       779        314          0         1,093          46          21            0        67
+   Non-degree-seeking                                 0          0          0             0          15          43            0        58
+                      TOTAL UNDERGRADUATES          779        314          0         1,093          61          64            0       125
+               GRADUATE STUDENTS                MALE       FEMALE     UNKNOWN        TOTAL    MALE        FEMALE      UNKNOWN      TOTAL
+   Degree-seeking, first-time grad stud.             30          32         1            63       14             14            0        28
+   All other degree-seeking grad students           137          50         0           187       76             62            0       138
+                        TOTAL DEGREE-SEEKING        167          82         1           250       90             76            0       166
+   Non-degree-seeking                                 0           0         0             0       19             37            0        56
+                        TOTAL GRAD STUDENTS         167          82         1           250      109            113            0       222
+
+
+
+                     SUMMARY OF DEGREE-SEEKING ENROLLMENT                       FT                   PT                TOTAL
+            Degree-Seeking Undergraduates Only:                                      1,093                 67             1,160
+            Degree-Seeking Graduate Students Only:                                     250                166               416
+                                          DEGREE-SEEKING STUDENTS TOTAL              1,343                233             1,576
+
+                          SUMMARY OF ALL ENROLLMENT                             FT                   PT                TOTAL
+            ALL Undergraduates (DS and Non-DS):                                      1,093                125             1,218
+            ALL Graduate Students (DS and Non-DS                                       250                222               472
+                                                    ALL STUDENTS TOTAL               1,343                347             1,690
+
+
+
+
+Version FINAL                                              Version Date: MARCH 3, 2023                                         Page 2 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+B2.      Enrollment by Racial/Ethnic Category: Numbers of undergraduate students for each of the following
+         categories as of the institution’s official fall reporting date (third Friday of Fall Semester).
+                                                                            DEGREE-SEEKING UNDERGRADS      TOTAL UNDERGRADS (BOTH
+                                                   DEGREE-SEEKING FIRST-
+                       ETHNICITY                                             (INCLUDE FIRST-TIME, FIRST-   DEGREE- AND NON-DEGREE-
+                                                      TIME FIRST YEAR
+                                                                                       YEAR)                      SEEKING)
+           Nonresident aliens                                         4                             14                          14
+           Hispanic                                                 132                            471                         482
+           Black or African-American                                  4                             10                          11
+           White                                                    128                            544                         578
+           American Indian/Alaska Native                             13                             40                          41
+           Asian                                                      6                             34                          37
+           Native Hawaiian/Pacific Isl.                               0                              4                           4
+            Two or More Races                                        11                             37                          38
+           Race/ethnicity unknown                                     1                              6                          13
+                                          TOTAL                     299                          1,160                       1,218
+
+
+PERSISTENCE
+B3.      Number of degrees awarded by your institution from July 1, 2021 to June 30, 2022.
+
+                                           Associate degrees                                          2
+                                           Bachelor’s degrees                                       212
+                                           Post-Baccalaureate Certificate                             6
+                                           Master’s Degrees                                          83
+                                           Doctoral Degrees – Research/Scholarship                    7
+                                                                                  TOTAL             310
+
+
+
+
+Version FINAL                                                 Version Date: MARCH 3, 2023                                      Page 3 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+GRADUATION RATES -- Fall 2016 Cohort for Bachelor’s Degree Programs
+
+                                                                                 RECIPIENTS OF A     STUDENTS WHO DID
+                                                                               SUBSIDIZED STAFFORD   NOT RECEIVE EITHER A         TOTAL
+                                                            RECIPIENTS OF A
+                                                                                LOAN WHO DID NOT       PELL GRANT OR A      (SUM OF 3 COLUMNS
+                                                          FEDERAL PELL GRANT
+                                                                                  RECEIVE A PELL     SUBSIDIZED STAFFORD       TO THE LEFT)
+                                                                                      GRANT                  LOAN
+   A - Initial 2016 cohort of first-time, full-time,
+   bachelor's (or equivalent) degree-seeking                             88                  114                     96                  298
+   undergraduate students
+   B - Of the initial 2016 cohort, how many did not
+   persist and did not graduate for the following
+   reasons: deceased, permanently disabled, armed
+   forces, foreign aid service of the federal
+                                                                          0                     0                      0                    0
+   government, or official church missions; total
+   allowable exclusions
+   C - Final 2016 cohort, after adjusting for allowable
+   exclusions
+                                                                         88                  114                     96                  298
+   D - Of the initial 2016 cohort, how many
+   completed the program in four years or less (by                       31                   40                     42                  113
+   Aug. 31, 2020)
+   E - Of the initial 2015 cohort, how many
+   completed the program in more than four years
+   but in five years or less (after Aug. 31, 2020 and
+                                                                          9                   21                     14                   44
+   by Aug. 31, 2021)
+   F - Of the initial 2015 cohort, how many
+   completed the program in more than five years
+   but in six years or less (after Aug. 31, 2021 and by
+                                                                          3                     2                      2                    7
+   Aug. 31, 2022)
+   G - Total graduating within six years (sum of lines
+   D, E, and F)
+                                                                         43                   63                     58                  164
+   H - Six-year graduation rate for 2016 cohort (G
+   divided by C)
+                                                                    48.9%                 55.3%                 60.4%                 55.0%
+
+
+
+
+Version FINAL                                               Version Date: MARCH 3, 2023                                         Page 4 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+RETENTION RATES
+B22.     For the cohort of all full-time bachelor’s degree-seeking undergraduate students who entered your
+         institution as freshmen in Fall 2021, what percentage was enrolled at your institution as of the date your
+         institution calculates its official enrollment in Fall 2022?
+
+                                     1st time FT Freshman, Fall 2021                          296
+                                     Number Who Returned for Fall 2022                        222
+                                                              FALL-TO-FALL RETENTION RATE   75.0%
+
+C. FIRST-TIME, FIRST-YEAR (FRESHMAN) ADMISSION
+APPLICATIONS
+C1.      First-time, first-year (freshman) students who applied, were admitted, and enrolled in Fall 2022:
+
+         Total first-time, first-year (freshman) men who applied                               788    Total:
+         Total first-time, first-year (freshman) women who applied                             432    1,220
+         Total first-time, first-year (freshmen) men who were admitted                         594    Total:
+         Total first-time, first-year (freshmen) women who were admitted                       314     908
+         Total full-time, first-time, first-year (freshman) men who enrolled                   230
+                                                                                                     Enrolled:
+         Total part-time, first-time, first-year (freshman) men who enrolled                    1
+                                                                                                     FT = 299
+         Total full-time, first-time, first-year (freshman) women who enrolled                 69
+                                                                                                      PT = 2
+         Total part-time, first-time, first-year (freshman) women who enrolled                  1
+
+
+C2.      Freshman wait-listed students (students who met admission requirements but whose final admission was
+         contingent on space availability)
+         Do you have a policy of placing students on a waiting list?
+         NO
+
+
+
+
+Version FINAL                                              Version Date: MARCH 3, 2023                     Page 5 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+ADMISSION REQUIREMENTS
+C3.      High school completion requirements for degree-seeking entering students:
+         High school diploma is required and GED is accepted
+C4.      Does your institution require or recommend a general college-preparatory program for degree-seeking
+         students?
+         Recommend
+C5.      Distribution of high school units required and/or recommended. Specify the distribution of academic high
+         school course units required and/or recommended of all or most degree-seeking students using Carnegie
+         units (one unit equals one year of study or its equivalent).
+
+                                                                         UNITS REQUIRED       UNITS RECOMMENDED
+                         English                                                      4                     4
+                         Mathematics                                                  3                     4
+                         Science                                                      2                     4
+                              Of these, units that must be lab                            2                 3
+                         Foreign language                                             0                     2
+                         Social studies                                               2                     3
+                         History                                                      1                     1
+                         Academic electives                                           3                     0
+                         Computer Science                                           n/a                   n/a
+                         Visual/Performing Arts                                     n/a                   n/a
+                         Other (specify)                                              0                     0
+                                                  TOTAL ACADEMIC UNITS               15                    18
+
+BASIS FOR SELECTION
+C6.      Do you have an open admission policy, under which virtually all secondary school graduates or students
+         with GED equivalency diplomas are admitted without regard to academic record, test scores, or other
+         qualifications?
+         NO
+
+
+
+
+Version FINAL                                           Version Date: MARCH 3, 2023                               Page 6 of 23
+
+     New Mexico Institute of Mining & Technology
+     Common Data Set 2022-2023
+
+
+C7.      Relative importance of each of the following academic and nonacademic factors in your first-time, first-
+         year, degree-seeking (freshman) admission decisions.
+
+                ACADEMIC                                  VERY IMPORTANT     IMPORTANT          CONSIDERED       NOT CONSIDERED
+                 Rigor of secondary school record               
+                 Class rank                                                                        
+                 Academic GPA                                   
+                 Standardized test scores                       
+                 Application essay                                                                                    
+                 Recommendation                                                                                       
+                NONACADEMIC                               VERY IMPORTANT     IMPORTANT          CONSIDERED       NOT CONSIDERED
+                 Interview                                                                                            
+                 Extracurricular activities                                                        
+                 Talent/ability                                                                    
+                 Character/personal qualities                                                                         
+                 First generation                                                                                     
+                 Alumni/ae relation                                                                                   
+                 Geographical residence                                                                               
+                 State residency                                                                                      
+                 Religious affiliation/commitment                                                                     
+                 Racial/Ethnic status                                                                                 
+                 Volunteer work                                                                                       
+                 Work Experience                                                                                      
+                 Level of applicant’s interest                                                                        
+
+SAT AND ACT POLICIES
+C8.      Entrance exams
+A.       Does your institution make use of SAT Reasoning Test, ACT, or SAT Subject Test scores in admission
+         decisions for first-time, first-year, degree-seeking applicants?
+         YES
+
+                                                     ADMISSION POLICIES FOR FALL 2022
+                                                                                  REQUIRE FOR          CONSIDER IF
+                                                    REQUIRE      RECOMMEND                                                NOT USED
+                                                                                     SOME              SUBMITTED
+        SAT or ACT                                    
+        ACT only                                                      
+        SAT Only                                                                                             
+        SAT and SAT Subject Tests                                                                                            
+        SAT and SAT Subject Tests or ACT                                                                                     
+        SAT Subject Tests                                                                                                    
+
+B.       If your institution will make use of the ACT in admission decisions for first-time, first-year, degree-seeking
+         applicants for Fall 2023, please indicate which ONE of the following applies:
+         ACT with or without Writing component accepted
+
+
+
+Version FINAL                                             Version Date: MARCH 3, 2023                                         Page 7 of 23
+
+     New Mexico Institute of Mining & Technology
+     Common Data Set 2022-2023
+
+
+C.       Please indicate how your institution will use the SAT or ACT writing component
+         No college policy as of now
+         Currently not using essay component
+D.       In addition, does your institution use applicants' test scores for academic advising?
+         YES
+E.       Latest date by which SAT or ACT scores must be received for fall-term admission:
+         AUGUST 1
+F.       If necessary, use this space to clarify your test policies:
+         New Mexico Tech uses the ACT Composite Score and/or a combined SAT score to determine admission
+         qualification. The new Writing Components of these tests will be accepted but are not crucial to admission.
+G.       Please indicate which tests your institution uses for placement (e.g., state tests):
+
+                                    SAT                                               
+                                    ACT                                               
+                                    SAT Subject Tests
+                                    AP
+                                    CLEP
+                                    Institutional Exam: Math Placement Exam           
+                                    State Exam (specify)
+
+
+
+
+Version FINAL                                           Version Date: MARCH 3, 2023                    Page 8 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+FRESHMAN PROFILE
+Percentages for ALL enrolled, degree-seeking, full-time, first-time, first-year (freshman) students enrolled in Fall
+2022, including students who began studies during summer, international students/nonresident aliens, and
+students admitted under special arrangements:
+C9.      Percent and number of first-time, first-year (freshman) students enrolled in Fall 2022 (N=299) who
+         submitted national standardized (SAT/ACT) test scores.
+
+                              NUMBER        PERCENT
+                                                           75TH         50TH          25TH                                    AVERAGE
+       STANDARDIZED TEST     REPORTING     REPORTING                                              MIN. SCORE     MAX. SCORE
+                                                        PERCENTILE   PERCENTILE    PERCENTILE                                  SCORE
+                              SCORES        SCORES
+
+      ACT English                    96      32.1%             27             22          19               11            36       23.2
+      ACT Math                       98      32.8%             27             25          20               12            36         24
+      ACT Composite                  96      32.1%             28             24          21               13            35       24.6
+      SAT I Crit. Read.             141      47.2%            660         610           560               380          780      604.8
+      SAT I Math                    143      47.8%            660         600           550               370          790      606.1
+
+Percent of first-time, first-year (freshman) students with scores in each range:
+
+                                              SAT CRITICAL READING (VERBAL)                     SAT MATH
+                                              NUMBER             PERCENTAGE          NUMBER             PERCENTAGE
+                           700-800                      21            14.9%                      18              12.6%
+                           600-699                      56            39.7%                      66              46.2%
+                           500-599                      50            35.5%                      48              33.6%
+                           400-499                      13             9.2%                      10               7.0%
+                           300-399                       1             0.7%                       1               0.7%
+                           200-299                       0             0.0%                       0               0.0%
+                                TOTAL                  141           100.0%                     143             100.0%
+
+                                           ACT COMPOSITE                 ACT ENGLISH                       ACT MATH
+                                        NUMBER      PERCENT          NUMBER       PERCENT             NUMBER      PERCENT
+                    30-36                    18         18.8%                 17     17.7%                 11       11.2%
+                    24-29                    35         36.5%                 24     25.0%                 47       48.0%
+                    18-23                    35         36.5%                 43     44.8%                 28       28.6%
+                    12-17                     8          8.3%                 11     11.5%                 12       12.2%
+                    6-11                      0          0.0%                  1      1.0%                  0        0.0%
+                    Below 6                   0          0.0%                  0      0.0%                  0        0.0%
+                            TOTAL            96        100.0%                 96    100.0%                 98      100.0%
+
+
+
+
+Version FINAL                                                Version Date: MARCH 3, 2023                                      Page 9 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+C10.     Percent of all degree-seeking, first-time, first-year (freshman) students who had high school class rank
+         within each of the following ranges:
+
+                                                                                              NUMBER                  PERCENT
+                Percent in top tenth of high school graduating class                                    65                      32%
+                Percent in top quarter of high school graduating class                                 117                      57%
+                Percent in top half of high school graduating class                                    175                      86%
+                Percent in bottom half of high school graduating class                                  29                      14%
+                Percent in bottom quarter of high school graduating class                                5                       2%
+                                            PERCENT SUBMITTED HIGH SCHOOL CLASS RANK                   204                  68.2%
+
+C11.     Percentage of all enrolled, degree-seeking, first-time, first-year (freshman) students who had high school
+         grade-point averages within each of the following ranges (using 4.0 scale):
+
+                                                                                              NUMBER                  PERCENT
+                Percent who had GPA of 3.75 and higher                                                 151                   51%
+                Percent who had GPA between 3.50 and 3.74                                               43                   14%
+                Percent who had GPA between 3.25 and 3.49                                               35                   12%
+                Percent who had GPA between 3.00 and 3.24                                               27                    9%
+                Percent who had GPA between 2.50 and 2.99                                               30                   10%
+                Percent who had GPA between 2.00 and 2.49                                               12                    4%
+                Percent who had GPA between 1.0 and 1.99                                                 0                    0%
+                Percent who had GPA lower than 1.0                                                       0                    0%
+                                                                              TOTAL                    298                  100%
+
+C12.     GPA Statistics, including average high school GPA, by all degree-seeking, first-time, first-year (freshman)
+         students who submitted GPA:
+
+                              75TH            50TH            25TH                           HIGHEST GPA     LOWEST GPA
+                                                                            AVERAGE GPA
+                            PERCENTILE      PERCENTILE      PERCENTILE                        PROVIDED        PROVIDED
+                              4.06            4.77            3.30             3.65            4.81            2.00
+
+         Percent of total first-time, first-year (freshman) students who submitted high school GPA:
+
+                                         1st time FT Freshman, Fall 2022                              299
+                                         # that reported HS GPA                                       298
+                                                         PERCENT SUBMITTED HIGH SCHOOL GPA          99.7%
+
+
+
+
+Version FINAL                                                Version Date: MARCH 3, 2023                                         Page 10 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+ADMISSION POLICIES
+C13.     Application fee
+
+                     Does your institution have an application fee?                           YES
+                     Amount of application fee:                                               $15
+                     Can it be waived for applicants with financial need?                     YES
+                     If you have an application fee and an online application option,
+                     indicate your policy for students who apply online:
+                                                                                          Same $15 fee
+                     Can online application fee be waived for applicants with
+                     financial need?
+                                                                                               YES
+
+C14.     Application closing date
+
+                     Does your institution have an application closing date?                 YES
+                     Application closing date for fall semester:                           AUGUST 1
+                     Priority closing date:                                                MARCH 1
+C15.     Are first-time, first-year students accepted for terms other than the fall?
+         YES
+C16.     Notification to applicants of admission decision sent:
+         On a rolling basis beginning MARCH 1
+C17.     Reply policy for admitted applicants:
+         Must reply by MAY 1 or within TWO weeks if notified thereafter
+C17A. Housing Deposit policies
+
+                                                                                 Fall Semester: JUNE 1
+                     Deadline for Housing Deposit
+                                                                                Spring Semester: DEC 1
+                     Amount of housing deposit                                           $100
+                     Refundable if student does not enroll                             Yes in part
+
+C18.     Deferred admission: Does your institution allow students to postpone enrollment after admission?
+         YES, for a maximum period of ONE YEAR
+C19.     Early admission of high school students: Does your institution allow high school students to enroll as full-
+         time, first-time, first-year (freshman) students one year or more before high school graduation?
+         YES
+
+
+
+
+Version FINAL                                            Version Date: MARCH 3, 2023                     Page 11 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+EARLY DECISION AND EARLY ACTION PLANS
+C21.     Early decision: Does your institution offer an early decision plan (an admission plan that permits students to
+         apply and be notified of an admission decision well in advance of the regular notification date and that asks
+         students to commit to attending if accepted) for first-time, first-year (freshman) applicants for fall
+         enrollment?
+         NO
+C22.     Early action: Do you have a nonbinding early action plan whereby students are notified of an admission
+         decision well in advance of the regular notification date but do not have to commit to attending your
+         college?
+         NO
+
+D. TRANSFER ADMISSION
+FALL APPLICANTS
+D1.      Does your institution enroll transfer students?
+         YES
+         May transfer students earn advanced standing credit by transferring credits earned from course work
+         completed at other colleges/universities?
+         YES
+D2.      Provide the number of students who applied, were admitted, and enrolled as degree-seeking transfer
+         students in Fall 2022.
+
+                                                                  ADMITTED
+                                              APPLICANTS                            ENROLLED APPLICANTS
+                                                                  APPLICANTS
+                        Men                                122                 69                   31
+                        Women                               47                 24                   11
+                                   TOTAL                   169                 93                   42
+
+APPLICATION FOR ADMISSION
+D3.      Indicate terms for which transfers may enroll:
+         Fall Semester, Spring Semester, Summer Session
+D4.      Must a transfer applicant have a minimum number of credits completed or else must apply as an entering
+         freshman?
+         YES; transfer applicants must have a minimum of 30 credit hours
+
+
+
+
+Version FINAL                                     Version Date: MARCH 3, 2023                             Page 12 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+D5.       Indicate all items required of transfer students to apply for admission:
+
+                                            REQUIRED OF      RECOMMENDED OF        RECOMMENDED OF     REQUIRED OF
+                                                                                                                    NOT REQUIRED
+                                               ALL                ALL                   SOME             SOME
+       High school transcript                   
+       College transcript(s)                    
+       Essay or personal statement                                                                                      
+       Interview                                                   
+       Standardized test scores                                                                           
+       Statement of good standing from
+       prior institution(s)                     
+
+
+D6.       Minimum high school grade point average required of transfer applicants:
+          Minimum HS GPA of 2.5 on a 4.0 scale (or equivalent)
+D7.       Minimum college grade point average required of transfer applicants:
+          Minimum College GPA of 2.0 on a 4.0 scale (or equivalent)
+D8.       List any other application requirements specific to transfer applicants:
+          Tech does not automatically accept all transfer courses for credit; all courses on transfer student’s
+          transcript are evaluated on a case-by-case basis to determine which will actually transfer.
+D9.       List application priority, closing, notification, and candidate reply dates for transfer students. If applications
+          are reviewed on a continuous or rolling basis, place a check mark in the “Rolling admission” column.
+
+                                                                                           ROLLING
+                                                                    CLOSING DATE
+                                                                                          ADMISSION
+                                     Fall Semester                AUGUST 1                   
+                                     Spring Semester             DECEMBER 15                 
+                                     Summer Session                 JUNE 1                   
+
+D10.      Does an open admission policy, if reported, apply to transfer students?
+          NO
+D11.      Describe additional requirements for transfer admission, if applicable:
+          NONE
+
+TRANSFER CREDIT POLICIES
+D12.      Report the lowest grade earned for any course that may be transferred for credit:
+          D
+D13.      Maximum number of credits or courses that may be transferred from a two-year institution:
+          NO LIMIT
+D14.      Maximum number of credits or courses that may be transferred from a four-year institution:
+          NO LIMIT
+
+
+Version FINAL                                             Version Date: MARCH 3, 2023                                 Page 13 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+D15.     Minimum number of credits that transfers must complete at your institution to earn an associate degree:
+         30 CREDIT HOURS
+D16.     Minimum number of credits that transfers must complete at your institution to earn a bachelor’s degree:
+         30 CREDIT HOURS
+D17.     Describe other transfer credit policies:
+         NONE
+
+
+E. ACADEMIC OFFERINGS AND POLICIES
+E1.      Special study options: Identify those programs available at your institution. Refer to the glossary for
+         definitions.
+                   Accelerated program                             Honors program
+                   Cooperative (work-study) program             Independent study
+                      Cross-registration                         Internships
+                   Distance learning                               Liberal arts/career combination
+                   Double major                                 Student-designed major
+                   Dual enrollment                                 Study abroad
+                      English as a Second Language (ESL)         Teacher certification program
+                   Exchange student program (domestic)             Weekend college
+                      External degree program
+                      Other (specify):
+
+
+E2.      Has been removed from the CDS.
+E3.      Areas in which all or most students are required to complete some course work prior to graduation:
+                      Arts/fine arts                             Humanities
+                      Computer literacy                          Mathematics
+                    English (including composition)                Philosophy
+                      Foreign languages                          Sciences (biological or physical)
+                      History                                    Social science
+                      Other (describe):
+
+
+
+
+Version FINAL                                       Version Date: MARCH 3, 2023                          Page 14 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+F. STUDENT LIFE
+F1.      Percentages of first-time, first-year (freshman) students and all degree-seeking undergraduates enrolled in
+         Fall 2019 that fit the following categories:
+
+                                                              FIRST-TIME, FIRST-YEAR STUDENTS      DEGREE-SEEKING UNDERGRADS
+       Percent who are from out of state (exclude
+                                                                           9.4%                             10.2%
+       international/nonresident aliens)
+       Percent of men who join fraternities                         Not applicable                     Not applicable
+       Percent of women who join sororities                         Not applicable                     Not applicable
+       Percent who live in college-owned housing                        89.3%                              60.9%
+       Percent who live off campus or commute                           10.7%                              39.1%
+       Percent of students age 25 and older                             0.3%                               8.1%
+       Average age of full-time students                                 18.2                               20.4
+       Average age of all students (full- and part-time)                 18.2                               20.6
+
+F2.      Activities offered Identify those programs available at your institution.
+                     Campus Ministries           Marching band             Student newspaper
+                  Choral groups                 Model UN                     Student-run film society
+                  Concert band               Music ensembles                Symphony orchestra
+                  Dance                      Musical theater                Television station
+                  Drama/theater                 Opera                        Yearbook
+                  International Student         Pep band                 OTHER:
+                 Organization
+                  Jazz band                  Radio station
+                    Literary magazine         Student government
+
+F3.      ROTC (program offered in cooperation with Reserve Officers’ Training Corps):
+         ROTC IS NOT AVAILABLE AT TECH
+F4.      Housing: Check all types of college-owned, -operated, or -affiliated housing available for undergraduates at
+         your institution.
+                 Coed dorms                                          Special housing for disabled students
+                 Men’s dorms                                         Special housing for international students
+                 Women’s dorms                                       Fraternity/sorority housing
+                 Apartments for married students                     Cooperative housing
+                 Apartments for single students
+
+
+
+
+Version FINAL                                         Version Date: MARCH 3, 2023                                    Page 15 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+G. ANNUAL EXPENSES
+Institutional Net Price Calculator:
+G1.      Undergraduate full-time tuition, required fees, room and board for a full-time undergraduate student for the FULL
+         academic year (Fall semester and subsequent Spring semester). Room and board is defined as double occupancy and
+         the maximum meal plan. Required fees include only charges that all full-time students must pay that are not included
+         in tuition (e.g., registration, health, or activity fees.)
+
+                                        COSTS FOR 2022-2023 ACADEMIC YEAR
+                                                             FULL-TIME, FIRST-YEAR       FULL-TIME DEGREE-SEEKING
+                                       TUITION
+                                                            UNDERGRADUATE STUDENTS            UNDERGRADUATE
+                             Public Institution -- In-
+                                                                           $7,664                         $7,664
+                             State Tuition:
+                             Public Institution --
+                                                                          $24,918                       $24,918
+                             Out-Of-State Tuition:
+                             Nonresident Alien:
+                                                                          $24,918                       $24,918
+                             Tuition:
+                             REQUIRED FEES:                                $1,394                         $1,394
+                             ROOM AND BOARD:
+                                                                           $8,332                         $8,332
+                             (on-campus)
+
+
+G2.      Number of credits per term a student can take for the stated full-time tuition
+         12 to 18 CREDITS PER TERM IN FALL AND SPRING; 6 CREDITS PER SUMMER SESSION
+G3.      Do tuition and fees vary by year of study (e.g., sophomore, junior, senior)?
+         NO
+G4.      If tuition and fees vary by undergraduate instructional program, describe briefly:
+         NOT APPLICABLE
+G5.      Provide the estimated expenses for a typical full-time undergraduate student:
+
+                                                                                     COMMUTER                 COMMUTERS
+                   COSTS PER ACADEMIC YEAR               RESIDENTS
+                                                                                LIVING AT HOME             NOT LIVING AT HOME
+                Books and supplies:                        800                         800                          800
+                Room only:
+                Board only:
+
+
+G6.      Undergraduate per-credit-hour charges (tuition ONLY):
+
+                                       ACADEMIC YEAR:                                  2022-2023
+                                       In-State Students:                                     $319.32
+                                       Out Of State Students:                                $1,038.23
+                                       Nonresident Aliens:                                   $1,038.23
+
+
+
+
+Version FINAL                                               Version Date: MARCH 3, 2023                                         Page 16 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+H. FINANCIAL AID
+AID AWARDED TO ENROLLED UNDERGRADUATES
+H1.      Total dollar amounts awarded to enrolled full-time and less than full-time degree-seeking undergraduates:
+         Indicate the academic year for which data are reported for items H1, H2, H2A, and H6 below:
+         2022-2023 ESTIMATED VALUES
+         Which needs-analysis methodology does your institution use in awarding institutional aid? (Formerly H3)
+         FEDERAL METHODOLOGY (FM)
+
+                                                                              NEED-BASED             NON-NEED-BASED
+                               SCHOLARSHIPS / GRANTS                     INCLUDES NON-NEED-BASED   EXCLUDES NON-NEED-BASED
+                                                                          AID USED TO MEET NEED     AID USED TO MEET NEED
+                Federal                                                            $2,167,109
+                State (i.e., all states, not only the state in which
+                                                                                      $190,127               $6,957,846
+                your institution is located)
+                Institutional (endowment, alumni, or other
+                institutional awards) and external funds awarded
+                                                                                      $241,539               $3,680,133
+                by the college excluding athletic aid and tuition
+                waivers (which are reported below)
+                Scholarships/grants from external sources (e.g.,
+                Kiwanis, National Merit) not awarded by the                           $132,322                 $528,303
+                college
+                                         TOTAL SCHOLARSHIPS / GRANTS               $2,731,097              $11,166,282
+
+                                                                              NEED-BASED             NON-NEED-BASED
+                                     SELF-HELP                           INCLUDES NON-NEED-BASED   EXCLUDES NON-NEED-BASED
+                                                                          AID USED TO MEET NEED     AID USED TO MEET NEED
+                Student loans from all sources (excluding parent
+                                                                                      $472,390               $1,404,270
+                loans)
+                Federal Work-Study                                                    $202,298                              0
+                State and other (e.g., institutional) work-
+                study/employment (Note: Excludes Federal Work-                         $36,269                  $72,530
+                Study captured above.)
+                                                       TOTAL SELF-HELP              $710,957                 $1,476,800
+                 Parent Loans                                                     not offered                   $66,286
+                 Tuition Waivers                                                         not offered
+                 Athletic Awards                                                         not offered
+
+
+
+
+Version FINAL                                           Version Date: MARCH 3, 2023                                    Page 17 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+H2.      Number of Enrolled Students Awarded Aid: Numbers should reflect the cohort awarded the dollars
+         reported in H1. Note: In the chart below, students may be counted in more than one row, and full-time
+         freshmen should also be counted as full-time undergraduates.
+
+                                                                                             FULL-TIME
+                                                                       FIRST-TIME FULL-                      LESS THAN FULL-
+                                                                                          UNDERGRAD (INCL.
+                                                                       TIME FRESHMEN                         TIME UNDERGRAD
+                                                                                              FRESH)
+       a. Number of degree-seeking undergraduate students
+                                                                                    303             1094                126
+           (CDS Item B1 if reporting on Fall 2022 cohort)
+       b. Number of students in line a who applied for need-
+                                                                                    269              826                  41
+           based financial aid
+       c. Number of students in line b who were determined to
+                                                                                    167              550                  28
+           have financial need
+       d. Number of students in line c who were awarded any
+                                                                                    167              544                  26
+           financial aid
+       e. Number of students in line d who were awarded any
+                                                                                    147              407                  21
+           need-based scholarship or grant aid
+       f. Number of students in line d who were awarded any
+                                                                                     58              233                  11
+           need-based self-help aid
+       g. Number of students in line d who were awarded any
+                                                                                    150              449                   7
+           non-need-based scholarship or grant aid
+       h. Number of students in line d whose need was fully met
+           (exclude PLUS loans, unsubsidized loans, and private                      58              146                   5
+           alternative loans)
+       i. On average, the percentage of need that was met of
+           students who were awarded any need-based aid.
+           Exclude any aid that was awarded in excess of need as
+                                                                                    91%              88%               70%
+           well as any resources that were awarded to replace EFC
+           (PLUS loans, unsubsidized loans, and private alternative
+           loans)
+       j. The average financial aid package of those in line d.
+           Exclude any resources that were awarded to replace
+                                                                             $16,769            $16,999           $11,965
+           EFC (PLUS loans, unsubsidized loans, and private
+           alternative loans)
+       k. Average need-based scholarship or grant award of
+                                                                               $5,853             $6,105            $4,515
+           those in line e
+       l. Average need-based self-help award (excluding PLUS
+           loans, unsubsidized loans, and private alternative loans)           $2,899             $3,877            $3,689
+           of those in line f
+       m. Average need-based loan (excluding PLUS loans,
+           unsubsidized loans, and private alternative loans) of               $2,715             $3,502            $3,410
+           those in line f who were awarded a need-based loan
+
+
+
+
+Version FINAL                                         Version Date: MARCH 3, 2023                                  Page 18 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+H2A.     Number of Enrolled Students Awarded Non-need-based Scholarships and Grants: List the number of
+         degree-seeking full-time and less-than-full-time undergraduates who had no financial need and who were
+         awarded institutional—not external—non-need-based scholarship or grant aid. Numbers should reflect the
+         cohort awarded the dollars reported in H1. Note: In the chart below, students may be counted in more
+         than one row, and full-time freshmen should also be counted as full-time undergraduates.
+
+                                                                                           FULL-TIME
+                                                                     FIRST-TIME FULL-                      LESS THAN FULL-
+                                                                                        UNDERGRAD (INCL.
+                                                                     TIME FRESHMEN                         TIME UNDERGRAD
+                                                                                            FRESH)
+       n. Number of students in line a who had no financial need
+          and who were awarded institutional non-need-based
+                                                                          130                440                15
+          scholarship or grant aid (exclude those who were
+          awarded athletic awards and tuition benefits)
+       o. Average dollar amount of institutional non-need-based
+                                                                        $8,037             $9,110             $2,588
+          scholarship and grant aid awarded to students in line n
+       p. Number of students in line a who were awarded an
+          institutional non-need-based athletic scholarship or                           not offered
+          grant
+       q. Average dollar amount of institutional non-need-based
+          athletic scholarships and grants awarded to students in                        not offered
+          line p
+
+
+H4.      Provide the number of students in the 2022 undergraduate class who started at NM Tech as first-time
+         students and received a Bachelor’s degree between July 1, 2021 and June 30, 2022:
+         234
+H5.      Number and percent of students in question H4 borrowing from federal, non-federal, and any loan sources,
+         and the average amount borrowed.
+
+                                                                      NUMBER IN THE      PERCENT OF THE
+                                                                                                              AVG AMT
+                           SOURCE/TYPE OF LOAN                        CLASS WITH THIS    CLASS WITH THIS
+                                                                                                             BORROWED
+                                                                       TYPE OF LOAN       TYPE OF LOAN
+       a. Any loan program: Federal Perkins, Federal Stafford
+       Subsidized / Unsubsidized, institutional, state, and/or             97               41.5%            $21,112
+       private loans
+       b. Federal loan programs: Federal Perkins, Federal Stafford
+                                                                           96               41.0%            $19,467
+       Subsidized / Unsubsidized
+       c. Institutional loan programs                                                    not offered
+       d. State loan programs                                                            not offered
+       e. Private student loans made by a bank or lender                   12               5.1%             $20,194
+
+
+
+
+Version FINAL                                       Version Date: MARCH 3, 2023                                  Page 19 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+AID TO UNDERGRADUATE DEGREE-SEEKING NONRESIDENT ALIENS
+
+H6.      Indicate your institution’s policy regarding institutional scholarship and grant aid for undergraduate degree-
+         seeking nonresident aliens:
+                                Institutional non-need-based scholarship or grant aid is available
+
+         If institutional financial aid is available for undergraduate degree-seeking nonresident aliens, provide the
+         number of undergraduate degree-seeking nonresident aliens awarded need-based or non-need-based aid:
+         Four (4)
+         Average dollar amount of institutional financial aid awarded to undergraduate degree-seeking nonresident
+         aliens:
+         $1,087.50
+         Total dollar amount of institutional financial aid awarded to undergraduate degree-seeking nonresident
+         aliens:
+         $4,350
+H7.      Check off all financial aid forms that nonresident alien first-year financial aid applicants must submit:
+                                         International Student’s Certification of Finances
+
+
+PROCESS FOR FIRST-YEAR/FRESHMAN STUDENTS
+H8.      Check off all financial aid forms that domestic first-year (freshman) financial aid applicants must submit:
+                                            FAFSA
+
+
+H9.      Indicate filing dates for first-year (freshman) students:
+                             Priority date for filing required financial aid forms:     MARCH 1
+                             NO deadline for filing required financial aid forms;
+                                                                                              YES
+                             applications processed on a rolling basis.
+
+
+H10.     Indicate notification dates for first-year (freshman) students
+         STUDENTS NOTIFIED ON A ROLLING BASIS STARTING MARCH 15
+H11.     Indicate reply dates:
+         STUDENTS MUST REPLY WITHIN FOUR (4) WEEKS OF NOTIFICATION
+
+
+
+
+Version FINAL                                          Version Date: MARCH 3, 2023                        Page 20 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+Types of Aid Available -- Please check off all types of aid available to undergraduates at your institution:
+H12.     Loans
+
+                                          FEDERAL FAMILY EDUCATION LOAN PROGRAM (FFEL)
+                        Direct Subsidized Stafford Loans
+                        Direct Unsubsidized Stafford Loans
+                        Direct PLUS Loans
+
+H13.     Scholarships and Grants
+
+                                                         NEED-BASED AID
+                        Federal Pell
+                        SEOG
+                        State scholarships/grants
+                        Private scholarships
+                        College/university scholarship or grant aid from institutional funds
+
+H14. Check off criteria used in awarding institutional aid. Check all that apply.
+
+                  NON-      NEED-                                  NON-       NEED-
+                  NEED      BASED                                  NEED        BASED
+                                   Academics                                           Leadership
+                                  Alumni affiliation                                 Minority status
+                                    Art                                                 Music/drama
+                                    Athletics                                            Religious affiliation
+                                    Job skills                                          State/district residency
+                                    ROTC
+
+
+
+
+Version FINAL                                       Version Date: MARCH 3, 2023                                     Page 21 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+I. INSTRUCTIONAL FACULTY AND CLASS SIZE
+I-1.     Please report the number of instructional faculty members in each category for Fall 2022.
+                                                                                   FULL-TIME       PART-TIME       TOTAL
+         a.     Total number of instructional faculty                                    139              32           161
+         b.     Total number who are members of minority groups                           44               4            48
+         c.     Total number who are women                                                34              15            49
+         d.     Total number who are men                                                 105              17           122
+         e.     Total number who are nonresident aliens (international)                    3               0             3
+         f.     Total number with doctorate, first professional, or other
+                                                                                         125                   5       130
+                terminal degree
+         g.     Total number whose highest degree is a master’s but not a
+                                                                                               4               1            5
+                terminal master’s
+         h.     Total number whose highest degree is a bachelor’s                          0                   0            0
+         i.     Total number whose highest degree is unknown or other                     10                   8           18
+         j.     Total number in stand-alone graduate/professional programs in
+                                                                                               0               0            0
+                which faculty teach virtually only graduate-level students
+
+
+I-2.     Student to Faculty Ratio for Fall 2022
+         FTE FACULTY:
+         Headcount of FT Faculty = 139
+         Headcount of PT Faculty = 32
+         Total FTE = (FT HC) + (PT HC ÷3) = 149.67
+
+
+         FTE DEGREE-SEEKING STUDENTS (both GR and UG):
+         Headcount of FT Degree-Seeking Students = 1,343
+         Headcount of PT Degree-Seeking Students = 233
+         Total FTE = (FT HC) + (PT HC ÷3) = 1,343 + 77.67 = 1,420.67
+
+
+         FALL 2022 STUDENT-TO-FACULTY RATIO FOR DEGREE-SEEKING STUDENTS:
+         1,420.67 Students to 149.67 Faculty = 9.49
+
+         Student-to-Faculty Ratio (rounded to nearest whole number): 10 to 1
+
+
+
+
+Version FINAL                                        Version Date: MARCH 3, 2023                                   Page 22 of 23
+
+  New Mexico Institute of Mining & Technology
+  Common Data Set 2022-2023
+
+
+I-3.     Undergraduate Class Section and Subsection Sizes
+
+Lecture Classes:
+        STUDENTS PER CLASS                                                                                         100 OR            TOTAL
+                                 2 TO 9        10 TO 19   20 TO 29     30 TO 39        40 TO 49        50 TO 99
+            SECTION:                                                                                               GREATER          CLASSES
+        Number of Class
+                                     89              96         66           25              10              11              1          298
+        Sections:
+       Average Undergraduate Lecture Class Size: 18
+
+Laboratory Classes:
+        STUDENTS PER CLASS                                                                                         100 OR            TOTAL
+                                 2 TO 9        10 TO 19   20 TO 29     30 TO 39        40 TO 49        50 TO 99
+           SUBSECTION:                                                                                             GREATER          CLASSES
+        Number of Class
+                                     36              57         31            4               0               1              0          129
+        Subsections:
+       Average Undergraduate Laboratory Class Size: 15
+
+J. DEGREES CONFERRED
+J.1      Degrees conferred between July 1, 2021 and June 30, 2022. For each of the following discipline areas,
+         provide the percentage of diplomas/certificates, associate, and bachelor’s degrees awarded. (Reference:
+         IPEDS Completions, Part A)
+
+                                                              CIP 2010           ASSOCIATE                       BACHELOR’S
+                             DISCIPLINE AREA
+                                                              CATEGORY       NUMBER     PERCENT             NUMBER        PERCENT
+           Natural resources/environ. science                     3               --              --                1              0.5%
+           Computer and information sciences                     11               --              --               30             14.2%
+           Engineering                                           14               --              --              120             56.6%
+           Engineering Management                                15               --                                2              0.9%
+           English                                               23               --           --                   5              2.4%
+           General studies / liberal arts                        24               2         100%                    1              0.5%
+           Biological/life sciences                              26               --           --                  22             10.4%
+           Mathematics                                           27               --           --                   3              1.4%
+           Physical sciences                                     40               --           --                  26             12.3%
+           Psychology                                            42               --           --                   2              0.9%
+           Business/marketing                                    52               0           0%                    0              0.0%
+                                                                     TOTAL        2         100%                  212            100.0%
+                         NOTE: Associate’s Degree is offered in only two categories – General Studies and Business
+
+
+
+
+Version FINAL                                               Version Date: MARCH 3, 2023                                            Page 23 of 23
+

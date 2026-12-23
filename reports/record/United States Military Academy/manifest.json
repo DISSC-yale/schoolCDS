@@ -1,0 +1,26 @@
+{
+  "G5OIR_CDS_2024-2025.pdf": {
+    "url": "https://s3.amazonaws.com/usma-media/inline-images/about/g5/G5OIR_CDS_2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:33:43 2026",
+    "md5": "ca83380c65da1489db328c87c732dab5",
+    "removed": false
+  },
+  "G5OIR_CDS_2023-2024.pdf": {
+    "url": "https://s3.amazonaws.com/usma-media/inline-images/about/g5/G5OIR_CDS_2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:33:44 2026",
+    "md5": "baa2ea615d0b49f9e55f115305022863",
+    "removed": false
+  },
+  "G5OIR_CDS_2022-2023.pdf": {
+    "url": "https://s3.amazonaws.com/usma-media/inline-images/about/g5/institutional_research/G5OIR_CDS_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:33:46 2026",
+    "md5": "c38caa1e29a6457511e3dda2f8e5335e",
+    "removed": false
+  },
+  "G5OIR_CDS_2021-2022.pdf": {
+    "url": "https://s3.amazonaws.com/usma-media/inline-images/about/g5/institutional_research/common_data_sets/G5OIR_CDS_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:33:47 2026",
+    "md5": "8e7dd29c797000e66b31b702d5f1ea0c",
+    "removed": false
+  }
+}

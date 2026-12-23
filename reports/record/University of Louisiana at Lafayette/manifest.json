@@ -1,0 +1,32 @@
+{
+  "UL_CDS_2023-2024.pdf": {
+    "url": "https://getdata.louisiana.edu/sites/instres/files/UL_CDS_2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:34:22 2026",
+    "md5": "3a05911bcfe8cca7257ee4c0cec64bf5",
+    "removed": false
+  },
+  "UL_CDS_2022_2023.pdf": {
+    "url": "https://getdata.louisiana.edu/sites/instres/files/UL_CDS_2022_2023.pdf",
+    "retrieved": "Tue Dec 22 19:34:23 2026",
+    "md5": "71b15565549e0300fe745a57a481316b",
+    "removed": false
+  },
+  "UL_CDS_2021_2022.pdf": {
+    "url": "https://getdata.louisiana.edu/sites/instres/files/UL_CDS_2021_2022.pdf",
+    "retrieved": "Tue Dec 22 19:34:25 2026",
+    "md5": "8c0570711480cb872baddab48bdf1b61",
+    "removed": false
+  },
+  "UL_CDS_2020_2021.pdf": {
+    "url": "https://getdata.louisiana.edu/sites/instres/files/UL_CDS_2020_2021.pdf",
+    "retrieved": "Tue Dec 22 19:34:26 2026",
+    "md5": "70d35975fe85eda707b7fe20a6021dfa",
+    "removed": false
+  },
+  "UL_CDS_2019_2020.pdf": {
+    "url": "https://getdata.louisiana.edu/sites/instres/files/UL_CDS_2019_2020.pdf",
+    "retrieved": "Tue Dec 22 19:34:27 2026",
+    "md5": "01a55e169cc0240e433158f267e329c6",
+    "removed": false
+  }
+}

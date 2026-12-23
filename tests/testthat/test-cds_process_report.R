@@ -147,6 +147,69 @@ test_that("alternate versions are used for missing items", {
   expect_identical(report$values$B1_total, 1004)
 })
 
+test_that("forms with a line for each value are rearranged", {
+  genders <- c("men", "women", "another gender", "unknown")
+  rows <- c(
+    "Degree-seeking, first-time first-year students", "Other first-year, degree-seeking",
+    "All other degree-seeking", "Total degree-seeking",
+    "All other undergraduates enrolled in credit courses", "Total undergraduate Full-Time Students"
+  )
+  counts <- matrix(c(100, 10, 200, 310, 5, 315, 120, 12, 210, 342, 0, 342, 1, 0, 2, 3, 0, 3, 0, 0, 1, 1, 0, 1), 6)
+  file <- tempfile(fileext = ".txt")
+  writeLines(c(
+    "Common Data Set 2025-2026", "B1   Institutional Enrollment",
+    "     Undergraduate Students: Full-Time          Total",
+    sprintf("     %s: %-20s%d", rep(rows, each = 4), genders, as.integer(t(counts))),
+    "Total all undergraduates    661",
+    "B2   Enrollment by Racial/Ethnic Category",
+    "G1   Undergraduate full-time tuition, required fees, food and housing",
+    "     Public Institutions: First-Year          Tuition in $",
+    "     Tuition: In-district          $10,200", "     Tuition: Out-of-state:          $20,400",
+    "     For All Institutions: Undergraduates          Expenses in $",
+    "     Required Fees:          $2,750", "     Food and housing (on-campus):          $8,928",
+    "G2   Number of credits per term",
+    "H1   Aid Awarded to Enrolled Undergraduates",
+    "     Need-based (Include non-need-based aid use to meet need.)          Total",
+    "     Federal          $9,747,958", "     State all states          $169,768",
+    "     Total Scholarships/Grants          $9,917,726",
+    "     Non-need-based (Exclude non-need-based aid use to meet need.)          Total",
+    "     State all states          $71,932", "     Total Scholarships/Grants          $71,932",
+    "H2   Number of Enrolled Students"
+  ), file)
+  values <- suppressMessages(cds_process_report("Example College", file))$values
+  expect_identical(values$year, 2025L)
+  expect_identical(values$B1_men_full_new_undergrad, 100)
+  expect_identical(values$B1_women_full_total_undergrad, 342)
+  expect_identical(values$B1_other_full_other_undergrad, 2)
+  expect_identical(values$B1_unknown_full_total_undergrad, 1)
+  expect_identical(values$B1_undergrad, 661)
+  expect_identical(values$G1_first_year_public_out_state, 20400)
+  expect_identical(values$G1_undergrad_food_room, 8928)
+  expect_identical(values$H1_need_scholarship_total, 9917726)
+  expect_identical(values$H1_need_scholarship_state, 169768)
+  expect_identical(values$H1_non_need_scholarship_state, 71932)
+})
+
+test_that("shifted characters are decoded", {
+  lines <- c("&RPPRQ 'DWD 6HW", "7RWDO 8QGHUJUDGXDWH 6WXGHQWV     1,200     FULL-TIME")
+  expect_identical(cds_decode_text(lines), c("Common Data Set", "Total Undergraduate Students     1,200     FULL-TIME"))
+  expect_identical(cds_decode_text(lines[0]), character())
+  expect_identical(cds_decode_text("TOTAL STUDENTS 7,300"), "TOTAL STUDENTS 7,300")
+})
+
+test_that("links to file hosts are converted", {
+  expect_identical(
+    cds_download_url("https://drive.google.com/file/d/abc_1/view?usp=sharing#cds%202020"),
+    "https://drive.google.com/uc?export=download&id=abc_1"
+  )
+  expect_identical(
+    cds_download_url("https://docs.google.com/spreadsheets/d/abc_1/edit#gid=0"),
+    "https://docs.google.com/spreadsheets/d/abc_1/export?format=xlsx"
+  )
+  expect_identical(cds_download_url("https://x.box.com/s/abc1"), "https://x.box.com/shared/static/abc1.pdf")
+  expect_identical(cds_download_url("https://ir.example.edu/cds 2020.pdf"), "https://ir.example.edu/cds%202020.pdf")
+})
+
 skip_if(!grepl("R_LIBS", getwd(), fixed = TRUE), "not downloading file")
 
 test_that("full extraction works", {

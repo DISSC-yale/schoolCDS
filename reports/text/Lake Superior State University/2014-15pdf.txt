@@ -1,0 +1,1113 @@
+                                                                      2014-15
+                                                   Common Data Set
+                                                     For External Publications Surveys
+
+
+
+A: GENERAL INFORMATION
+A1. Address Information
+    Name of College or University                                  Lake Superior State University
+    Mailing Address, City/State/Zip                                650 W. Easterday Avenue, Sault Ste. Marie, Michigan 49783-1699
+    Main Phone Number                                              906-632-6841 or 1-888-800-LSSU
+    WWW Home Page Address                                          WWW.LSSU.EDU
+    Admissions Phone Number                                        906-635-2231 or 1-888-800-LSSU
+    Admissions Office Mailing Address                              650 W. Easterday Avenue, Sault Ste. Marie, Michigan 49783-1699
+    Admissions FAX number                                          906-635-6696
+    Admissions Email Address                                       ADMISSIONS@LSSU.EDU
+    Is there a separate URL application                            No
+    site on the Internet? If yes, specify
+
+A2. Source of Institutional Control
+     X Public
+
+A3. Classify your undergraduate institution
+     X Co-educational college
+
+A4. Academic year calendar
+     X Semester
+
+A5. Degrees offered by your institution
+      X   Certificate
+          Diploma
+      X   Associate
+          Transfer
+          Terminal
+      X   Bachelor’s
+      X   Post-bachelor’s certificate
+      X   Master’s
+          Post-master’s certificate
+          Doctoral
+          First professional
+          First professional certificate
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst                                                                               1
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+
+B. ENROLLMENT & PERSISTENCE
+B1. Institutional Enrollment – Men and Women. Provide numbers of students reported on IPEDS Fall Enrollment
+Survey for current year, as of the institution’s official fall reporting date, or as of October 15 of current academic year.
+Refer to IPEDS EF-1 Part A or IPEDS EF-2 Part A (undergraduates only) survey.
+     Undergraduates                                     Full-time                  Part-time         Total Full-time
+                                               Men            Women        Men            Women      & Part-time
+     Degree-seeking, first-time freshmen              207            186             4           3               400
+     Other first-year, degree-seeking                   12             22            3           5                42
+     All other degree-seeking                         745            744          106         175              1,770
+     Total degree-seeking                             964            952          113         183              2,212
+     All other undergraduates enrolled                   0              0           70        123                193
+     in credit courses
+     Total undergraduates                             964            952          183         306              2,405
+
+       Graduate                                                          Full-time                Part-time                Total Full-time
+                                                                   Men         Women      Men            Women             & Part-time
+       Degree-seeking, first-time                                         0          0             0           0                         0
+       All other degree-seeking                                           0          0             0           0                         0
+       All other graduates enrolled in credit
+                                                                          0           0              1                 0                0
+       courses
+       Total graduate                                                     0           0              1                 0                0
+
+       Total all undergraduates                                          (IPEDS sum of lines 8 and 22, cols. 15 and 16)             2,405
+       Total all graduate & professional students                        (IPEDS sum of lines 14 and 28, cols. 15 and 16)                1
+       GRAND TOTAL ALL STUDENTS                                          (IPEDS line 289, sum of cols. 15 and 16)                   2,406
+
+B2. Enrollment by Racial/Ethnic Category.. Provide numbers of students reported on IPEDS Fall Enrollment
+Survey for current year, as of the institution’s official fall reporting date, or as of October 15 of current academic
+yearInclude international students only in the category "Nonresident aliens." Complete the “Total Undergraduates”
+column only if you cannot provide data for the first two columns. Report as your institution reports to IPEDS: persons
+who are Hispanic should be reported only on the Hispanic line, not under any race, and persons who are non-Hispanic
+multi-racial should be reported only under "Two or more races."
+
+
+                                                            Degree-seeking First-         Degree-seeking                    Total Undergraduates
+                                                            time First year               Undergraduates                    (both degree- and non-
+                                                                                          (include first-time first-        degree-seeking)
+                                                                                          year)
+Nonresident aliens                                                        35                             58                           159
+Hispanic
+                                                                           5                             42                           61
+Black or African American, non-
+                                                                           5                             28                           80
+Hispanic
+White, non-Hispanic                                                      320                         1,749                           1,849
+American Indian or Alaska Native,
+                                                                          29                          183                             198
+non-Hispanic
+Asian, non-Hispanic                                                        2                             12                           12
+Native Hawaiian or other Pacific
+                                                                           0                             0                             0
+Islander, non-Hispanic
+Two or more races, non-Hispanic                                           3                            10                              14
+Race and/or ethnicity unknown                                             1                            30                              32
+Total                                                                    400                         2,112                           2,405
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                                             2
+
+B3. Number of degrees awarded by your institution from July 1 to June 30 of the past academic year, as
+reported on IPEDS current fall Completions Reports. Note that only degrees awarded by Lake Superior State
+University are shown.
+
+       Certificates/diplomas                        21
+       Associate degrees                           171
+       Bachelor’s degrees                          460
+       Postbachelor’s cert.                          0
+       Master’s degrees                              3
+       Total                                       655
+
+Graduation Rates
+The information in this section comes from the IPEDS Graduation Rate Survey (GRS).
+
+For Bachelor’s or Equivalent Programs
+Report for the cohort of full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate students who
+entered in
+     Fall 2008
+
+B4. Initial cohort of first-time, full-time bachelor’s degree-seeking undergraduate students
+      518
+
+B5. Of the initial cohort, the number which did not persist and did not graduate for the following reasons: deceased,
+permanently disabled, armed forces, foreign aid service of the federal government, or official church missions: Total
+allowable exclusions:
+     N/A
+
+B6. Final cohort size, after adjusting for allowable exclusions (subtract question B5 from B4):
+     518
+
+B7. Of the initial cohort, the number who completed the program in four years or less:
+    90
+
+B8. Of the initial cohort, the number who completed the program in more than four years but in five years or less:
+    77
+
+B9. Of the initial cohort, the number who completed the program in more than five years but in six years or less:
+    26
+
+B10. Total graduating within six years (sum of questions B7, B8 and B9).
+     193
+
+B11. Six year graduation rate for cohort (question B10 divided by question B6):
+     37%
+
+B12 - B21.Questions relating to two-year institutions are omitted.
+
+B22. Retention Rates (fall to fall, one year percent retained)
+
+Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate students who
+entered in the semester indicated below, the percentage which was enrolled in the ensuing fall semester:
+     Entry Semester        Retention Check           Percent
+                           Semester                  Retained
+     Fall 2013             Fall 2014                     65%
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                 3
+
+C. FIRST-TIME, FIRST-YEAR (FRESHMAN) ADMISSION
+Applications
+
+C1. First-time, first-year (freshman) students: Provide the number of degree-seeking students who applied, were
+admitted, and enrolled (full or part-time) in fall of the current academic year.
+     Fall 14    Application/admission/enrollment status                              Men  Women     Total
+     FTIAC      Total applied                                                         703     801 1,504
+     FTIAC      Total admitted                                                        638     750 1,388
+     FTIAC      Total full-time, first-time, first year (freshman) students enrolled  225     228      453
+     FTIAC      Total part-time, first-time, first year (freshman) students enrolled    4       3        7
+
+C2. Freshman wait-listed students (those who met admission requirements but whose final admission was
+contingent on space availability).
+     Do you have a policy of placing students on a waiting list? No
+
+Admission Requirements
+
+C3. High school completion requirement
+      X    High school diploma is required and GED is accepted
+           High school diploma is required and GED is not accepted
+           High school diploma or equivalent is not required
+
+C4. Does your institution require or recommend a general college preparatory program for degree-seeking
+students?
+           Required
+      X    Recommended
+           Neither required nor recommended
+
+C5. Distribution of high school units requires and/or recommended. Specify the distribution of academic high
+school course units required and/or recommended of all or most degree-seeking students using Carnegie units (one
+unit equals one full year of study or its equivalent). If you use a different system for calculating units, please convert it
+to Carnegie units.
+      High school unit type                    Units required     Units recommended
+      Total academic units                             0                      18
+      English                                          0                       4
+      Mathematics                                      0                       4
+      Science                                          0                       3
+      Of science, units that must be lab               0                       3
+      Foreign language                                 0                       2
+      Social studies                                   0                       2
+      History                                          0                       1
+      Academic electives                               0                       0
+      Computer Science                                 0                       1
+      Visual / Performing Arts                         0                       1
+      Other (specify)                                  0                       0
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                      4
+
+Basis for Selection
+
+C6. Do you have an open admission policy under which virtually all secondary school graduates or students with GED
+equivalency diplomas are admitted without regard to academic record, test scores, or other qualifications?
+     No
+
+C7. Relative importance of each of the following academic and nonacademic factors in your first-time, first-
+year, degree-seeking (freshman) admission decisions.
+     Academic                           Very important Important Considered        Not considered
+     Rigor of secondary school record          X
+     Class rank                                                         X
+     Academic GPA                              X
+     Standardized test scores                  X
+     Application essay                                                  X
+     Recommendation(s)                                                  X
+
+       Nonacademic                                           Very important    Important   Considered      Not considered
+       Interview                                                                                X
+       Extracurricular activities                                                               X
+       Talent / ability                                                                                          X
+       Character / personal qualities                                                            X
+       First generation                                                                          X
+       Alumni / ae relation                                                                      X
+       Geographical residence                                                                    X
+       State residency                                                                                           X
+       Religious affiliation / commitment                                                                        X
+       Racial / ethnic status                                                                                    X
+       Volunteer work                                                                                            X
+       Work experience                                                                                           X
+       Level of applicant’s interest                                                                             X
+
+SAT and ACT Policies
+
+C8. Entrance Exams
+
+A. Does your institution make use of SAT, ACT, or SAT Subject Test scores in admission decisions for first-time, first-
+year, degree-seeking applicants?
+      Yes
+
+If yes, place check marks in the appropriate boxes below to reflect your institution’s policies for use in admission for
+      Fall 2015
+
+       Test Type                               Require             Recommend   Require     Considered if   Not used
+                                                                               for some    submitted
+       SAT or ACT                                    X
+       ACT only                                                        X
+       SAT only                                                                                  X
+       SAT and SAT Subject
+                                                                                                 X
+       Tests or ACT
+       SAT Subject Tests                                                                         X
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                            5
+
+B.If your institution will make use of the ACT in admission decisions for first-time, first-year, degree-seeking
+applicants for fall 2014, please indicate which ONE of the following applies (regardless of whether the writing
+score will be used in the admissions process):
+            ACT with Writing component required
+            ACT with Writing component recommended.
+      X     ACT with or without Writing component accepted
+
+C.Please indicate how your institution will use the SAT or ACT essay component; check all that apply.
+                                                      SAT essay     ACT essay
+     For admission
+     For placement
+     For advising
+     In place of an application essay
+     As a validity check on the application essay
+     No college policy as of now                           X            X
+     Not using essay component
+
+D.In addition, does your institution use applicants' test scores for academic advising?
+     Yes
+
+E.Latest date by which SAT or ACT scores must be received for fall-term admission
+            st
+     July 31
+
+Latest date by which SAT Subject Test scores must be received for fall-term admission
+            st
+     July 31
+
+F. If necessary, use this space to clarify your test policies (e.g., if tests are recommended for some students, or if
+tests are not required of some students):
+      N/A
+
+G.Please indicate which tests your institution uses for placement (e.g., state tests):
+      X      SAT
+      X      ACT
+             SAT Subject Tests
+      X      AP
+      X      CLEP
+             Institutional Exam
+             State Exam (specify):
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                               6
+
+Freshman Profile
+
+C9. Percent and number for all enrolled degree-seeking, full-time and part-time, first-time, first-year (freshman)
+students enrolled in the current fall semester that submitted test scores. The 25th percentile is the score that 25
+percent scored at or below; the 75th percentile is the score that 25 percent scored at or above. LSSU does not use
+SAT scores, so only information on ACT is provided.
+
+       Percent submitting ACT scores                               91    Number submitting ACT scores   363
+
+Figures are rounded to nearest whole score.
+     Test Type              Test Score at 25th                          Test Score at 75th
+                            percentile                                  percentile
+     ACT Composite                   19                                          24
+     ACT English                     18                                          24
+     ACT Math                        18                                          24
+     ACT Writing                     06                                          08
+
+Percent of first-time, first-year (freshman) students with scores in each range.
+    Test Score      PercentACT        Percent ACT PercentACT
+    Ranges          Composite         English      Math
+    30-36                  2%              6%           2%
+    24-29                 31%             20%          29%
+    18-23                 56%             52%          45%
+    12-17                 11%             22%          24%
+    6-11                   0%              0%           0%
+
+C10. Percent of degree-seeking, first-time, first-year (freshman) students who had high school class rank
+within each of the following ranges.
+     High school rank ranges                                    Percent
+     Top 10th of high school graduating class                      8%
+     Top quarter of high school graduating class                  32%
+     Top half of high school graduating class                     68%
+     Bottom half of high school graduating class                  32%
+     Bottom quarter of high school graduating class                7%
+     Percent of freshmen who submitted high school class rank     70%
+
+C11. Percent of degree-seeking, first-time, first-year (freshman) students who had high school grade point
+averages within each of the following ranges (using 4.0 scale).
+     High school GPA ranges       Percent
+     3.75 and higher                16%
+     3.5 – 3.74                     15%
+     3.25 – 3.49                    18%
+     3.0 – 3.24                     20%
+     2.5 – 2.99                     22%
+     2.0 - 2.49                      8%
+     1.0 - 1.99                      1%
+     Below 1.0                       0%
+
+C12. Average high school GPA of all degree-seeking, first-time, first-year (freshman) students who submitted
+a high school grade point average.
+     3.19
+Percent of degree-seeking, first-time, first-year (freshman) students who submitted high school grade point average.
+     99%
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                              7
+
+Admission Policies
+
+C13. Application fee (undergraduate)
+     Does your institution have an                                 Yes
+     application fee?
+     Amount of application fee                                     $35
+     Can it be waived for applicants with                          Yes
+     financial need?
+     Cost of on-line application                                   $25
+     Can on-line application fee be waived                         Yes
+     for applicants with financial need?
+
+C14. Application closing date
+     Does your institution have an                                 Yes
+     application closing date?
+     Application closing date for fall                             Rolling
+                                                                           st
+     Priority date                                                 March 1
+
+C15. Are first-time, first-year students accepted for terms other than the fall?
+     Yes
+C16. Notification to applicants of admission decision sent:
+     On a rolling basis beginning September 1
+
+C17. Reply policy for admitted applicants:
+     No set date
+
+C18. Deferred admission: Allow students to postpone enrollment after admission? Maximum postponement?
+     Yes - up to one year
+
+C19. Early admission of high school students: Allow high school students to enroll full-time one year or more
+before high school graduation?
+     No
+
+C20. Common Application: Question removed from CDS. (Initiated during 2006-2007 cycle)
+
+C21. Early decision: Does your institution offer an early decision plan (an admission plan that permits students to
+apply and be notified of an admission decision well in advance of the regular notification date and that asks students
+to commit to attend if accepted) for first-time, first-year (freshman) applicants for fall enrollment?
+     No
+
+C22. Early action: Do you have a nonbinding early action plan whereby students are notified of an admission
+decision well in advance of the regular notification date but do not have to commit to attending your college?
+     No
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                 8
+
+D. TRANSFER ADMISSION
+Fall Applicants
+
+D1. Does your institution enroll transfer students?
+    Yes
+
+If ‘yes’, may transfer students earn credit by transferring credits earned from course work completed at other
+colleges/universities?
+       Yes
+
+D2. Provide the number of degree-seeking transfer students who applied, were admitted, and enrolled (full or part-
+time) in fall of the current academic year.
+      Fall 2014            Applicants       Admitted Applicants Enrolled Applicants
+      Men                     152                  133                  81
+      Women                   149                  132                  68
+      Total                   301                  265                  149
+
+Application for Admission
+
+D3. Indicate terms for which transfers may enroll:
+     Any term: Fall, Spring, or Summer
+
+D4. Must a transfer applicant have a minimum number of credits completed or else must apply as an entering
+freshman? If yes, what is the minimum number of credits?
+     Yes: 19 credits
+
+D5. Indicate all items required of transfer student to apply for admission:
+     Application document              Required Recommended Recommended                  Required     Not
+                                       of all       for all            for some          for some     required
+     High school transcript                                                                   X
+     College transcript(s)                  X
+     Essay or personal statement                                              X
+     Interview                                                                X
+     Standardized test scores                                                                X
+     Statement of good standing
+                                                            X
+     from prior institution(s)
+
+D6. If a minimum high school grade point average is required of transfer applicants, specify (on a 4.0 scale):
+     N/A
+
+D7. If a minimum college grade point average is required of transfer applicants, specify (on a 4.0 scale):
+     2.0
+
+D8. List any other application requirements specific to transfer applicants.
+     NONE
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                 9
+
+D9. List application priority, notification and candidate reply dates for transfer students. If applications are reviewed
+on a continuous or rolling basis, place a check mark in the ‘Rolling admission’ column.
+     Semester       Priority date      Closing date Notification date Reply date         Rolling admission
+     Fall                                                                                         X
+     Spring                                                                                       X
+     Summer                                                                                       X
+
+D10. Does an open admission policy, if reported, apply to transfer students?
+     N/A: no open admission
+
+D11. Describe additional requirements for transfer admission, if applicable:
+     N/A
+
+Transfer credit policies
+
+D12. Report the lowest grade earned for any course that may be transferred for credit:
+     C-
+
+D13. Maximum number of credits or courses that may be transferred from a two year institution:
+     N/A. Any number of credits may be transferred. Credit use is restricted by degree completion requirements.
+
+D14. Maximum number of credits or courses that may be transferred from a four year institution:
+     N/A. Any number of credits may be transferred. Credit use is restricted by degree completion requirements.
+
+D15. Minimum number of credits that transfers must complete at your institution to earn an associate’s degree:
+     16 OF FINAL 20 CREDITS
+
+D16. Minimum number of credits that transfers must complete at your institution to earn a bachelor’s degree:
+     32 OF FINAL 40 CREDITS AND 50% OF 300 AND 400 LEVEL DEPARTMENTAL CREDITS
+
+D17. Describe other transfer credit policies:
+     NONE
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                    10
+
+E. ACADEMIC OFFERINGS AND POLICIES
+E1. Special study options: Identify those programs available at your institution. Refer to definitions.
+      X    Accelerated program                               X Honors Program
+      X    Cooperative education program                     X Independent Study
+           Cross-registrations                               X Internships
+      X    Distance learning                                 X Liberal arts/career combination
+      X    Double major                                      X Student-designed major
+      X    Dual Enrollment                                   X Study abroad
+           English as a Second Language (ESL)                X Teacher certification program
+           Exchange student program (domestic)                    Weekend college
+           External degree program
+           Other (specify):
+
+E2. Core Curriculum:Has been removed from the CDS.
+
+E3. Areas in which all or most students are required to complete some course work prior to graduation.
+           Arts/fine arts                               X   Humanities
+           Computer literacy                            X   Mathematics
+      X    English (including composition)                  Philosophy
+           Foreign languages                            X   Sciences (biological or physical)
+           History                                      X   Social science
+      X    Other – Communication                        X   Other -Diversity
+
+Library Collections
+The CDS / Publishers will collect library data again when a new Academic Libraries Survey is in place.
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                          11
+
+F. STUDENT LIFE
+F1. Percentages of first-time, first-year (freshman) students and all degree-seeking undergraduates enrolled in fall
+semester of the current year that fit the following categories:
+     Fall 2014                                                  FTIC,1st-year     All Undergraduates
+     Percent who are from out of state (exclude international
+                                                                       07%                06%
+     students & non-resident aliens)
+     Percent of men who join fraternities                               n/a                n/a
+     Percent of women who join sororities                               n/a                n/a
+     Percent who live in college-owned-operated housing                73%                37%
+     Percent who live off-campus or commute                            27%                63%
+     Percent of students age 25 and older                              01%                20%
+     Average age of full-time students                                  19                 22
+     Average age of all students (full- and part-time)                  19                 23
+
+F2. Activities offered. Identify those programs available at your institution.
+     X Campus Ministries                 X Literary magazine                   X   Radio station
+     X Choral groups                         Marching band                     X   Student government
+          Concert band                       Model UN                          X   Student newspaper
+     X Dance                                 Music ensembles                       Student-run film society
+     X Drama/theater                         Musical theater                       Symphony orchestra
+          International Student              Opera                                 Television station
+     X
+          Organization
+          Jazz band                      X Pep band                                Yearbook
+
+
+F3. ROTC (program offered in cooperation with Reserve Officers’ Training Corps):
+     None
+
+F4. Housing: Check all types of college-owned-operated-affiliated housing available for students at your institution.
+     X Co-ed dorms                                 Special housing for disabled students
+     X Men’s dorms                                 Special housing for international students
+     X Women’s dorms                           X Fraternity/sorority housing
+         Apartments for married                    Cooperative housing
+         students
+     X Apartments for single students
+     X Other: Honors House
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                12
+
+G. ANNUAL EXPENSES
+Provide academic year costs for the following categories that are applicable to your institution.
+
+G0. Please provide the URL of your institution’s net price calculator:
+
+http://www.lssu.edu/finaid/calculator.php________
+
+G1. Undergraduate, full-time tuition, required fees, room and board
+
+List the typical tuition, required fees, and room and board for a full-time undergraduate student for the FULL academic
+year (generally two semesters, September to June). Room and board is defined as double occupancy and 19 meals
+per week or the maximum meal plan. Required fees include only charges that all full-time students must pay and
+which are not included in tuition. Do not include optional fees (such as parking, laboratory use).
+       2014-2015                                                 First-Year Students      Undergraduates
+       In-state (Michigan Resident)                                       10,128               10,128
+       Non-Resident from Ontario, Canada                                  10,128               10,128
+       Non-Resident from theMidwest Consortium                            15,192               15,192
+       Non-Resident not from Ontario or the Midwest                       15,192               15,192
+       Required fees*                                                       370                  120
+       Room and board on-campus                                            8,987                8,987
+       Room only                                                            n/a                  n/a
+       Board only                                                           n/a                  n/a
+            *See www.lssu.edu/costs for all student fees.
+
+G2. Number of credits per term a student can take for the stated full-time tuition:
+    12 minimum; 17 maximum
+
+G3. Do tuition and fees vary by year of study (e.g., freshman...senior)?
+    No
+
+
+G4.         Do tuition and fees vary by undergraduate instructional program?            Yes
+
+If yes, what percentage of full-time undergraduates pay more than the tuition and fees reported in G1?
+
+______53______
+
+
+G5. Provide the estimated expenses for a typical full-time, undergraduate student:
+                                Residents of         Commuters        Commuters
+              2014-15
+                                campus housing (living at home) (not living at home)
+    Books only                        1,100               1,100              1,100
+    Room only
+                                      8,987               4,400              6,740
+    Board only
+    Transportation                     600                  600              1,200
+    Other expenses                    1,000               1,000              1,000
+
+G6. Undergraduate per-credit-hour charges:
+                          2014-15                                  Per-credit-hour charges
+    In-state (Michigan Resident)                                              422
+    Non-Resident from Ontario, Canada                                         422
+    Non-Resident from the Midwest Consortium                                  633
+    Non-Resident not from Ontario or the Midwest                              633
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                13
+
+H. FINANCIAL AID
+Aid Awarded to Enrolled Undergraduates
+
+H1. Enter total dollar amount awarded in the current academic year to full-time and part-time degree-seeking
+undergraduates (using the same cohort reported in CDS question B1, “Total degree-seeking undergraduates” in the
+following categories. Include aid awarded to international students (i.e. those not qualifying for federal aid). Do not
+include non-need-based athletically related aid or tuition waivers that are personnel benefits.
+
+Aid that is non-need-based but is used to meet need should be counted as need-based aid.
+Note that at LSSU, virtually all non-need-based aid is used to ‘meet need’
+
+If data reported are not for the current award year, what is the award year of the reported data?
+
+       2013-14Final
+
+Which needs-analysis methodology does your institution use in awarding institutional aid? (Formerly H3)
+          Federal Methodology
+          Institutional Methodology
+     X    Both FM and IM
+
+                                           Need-based                   Non-need-based
+       Scholarships                        $ Awarded                    $ Awarded
+       Grants                              undergrads                   undergrads
+       Federal                                   4,102,296                         9,400
+       State                                     2,256,678                       23,210
+       Institutional                               732,014                    3,040,932
+       Other external                              149,513                      415,445
+       Total S & G                               7,240,501                    3,531,438
+
+                                         Need-based                    Non-Need-based
+       Self Help                         $ Awarded                     $ Awarded
+                                         undergrads                    undergrads
+       Student loans                          12,018,248
+       Federal Work Study                              334,075
+       State and other
+                                                                   0
+       work study/
+       employment
+       Total self help                            12,352,323
+       Parent Loans                                2,590,534
+       Tuition Waivers                                                       1,285,952
+       Athletic Awards                                                       1,394,773
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                 14
+
+Number of Enrolled Students Receiving Aid for the 2013-14 Academic Year
+H2. List the number of degree-seeking students who applied for and received financial aid. (Note in the chart below,
+students may be counted in more than one row, and full-time freshmen should also be counted as full-time
+undergraduates.) Note that at LSSU, virtually all non-need-based aid is used to ‘meet need’
+
+                                                                          First-time,   Full-time      Less than
+                                             2013-14Final
+                                                                          full-time     undergrads     full-time
+                                                                          freshmen                     undergrads
+A     No. degree-seeking students (CDS 13-14, item B)                          398         1,963              334
+B     No. students in line A who were financial aid applicants                 363         1,629              234
+C     No. students in line B determined to have financial need                 274         1,342              184
+D     No. students in line C who were financial aid recipients                 274         1,342              184
+E     No. students in line D who received any need-based gift aid              209          995               138
+F     No. students in line D who received any need-based self help aid         205         1,111              148
+G     No. students in line D who received any non-need-based gift aid          166          562                13
+H     No. students in line D whose need was fully met                           60          237                9
+I     On average, percentage of need that was met of students who
+      received any need-based aid. Exclude any resources that were           69%            63%             43%
+      awarded to replace EFC.
+J     The average financial aid package of those in line D. Exclude any
+                                                                            11,510         10,143          5,758
+      resources that were awarded to replace EFC.
+K     Ave. need-based gift award of those in line E who received a
+                                                                            8,575          6,450           3,101
+      need-based gift award
+L     Ave. need-based self-help award (excluding PLUS, unsubsidized
+                                                                            3,223          4,398           4,123
+      and private alternative loans) of those in line F
+M     Average need-based loan (excluding PLUS, unsubsidized and
+                                                                            3,048          4,230           4,099
+      private alternative loans) of those in line F.
+
+H2A. Number of Enrolled Students Receiving Institutional Non-need-based Grants and Scholarships
+                                                                      First-time, Full-time  Less than
+                               2013-14 Final
+                                                                      full-time   undergrads full-time
+                                                                      freshmen               undergrads
+N Number of students in line a who had no financial need and who
+                                                                                               Too few to
+   received non-need-based-gift aid (exclude those receiving athletic       81           259
+                                                                                                  report
+   awards and tuition benefits)
+O Average dollar amount of non-need-based gift aid awarded to
+                                                                          4,778        4,242        ---
+   students in line n
+P Number of students in line a who received a non-need-based                                   Too few to
+                                                                            47           182
+   athletic grant or scholarship                                                                  report
+Q Average dollar amount of non-need-based athletic grants and
+                                                                          6,178        7,306        ---
+   scholarships awarded to students in line p
+
+
+H4. Provide the number of students in the 2014 undergraduate class who started at your institution as first-
+time students and received a bachelor’s degree between July 1, 2013 and June 30, 2014. Exclude transfers.
+
+229
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                              15
+
+ H5. Number and percent of students in class (defined in H4 above) borrowing from federal, non-federal, and
+ any loan sources, and the average (or mean) amount borrowed
+
+                                                                                        Percent of the
+                                                                    Number in the                        Average per-undergraduate-
+                                                                                        class (defined
+                                                                    class (defined in                    borrower cumulative principal
+                                                                                        above) who
+                                                                    H4 above) who                        borrowed, of those in the first
+                                                                                        borrowed
+                                                                    borrowed                             column (nearest $1)
+                                                                                        (nearest 1%)
+Any loan program: Federal Perkins, Federal
+Stafford Subsidized and Unsubsidized,
+institutional, state, private loans that your
+institution is aware of, etc. Include both                                 172               75%                     $30,593
+Federal Direct Student Loans and Federal
+Family Education Loans.
+
+Federal loan programs: Federal Perkins,
+Federal Stafford Subsidized and
+Unsubsidized. Include both Federal Direct                                  166               73%                     $27,551
+Student Loans and Federal Family
+Education Loans.
+Institutional loan programs.                                               ---                 ---                      ---
+
+State loan programs.                                                       ---                 ---                      ---
+Private alternative loans made by a bank or
+                                                                           39                17%                     $17,658
+lender.
+
+
+ H6. Indicate your institution’s policy regarding financial aid for undergraduate international students
+           Institutional need-based financial aid is available for international students
+       X Institutional non-need-based financial aid is available for international students
+           Institutional financial aid is not available for international students
+
+ If Institutional need-based financial aid is available for undergraduate international students, provide the number of
+ international students who received need-based or non-need-based aid in the last academic year:
+                n/a
+
+ Average dollar amount awarded to international students in the last academic year:
+             n/a
+
+ Total dollar amount awarded to international students in the last academic year:
+               n/a
+
+ Process for First-Year/freshman Students
+
+ H7. Check off all financial aid forms which domestic first-year (freshman) financial aid applicants must submit:
+      X FAFSA
+          Institution’s own financial aid form
+          CSS/Financial Aid PROFILE
+          State aid form
+          Noncustodial (Divorced/Separated) Parent’s Statement
+          Business/Farm Supplement
+          Other
+
+
+
+ Lake Superior State University - Common Data Set (CDS) 2014-15
+ Direct questions to Nancy Nethery, Banner Analyst
+ Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                                   16
+
+H8. Check off all financial aid forms which international (non-resident alien) first-year (freshman) financial aid
+applicants must submit:
+           Institution’s own financial aid form
+           CSS/Financial Aid PROFILE
+           State aid form
+           Foreign Student’s Financial Aid Application
+           Foreign Student’s Certification of Finances
+      X Other (OSAP form-Canadians/Ontario)
+
+H9. Indicate filing dates for first-year (freshman) students:
+                                                                             st
+     Priority date for filing required financial aid forms         March 1
+     Deadline for filing required financial aid forms
+     No deadline for filing required forms (applications           X
+     processed on a rolling basis)
+
+
+H10. Indicate notification dates for first-year (freshman) students:
+          Students notified on or about (date):
+                                                                         st
+     X Students notified on a rolling basis beginning:          October 1
+
+
+H11. Indicate reply dates:
+                                                                        st
+     X Students must reply by (date):                              May 1
+     X Must reply within (#) weeks of notification:                3
+
+
+
+Types of Aid Available
+Please check off all types of aid available at your institution:
+
+H12. Loans
+FEDERAL DIRECT STUDENT LOAN PROGRAM (DIRECT LOAN)
+     X Direct Subsidized Stafford Loans
+     X Direct Unsubsidized Stafford Loans
+     X Direct PLUS Loans
+
+OTHER LOANS
+    X Federal Perkins Loans
+    X Federal Nursing Loans
+       State Loans
+       College/university loans from institutional funds
+    X Other: Alternative Loans
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                     17
+
+H13. Scholarships and Grants
+
+Need based:
+     X Federal Pell
+     X SEOG
+     X State scholarships/grants
+     X Private scholarships
+     X College/university gift aid from institutional funds
+        United Negro College Fund
+        Federal Nursing Scholarship
+     X Other: third party payments
+     X Federal Occupational Educational Grant
+     X ACG Grant
+     X SMART Grant
+
+
+H14.Check off criteria used in awarding institutional aid. Check all that apply.
+    Non-need        Need                                    Non-Need         Need
+    Based          Based                                    Based           Based
+        X             X      Academics                                         X            Leadership
+                      X      Alumni affiliation                                X            Minority status
+                             Art                                                            Music/drama
+        X             X      Athletics                                                      Religious affiliation
+                      X      Job skills                         X              X            State/district residency
+
+
+I. INSTRUCTIONAL FACULTY AND CLASS SIZE
+Source – IPEDS Staff Report
+
+                                                                   Full-time   Part-time   Total
+a.)       Total number of instructional
+                                                                        114          91         205
+faculty
+b.)       Total number who are members of
+                                                                          6          6             12
+minority groups
+c.)       Total number who are women                                     54          54         108
+d.)       Total number who are men                                       60          36          96
+e.)       Total number who are nonresident
+                                                                         11          7             18
+aliens (international)
+f.)       Total number with doctorate, or
+                                                                         65          1             66
+other terminal degree
+g.)       Total number whose highest
+degree is a master’s but not a terminal                                  47          36            83
+master’s
+h.)       Total number whose highest
+                                                                          2          2             4
+degree is a bachelor’s
+i.) Total number whose highest degree is
+unknown or other (Note: Items f, g, h, and i                              0          18            18
+must sum up to item a.)
+j.) Total number in stand-alone
+graduate/professional programs in which
+                                                                          0          0             0
+faculty teach virtually only graduate-level
+students
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                       18
+
+I-2. Student to Faculty Ratio
+
+Report theratio of full-time equivalent students (full-time plus 1/3 part time) to full-time equivalent instructional
+faculty (full time plus 1/3 part time). In the ratio calculations, exclude both faculty and students in stand-alone
+graduate or professional programs such as medicine, law, veterinary, dentistry, social work, business, or public
+health in which faculty teach virtually only graduate level students. Do not count undergraduate or graduate
+student teaching assistants as faculty.
+
+       Fall 2014           Semester
+       2079                Adjusted Number of UG Students
+       144                 Adjusted Number of Faculty
+       14:1                Student to Faculty Ratio
+
+
+I-3. Undergraduate Class Size
+
+In the table below, please use the following definitions to report information about the size of classes and class
+sections offered in the Fall 2014 term.
+
+Class Sections: A class section is an organized course offered for credit, identified by discipline and number,
+meeting at a stated time or times in a classroom or similar setting, and not a subsection such as a laboratory or
+discussion session. Undergraduate class sections are defined as any sections in which at least one degree-
+seeking undergraduate student is enrolled for credit. Excludedistance learning classes and noncredit classes and
+individual instruction such as dissertation or thesis research, music instruction, or one-to-one readings. Exclude
+students in independent study, co-operative programs, internships, foreign language taped tutor sessions,
+practicums, and all students in one-on-one classes. Each class section should be counted only once and should
+not be duplicated because of course catalog cross-listings.
+
+Class Subsections: A class subsection includes any subsection of a course, such as laboratory, recitation, and
+discussion subsections that are supplementary in nature and are scheduled to meet separately from the lecture
+portion of the course. Undergraduate subsections are defined as any subsections of courses in which degree-
+seeking undergraduate students enrolled for credit. As above, exclude noncredit classes and individual instruction
+such as dissertation or thesis research, music instruction, or one-to-one readings. Each class subsection should
+be counted only once and should not be duplicated because of cross-listings.
+
+                                         Number of Class Sections with Undergraduates Enrolled.
+
+                                                 Undergraduate Class Size (provide numbers)
+                              2-9                 10-19      20-29    30-39     40-49   50-99      100+   Total
+  CLASS
+                              105                    149           105      36      18      27      0     441
+ SECTIONS
+
+                              2-9                  10-19           20-29   30-39   40-49   50-99   100+   Total
+CLASS SUB-
+                               90                    104            34      2       0       0       0     230
+ SECTIONS
+
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                                  19
+
+J. DEGREES CONFERRED
+
+
+Degrees conferred between July 1, 2013 and June 30, 2014
+
+Reference: IPEDS Completions, Part A
+
+For each of the following discipline areas, provide the percentage of diplomas/certificates, associate, and
+bachelor’s degrees awarded.
+
+
+                                                                                             CIP 2000
+                                                    Diploma/
+                Category                                           Associate   Bachelor’s   Categories to
+                                                   Certificates
+                                                                                              Include
+Natural
+resources/environmental                                    0          04          07             3
+science
+Communication/journalism                                   0          0           01              9
+Communication technologies                                 0          0            0             10
+Computer and information
+                                                           0          02          02             11
+sciences
+Education                                                  0          04          07             13
+Engineering                                                0          01          06             14
+Engineering technologies                                   0           0          01             15
+Foreign languages and
+                                                           0          0            0             16
+literature
+Law/legal studies                                          0           0           0             22
+English                                                    0           0          01             23
+Liberal arts/general studies                               0          06          04             24
+Library science                                            0           0           0             25
+Biological/life sciences                                   0           0          06             26
+Mathematics and statistics                                 0           0           0             27
+Interdisciplinary studies                                  0           0           0             30
+Parks and recreation                                       0          09          04             31
+Philosophy and religious
+                                                           0          0            0             38
+studies
+Physical sciences                                          0          01          05             40
+Science technologies                                       0           0           0             41
+Psychology                                                 0           0          02             42
+Homeland Security, law
+enforcement, firefighting, and                             0          54          24             43
+protective services
+Public administration and
+                                                           0          02           0             44
+social services
+Social sciences                                            0          0           03             45
+Visual and performing arts                                 0          0            0             50
+Health professions and related
+                                                         100          13          11             51
+sciences
+Business/marketing                                       0           04           15             52
+History                                                  0            0           01             54
+Other                                                    0            0            0
+              TOTAL                                    100%         100%         100%
+
+
+
+Lake Superior State University - Common Data Set (CDS) 2014-15
+Direct questions to Nancy Nethery, Banner Analyst
+Phone: 906-635-2047; FAX: 906-635-6671; Email: nnethery@lssu.edu
+                                                                                                              20
+

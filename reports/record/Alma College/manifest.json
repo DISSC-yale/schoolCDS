@@ -1,0 +1,62 @@
+{
+  "CDS-General-Information.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-General-Information.pdf",
+    "retrieved": "Tue Dec 22 19:23:53 2026",
+    "md5": "7f5d9f660d31db82f005a3e35a6973de",
+    "removed": true
+  },
+  "CDS-Enrollment-and-Persistence.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Enrollment-and-Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:23:53 2026",
+    "md5": "d344841fde26a72ee1f1b1ef4fee3b01",
+    "removed": true
+  },
+  "CDS-First-Time-First-Year-Admission.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-First-Time-First-Year-Admission.pdf",
+    "retrieved": "Tue Dec 22 19:23:55 2026",
+    "md5": "c8851a43400e48c872c501ad77373eca",
+    "removed": true
+  },
+  "CDS-Transfer-Admission.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Transfer-Admission.pdf",
+    "retrieved": "Tue Dec 22 19:23:56 2026",
+    "md5": "1cbda88f65771552b5b2999880fcf47c",
+    "removed": true
+  },
+  "CDS-Academic-Offerings-and-Policies.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Academic-Offerings-and-Policies.pdf",
+    "retrieved": "Tue Dec 22 19:23:56 2026",
+    "md5": "a4460323a764bb41635dadfb5ced803f",
+    "removed": true
+  },
+  "CDS-Student-Life.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Student-Life.pdf",
+    "retrieved": "Tue Dec 22 19:23:57 2026",
+    "md5": "3d9717b1c01fb76b5ae6ccd6ea4e6588",
+    "removed": true
+  },
+  "CDS-Annual-Expenses.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Annual-Expenses.pdf",
+    "retrieved": "Tue Dec 22 19:23:58 2026",
+    "md5": "a212fc07554b9eb2ae3defea3fddabcf",
+    "removed": false
+  },
+  "CDS-Financial-Aid.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Financial-Aid.pdf",
+    "retrieved": "Tue Dec 22 19:23:59 2026",
+    "md5": "1c06d535022510098ed9acbc30752a40",
+    "removed": false
+  },
+  "CDS-Instructional-Faculty-and-Class-Size.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Instructional-Faculty-and-Class-Size.pdf",
+    "retrieved": "Tue Dec 22 19:24:00 2026",
+    "md5": "5b54ec7672557bb081d93544a5cdad9a",
+    "removed": true
+  },
+  "CDS-Degrees-Conferred.pdf": {
+    "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Degrees-Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:24:01 2026",
+    "md5": "96ab721c38de5a4a38e4b0b6b9dc0c7d",
+    "removed": true
+  }
+}

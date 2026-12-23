@@ -1,0 +1,50 @@
+{
+  "cds2025.pdf": {
+    "url": "https://www.cpp.edu/data/documents/common-data-sets/cds2025.pdf",
+    "retrieved": "Tue Dec 22 19:24:43 2026",
+    "md5": "bd8d787687b762743192153f0f58bd29",
+    "removed": false
+  },
+  "cds2024.pdf": {
+    "url": "https://www.cpp.edu/data/documents/common-data-sets/cds2024.pdf",
+    "retrieved": "Tue Dec 22 19:24:44 2026",
+    "md5": "1374115b062d1d16d532a4732dcad8eb",
+    "removed": false
+  },
+  "cds2023.pdf": {
+    "url": "https://www.cpp.edu/data/documents/common-data-sets/cds2023.pdf",
+    "retrieved": "Tue Dec 22 19:24:45 2026",
+    "md5": "f18f2d8e61970cb4b0a829581b27c108",
+    "removed": false
+  },
+  "cds2022.pdf": {
+    "url": "https://www.cpp.edu/data/documents/common-data-sets/cds2022.pdf",
+    "retrieved": "Tue Dec 22 19:24:46 2026",
+    "md5": "48162f2c84fcaa728d0b1a78efa36679",
+    "removed": false
+  },
+  "cds2021.pdf": {
+    "url": "https://www.cpp.edu/data/documents/common-data-sets/cds2021.pdf",
+    "retrieved": "Tue Dec 22 19:24:47 2026",
+    "md5": "0e1cb40861785cdcef66e8a53b33cc2a",
+    "removed": false
+  },
+  "cds2020.pdf": {
+    "url": "https://www.cpp.edu/data/documents/common-data-sets/cds2020.pdf",
+    "retrieved": "Tue Dec 22 19:24:48 2026",
+    "md5": "b2a7af09484db9cbb3657e73b54bd005",
+    "removed": false
+  },
+  "cds2019.pdf": {
+    "url": "https://www.cpp.edu/data/documents/common-data-sets/cds2019.pdf",
+    "retrieved": "Tue Dec 22 19:24:49 2026",
+    "md5": "505417aa891de077d46c0a30a7c35607",
+    "removed": false
+  },
+  "cds2018.pdf": {
+    "url": "https://www.cpp.edu/data/documents/common-data-sets/cds2018.pdf",
+    "retrieved": "Tue Dec 22 19:24:50 2026",
+    "md5": "52b3739e1c96025bbfe59bc14a9b437d",
+    "removed": false
+  }
+}

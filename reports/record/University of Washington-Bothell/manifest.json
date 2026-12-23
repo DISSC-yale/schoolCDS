@@ -1,0 +1,38 @@
+{
+  "cds_2025-2026_bothell.pdf": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2025-2026_bothell.pdf",
+    "retrieved": "Tue Dec 22 19:36:40 2026",
+    "md5": "c282f585d15b9a4bc0e392b030992c89",
+    "removed": false
+  },
+  "cds_2024-2025_bothell.pdf": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2024-2025_bothell.pdf",
+    "retrieved": "Tue Dec 22 19:36:48 2026",
+    "md5": "368a13507d1a9a934c2fcb24c73c5696",
+    "removed": false
+  },
+  "cds_bothell_2023_2024.xlsx": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_bothell_2023_2024.xlsx",
+    "retrieved": "Tue Dec 22 19:36:50 2026",
+    "md5": "e58fae31206917d7a47b76b257cfac2e",
+    "removed": false
+  },
+  "cds_2022-2023_bothell.xlsx": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2022-2023_bothell.xlsx",
+    "retrieved": "Tue Dec 22 19:36:59 2026",
+    "md5": "4cbcd225438093572bfec22ec78fe67f",
+    "removed": false
+  },
+  "cds_2021-2022_bothell.xlsx": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2021-2022_bothell.xlsx",
+    "retrieved": "Tue Dec 22 19:37:04 2026",
+    "md5": "b7f5aecb8b3d4cb991c18adb08129cdb",
+    "removed": false
+  },
+  "cds_2020-2021_bothell.xlsx": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2020-2021_bothell.xlsx",
+    "retrieved": "Tue Dec 22 19:37:07 2026",
+    "md5": "048b528d5eb1197ccb4fd875092c273e",
+    "removed": false
+  }
+}

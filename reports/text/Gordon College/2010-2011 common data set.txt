@@ -1,0 +1,1002 @@
+2010-2011 COMMON DATA SET
+TABLE OF CONTENTS
+
+CLICK HERE                  General Information
+
+CLICK HERE                  Enrollment and Persistence
+
+CLICK HERE                  First-Time, First Year (Freshman) Admission
+
+CLICK HERE                  Transfer Admission
+
+CLICK HERE                  Academic Offerings and Policy
+
+CLICK HERE                  Student Life
+
+CLICK HERE                  Annual Expenses
+
+CLICK HERE                  Financial Aid
+
+CLICK HERE                  Instructional Faculty and Class Size
+
+CLICK HERE                  Degrees Confirred
+
+CLICK HERE                  CDS Definitions
+
+
+                            SUMMARY OF SIGNIFICANT CHANGES TO THE Common Data Set FOR 2010-2011
+
+                            The items listed below are shaded in yellow throughout the spreadsheet's worksheets.
+
+                            CHANGED ITEMS
+B2                          Enrollment by Racial/Ethnic Category reflects new reporting standards
+G                           Added survey question to collect the URL of school's Net Price Calculator
+G4                          Tuition & fees vary by instructional program changed to a Yes/No response
+G4                          Added percent of undergraduates who pay more than the tuition and fees reported in G1
+H12                         Removed FFELP categories
+J                           CIP category 27 updated to reflect mathematics and statistics
+J                           CIP category 28 & 29 now includes Military science and military technologies
+J                           CIP category 43 is now Homeland Security, law enforcement, firefighting, and protective services
+A. General Information                                                                                                                                                                                                    BACK TO TABLE OF CONTENTS
+
+A0                       RESPONDENT INFORMATION (Not for Publication)
+                         Name:                                                                                                      Cherish Brunet                             Cherish Brunet
+                         Title:                                                                                                     Survey Coordinator
+                         Office:                                                                                                    Strategic Project Management and the Web   Strategic Project Management and the Web
+                         Mailing Address:                                                                                           255 Grapevine Road
+                         City/State/Zip/Country:                                                                                    Wenham, MA 01984
+                         Phone:                                                                                                     978.867.4610                               978-867-4610
+                         Fax:                                                                                                       978.867.4682
+                         E-mail Address:                                                                                            cherish.brunet@gordon.edu
+                         Are your responses to the CDS posted for reference on your institution's Web site?
+                         Yes                                                                                                        X
+                         No
+                         If yes, please provide the URL of the corresponding Web page:
+                                                                                                                                    www.gordon.edu/stats
+
+A0A                      We invite you to indicate if there are items on the CDS for which you cannot use the requested analytic convention, cannot provide data for the cohort requested, whose methodology is unclear, or about which you have questions or comments in general. This information will not be published but will help the publishers further refine CDS items.
+
+
+A1                       ADRESS INFORMATION
+                         Name of College/University:                                                                                Gordon College
+                         Mailing Address:                                                                                           255 Grapevine Road
+                         City/State/Zip/Country:                                                                                    Wenham, MA 01984
+                         Street Address (if different):
+                         City/State/Zip/Country:
+                         Main Phone Number:                                                                                         978-927-2300
+                         WWW Home Page Address:                                                                                     www.gordon.edu
+                         Admissions Phone Number:                                                                                   978-867-4218
+                         Admissions Toll-Free Phone Number:                                                                         866-464-6736
+                         Admissions Office Mailing Address:                                                                         255 Grapevine Road
+                         City/State/Zip/Country:                                                                                    Wenham, MA 01984
+                         Admissions Fax Number:                                                                                     978-867-4682
+                         Admissions E-mail Address:                                                                                 admissions@gordon.edu
+                         If there is a separate URL for your school’s online application, please specify:                         www.gordon.edu/apply
+                         If you have a mailing address other than the above to which applications should be sent, please provide:
+
+A2                       SOURCE OF INSTITUTIONAL CONTROL (Check only one):
+                         Public
+                         Private (nonprofit)                                                                                        X
+                         Proprietary
+
+A3                       CLASSIFY YOUR UNDERGRADUATE INSTITUTION:
+                         Coeducational college                                                                                      X
+                         Men's college
+                         Women's college
+
+A4                       ACADEMIC YEAR CALENDAR
+                         Semester                                                                                                   X
+                         Quarter
+                         Trimester
+                         4-1-4
+                         Continuous
+                         Differs by program (describe):
+
+                         Other (describe):
+
+
+A5                       DEGREES OFFERED BY YOUR INSTITUTION:
+                         Certificate
+                         Diploma
+                         Associate
+                         Transfer Associate
+                         Terminal Associate
+                         Bachelor's                                                                                                 X
+                         Postbachelor's certificate
+                         Master's                                                                                                   X
+                         Post-master's certificate
+                         Doctoral degree research/scholarship
+                         Doctoral degree – professional practice
+                         Doctoral degree -- other
+B. ENROLLMENT AND PERSISTENCE                                                                                                                                                                                                                                                                                                                    BACK TO TABLE OF CONTENTS
+
+B1                              INSTITUTIONAL ENROLLMENT
+                                Institutional Enrollment - Men and Women Provide numbers of students for each of the following categories as of the institution's official fall reporting date or as of October 15, 2010. Note: Report students formerly designated as “first professional” in the graduate cells.
+                                                                                                                                                                 FULL-TIME                                          PART-TIME
+                                                                                                                                                                 Men         Women                                  Men                                                             Women
+                                Undergraduates
+                                Degree-seeking, first-time freshmen                                                                                              137         211                                    2                                                               0
+                                Other first-year, degree-seeking                                                                                                 28          31                                     0                                                               0
+                                All other degree-seeking                                                                                                         401         649                                    13                                                              24
+                                Total degree-seeking                                                                                                             566         891                                    15                                                              24
+                                All other undergraduates enrolled in credit courses                                                                              5           20                                     1                                                               2
+                                Total undergraduates                                                                                                             571         911                                    16                                                              26
+                                Graduate
+                                Degree-seeking, first-time                                                                                                       2           4                                      0                                                               1
+                                All other degree-seeking                                                                                                         3           6                                      6                                                               62
+                                All other graduates enrolled in credit courses                                                                                   0           0                                      1                                                               0
+                                Total graduate                                                                                                                   5           10                                     7                                                               63
+                                Total all undergraduates                                                                                                                                                                                                                            1524
+                                Total all graduate                                                                                                                                                                                                                                  85
+                                GRAND TOTAL ALL STUDENTS                                                                                                                                                                                                                            1609
+
+B2                              ENROLLMENT BY RACIAL/ETHNIC CATEGORY
+                                Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the following categories as of the institution's official fall reporting date or as of October 15, 2010. Include international students only in the category "Nonresident aliens." Complete the "Total Undergraduates" column only if you cannot provide data for the first two columns. Report as your institution reports to IPEDS: persons who are Hispanic should be reported only on the Hispanic line, not under any race, and persons who are non-Hispanic multi-racial should be reported only under "Two or more races."
+                                                                                                                                                                             Degree-Seeking First-Time First Year   Degree-Seeking Undergraduates (include first-time first-year)   Total Undergraduates (both degree- and non-degree-seeking)
+                                Nonresident aliens                                                                                                                           18                                     57                                                              57
+                                Hispanic                                                                                                                                     12                                     54                                                              54
+                                Black or African American, non-Hispanic                                                                                                      8                                      34                                                              34
+                                White, non-Hispanic                                                                                                                          253                                    1224                                                            1229
+                                American Indian or Alaska Native, non-Hispanic                                                                                               0                                      0                                                               0
+                                Asian, non-Hispanic                                                                                                                          13                                     35                                                              35
+                                Native Hawaiian or other Pacific Islander, non-Hispanic                                                                                      0                                      0                                                               0
+                                Two or more races, non-Hispanic                                                                                                              11                                     53                                                              53
+                                Race and/or ethnicity unknown                                                                                                                35                                     39                                                              62
+                                TOTAL                                                                                                                                        350                                    1496                                                            1524
+
+B3                              PERSISTENCE
+                                Number of degrees awarded from July 1, 2009 to June 30, 2010
+                                Certificate/diploma
+                                Associate degrees
+                                Bachelor's degrees                                                                                                               346
+                                Postbachelor's certificates
+                                Master's degrees                                                                                                                 47
+                                Post-Master's certificates
+                                Doctoral degrees – research/scholarship
+                                Doctoral degrees – professional practice
+                                Doctoral degrees – other
+
+                                GRADUATION RATES
+                                The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection System's Graduation Rate Survey (GRS). For complete instructions and definitions of data elements, see the IPEDS GRS instructions and glossary on the 2010 Web-based survey.
+
+                                FOR BACHELOR'S OR EQUIVALENT PROGRAMS
+
+                                Please provide data for the Fall 2004 cohort if available. If Fall 2004 cohort data are not available, provide data for the Fall 2003 cohort.
+
+                                Fall 2004 Cohort
+                                Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate students who entered in Fall 2004. Include in the cohort those who entered your institution during the summer term preceding Fall 2004.
+
+B4                              Initial 2004 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking undergraduate students; total all students:                                                                                                                      402
+
+B5                              Of the initial 2004 cohort, how many did not persist and did not graduate for the following reasons: death, permanent disability, service in the armed forces, foreign aid service of the federal government, or official church missions; total allowable exclusions:                                                                                                                      NA
+
+B6                              Final 2004 cohort, after adjusting for allowable exclusions: (subtract question B5 from question B4)                                                                                                                                                402
+
+B8                              Of the initial 2004 cohort, how many completed the program in more than four years but in five years or less (after August 31, 2008 and by August 31, 2009):                                                                                                                      45
+
+B10                             Total graduating within six years (sum of questions B7, B8, and B9):                                                                                                                                                                                287
+
+B11                             Six-year graduation rate for 2004 cohort (question B10 divivded by question B6)                                                                                                                                                                     0.71
+
+                                Fall 2003 Cohort
+                                Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate students who entered in Fall 2003. Include in the cohort those who entered your institution during the summer term preceding Fall 2003.
+
+B4                              Initial 2003 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking undergraduate students; total all students:                                                                                                                      427
+
+B5                              Of the initial 2003 cohort, how many did not persist and did not graduate for the following reasons: death, permanent disability, service in the armed forces, foreign aid service of the federal government, or official church missions; total allowable exclusions:                                                                                                                      3
+
+B6                              Final 2003 cohort, after adjusting for allowable exclusions: (subtract question B5 from question B4)                                                                                                                                                424
+
+B7                              Of the initial 2003 cohort, how many completed the program in four years or less (by August 31, 2007):                                                                                                                                              260
+
+B8                              Of the initial 2003 cohort, how many completed the program in more than four years but in five years or less (after August 31, 2007 and by August 31, 2008):                                                                                                                      38
+
+B9                              Of the initial 2003 cohort, how many completed the program in more than five years but in six years or less (after August 31, 2008 and by August 31, 2009):                                                                                                                      10
+
+B10                             Total graduating within six years (sum of questions B7, B8, and B9):                                                                                                                                                                                308
+
+B11                             Six-year graduation rate for 2003 cohort (question B10 divided by question B6):                                                                                                                                                                     0.73
+
+                                FOR TWO-YEAR INSTITUTIONS
+
+                                2007 Cohort
+                                Please provide data for the 2007 cohort if available. If 2007 cohort data are not available, provide data for the 2006 cohort.
+
+B12                             Initial 2007 cohort, total of first-time, full-time degree/certificate-seeking students:
+
+B13                             Of the initial 2007 cohort, how many did not persist and did not graduate for the following reasons: death, permanent disability, service in the armed forces, foreign aid service of the federal government, or official church missions; total allowable exclusions:
+
+B14                             Final 2007 cohort, after adjusting for allowable exclusions (Subtract question B13 from question B12):                                                                                                                                              0
+
+B15                             Completers of programs of less than two years duration (total):
+
+B16                             Completers of programs of less than two years within 150 percent of normal time:
+
+B17                             Completers of programs of at least two but less than four years (total):
+
+B18                             Completers of programs of at least two but less than four-years within 150 percent of normal time:
+
+B19                             Total transfers-out (within three years) to other institutions:
+
+B20                             Total transfers to two-year institutions:
+
+B21                             Total transfers to four-year institutions:
+
+                                2006 Cohort
+B12                             Initial 2006 cohort, total of first-time, full-time degree/certificate-seeking students:
+
+B13                             Of the initial 2006 cohort, how many did not persist and did not graduate for the following reasons: death, permanent disability, service in the armed forces, foreign aid service of the federal government, or official church missions; total allowable exclusions:
+
+B14                             Final 2006 cohort, after adjusting for allowable exclusions (Subtract question B13 from question B12):                                                                                                                                              0
+
+B15                             Completers of programs of less than two years duration (total):
+
+B16                             Completers of programs of less than two years within 150 percent of normal time:
+
+B17                             Completers of programs of at least two but less than four years (total):
+
+B18                             Completers of programs of at least two but less than four-years within 150 percent of normal time:
+
+B19                             Total transfers-out (within three years) to other institutions:
+
+B20                             Total transfers to two-year institutions:
+
+B21                             Total transfers to four-year institutions:
+
+                                RETENTION RATES
+                                Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate students who entered in Fall 2009 (or the preceding summer term). The initial cohort may be adjusted for students who departed for the following reasons: death, permanent disability, service in the armed forces, foreign aid service of the federal government or official church missions. No other adjustments to the initial cohort should be made.
+
+B22                             For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate students who entered your institution as freshmen in Fall 2009 (or the preceding summer term), what percentage was enrolled at your institution as of the date your institution calculates its official enrollment in Fall 2010?                                                                                                                      0.81
+C. FIRST-TIME, FIRST-YEAR (FRESHMAN) ADMISSION                                                                                                                                                                                                                                                       BACK TO TABLE OF CONTENTS
+
+C1                                               Applications
+                                                 First-time, first-year, (freshmen) students: Provide the number of degree-seeking, first-time, first-year students who applied, were admitted, and enrolled (full- or part-time) in Fall 2010. Include early decision, early action, and students who began studies during summer in this cohort. Applicants should include only those students who fulfilled the requirements for consideration for admission (i.e., who completed actionable applications) and who have been notified of one of the following actions: admission, nonadmission, placement on waiting list, or application withdrawn (by applicant or institution). Admitted applicants should include wait-listed students who were subsequently offered admission.
+                                                 Total first-time, first-year (freshman) men who applied                                                                                                                                550
+                                                 Total first-time, first-year (freshman) women who applied                                                                                                                              1050
+                                                 Total first-time, first-year (freshman) men who were admitted                                                                                                                          376
+                                                 Total first-time, first-year (freshman) women who were admitted                                                                                                                        743
+                                                 Total full-time, first-time, first-year (freshman) men who enrolled                                                                                                                    137
+                                                 Total part-time, first-time, first-year (freshman) men who enrolled                                                                                                                    2
+                                                 Total full-time, first-time, first-year (freshman) women who enrolled                                                                                                                  211
+                                                 Total part-time, first-time, first-year (freshman) women who enrolled                                                                                                                  0
+
+C2                                               Freshman wait-listed students (students who met admission requirements but whose final admission was contingent on space availability)
+                                                                                                                                                                                                                                        Yes                                  No
+                                                 Do you have a policy of placing students on a waiting list?                                                                                                                            X
+                                                 If yes, please answer the questions below for Fall 2010 admissions:
+                                                 Number of qualified applicants offereda placed on waiting list                                                                                                                         30
+                                                 Number accepting a place on the waiting list                                                                                                                                           30
+                                                 Number of wait-listed students admitted                                                                                                                                                25
+                                                 Is your waiting list ranked?                                                                                                                                                                                                X
+                                                 If yes, do you release that information to students?
+                                                 Do you release that information to school counselors?
+
+                                                 Admission Requirements
+C3                                               High school completion requirement
+                                                 High school diploma is required and GED is accepted                                                                                                     X
+                                                 High school diploma is required and GED is not accepted
+                                                 High school diploma or equivalent is not required
+
+C4                                               Does your institution require or recommend a general college-preparatory program for degree-seeking students?
+                                                 Require                                                                                                                                                 X
+                                                 Recommend
+                                                 Neither require nor recommend
+
+C5                                               Distribution of high school units required and/or recommended. Specify the distribution of academic high school course units required and/or recommended of all or most degree-seeking students using Carnegie units (one unit equals one year of study or its equivalent). If you use a different system for calculating units, please convert.
+
+                                                                                                                                                                            Units Required               Units Recommended
+                                                 Total academic units
+                                                 English                                                                                                                    4                            4
+                                                 Mathematics                                                                                                                2                            3
+                                                 Science                                                                                                                    2                            3
+                                                 Of these, units that must be lab                                                                                           1                            1
+                                                 Foreign language                                                                                                           2                            4
+                                                 Social studies                                                                                                             2                            2
+                                                 History
+                                                 Academic electives                                                                                                         5                            5
+                                                 Computer Science
+                                                 Visual/Performing Arts
+                                                 Other (specify)
+
+                                                 Basis for Selection
+C6                                               Do you have an open admission policy, under which virtually all secondary school graduates or students with GED equivalency diplomas are admitted without regard to academic record, test scores, or other qualifications?                                                                                                    NO
+                                                 If so, check which applies:
+                                                 Open admission policy as described above for all students
+                                                 Open admission policy as described above for most students, but--
+                                                 selective admission for out-of-state students
+                                                 selective admission to some programs
+                                                 other (explain)
+
+C7                                               Relative importance of each of the following academic and nonacademic factors in first-time, first-year, degree-seeking (freshman) admission decisions.
+                                                                                                                                                                            Very Important               Important                      Considered                           Not Considered
+                                                 Academic
+                                                 Rigor of secondary school record                                                                                           X
+                                                 Class rank                                                                                                                                              X
+                                                 Academic GPA                                                                                                               X
+                                                 Standardized test scores                                                                                                   X
+                                                 Application Essay                                                                                                          X
+                                                 Recommendation(s)                                                                                                          X
+                                                 Nonacademic
+                                                 Interview                                                                                                                  X
+                                                 Extracurricular activities                                                                                                 X
+                                                 Talent/ability                                                                                                                                          X
+                                                 Character/personal qualities                                                                                               X
+                                                 First generation                                                                                                                                                                                                            X
+                                                 Alumni/ae relation                                                                                                                                                                                                          X
+                                                 Geographical residence                                                                                                                                                                                                      X
+                                                 State residency                                                                                                                                                                                                             X
+                                                 Religious affiliation/commitment                                                                                           X
+                                                 Racial/ethnic status                                                                                                                                                                                                        X
+                                                 Volunteer work                                                                                                                                          X
+                                                 Work experience                                                                                                                                                                        X
+                                                 Level of applicant’s interest                                                                                                                                                                                             X
+
+                                                 SAT and ACT Policies
+C8                                               Entrance exams
+
+C8A                                                                                                                                                                                                                                     Yes                                  No
+                                                 Does your institution make use of SAT, ACT, or SAT Subject Test scores in admission decisions for first-time, first-year, degree-seeking applicants?                                                               X
+                                                 If yes, place check marks in the appropriate boxes below to reflect your institution’s policies for use in admission for Fall 2012.
+                                                                                                                                                                            ADMISSION
+                                                                                                                                                                            Require                      Recommend                      Require for Some                     Consider if Submitted   Not Used
+                                                 SAT or ACT                                                                                                                 X
+                                                 ACT only
+                                                 SAT only
+                                                 SAT and SAT Subject Tests or ACT
+                                                 SAT Subject Tests only                                                                                                                                                                                                      X
+
+C8B                                              If your institution will make use of the ACT in admission decisions for first-time, first-year, degree-seeking applicants for Fall 2012, please indicate which ONE of the following applies: (regardless of whether the writing score will be used in the admissions process):
+                                                 ACT with Writing Component required                                                                                                                                                    X
+                                                 ACT with Writing component recommended
+                                                 ACT with or without Writing component accepted
+
+C8C                                              Please indicate how your institution will use the SAT or ACT writing component; check all that apply:
+                                                                                                                                                                            SAT essay                    ACT essay
+                                                 For admission
+                                                 For placement
+                                                 For advising
+                                                 In place of an application essay
+                                                 As a validity check on the application essay
+                                                 No college policy as of now                                                                                                x                            x
+                                                 Not using essay component                                                                                                  x                            x
+
+C8D                                              In addition, does your institution use applicants' test scores for academic advising?                                                                                                  Yes
+
+C8E                                              Latest date by which SAT or ACT scores must be received for fall-term admission                                                                                                        04/01
+                                                 Latest date by which SAT Subject Test scores must be received for fall-term admission                                                                                                  04/01
+
+C8F                                              If necessary, use this space to clarify your test policies (e.g., if tests are recommended for some students, or if tests are not required of some students):
+
+C8G                                              Please indicate which tests your institution uses for placement (e.g., state tests):
+                                                 SAT
+                                                 ACT
+                                                 SAT Subject Tests                                                                                                          X
+                                                 AP                                                                                                                         X
+                                                 CLEP
+                                                 Institutional Exam                                                                                                         X                            (Foreign Language)
+                                                 State Exam (specify):
+
+                                                 Freshman Profile
+                                                 Provide percentages for ALL enrolled, degree-seeking, full-time and part-time, first-time, first-year (freshman)students enrolled in Fall 2010, including students who began studies during summer, international students/nonresident aliens, and students admitted under special arrangements.
+
+C9                                               Percent and number of first-time, first-year (freshman) students enrolled in Fall 2010 who submitted national standardized (SAT/ACT) test scores. Include information for ALL enrolled, degree-seeking, first-time, first-year (freshman) students who submitted test scores. Do not include partial test scores (e.g., mathematics scores but not critical reading for a category of students) or combine other standardized test results (such as TOEFL) in this item. Do not convert SAT scores to ACT scores and vice versa. The 25th percentile is the score that 25 percent scored at or below; the 75th percentile score is the one that 25 percent scored at or above.
+                                                 Percent submitting SAT scores                                                                                              0.87                         Number submitting SAT scores                                        302
+                                                 Percent submitting ACT scores                                                                                              0.22                         Number submitting ACT scores                                        77
+
+                                                                                                                                                                            25th Percentile              75th Percentile
+                                                 SAT Critical Reading                                                                                                       530                          650
+                                                 SAT Math                                                                                                                   510                          620
+                                                 SAT Writing                                                                                                                530                          640
+                                                 SAT Essay
+                                                 ACT Composite                                                                                                              24                           30
+                                                 ACT Math                                                                                                                   23                           30
+                                                 ACT English                                                                                                                24                           31
+                                                 ACT Writing                                                                                                                23                           29
+
+                                                 Percent of first-time, first-year (freshman) students with scores in each range:
+                                                                                                                                                                            SAT Critical Reading         SAT Math                       SAT Writing
+                                                 700-800                                                                                                                    0.11                         0.05                           0.08
+                                                 600-699                                                                                                                    0.34                         0.31                           0.36
+                                                 500-599                                                                                                                    0.41                         0.48                           0.44
+                                                 400-499                                                                                                                    0.14                         0.16                           0.12
+                                                 300-399                                                                                                                    0                            0                              0
+                                                 200-299                                                                                                                    0                            0                              0
+                                                 Totals should = 100%                                                                                                       1                            1                              1
+                                                                                                                                                                            ACT Composite                ACT English                    ACT Math
+                                                 30-36                                                                                                                      0.33                         0.37                           0.3
+                                                 24-29                                                                                                                      0.47                         0.46                           0.45
+                                                 18-23                                                                                                                      0.15                         0.14                           0.15
+                                                 12-17                                                                                                                      0.05                         0.03                           0.1
+                                                 6-11                                                                                                                       0                            0                              0
+                                                 Below 6                                                                                                                    0                            0                              0
+                                                 Totals should = 100%                                                                                                       1                            1                              1
+
+C10                                              Percent of all degree-seeking, first-time, first-year (freshman) students who had high school class rank within each of the following ranges (report information for those students from whom you collected high school rank information).
+                                                 Percent in top tenth of high school graduating class                                                                                                                                   0.34
+                                                 Percent in top quarter of high school graduating class                                                                                                                                 0.61
+                                                 Percent in top half of high school graduating class                                                                                                                                    0.88
+                                                 Percent in bottom half of high school graduating class                                                                                                                                 0.12
+                                                 Percent in bottom quarter of high school graduating class                                                                                                                              0.02
+                                                 Percent of total first-time, first-year (freshmen) students who submitted high school class rank:                                                                                      0.46
+
+C11                                              Percentage of all enrolled, degree-seeking, first-time, first-year (freshman) students who had high school grade-point averages within each of the following ranges (using 4.0 scale). Report information only for those students from whom you collected high school GPA.
+                                                 Percent who had GPA of 3.75 and higher                                                                                                                  0.43
+                                                 Percent who had GPA between 3.50 and 3.74                                                                                                               0.2
+                                                 Percent who had GPA between 3.25 and 3.49                                                                                                               0.12
+                                                 Percent who had GPA between 3.00 and 3.24                                                                                                               0.12
+                                                 Percent who had GPA between 2.50 and 2.99                                                                                                               0.11
+                                                 Percent who had GPA between 2.0 and 2.49                                                                                                                0.02
+                                                 Percent who had GPA between 1.0 and 1.99                                                                                                                0
+                                                 Percent who had GPA below 1.0                                                                                                                           0
+                                                 Totals should = 100%                                                                                                                                    1
+
+C12                                              Average high school GPA of all degree-seeking, first-time, first-year (freshman) students who submitted GPA:                                                                           3.6
+                                                 Percent of total first-time, first-year (freshman) students who submitted high school GPA:                                                                                             0.9
+
+                                                 Admission Policies
+C13                                              Application Fee
+                                                                                                                                                                            Yes                          No
+                                                 Does your institution have an application fee?                                                                             X
+                                                 Amount of application fee:                                                                                                 50
+                                                                                                                                                                            Yes                          No
+                                                 Can it be waived for applicants with financial need?                                                                       X
+
+                                                 If you have an application fee and an on-line application option, please indicate policy for students who apply on-line:
+                                                 Same fee:                                                                                                                  X
+                                                 Free:
+                                                 Reduced:
+
+                                                                                                                                                                            Yes                          No
+                                                 Can on-line application fee be waived for applicants with financial need?                                                  X
+
+C14                                              Application closing date
+                                                                                                                                                                            Yes                          No
+                                                 Does your institution have an application closing date?                                                                                                 X
+                                                 Application closing date (fall):
+                                                 Priority date:                                                                                                             40238
+
+C15                                                                                                                                                                                                                                     Yes                                  No
+                                                 Are first-time, first-year students accepted for terms other than the fall?                                                                                                            X
+
+C16                                              Notification to applicants of admission decision sent (fill in one only)
+                                                 On a rolling basis beginning (date):                                                                                       40452
+                                                 By (date):
+                                                 Other:
+
+C17                                              Reply policy for admitted applicants (fill in one only)
+                                                 Must reply by (date):
+                                                 No set date:
+                                                 Must reply by May 1 or within _____ weeks if notified thereafter                                                           X - 2 weeks
+                                                 Other:
+
+                                                 Deadline for housing deposit (MM/DD):                                                                                      40299
+                                                 Amount of housing deposit:                                                                                                 $250
+                                                 Refundable if student does not enroll?
+                                                 Yes, in full
+                                                 Yes, in part
+                                                 No                                                                                                                         X
+
+C18                                              Deferred admission
+                                                                                                                                                                                                                                        Yes                                  No
+                                                 Does your institution allow students to postpone enrollment after admission?                                                                                                           X
+                                                 If yes, maximum period of postponement:                                                                                                                 2 semesters
+
+C19                                              Early admission of high school students
+                                                                                                                                                                                                                                        Yes                                  No
+                                                 Does your institution allow high school students to enroll as full-time, first-time, first-year (freshman) students one year or more before high school graduation?                                                               X
+
+C20                                              Common Application                                                                                                         Question removed from CDS.                                  (Initiated during 2006-2007 cycle)
+
+                                                 Early Decision and Early Action Plans
+C21                                              Early Decision
+                                                                                                                                                                                                                                        Yes                                  No
+                                                 Does your institution offer an early decision plan (an admission plan that permits students to apply and be notified of an admission decision well in advance of the regular notification date and that asks students to commit to attending if accepted) for first-time, first-year (freshman) applicants for fall enrollment?                                                               X
+                                                 If “yes,” please complete the following:
+                                                 First or only early decision plan closing date                                                                                                                                         40497
+                                                 First or only early decision plan notification date                                                                                                                                    40513
+                                                 Other early decision plan closing date
+                                                 Other early decision plan notification date
+                                                 For the Fall 2010 entering class:
+                                                 Number of early decision applications received by your institution                                                                                                                     101
+                                                 Number of applicants admitted under early decision plan                                                                                                                                46
+                                                 Please provide significant details about your early decision plan:
+
+C22                                              Early action
+                                                                                                                                                                                                                                        Yes                                  No
+                                                 Do you have a nonbinding early action plan whereby students are notified of an admission decision well in advance of the regular notification date but do not have to commit to attending your college?                                                               X
+                                                 If “yes,” please complete the following:
+                                                 Early action closing date                                                                                                                                                              40513
+                                                 Early action notification date                                                                                                                                                         40179
+
+                                                                                                                                                                                                                                        Yes                                  No
+                                                 Is your early action plan a “restrictive” plan under which you limit students from applying to other early plans?                                                                                                       X
+D. TRANSFER ADMISSION                                                                                                                                                                                                                                    BACK TO TABLE OF CONTENTS
+
+                        Fall Applicants
+D1                                                                                                                                                                                          Yes                   No
+                        Does your institution enroll transfer students? (If no, please skip to Section E)                                                                                   X
+                        If yes, may transfer students earn advanced standing credit by transferring credits earned from course work completed at other colleges/universities?                                           X
+
+D2                      Provide the number of students who applied, were admitted, and enrolled as degree-seeking transfer students in Fall 2010.
+                                                                                                                                                    Applicants        Admitted Applicants   Enrolled Applicants
+                        Men                                                                                                                         62                45                    29
+                        Women                                                                                                                       90                63                    30
+                        Total                                                                                                                       152               108                   59
+
+                        Application for Admission
+D3                      Indicate terms for which transfers may enroll:
+                        Fall                                                                                                                        X
+                        Winter
+                        Spring                                                                                                                      X
+                        Summer
+
+D4                                                                                                                                                                                          Yes                   No
+                        Must a transfer applicant have a minimum number of credits completed or else must apply as an entering freshman?                                                    X
+                        If yes, what is the minimum number of credits and the unit of measure?                                                                                              32
+
+D5                      Indicate all items required of transfer students to apply for admission:
+                                                                                                                                                    Required of All   Recommended of All    Recommended of Some   Required of Some   Not Required
+                        High school transcript                                                                                                                                                                    X
+                        College transcript(s)                                                                                                       X
+                        Essay or personal statement                                                                                                 X
+                        Interview                                                                                                                   X
+                        Standardized test scores                                                                                                                                                                  X
+                        Statement of good standing from prior institution(s)                                                                        X
+
+D6                      If a minimum high school grade point average is required of transfer applicants, specify (on a 4.0 scale):
+
+D7                      If a minimum college grade point average is required of transfer applicants, specify (on a 4.0 scale):                                                              2
+
+D8                      List any other application requirements specific to transfer applicants:
+
+D9                      List application priority, closing, notification, and candidate reply dates for transfer students. If applications are reviewed on a continuous or rolling basis, place a check mark in the “Rolling admission” column.
+                                                                                                                                                    Priority Date     Closing Date          Notification Date     Reply Date         Rolling Admission
+                        Fall                                                                                                                        40238                                                         40299              Yes
+                        Winter
+                        Spring                                                                                                                                                                                                       Yes
+                        Summer
+
+D10                                                                                                                                                                                         Yes                   No
+                        Does an open admission policy, if reported, apply to transfer students?                                                                                                                   X
+
+D11                     Describe additional requirements for transfer admission, if applicable:
+
+
+                        Transfer Credit Policies
+D12                     Report the lowest grade earned for any course that may be transferred for credit:                                                                                   C-
+
+D13                                                                                                                                                                                         Number                Unit Type
+                        Maximum number of credits or courses that may be transferred from a two-year institution:                                                                           60
+
+D14                                                                                                                                                                                         Number                Unit Type
+                        Maximum number of credits or courses that may be transferred from a four-year institution:                                                                          84
+
+D15                     Minimum number of credits that transfers must complete at your institution to earn an associate degree:                                                             NA
+
+D16                     Minimum number of credits that transfers must complete at your institution to earn a bachelor’s degree:                                                           32
+
+D17                     Describe other transfer credit policies: Courses normally must be from a regionally accredited college or university and be comparable to courses offered at Gordon College. Registrar’s Office evaluates transfer credit, but departments have final approval of application to degree requirements.
+E. ACADEMIC OFFERINGS AND POLICIES                                                                                                                                       BACK TO TABLE OF CONTENTS
+
+E1                                   Special study options: Identify those programs available at your institution. Refer to the glossary for definitions.
+                                     Accelerated program
+                                     Cooperative education program                                                                                               x
+                                     Cross-registration                                                                                                          x
+                                     Distance learning
+                                     Double major                                                                                                                x
+                                     Dual enrollment
+                                     English as a Second Language (ESL)
+                                     Exchange student program (domestic)                                                                                         x
+                                     External degree program
+                                     Honors Program                                                                                                              x
+                                     Independent study                                                                                                           x
+                                     Internships                                                                                                                 x
+                                     Liberal arts/career combination                                                                                             x
+                                     Student-designed major                                                                                                      x
+                                     Study abroad                                                                                                                x
+                                     Teacher certification program                                                                                               x
+                                     Weekend college
+                                     Other (specify):                                                                                                            x
+                                                                                                                                                                 Gordon-in-Boston Urban Semester; Gordon-in-France; Italian Semester in Orvieto, Italy; Oregon Extension; Outdoor Education Immersion Semester; LaVida Wilderness Expedition; Co-Op Programs: Arts, Business, Computer Science, Education, Engineering, Health Professions, Humanities, Natural Science, Social/Behavioral Science
+
+E2                                   This question has been removed from the Common Data Set.
+
+E3                                   Areas in which all or most students are required to complete some course work prior to graduation:
+                                     Arts/fine arts                                                                                                              x
+                                     Computer literacy
+                                     English (including composition)                                                                                             x
+                                     Foreign languages                                                                                                           x
+                                     History                                                                                                                     x
+                                     Humanities                                                                                                                  x
+                                     Mathematics
+                                     Philosophy                                                                                                                  x
+                                     Sciences (biological or physical)                                                                                           x
+                                     Social science                                                                                                              x
+                                     Other (describe):                                                                                                           x   Old Testament, New Testament and Theology courses; students take a first-year course The Great Conversation.  General education includes thematic areas of aesthetics, civic responsibility, natural world, human person, global understanding
+                                     Bible and Theology
+
+                                     Library Collections: The CDS Publishers will collect library data again when a new Academic Libraries Survey is in place.
+F. STUDENT LIFE                                                                                                                                                                                                                               BACK TO TABLE OF CONTENTS
+
+F1                Percentages of first-time, first-year (freshman) degree-seeking students and degree-seeking undergraduates enrolled in Fall 2010 who fit the following categories:
+                                                                                                                                                               First-time, first-year (freshman) students   Undergraduates
+                  Percent who are from out of state (exclude international/nonresident aliens from the numerator and denominator)                              0.68                                         0.68
+                  Percent of men who join fraternities                                                                                                         0                                            0
+                  Percent of women who join sororities                                                                                                         0                                            0
+                  Percent who live in college-owned, -operated, or -affiliated housing                                                                         0.99                                         0.86
+                  Percent who live off campus or commute                                                                                                       0.02                                         0.14
+                  Percent of students age 25 and older                                                                                                         0                                            0.02
+                  Average age of full-time students                                                                                                            18                                           20
+                  Average age of all students (full- and part-time)                                                                                            18                                           21
+
+F2                Activities offered Identify those programs available at your institution.
+                  Campus Ministries                                                                                                                Y
+                  Choral groups                                                                                                                    Y
+                  Concert band                                                                                                                     Y
+                  Dance                                                                                                                            Y
+                  Drama/theater                                                                                                                    Y
+                  International Student Organization                                                                                               Y
+                  Jazz band                                                                                                                        Y
+                  Literary magazine                                                                                                                Y
+                  Marching band
+                  Model UN                                                                                                                         Y
+                  Music ensembles                                                                                                                  Y
+                  Musical theater                                                                                                                  Y
+                  Opera                                                                                                                            Y
+                  Pep band
+                  Radio station
+                  Student government                                                                                                               Y
+                  Student newspaper                                                                                                                Y
+                  Student-run film society                                                                                                         Y
+                  Symphony orchestra                                                                                                               Y
+                  Television station
+                  Yearbook                                                                                                                         Y
+
+F3                ROTC (program offered in cooperation with Reserve Officers' Training Corps)
+                                                                                                                                                   On Campus   At Cooperating Institution                   Name of Cooperating Institution
+                  Army ROTC is offered:                                                                                                                        X                                            MIT
+                  Naval ROTC is offered:
+                  Air Force ROTC is offered:                                                                                                                   X                                            MIT
+
+F4                Housing: Check all types of college-owned, -operated, or -affiliated housing available for undergraduates at your institution.
+                  Coed dorms                                                                                                                       Y
+                  Men's dorms                                                                                                                      Y
+                  Women's dorms                                                                                                                    Y
+                  Apartments for married students                                                                                                  Y
+                  Apartments for single students                                                                                                   Y
+                  Special housing for disabled students                                                                                            Y
+                  Special housing for international students
+                  Fraternity/sorority housing
+                  Cooperative housing
+                  Theme housing
+                  Wellness housing
+                  Other housing options (specify):
+G. ANNUAL EXPENSES                                                                                                                                                                                                                                   BACK TO TABLE OF CONTENTS
+
+G0                     Please provide the URL of your institution’s net price calculator:
+
+                       Provide 2011-2012 academic year costs of attendance for the following categories that are applicable to your institution.
+
+                       Check here if your institution's 2011-2012 academic year costs of attendance are not available at this time and provide an approximate date (i.e., month/day) when your institution's final 2011-2012 academic year costs of attendance will be available: X
+
+G1                     Undergraduate full-time tuition, required fees, room and board List the typical tuition, required fees, and room and board for a full-time undergraduate student for the FULL 2011-2012 academic year (30 semester or 45 quarter hours for institutions that derive annual tuition by multiplying credit hour cost by number of credits). A full academic year refers to the period of time generally extending from September to June; usually equated to two semesters, two trimesters, three quarters, or the period covered by a four-one-four plan. Room and board is defined as double occupancy and 19 meals per week or the maximum meal plan. Required fees include only charges that all full-time students must pay that are not included in tuition (e.g., registration, health, or activity fees.) Do not include optional fees (e.g., parking, laboratory use).
+                                                                                                                                                   First-Year     Undergraduates
+                       PRIVATE INSTITUTIONS Tuition:                                                                                               29310          29310
+                       PUBLIC INSTITUTIONS Tuition: In-district
+                       PUBLIC INSTITUTIONS In-state (out-of-district):
+                       PUBLIC INSTITUTIONS Out-of-state:
+                       NONRESIDENT ALIENS Tuition:                                                                                                 29310          29310
+
+                       REQUIRED FEES:                                                                                                              1296           1296
+
+                       ROOM AND BOARD: (on-campus)                                                                                                 8434           8434
+                       ROOM ONLY: (on-campus)                                                                                                      5628           5628
+                       BOARD ONLY: (on-campus meal plan)                                                                                           2806           2806
+
+                       Comprehensive tuition and room and board fee (if your college cannot provide separate tuition and room and board fees):
+
+                       Other:
+
+
+G2                                                                                                                                                                Minimum                      Maximum
+                       Number of credits per term a student can take for the stated full-time tuition                                                             12                           18
+
+G3                                                                                                                                                                Yes                          No
+                       Do tuition and fees vary by year of study (e.g., sophomore, junior, senior)?                                                                                            X
+
+G4                                                                                                                                                                Yes                          No
+                       Do tuition and fees vary by undergraduate instructional program?                                                                                                        X
+                                                                                                                                                                  %
+                       If yes, what percentage of full-time undergraduates pay more than the tuition and fees reported in G1?
+
+G5                     Provide the estimated expenses for a typical full-time undergraduate student:
+                                                                                                                                                   Residents      Commuters (living at home)   Commuters (not living at home)
+                       Books and supplies                                                                                                          800            800                          800
+                       Room only                                                                                                                   5628
+                       Board only                                                                                                                  2806
+                       Room and board total  (if your college cannot provide separate room and board figures for commuters not living at home):
+                       Transportation                                                                                                              400            400                          400
+                       Other expenses                                                                                                              1000           1000                         1000
+
+G6                     Undergraduate per-credit-hour charges (tuition only)
+                       PRIVATE INSTITUTIONS:                                                                                                       1035
+                       PUBLIC INSTITUTIONS In-district:
+                       PUBLIC INSTITUTIONS In-state (out-of-district):
+                       PUBLIC INSTITUTIONS Out-of-state:
+                       NONRESIDENT ALIENS:                                                                                                         1035
+
+
+S-G. ANNUAL EXPENSES
+
+S-G1                                                                                                                                               FY09           FY10
+                       Value of Endowment assets (FY2009)                                                                                          20650372       22318648
+                       Instructional Expenditures (FY2009)                                                                                         16595867       16330916
+                       Research Expenditures (FY2009)                                                                                              114968         116000
+                       Public Service Expenditures (FY2009)                                                                                        1478321        696811
+                       Academic Support Expenditures (FY2009)                                                                                      2780303        2740909
+                       Student Services Expenditures (FY2009)                                                                                      8493055        8594491
+                       Institutional Support Expenditures (FY2009)                                                                                 8243462        7206562
+                       Auxiliary Enterprises Expenditures (FY2009)                                                                                 15017357       14950666
+                       Net Grant Aid to Students (FY2009)                                                                                          0              0
+                       Hospital Services Expenditures (FY2009)                                                                                     0              0
+                       Independent Operations Expenditures (FY2009)                                                                                0              0
+                       Other Expenses (FY2009)                                                                                                     0              0
+                       Total Expenses (FY2009)                                                                                                     52723333       50636355
+                       Average instructional expenditures per FTE student for the 2010 fiscal year:                                                10897          11480.43
+                       Total library operating expenditures for the 2010 fiscal year:                                                              830341         853196
+
+S-G2                   Faculty Salaries 2009-2010. Please report salaries for full-time instructional faculty, defined as full time faculty whose regular assignment is insruction. Include those on paid leave. Exclude administrative officers with titles such as dean, librarian, and registrar, even if they devote time to instruction. Exclude non-professorial rank faculty with title of instructor, lecturer or no-rank. Exclude faculty on unpaid leave, but include visitors who are temporarily replacing them. Full-time salaries other than 9- or 12- month should be converted to an academic year before inclusion. If you are not able to separate fringe benefits from salary, you may indicate the combined figure in the total expenditures column. Note: These definitions and the line references refer to those found in the annual AAUP survey of faculty compensation.
+                       Faculty by Contract Length                                                                                                  # of Faculty   Salary Expenditures          Fringe Benefit Expenditures      Total Expenditures
+                       Professor, 9-month
+                       Associate professor, 9-month
+                       Assistant professor, 9-month
+                       Professor, 12-month                                                                                                         46             3463674                      1103005                          4566679
+                       Associate professor, 12-month                                                                                               31             1990387                      713129                           2703516
+                       Assistant professor, 12-month                                                                                               23             1231224                      518658                           1749882
+H. FINANCIAL AID                                                                                                                                                                                                                                                                                                                                                                                                                          BACK TO TABLE OF CONTENTS
+
+                   Aid Awarded to Enrolled Undergraduates
+                   Enter total dollar amounts awarded to enrolled full-time and less than full-time degree-seeking undergraduates (using thesame cohort reported in CDS Question B1, “total degree-seeking” undergraduates) in the following categories. (Note: If the data being reported are final figures for the 2009-2010 academic year (see the next item below), use the 2009-2010 academic year's CDS Question B1 cohort.) Include aid awarded to international students (i.e., those not qualifying for federal aid). Aid that isnon-need-based but that was used to meet need should be reported in the need-based aid columns. (For a suggested order of precedence in assigning categories of aid to cover need, see the entry for “non-need-based scholarship or grant aid” on the last page of the definitions section.)
+
+H1                                                                                                                                                                                                                                                                                                      2010-2011 estimated                                            2009-2010 final
+                   Indicate the academic year for which data are reported for items H1, H2, H2A, and H6 below:                                                                                                                                                                                          X
+
+H3                 Which needs-analysis methodology does your institution use in awarding institutional aid?
+                   Federal methodology (FM)                                                                                                                                                                                                                             X
+                   Institutional methodology (IM)
+                   Both FM and IM
+
+H1                                                                                                                                                                                                                                                                                                      Need-based $ (Include non-need-based aid used to meet need.)   Non-need-based $ (Exclude non-need-based aid used to meet need.)
+                   Scholarships/Grants
+                   Federal                                                                                                                                                                                                                                                                              1711398                                                        4000
+                   State (i.e., all states, not only the state in which your institution is located)                                                                                                                                                                                                    325836
+                   Institutional: Endowed scholarships, annual gifts and tuition funded grants, awarded by the college, excluding athletic aid and tuition waivers (which are reported below).                                                                                                                                                                     10444058                                                       3979445
+                   Scholarships/grants from external sources (e.g., Kiwanis, National Merit) not awarded by the college                                                                                                                                                                                 1836501                                                        729151
+                   Total Scholarships/Grants                                                                                                                                                                                                                                                            14317793                                                       4712596
+                   Self-Help
+                   Student loans from all sources (excluding parent loans)                                                                                                                                                                                                                              8034149                                                        3362259
+                   Federal Work-Study                                                                                                                                                                                                                                                                   759642
+                   State and other (e.g., institutional) work-study/employment (Note: Excludes Federal Work-Study captured above.)
+                   Total Self-Help                                                                                                                                                                                                                                                                      8793791                                                        3362259
+                   Other
+                   Parent Loans                                                                                                                                                                                                                                                                         1473194                                                        1349026
+                   Tuition Waivers Reporting is optional. Report tuition waivers in this row if you choose to report them. Do not report tuition waivers elsewhere.
+                   Athletic Awards
+
+H2                 Number of Enrolled Students Awarded Aid: List the number of degree-seeking full-time and less-than-full-time undergraduates who applied for and were awarded financial aid from any source. Aid that is non-need-based but that was used to meet need should be counted as need-based aid. Numbers should reflect the cohort awarded the dollars reported in H1. Note: In the chart below, students may be counted in more than one row, and full-time freshmen should also be counted as full-time undergraduates.
+                                                                                                                                                                                                                                                                        First-time Full-time Freshmen   Full-time Undergraduate (Incl. Fresh.)                         Less Than Full-time Undergraduate
+                   a)                                                                                                                 Number of degree-seeking undergraduate students (CDS Item B1 if reporting on Fall 2010 cohort)                                    349                             1489                                                           28
+                   b)                                                                                                                 Number of students in line a who applied for need-based financial aid                                                             298                             1192                                                           15
+                   c)                                                                                                                 Number of students in line b who were determined to have financial need                                                           260                             1041                                                           14
+                   d)                                                                                                                 Number of students in line c who were awarded any financial aid                                                                   260                             1041                                                           14
+                   e)                                                                                                                 Number of students in line d who were awarded any need-based scholarship or grant aid                                             260                             1034                                                           14
+                   f)                                                                                                                 Number of students in line d who were awarded any need-based self-help aid                                                        225                             912                                                            12
+                   g)                                                                                                                 Number of students in line d who were awarded any non-need-based scholarship or grant aid                                         24                              96                                                             1
+                   h)                                                                                                                 Number of students in line d whose need was fully met (exclude PLUS loans, unsubsidized loans, and private alternative loans)     37                              145                                                            2
+                   i)                                                                                                                 On average, the percentage of need that was met of students who were awarded any need-based aid. Exclude any aid that was awarded in excess of need as well as any resources that were awarded to replace EFC (PLUS loans, unsubsidized loans, and private alternative loans)   0.68                            0.67                                                           0.54
+                   j)                                                                                                                 The average financial aid package of those in line d. Exclude any resources that were awarded to replace EFC (PLUS loans, unsubsidized loans, and private alternative loans)   18990                           18370                                                          10941
+                   k)                                                                                                                 Average need-based scholarship and grant award of those in line e                                                                 15218                           13765                                                          6047
+                   l)                                                                                                                 Average need-based self-help award (excluding PLUS loans, unsubsidized loans, and private alternative loans) of those in line f   4358                            5362                                                           5709
+                   m)                                                                                                                 Average need-based loan (excluding PLUS loans, unsubsidized loans, and private alternative loans) of those in line f who were awarded a need-based loan   3407                            4540                                                           4859
+
+H2A                Number of Enrolled Students Awarded Non-need-based Scholarships and Grants: List the number of degree-seeking full-time and less-than-full-time undergraduates who had no financial need and who were awarded institutional non-need-based scholarship or grant aid. Numbers should reflect the cohort awarded the dollars reported in H1. Note: In the chart below, students may be counted in more than one row, and full-time freshmen should also be counted as full-time undergraduates.
+                                                                                                                                                                                                                                                                        First-time Full-time Freshmen   Full-time Undergrad (Incl. Fresh.)                             Less Than Full-time Undergrad
+                   n)                                                                                                                 Number of students in line a who had no financial need and who were awarded institutional non-need-based scholarship or grant aid (exclude those who were awarded athletic awards and tuition benefits)   78                              355                                                            6
+                   o)                                                                                                                 Average dollar amount of institutional non-need-based scholarship and grant aid awarded to students in line n                     10786                           10018                                                          3439
+                   p)                                                                                                                 Number of students in line a who were awarded an institutional non-need-based athletic scholarship or grant
+                   q)                                                                                                                 Average dollar amount of institutional non-need-based athletic scholarships and grants awarded to students in line p
+
+H3                 Incorporated into H1 above.
+
+                                                                                                                                      Note: These are the graduates and loan types to include and exclude in order to fill out CDS H4, H4a, H5, and H5a.
+                                                                                                                                      Include: * 2010 undergraduate class who graduated between July 1, 2098 and June 30, 2010 who started at your institution as first- time students and received a bachelor's degree between July 1, 2009 and June 30, 2010. * only loans made to students who borrowed while enrolled at your institution. * co-signed loans.
+                                                                                                                                      Exclude: * those who transferred in. * money borrowed at other institutions.
+
+H4                 Provide the percentage of the class (defined above) who borrowed at any time through any loan programs (institutional, state, Federal Perkins, Federal Stafford Subsidized and Unsubsidized, private loans that were certified by your institution, etc.; exclude parent loans). Include both Federal Direct Student Loans and Federal Family Education Loans.                                                                                                                                                                                                                                    0.81
+
+H4a                Provide the percentage of the class (defined above) who borrowed at any time through federal loan programs--Federal Perkins, Federal Stafford Subsidized and Unsubsidized. Include both Federal Direct Student Loans and Federal Family Education Loans. NOTE: exclude all institutional, state, private alternative loans and parent loans.                                                                                                                                                                                                                                    0.8
+
+H5                 Report the average per-undergraduate-borrower cumulative principal borrowed of those in line H4.                                                                                                                                                                                                                                                    37155
+
+H5a                Report the average per-undergraduate-borrower cumulative principal borrowed, of those in H4a, through federal loan programs--Federal Perkins, Federal Stafford Subsidized and Unsubsidized. Include both Federal Direct Student Loans and Federal Family Education Loans. These are listed in line H4a. NOTE: exclude all institutional, state, private alternative loans and exclude parent loans.                                                                                                                                                                                                                                    21759
+
+                   Aid to Undergraduate Degree-seeking Nonresident Aliens
+                   (Note: Report numbers and dollar amounts for the same academic year checked in item H1.)
+
+H6                 Indicate your institution’s policy regarding institutional scholarship and grant aid for undergraduate degree-seeking nonresident aliens:
+                   Institutional need-based scholarship or grant aid is available                                                                                                                                                                                                                                                                                      yes
+                   Institutional non-need-based scholarship or grant aid is available                                                                                                                                                                                                                                                                                  yes
+                   Institutional scholarship or grant aid is not available
+                   If institutional financial aid is available for undergraduate degree-seeking nonresident aliens, provide the number of undergraduate degree-seeking nonresident aliens who were awarded need-based or non-need-based aid:                                                                                                                                                                                                                                    60
+                   Average dollar amount of institutional financial aid awarded to undergraduate degree-seeking nonresident aliens:                                                                                                                                                                                                                                    21290
+                   Total dollar amount of institutional financial aid awarded to undergraduate degree-seeking nonresident aliens:                                                                                                                                                                                                                                      1265828
+
+H7                 Check off all financial aid forms nonresident alien first-year financial aid applicants must submit:
+                   Institution’s own financial aid form
+                   CSS/Financial Aid PROFILE                                                                                                                                                                                                                                                            X
+                   International Student’s Financial Aid Application
+                   International Student’s Certification of Finances                                                                                                                                                                                                                                  X
+                   Other (specify):
+
+                   Process for First-Year/Freshman Students
+
+H8                 Check off all financial aid forms domestic first-year (freshman) financial aid applicants must submit:
+                   FAFSA                                                                                                                                                                                                                                                                                X
+                   Institution's own financial aid form
+                   CSS/Financial Aid PROFILE
+                   State aid form
+                   Noncustodial PROFILE
+                   Business/Farm Supplement
+                   Other (specify):
+
+H9                 Indicate filing dates for first-year (freshman) students:
+                   Priority date for filing required financial aid forms:                                                                                                                                                                                                                               40238
+                   Deadline for filing required financial aid forms:
+                   No deadline for filing required forms (applications processed on a rolling basis):
+
+H10                Indicate notification dates for first-year (freshman) students (answer a or b):
+                   a)                                                                                                                 Students notified on or about (date):
+                                                                                                                                                                                                                                                                        Yes                             No
+                   b)                                                                                                                 Students notified on a rolling basis:                                                                                             X
+                                                                                                                                      If yes, starting date:                                                                                                            40589
+
+H11                Indicate reply dates:
+                   Students must reply by (date):                                                                                                                                                                                                                       40299
+                   or within _______ weeks of notification.
+
+                   Types of Aid Available
+                   Please check off all types of aid available to undergraduates at your institution:
+H12                Loans
+                   FEDERAL DIRECT STUDENT LOAN PROGRAM (DIRECT LOAN)
+                   Direct Subsidized Stafford Loans                                                                                                                                                                                                                                                     x
+                   Direct Unsubsidized Stafford Loans                                                                                                                                                                                                                                                   x
+                   Direct PLUS Loans                                                                                                                                                                                                                                                                    x
+                   Federal Perkins Loans                                                                                                                                                                                                                                                                x
+                   Federal Nursing Loans
+                   State Loans                                                                                                                                                                                                                                                                          x
+                   College/university loans from institutional funds
+                   Other (specify):
+
+H13                Scholarships and Grants
+                   NEED-BASED:
+                   Federal Pell                                                                                                                                                                                                                                                                         x
+                   SEOG                                                                                                                                                                                                                                                                                 x
+                   State scholarships/grants                                                                                                                                                                                                                                                            x
+                   Private scholarships                                                                                                                                                                                                                                                                 x
+                   College/university scholarship or grant aid from institutional funds                                                                                                                                                                                                                 x
+                   United Negro College Fund
+                   Federal Nursing Scholarship
+                   Other (specify):
+
+H14                Check off criteria used in awarding institutional aid. Check all that apply.
+                                                                                                                                                                                                                                                                        Non-Need Based                  Need-Based
+                   Academics                                                                                                                                                                                                                                            X                               X
+                   Alumni affiliation                                                                                                                                                                                                                                   X                               X
+                   Art                                                                                                                                                                                                                                                  X                               X
+                   Athletics
+                   Job skills
+                   ROTC                                                                                                                                                                                                                                                 X
+                   Leadership                                                                                                                                                                                                                                           X                               X
+                   Minority status                                                                                                                                                                                                                                      X                               X
+                   Music/drama                                                                                                                                                                                                                                          X                               X
+                   Religious affiliation                                                                                                                                                                                                                                                                X
+                   State/district residency                                                                                                                                                                                                                             X                               X
+
+H15                If your institution has recently implemented any major financial aid policy, program, or initiative to make your institution more affordable to incoming students such as replacing loans with grants, or waiving costs for families below a certain income level please provide details below:
+                   No
+I. INSTRUCTIONAL FACULTY AND CLASS SIZE                                                                                                                                                                                                                                                                                                                                                                             BACK TO TABLE OF CONTENTS
+
+I1                                        Please report the number of instructional faculty members in each category for Fall 2010. Include faculty who are on your institution’s payroll on the census date your institution uses for IPEDS/AAUP.
+                                          The following definition of full-time instructional faculty is used by the American Association of University Professors (AAUP) in its annual Faculty Compensation Survey (the part time definitions are not used by AAUP). Instructional Faculty is defined as those members of the instructional-research staff whose major regular assignment is instruction, including those with released time for research. Use the chart below to determine inclusions and exclusions:
+                                                                                                                                                                                                                                                                                                                       Full-time   Part-time
+                                          a)                                                                                                               instructional faculty in preclinical and clinical medicine, faculty who are not paid (e.g., those who donate their services or are in the military), or research-only faculty, post-doctoral fellows, or pre-doctoral fellows                                   Exclude     Include only if they teach one or more non-clinical credit courses
+                                          b)                                                                                                               administrative officers with titles such as dean of students, librarian, registrar, coach, and the like, even though they may devote part of their time to classroom instruction and may have faculty status                                   Exclude     Include if they teach one or more non-clinical credit courses
+                                          c)                                                                                                               other administrators/staff who teach one or more non-clinical credit courses even though they do not have faculty status                                    Exclude     Include
+                                          d)                                                                                                               undergraduate or graduate students who assist in the instruction of courses, but have titles such as teaching assistant, teaching fellow, and the like                                   Exclude     Exclude
+                                          e)                                                                                                               faculty on sabbatical or leave with pay                                                                                                                     Include     Exclude
+                                          f)                                                                                                               faculty on leave without pay                                                                                                                                Exclude     Exclude
+                                          g)                                                                                                               replacement faculty for faculty on sabbatical leave or leave with pay                                                                                       Exclude     Include
+
+                                          Full-time instructional faculty: faculty employed on a full-time basis for instruction (including those with released time for research)
+                                          Part-time instructional faculty: Adjuncts and other instructors being paid solely for part-time classroom instruction. Also includes full-time faculty teaching less than two semesters, three quarters, two trimesters, or two four-month sessions. Employees who are not considered full-time instructional faculty but who teach one or more non-clinical credit courses may be counted as part-time faculty.
+                                          Minority faculty: includes faculty who designate themselves as Black, non-Hispanic; American Indian or Alaska Native; Asian, Native Hawaiian or other Pacific Islander, or Hispanic.
+                                          Doctorate: includes such degrees as Doctor of Philosophy, Doctor of Education, Doctor of Juridical Science, and Doctor of Public Health in any field such as arts, sciences, education, engineering, business, and public administration. Also includes terminal degrees formerly designated as “first professional,” including dentistry (DDS or DMD), medicine (MD), optometry (OD), osteopathic medicine (DO), pharmacy (DPharm or BPharm), podiatric medicine (DPM), veterinary medicine (DVM), chiropractic (DC or DCM), or law (JD).
+                                          Terminal degree: the highest degree in a field: example, M. Arch (architecture) and MFA (master of fine arts).
+
+                                                                                                                                                                                                                                                                                                                       Full-Time   Part-Time                                                            Total
+                                          a                                                                                                                Total number of instructional faculty                                                                                                                       97          74                                                                   171
+                                          b                                                                                                                Total number who are members of minority groups                                                                                                             6           6                                                                    12
+                                          c                                                                                                                Total number who are women                                                                                                                                  33          39                                                                   72
+                                          d                                                                                                                Total number who are men                                                                                                                                    64          35                                                                   99
+                                          e                                                                                                                Total number who are nonresident aliens (international)
+                                          f                                                                                                                Total number with doctorate, or other terminal degree                                                                                                       78          6                                                                    84
+                                          g                                                                                                                Total number whose highest degree is a master's but not a terminal master's                                                                                 19          26                                                                   45
+                                          h                                                                                                                Total number whose highest degree is a bachelor's                                                                                                           0           2                                                                    2
+                                          i                                                                                                                Total number whose highest degree is unknown or other (Note: Items f, g, h, and i must sum up to item a.)                                                               40                                                                   40
+                                          j                                                                                                                Total number in stand-alone graduate/ professional programs in which faculty teach virtually only graduate-level students                                   0           3                                                                    3
+
+I2                                        Student to Faculty Ratio
+                                          Report the Fall 2010 ratio of full-time equivalent students (full-time plus 1/3 part time) to full-time equivalent instructional faculty (full time plus 1/3 part time). In the ratio calculations, exclude both faculty and students in stand-alone graduate or professional programs such as medicine, law, veterinary, dentistry, social work, business, or public health in which faculty teach virtually only graduate-level students. Do not count undergraduate or graduate student teaching assistants as faculty.
+
+                                          Fall 2010 Student to Faculty ratio                                                                                                                                                                                                                           12      to 1    (based on   1479                                                                 students
+                                                                                                                                                                                                                                                                                                                       and         120                                                                  faculty).
+
+I3                                        Undergraduate Class Size
+                                          In the table below, please use the following definitions to report information about the size of classes and class sections offered in the Fall 2010 term.
+                                          Class Sections: A class section is an organized course offered for credit, identified by discipline and number, meeting at a stated time or times in a classroom or similar setting, and not a subsection such as a laboratory or discussion session. Undergraduate class sections are defined as any sections in which at least one degree-seeking undergraduate student is enrolled for credit. Exclude distance learning classes and noncredit classes and individual instruction such as dissertation or thesis research, music instruction, or one-to-one readings. Exclude students in independent study, co-operative programs, internships, foreign language taped tutor sessions, practicums, and all students in one-on-one classes. Each class section should be counted only once and should not be duplicated because of course catalog cross-listings.
+                                          Class Subsections: A class subsection includes any subsection of a course, such as laboratory, recitation, and discussion subsections that are supplementary in nature and are scheduled to meet separately from the lecture portion of the course. Undergraduate subsections are defined as any subsections of courses in which degree-seeking undergraduate students enrolled for credit. As above, exclude noncredit classes and individual instruction such as dissertation or thesis research, music instruction, or one-to-one readings. Each class subsection should be counted only once and should not be duplicated because of cross-listings.
+                                          Using the above definitions, please report for each of the following class-size intervals the number of class sections and class subsections offered in Fall 2010. For example, a lecture class with 800 students who met at another time in 40 separate labs with 20 students should be counted once in the “100+” column in the class section column and 40 times under the “20-29” column of the class subsections table.
+
+                                          Number of Class Sections with Undergraduates Enrolled
+
+                                          Undergraduate Class Size (provide numbers)
+                                          CLASS SECTIONS                                                                                                   2-9                                                                                                                         10-19   20-29   30-39   40-49   50-99       100+                                                                 Total
+                                                                                                                                                           88                                                                                                                          143     70      26      11      5           3                                                                    346
+
+                                          CLASS SUB-SECTIONS                                                                                               2-9                                                                                                                         10-19   20-29   30-39   40-49   50-99       100+                                                                 Total
+                                                                                                                                                           175                                                                                                                         297     126     63      17      13          9                                                                    700
+J. DEGREES CONFERRED                                                                                                                                                                BACK TO TABLE OF CONTENTS
+
+J1                     Degrees conferred between July 1, 2009 and June 30, 2010
+                       For each of the following discipline areas, provide the percentage of diplomas/certificates, associate, and bachelor’s degrees awarded. To determine the percentage, use majors, not headcount (e.g., students with one degree but a double major will be represented twice). Calculate the percentage from your institution’s IPEDS Completions by using the sum of 1st and 2nd majors for each CIP code as the numerator and the sum of the Grand Total by 1st Majors and the Grand Total by 2nd major as the denominator. If you prefer, you can compute the percentages using 1st majors only.
+                       Category                                                                    Diploma/Certificates   Associate   Bachelor’s   CIP 2000 Categories to Include
+                       Agriculture                                                                                                                 1
+                       Natural resources/environmental science                                                                                     3
+                       Architecture                                                                                                                4
+                       Area and ethnic studies                                                                                        2E-3         5
+                       Communication/journalism                                                                                       0.07         9
+                       Communication technologies                                                                                                  10
+                       Computer and information sciences                                                                              0.01         11
+                       Personal and culinary services                                                                                              12
+                       Education                                                                                                      0.10         13
+                       Engineering                                                                                                                 14
+                       Engineering technologies                                                                                                    15
+                       Foreign languages and literature                                                                               0.04         16
+                       Family and consumer sciences                                                                                                19
+                       Law/legal studies                                                                                                           22
+                       English                                                                                                        0.10         23
+                       Liberal arts/general studies                                                                                                24
+                       Library science                                                                                                             25
+                       Biological/life sciences                                                                                       0.07         26
+                       Mathematics and statistics                                                                                     0.02         27
+                       Military science and military technologies                                                                                  28 & 29
+                       Interdisciplinary studies                                                                                                   30
+                       Parks and recreation                                                                                           0.02         31
+                       Philosophy and religious studies                                                                               0.08         38
+                       Theology and religious vocations                                                                               0.02         39
+                       Physical sciences                                                                                              0.02         40
+                       Science technologies                                                                                                        41
+                       Psychology                                                                                                     0.06         42
+                       Homeland Security, law enforcement, firefighting, and protective services                                                   43
+                       Public administration and social services                                                                      0.04         44
+                       Social sciences                                                                                                0.11         45
+                       Construction trades                                                                                                         46
+                       Mechanic and repair technologies                                                                                            47
+                       Precision production                                                                                                        48
+                       Transportation and materials moving                                                                                         49
+                       Visual and performing arts                                                                                     5.5E-2       50
+                       Health professions and related sciences                                                                        2E-3         51
+                       Business/marketing                                                                                             0.12         52
+                       History                                                                                                        0.07         54
+                       Other
+                       TOTAL (should = 100%)                                                       0                      0           1

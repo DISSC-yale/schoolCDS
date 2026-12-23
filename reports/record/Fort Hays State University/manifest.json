@@ -1,0 +1,62 @@
+{
+  "cds_2019-2020.pdf": {
+    "url": "https://www.fhsu.edu/ieqi/documents/cds_2019-2020.pdf",
+    "retrieved": "Tue Dec 22 19:26:50 2026",
+    "md5": "6768e2419e911218d8bae98131d2a18b",
+    "removed": false
+  },
+  "cds-18-19.pdf": {
+    "url": "https://www.fhsu.edu/ieqi/documents/cds-18-19.pdf",
+    "retrieved": "Tue Dec 22 19:26:51 2026",
+    "md5": "48a837369c6dbce4e41dd8766a5aaf5e",
+    "removed": false
+  },
+  "cds-17-18.pdf": {
+    "url": "https://www.fhsu.edu/ieqi/documents/cds-17-18.pdf",
+    "retrieved": "Tue Dec 22 19:26:52 2026",
+    "md5": "00d94bd339db3e2881b0dad3b326444d",
+    "removed": false
+  },
+  "common-data-sets-2018-2019.pdf": {
+    "url": "https://www.fhsu.edu/administrative/adminfin/documents/Common-Data-Sets-docs/common-data-sets-2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:26:54 2026",
+    "md5": "3ac32520b7972e0fbaef74bc172cac85",
+    "removed": false
+  },
+  "Common%20Data%202016-2017.pdf": {
+    "url": "https://www.fhsu.edu/administrative/adminfin/documents/budget_and_planning/Common_Data_Sets/Common%20Data%202016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:26:55 2026",
+    "md5": "72696871b6b5a9bf692e1f310440747b",
+    "removed": false
+  },
+  "Common%20Data%20Set%202015-16-New.pdf": {
+    "url": "https://www.fhsu.edu/administrative/adminfin/documents/budget_and_planning/Common_Data_Sets/Common%20Data%20Set%202015-16-New.pdf",
+    "retrieved": "Tue Dec 22 19:26:56 2026",
+    "md5": "b2978d132f7228ac67edf5408c59397c",
+    "removed": false
+  },
+  "Common-Data-Set-2014-15-Correction.pdf": {
+    "url": "https://www.fhsu.edu/administrative/adminfin/documents/Common-Data-Sets-docs/Common-Data-Set-2014-15-Correction.pdf",
+    "retrieved": "Tue Dec 22 19:26:57 2026",
+    "md5": "2b8b03b56698d9e29f094f76fde396eb",
+    "removed": false
+  },
+  "index.pdf": {
+    "url": "https://www.fhsu.edu/administrative/adminfin/documents/Common-Data-Sets-docs/Common-Data-Set-2013-14/index.pdf",
+    "retrieved": "Tue Dec 22 19:26:59 2026",
+    "md5": "df52a7768b405f9041cfc6d5c5bd0b1b",
+    "removed": false
+  },
+  "Common-Data-Set-2012-13_index.pdf": {
+    "url": "https://www.fhsu.edu/administrative/adminfin/documents/Common-Data-Sets-docs/Common-Data-Set-2012-13/index.pdf",
+    "retrieved": "Tue Dec 22 19:27:00 2026",
+    "md5": "db0d5242473bc422df4427f8e9980c44",
+    "removed": false
+  },
+  "Common-Data-Set-2011-2012_index.pdf": {
+    "url": "https://www.fhsu.edu/administrative/adminfin/documents/Common-Data-Sets-docs/Common-Data-Set-2011-2012/index.pdf",
+    "retrieved": "Tue Dec 22 19:27:01 2026",
+    "md5": "c889155adb03d1d6d471f7f908391289",
+    "removed": false
+  }
+}

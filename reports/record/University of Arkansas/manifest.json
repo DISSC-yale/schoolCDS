@@ -1,0 +1,254 @@
+{
+  "cds25-26v4.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds25-26v4.pdf",
+    "retrieved": "Tue Dec 22 19:33:49 2026",
+    "md5": "e1e4c5c8e3a0e872f9662d595882782a",
+    "removed": false
+  },
+  "cds24-25v3.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds24-25v3.pdf",
+    "retrieved": "Tue Dec 22 19:33:50 2026",
+    "md5": "a11a7f749c7f2410c8c77fcae6cfd002",
+    "removed": false
+  },
+  "cds23-24v7.xlsx": {
+    "url": "https://osai.uark.edu/datasets/cds/cds23-24v7.xlsx",
+    "retrieved": "Tue Dec 22 19:33:53 2026",
+    "md5": "a7d7eab531babdc54b089c26f38ed37a",
+    "removed": false
+  },
+  "cds22-23v4.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds22-23v4.pdf",
+    "retrieved": "Tue Dec 22 19:33:57 2026",
+    "md5": "48cb8822ad290fa1fd9d14b19e90ac8f",
+    "removed": false
+  },
+  "cds22-23v4.xlsx": {
+    "url": "https://osai.uark.edu/datasets/cds/cds22-23v4.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds21-22v7.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds21-22v7.pdf",
+    "retrieved": "Tue Dec 22 19:33:58 2026",
+    "md5": "02d60a4022b78e34e72d76e7b0eb81c0",
+    "removed": false
+  },
+  "cds21-22v7.xlsx": {
+    "url": "https://osai.uark.edu/datasets/cds/cds21-22v7.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds20-21v4.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds20-21v4.pdf",
+    "retrieved": "Tue Dec 22 19:33:59 2026",
+    "md5": "0ff729dac1a20c85de96e892c571897e",
+    "removed": false
+  },
+  "cds20-21v4.xlsx": {
+    "url": "https://osai.uark.edu/datasets/cds/cds20-21v4.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds19-20v3.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds19-20v3.pdf",
+    "retrieved": "Tue Dec 22 19:33:59 2026",
+    "md5": "e483ea0705401ea8420edc78d10ccd8b",
+    "removed": false
+  },
+  "cds19-20v3.xlsx": {
+    "url": "https://osai.uark.edu/datasets/cds/cds19-20v3.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds18-19v3.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds18-19v3.pdf",
+    "retrieved": "Tue Dec 22 19:34:00 2026",
+    "md5": "dcc0cff5c6e736af3b0202ab97b9a581",
+    "removed": false
+  },
+  "cds18-19v3.xlsx": {
+    "url": "https://osai.uark.edu/datasets/cds/cds18-19v3.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds17-18v3.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds17-18v3.pdf",
+    "retrieved": "Tue Dec 22 19:34:01 2026",
+    "md5": "f8a108d92b19e757d53360447c790af8",
+    "removed": false
+  },
+  "cds17-18v3.xlsx": {
+    "url": "https://osai.uark.edu/datasets/cds/cds17-18v3.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds16-17v6.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds16-17v6.pdf",
+    "retrieved": "Tue Dec 22 19:34:02 2026",
+    "md5": "db422ab21da2064644736270b1278ee4",
+    "removed": false
+  },
+  "cds16-17v6.xls": {
+    "url": "https://osai.uark.edu/datasets/cds/cds16-17v6.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds15-16v3.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds15-16v3.pdf",
+    "retrieved": "Tue Dec 22 19:34:03 2026",
+    "md5": "df80178d820318f2ae6187702a833476",
+    "removed": false
+  },
+  "cds15-16v3.xls": {
+    "url": "https://osai.uark.edu/datasets/cds/cds15-16v3.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds14-15v3.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds14-15v3.pdf",
+    "retrieved": "Tue Dec 22 19:34:04 2026",
+    "md5": "ac2c5aee1818246867d5ccf8cc59c7dd",
+    "removed": false
+  },
+  "cds14-15v3.xls": {
+    "url": "https://osai.uark.edu/datasets/cds/cds14-15v3.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds13-14.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds13-14.pdf",
+    "retrieved": "Tue Dec 22 19:34:05 2026",
+    "md5": "d2a34fe237849973dc024a09605cbfdd",
+    "removed": false
+  },
+  "cds13-14.xls": {
+    "url": "https://osai.uark.edu/datasets/cds/cds13-14.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds12-13.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds12-13.pdf",
+    "retrieved": "Tue Dec 22 19:34:06 2026",
+    "md5": "dfa37837b8403bfc30b67bd764c49613",
+    "removed": false
+  },
+  "cds12-13.xls": {
+    "url": "https://osai.uark.edu/datasets/cds/cds12-13.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds11-12.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds11-12.pdf",
+    "retrieved": "Tue Dec 22 19:34:07 2026",
+    "md5": "0379e39a5a86e76f834c18738957c09a",
+    "removed": false
+  },
+  "cds11-12.xls": {
+    "url": "https://osai.uark.edu/datasets/cds/cds11-12.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds10-11.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds10-11.pdf",
+    "retrieved": "Tue Dec 22 19:34:08 2026",
+    "md5": "bff9eb09aac6cbd9e7d2992a87d20459",
+    "removed": false
+  },
+  "cds10-11.xls": {
+    "url": "https://osai.uark.edu/datasets/cds/cds10-11.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds09-10.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds09-10.pdf",
+    "retrieved": "Tue Dec 22 19:34:08 2026",
+    "md5": "3240a33119705a1ca30b69ab7776f0be",
+    "removed": false
+  },
+  "cds09-10.xls": {
+    "url": "https://osai.uark.edu/datasets/cds/cds09-10.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cds08-09.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds08-09.pdf",
+    "retrieved": "Tue Dec 22 19:34:09 2026",
+    "md5": "705b6761feddcafe7e8944feadcce155",
+    "removed": false
+  },
+  "cds07-08.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds07-08.pdf",
+    "retrieved": "Tue Dec 22 19:34:10 2026",
+    "md5": "1033d31e41dfa1cf1c6ca3883bb9ce4b",
+    "removed": false
+  },
+  "cds06-07.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds06-07.pdf",
+    "retrieved": "Tue Dec 22 19:34:12 2026",
+    "md5": "e128b9105ddf9cf71a6d90b6617c5d77",
+    "removed": false
+  },
+  "cds05-06.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds05-06.pdf",
+    "retrieved": "Tue Dec 22 19:34:13 2026",
+    "md5": "42661e84894183a37aed8531e91aaf16",
+    "removed": false
+  },
+  "cds04-05.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds04-05.pdf",
+    "retrieved": "Tue Dec 22 19:34:14 2026",
+    "md5": "788b3ffa2524f776b33c82af1f511999",
+    "removed": false
+  },
+  "cds03-04.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds03-04.pdf",
+    "retrieved": "Tue Dec 22 19:34:15 2026",
+    "md5": "208ebe09e374dbd461f74a7745ad6107",
+    "removed": false
+  },
+  "cds02-03.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds02-03.pdf",
+    "retrieved": "Tue Dec 22 19:34:16 2026",
+    "md5": "95150835015f6484647c1f563a62ecb8",
+    "removed": false
+  },
+  "cds01-02.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds01-02.pdf",
+    "retrieved": "Tue Dec 22 19:34:17 2026",
+    "md5": "d7fb9ff37b3a06618294e0fd1216bc24",
+    "removed": false
+  },
+  "cds00-01.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds00-01.pdf",
+    "retrieved": "Tue Dec 22 19:34:18 2026",
+    "md5": "0e5b52aa4f75e2cae24e027506be7cc9",
+    "removed": false
+  },
+  "cds99-00.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds99-00.pdf",
+    "retrieved": "Tue Dec 22 19:34:18 2026",
+    "md5": "d608c54f11b423efec4cb2121e7d9173",
+    "removed": false
+  },
+  "cds98-99.pdf": {
+    "url": "https://osai.uark.edu/datasets/cds/cds98-99.pdf",
+    "retrieved": "Tue Dec 22 19:34:19 2026",
+    "md5": "276d50a9c5002fbcb18c8c537be5d125",
+    "removed": false
+  }
+}

@@ -1,0 +1,136 @@
+Reed College Common Data Set 2024-25
+                                              G. ANNUAL EXPENSES
+
+
+ G0
+                                                                   URL
+G001 Please provide the URL of your institution’s net
+     price calculator:                                             https://npc.collegeboard.org/app/reed
+                                                                   Response 'x'
+G002 If your institution's 2025-2026 academic year costs
+     of attendance are not available at this time please
+     respond.                                                      X
+                                                                   Date
+G003 Please provide an approximate date (i.e.,
+     month/day) when your institution's final 2025-2026
+     academic year costs of attendance will be
+     available:                                                                                  5/15/25
+
+
+
+ G1     Undergraduate full-time tuition, required fees, food and housing
+        List the typical tuition, required fees, and food and housing for a full-time undergraduate
+        student for the FULL 2025-2026 academic year. (30 semester hours or 45 quarter hours for
+        institutions that derive annual tuition by multiplying credit hour cost by number of credits).
+        • A full academic year refers to the period of time generally extending from September to
+        June; usually equated to two semesters, two trimesters, three quarters, or the period covered
+        by a four-one-four plan.
+        • Food and housing is defined as double occupancy and 19 meals per week or the maximum
+        meal plan. y number of credits).
+        • Required fees include only charges that all full-time students must pay that are not
+        included in tuition (e.g., registration, health, or activity fees.)
+
+
+
+      Private Institutions: First-Year                             Tuition in $
+G101 Tuition                                                                                    $71,460
+
+
+      Private Institutions: Undergraduates                         Tuition in $
+G102 Tuition                                                                                    $71,460
+
+
+        Public Institutions: First-Year                            Tuition in $
+G103   Tuition: In-district
+G104   Tuition: In-state (out-of-district):
+G105   Tuition: Out-of-state:
+G106   Tuition: Non-resident
+
+        Public Institutions: Undergraduates                        Tuition in $
+
+Reed College Common Data Set 2024-25
+        Public Institutions: Undergraduates                     Tuition in $
+G107   Tuition: In-district
+G108   Tuition: In-state (out-of-district):
+G109   Tuition: Out-of-state:
+G110   Tuition: Non-resident
+
+        For All Institutions: First-Year                        Expenses in $
+G111   Required Fees:                                                                      $310
+G112   Food and housing (on-campus):                                                     $17,816
+G113   Housing Only (on-campus):                                                          $9,360
+G114   Food Only (on-campus meal plan):                                                   $8,456
+
+
+        For All Institutions: Undergraduates                    Expenses in $
+G115   Required Fees:                                                                      $310
+G116   Food and housing (on-campus):                                                     $17,816
+G117   Housing Only (on-campus):                                                          $9,360
+G118   Food Only (on-campus meal plan):                                                   $8,456
+
+
+                                                                Expenses in $
+     Comprehensive tuition and food and housing fee (if
+     your college cannot provide separate tuition and food
+G119 and housing fees):
+
+                                                                Expenses in $
+G120 Other:
+
+ G2     Number of credits per term a student can take for       Credits
+
+G201 Minimum                                                                                 12
+G202 Maximum                                                                                 16
+
+ G3                                                             Response 'Y' or 'N'
+     Do tuition and fees vary by year of study (e.g.,
+G301 sophomore, junior, senior)?                                N
+                                                                Response 'Y' or 'N'
+ G4
+     Do tuition and fees vary by undergraduate instructional
+G401 program?                                                N
+                                                                Percent
+     If yes, what percentage of full-time undergraduates pay
+                                                                                0.00%
+G402           more than the tuition and fees reported in G1?
+
+ G5      Provide the estimated expenses for a typical full-time undergraduate student:
+
+Reed College Common Data Set 2024-25
+ G5     Provide the estimated expenses for a typical full-time undergraduate student:
+        * If your college cannot provide separate food and housing figures for commuters not living at
+        home
+
+      Residents                                                 Expenses in $
+G501 Books and supplies:                                                                       $1,050
+G502 Transportation:
+G503 Other expenses:                                                                             $900
+
+
+        Commuters (living at home)                              Expenses in $
+G504   Books and supplies:                                                                     $1,050
+G505   Food only:                                                                              $2,930
+G506   Transportation                                                                            $250
+G507   Other expenses:                                                                           $900
+
+
+        Commuters (not living at home)                          Expenses in $
+G508   Books and supplies:                                                                     $1,050
+G509   Housing only:
+G510   Food only:
+G511   Food and housing total*                                                                $12,690
+G512   Transportation:                                                                           $650
+G513   Other expenses:                                                                           $900
+
+
+ G6    Undergraduate per-credit-hour charges (tuition only):
+
+
+                                                                Expenses in $
+G601   PRIVATE INSTITUTIONS:
+G602   PUBLIC INSTITUTIONS:
+G603   In-district:
+G604   In-state (out-of-district):
+G605   Out-of-state:
+G606   NONRESIDENTS:
+

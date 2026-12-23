@@ -1,0 +1,74 @@
+{
+  "cds-2025-2026.pdf": {
+    "url": "https://www.odu.edu/sites/default/files/2026/documents/cds-2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:30:09 2026",
+    "md5": "6ecbdb823ddc94a77b2bb30d5e84cf07",
+    "removed": false
+  },
+  "common-data-set-2024-2025.pdf": {
+    "url": "https://www.odu.edu/sites/default/files/2025/documents/common-data-set-2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:30:11 2026",
+    "md5": "777aefaeed744f877196b0cdfc3972a4",
+    "removed": false
+  },
+  "cds2023_0.pdf": {
+    "url": "https://www.odu.edu/sites/default/files/2024/documents/cds2023_0.pdf",
+    "retrieved": "Tue Dec 22 19:30:13 2026",
+    "md5": "f778381e2209a070b2eb97a22f4c58c1",
+    "removed": true
+  },
+  "cds-2223-final.pdf": {
+    "url": "https://www.odu.edu/sites/default/files/documents/cds-2223-final.pdf",
+    "retrieved": "Tue Dec 22 19:30:15 2026",
+    "md5": "7aec76bba28947a3c9aa328684ccd149",
+    "removed": true
+  },
+  "cdsrds-2122-final.pdf": {
+    "url": "https://www.odu.edu/sites/default/files/documents/cdsrds-2122-final.pdf",
+    "retrieved": "Tue Dec 22 19:30:16 2026",
+    "md5": "2a937127d6bff5a6a9cb506042797388",
+    "removed": false
+  },
+  "cds-rds-2021.pdf": {
+    "url": "https://www.odu.edu/sites/default/files/documents/cds-rds-2021.pdf",
+    "retrieved": "Tue Dec 22 19:30:21 2026",
+    "md5": "dd4efb679b7ad10da7cdb64d39c7ad83",
+    "removed": false
+  },
+  "cdsrds1920-final.pdf": {
+    "url": "https://www.odu.edu/sites/default/files/documents/cdsrds1920-final.pdf",
+    "retrieved": "Tue Dec 22 19:30:27 2026",
+    "md5": "1cda8c9ee4cab19f8896f12e93ca949a",
+    "removed": false
+  },
+  "cdsrds-1819-final.pdf": {
+    "url": "https://www.odu.edu/sites/default/files/documents/cdsrds-1819-final.pdf",
+    "retrieved": "Tue Dec 22 19:30:31 2026",
+    "md5": "a69dca4d4e83b74d118d5886d2267811",
+    "removed": true
+  },
+  "cdsrds_1718_final.pdf": {
+    "url": "https://odumain.prod.acquia-sites.com/sites/default/files/documents/cdsrds_1718_final.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "cdsrds1617.pdf": {
+    "url": "https://odumain.prod.acquia-sites.com/sites/default/files/documents/cdsrds1617.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "institutional-research_cds-2223-final.pdf": {
+    "url": "https://www.odu.edu/institutional-research/cds-2223-final.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "institutional-research_cdsrds-2122-final.pdf": {
+    "url": "https://www.odu.edu/institutional-research/cdsrds-2122-final.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

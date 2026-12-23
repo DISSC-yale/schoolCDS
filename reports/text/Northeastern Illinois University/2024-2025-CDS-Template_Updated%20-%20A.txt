@@ -1,0 +1,91 @@
+Question NQuestion                                                          Answer                                         Value type
+                                                              A. GENERAL INFORMATION
+
+
+A0        Respondent Information (Not for Publication)                     Response Text
+A01      Name:                                                            Sandy Vue                                        Text
+A02      Title:                                                           Director of Institutional Research               Text
+A03      Office:                                                                                                           Text
+A04      Mailing Address:                                                 5500 North St. Louis Avenue                      Text
+A05      City/State/Zip/Country:                                          Chicago, IL 60625                                Text
+A06      Phone:                                                           773-442-4894                                     Text
+A07      Fax:                                                                                                              Text
+A08      E-mail Address:                                                  s-vue@neiu.edu                                   Email Address
+
+                                                                           Response 'Y' or 'N'
+         Are your responses to the CDS posted for reference on
+A09      your institution's Web site?                                     Y                                                YN
+                                                                           Response URL
+         If yes, please provide the URL of the corresponding Web
+A010     page:                                                            https://www.neiu.edu/about/office-of-institutional-URL
+                                                                           Response Text
+         We invite you to indicate if there are items on the CDS for
+         which you cannot use the requested analytic convention,
+         cannot provide data for the cohort requested, whose
+         methodology is unclear, or about which you have questions
+         or comments in general. This information will not be
+         published but will help the publishers further refine CDS
+A0A      items.                                                                                                            Text
+
+
+A1        Address Information                                              Response Text
+A101     Name of College/University:                                      Northeastern Illinois University                 Text
+A102     Mailing Address:                                                 5500 North St. Louis Avenue                      Text
+A103     City/State/Zip/Country:                                          Chicago, IL 60625                                Text
+A104     Street Address (if different):                                                                                    Text
+A105     City/State/Zip/Country:                                                                                           Text
+A106     Main Phone Number:                                               773-442-4050                                     Text
+A107     WWW Home Page Address:                                           https://www.neiu.edu/                            Text
+A108     Admissions Phone Number:                                         773-442-4050                                     Text
+A109     Admissions Toll-Free Phone Number:                                                                                Text
+A110     Admissions Office Mailing Address:                               5500 North St. Louis Avenue                      Text
+A111     City/State/Zip/Country:                                          Chicago, IL 60625                                Text
+A112     Admissions E-mail Address:                                       admissions@neiu.edu                              Email Address
+                                                                           Response URL
+         If there is a separate URL for your school’s online
+A113     application, please specify:                                     https://admissions.neiu.edu/admission-requiremeURL
+                                                                           Response Text
+         If you have a mailing address other than the above to which
+A114     applications should be sent, please provide:                                                                      Text
+
+
+A2        Source of institutional control (Check only one):                Response 'x'
+A201     Public                                                           x                                                x
+A202     Private (nonprofit)                                                                                               x
+A203     Proprietary                                                                                                       x
+
+A3        Classify your undergraduate institution:                         Response 'x'
+A301     Coeducational college                                            x                                                x
+A302     Men's college                                                                                                     x
+
+A303   Women's college                                                                                            x
+
+A4     Academic year calendar:                                    Response 'x'
+A401   Semester                                                   x                                               x
+A402   Quarter                                                                                                    x
+A403   Trimester                                                                                                  x
+A404   4-1-4                                                                                                      x
+A405   Continuous                                                                                                 x
+                                                                  Response Text
+A406   Differs by program (describe):                                                                             Text
+A407   Other (describe)                                                                                           Text
+
+A5     Degrees offered by your institution:                       Response 'x'
+A501   Certificate                                                                                                x
+A502   Diploma                                                                                                    x
+A503   Associate                                                                                                  x
+A504   Transfer Associate                                                                                         x
+A505   Terminal Associate                                                                                         x
+A506   Bachelor's                                                 x                                               x
+A507   Postbachelor's certificate                                 x                                               x
+A508   Master's                                                   x                                               x
+A509   Post-master's certificate                                                                                  x
+A510   Doctoral degree research/scholarship                                                                       x
+A511   Doctoral degree – professional practice                                                                    x
+A512   Doctoral degree -- other                                                                                   x
+
+A6      Diversity, Equity, and Inclusion                          Response URL
+       If you have a diversity, equity, and inclusion office or
+       department, please provide the URL of the corresponding
+A601   Web page:                                                  https://www.neiu.edu/about/office-of-equity-diver URL
+

@@ -1,0 +1,464 @@
+{
+  "Lone-Star-College-CDS-PDF-2025-2026_PDF_Final_2.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Lone-Star-College-CDS-PDF-2025-2026_PDF_Final_2.pdf",
+    "retrieved": "Tue Dec 22 19:55:39 2026",
+    "md5": "eb402bb69e0bef3bd98e6e4efe3c8f49",
+    "removed": false
+  },
+  "CDS-2024-2025-CommonDataSet.pdf": {
+    "url": "https://www.lonestar.edu/departments/ots/CDS-2024-2025-CommonDataSet.pdf",
+    "retrieved": "Tue Dec 22 19:55:47 2026",
+    "md5": "ff547e65aac646729acfc97f037e4a45",
+    "removed": false
+  },
+  "CDS_2023-2024CommonDataSet.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/CDS_2023-2024CommonDataSet.pdf",
+    "retrieved": "Tue Dec 22 19:55:55 2026",
+    "md5": "8f7f23055ec34800824ded4e6c7bcd10",
+    "removed": false
+  },
+  "CDS_2022-2023_CommonDataSet_Final.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/CDS_2022-2023_CommonDataSet_Final.pdf",
+    "retrieved": "Tue Dec 22 19:56:04 2026",
+    "md5": "6f9552b423b0abc32cfb058b6e97287d",
+    "removed": false
+  },
+  "CDS_2021-2022_Common%20Data%20Set_Final.pdf": {
+    "url": "https://www.lonestar.edu/departments/webservices/CDS_2021-2022_Common%20Data%20Set_Final.pdf",
+    "retrieved": "Tue Dec 22 19:56:11 2026",
+    "md5": "ec611e12b45a3c1c5c50adc7f4dda58a",
+    "removed": false
+  },
+  "CDS_2020-2021.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/CDS_2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:56:17 2026",
+    "md5": "a03d1fc75c765368e3feec09436d73c3",
+    "removed": false
+  },
+  "Common%20Data%20Set_2019-2020.pdf": {
+    "url": "https://www.lonestar.edu/images/Common%20Data%20Set_2019-2020.pdf",
+    "retrieved": "Tue Dec 22 19:56:24 2026",
+    "md5": "aa1780a675280a9b8b63bc300b0bedea",
+    "removed": false
+  },
+  "CDS_2018-2019.pdf": {
+    "url": "https://www.lonestar.edu/images/CDS_2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:56:31 2026",
+    "md5": "0706a05622fabe4c5fb8214ef75fce71",
+    "removed": false
+  },
+  "CDS_2017-2018.pdf": {
+    "url": "https://www.lonestar.edu/images/CDS_2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:56:38 2026",
+    "md5": "f1be3718f47b584862f798be917c8b5d",
+    "removed": false
+  },
+  "CDS_2016-2017.pdf": {
+    "url": "https://www.lonestar.edu/images/CDS_2016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:56:45 2026",
+    "md5": "0f200fbc25f4bc91ba110c1fcb8f2dff",
+    "removed": false
+  },
+  "Common_Data_Set_2014-2015_A.General_Information(1).pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_A.General_Information(1).pdf",
+    "retrieved": "Tue Dec 22 19:56:46 2026",
+    "md5": "53ae526fd7131747528d26c14ca7a08f",
+    "removed": false
+  },
+  "Common_Data_Set_2014-2015_B.Enrollment_and_Persistence.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_B.Enrollment_and_Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:56:46 2026",
+    "md5": "00f56f185aeb5b1b03e7c8b6788f7c40",
+    "removed": false
+  },
+  "Common_Data_Set_2014-2015_C.1st_Time-1st_Year_Admission.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_C.1st_Time-1st_Year_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:56:48 2026",
+    "md5": "1820c19550fe650ac2ca8152fd1cd50c",
+    "removed": true
+  },
+  "Common_Data_Set_2014-2015_D.Transfer_Admission.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_D.Transfer_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:56:48 2026",
+    "md5": "3d4d46cc0de39f654e8489b1a8e3ab31",
+    "removed": true
+  },
+  "Common_Data_Set_2014-2015_E.Academic_Offerings_and_Policies.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_E.Academic_Offerings_and_Policies.pdf",
+    "retrieved": "Tue Dec 22 19:56:49 2026",
+    "md5": "2108d308f4e823463e5b745aed6acb10",
+    "removed": true
+  },
+  "Common_Data_Set_2014-2015_F.Student_Life.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_F.Student_Life.pdf",
+    "retrieved": "Tue Dec 22 19:56:50 2026",
+    "md5": "48fb02aeb836b4211a36bcba6869012c",
+    "removed": true
+  },
+  "Common_Data_Set_2014-2015_G.Annual_Expenses.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_G.Annual_Expenses.pdf",
+    "retrieved": "Tue Dec 22 19:56:51 2026",
+    "md5": "95c78d23b939c9dc44b356003ddf8a31",
+    "removed": false
+  },
+  "Common_Data_Set_2014-2015_H.Financial_Aid(1).pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_H.Financial_Aid(1).pdf",
+    "retrieved": "Tue Dec 22 19:56:52 2026",
+    "md5": "e1e0b25b1c8ae1c73a7647aa1dcd1f4c",
+    "removed": false
+  },
+  "Common_Data_Set_2014-2015_I.Instructional_Fac-Class_Size.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_I.Instructional_Fac-Class_Size.pdf",
+    "retrieved": "Tue Dec 22 19:56:52 2026",
+    "md5": "5f06cfe0b4eb04b3cc43da45c52c07a6",
+    "removed": true
+  },
+  "Common_Data_Set_2015-2016_Degrees_Conferred.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2015-2016_Degrees_Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:56:53 2026",
+    "md5": "cc6f59ab2ee17afeff6fcf5138b897c6",
+    "removed": true
+  },
+  "Common_Data_Set_2014-2015_K.CDS_Definitions.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_K.CDS_Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:56:54 2026",
+    "md5": "7369eeb84e04e99f5be5f0e0eb2d0d05",
+    "removed": true
+  },
+  "Common_Data_Set_2014-2015_A.General_Information.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_A.General_Information.pdf",
+    "retrieved": "Tue Dec 22 19:56:55 2026",
+    "md5": "66efae187ab6aed1b5733b5ada27e398",
+    "removed": false
+  },
+  "institutionaleffectiveness_Common_Data_Set_2014-2015_B.Enrollment_and_Persistence.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_B.Enrollment_and_Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:56:56 2026",
+    "md5": "f4b6a790f9abf5dd95006736f6a1046e",
+    "removed": false
+  },
+  "institutionaleffectiveness_Common_Data_Set_2014-2015_C.1st_Time-1st_Year_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_C.1st_Time-1st_Year_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:56:57 2026",
+    "md5": "9ef7bddf480268d0029f7c37c62aca97",
+    "removed": true
+  },
+  "institutionaleffectiveness_Common_Data_Set_2014-2015_D.Transfer_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_D.Transfer_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:56:58 2026",
+    "md5": "f649d69960c7b13d22faacc379a4dc66",
+    "removed": true
+  },
+  "institutionaleffectiveness_Common_Data_Set_2014-2015_E.Academic_Offerings_and_Policies.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_E.Academic_Offerings_and_Policies.pdf",
+    "retrieved": "Tue Dec 22 19:56:58 2026",
+    "md5": "76e9832464927380d5da19e6f3b61a68",
+    "removed": true
+  },
+  "institutionaleffectiveness_Common_Data_Set_2014-2015_F.Student_Life.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_F.Student_Life.pdf",
+    "retrieved": "Tue Dec 22 19:56:59 2026",
+    "md5": "13b0e364ac0df1288a5e34f5e6031b98",
+    "removed": true
+  },
+  "institutionaleffectiveness_Common_Data_Set_2014-2015_G.Annual_Expenses.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_G.Annual_Expenses.pdf",
+    "retrieved": "Tue Dec 22 19:57:00 2026",
+    "md5": "e78d54d78eb81b5ef333336fb75cc74e",
+    "removed": false
+  },
+  "Common_Data_Set_2014-2015_H.Financial_Aid.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2014-2015_H.Financial_Aid.pdf",
+    "retrieved": "Tue Dec 22 19:57:01 2026",
+    "md5": "56c5f27242e26ddd18e6215625b50881",
+    "removed": false
+  },
+  "institutionaleffectiveness_Common_Data_Set_2014-2015_I.Instructional_Fac-Class_Size.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_I.Instructional_Fac-Class_Size.pdf",
+    "retrieved": "Tue Dec 22 19:57:02 2026",
+    "md5": "ce86296ee6ebabef6166adefedd30726",
+    "removed": true
+  },
+  "Common_Data_Set_2014-2015_J.Degrees_Conferred.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_J.Degrees_Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:57:02 2026",
+    "md5": "8d89b5c4c6a17cacd45441bcaedab2be",
+    "removed": true
+  },
+  "institutionaleffectiveness_Common_Data_Set_2014-2015_K.CDS_Definitions.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2014-2015_K.CDS_Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:57:04 2026",
+    "md5": "0ade3cc7a394dc58a318157bd617fe05",
+    "removed": true
+  },
+  "Common_Data_Set_2013-2014_A.General_Information.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_A.General_Information.pdf",
+    "retrieved": "Tue Dec 22 19:57:04 2026",
+    "md5": "96eba6efa0b2d5670a77c06e45dc4b49",
+    "removed": false
+  },
+  "Common_Data_Set_2013-2014_B.Enrollment_and_Persistence.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_B.Enrollment_and_Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:57:05 2026",
+    "md5": "20bfede6c73b98823e2bcaa22cf80485",
+    "removed": false
+  },
+  "Common_Data_Set_2013-2014_C.1st_Time-1st_Year_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_C.1st_Time-1st_Year_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:57:06 2026",
+    "md5": "76c92e6b623ff84efe50a4d3299ccc5b",
+    "removed": true
+  },
+  "Common_Data_Set_2013-2014_D.Transfer_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_D.Transfer_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:57:07 2026",
+    "md5": "f3d7a1ae87d05aaedd727c4edc20c9ac",
+    "removed": true
+  },
+  "Common_Data_Set_2013-2014_E.Academic_Offerings_and_Policies.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_E.Academic_Offerings_and_Policies.pdf",
+    "retrieved": "Tue Dec 22 19:57:08 2026",
+    "md5": "b746adbfea4cdb29f04bdd4ada78b82b",
+    "removed": true
+  },
+  "Common_Data_Set_2013-2014_F.Student_Life.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_F.Student_Life.pdf",
+    "retrieved": "Tue Dec 22 19:57:09 2026",
+    "md5": "45c11154983def0b7b463f826713bec9",
+    "removed": true
+  },
+  "Common_Data_Set_2013-2014_G.Annual_Expenses.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_G.Annual_Expenses.pdf",
+    "retrieved": "Tue Dec 22 19:57:09 2026",
+    "md5": "94b5d32797f3b4b802b15265d61957f5",
+    "removed": false
+  },
+  "Common_Data_Set_2013-2014_H.Financial_Aid.pdf": {
+    "url": "https://www.lonestar.edu/images/Common_Data_Set_2013-2014_H.Financial_Aid.pdf",
+    "retrieved": "Tue Dec 22 19:57:10 2026",
+    "md5": "0e6396670a76868aba3a0550b8f32aca",
+    "removed": false
+  },
+  "Common_Data_Set_2013-2014_I.Instructional_Fac-Class_Size.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_I.Instructional_Fac-Class_Size.pdf",
+    "retrieved": "Tue Dec 22 19:57:11 2026",
+    "md5": "4b58055e6564eff235417dbafde0d8c2",
+    "removed": true
+  },
+  "Common_Data_Set_2013-2014_J.Degrees_Conferred.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_J.Degrees_Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:57:12 2026",
+    "md5": "c2136ee283211a62be24423c88275a3c",
+    "removed": true
+  },
+  "Common_Data_Set_2013-2014_K.CDS_Definitions.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2013-2014_K.CDS_Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:57:13 2026",
+    "md5": "aff44510bbd9ce741bae14d713d3d7f7",
+    "removed": true
+  },
+  "Common_Data_Set_2012-2013_A.General_Information.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_A.General_Information.pdf",
+    "retrieved": "Tue Dec 22 19:57:14 2026",
+    "md5": "5546cfc657bc21c21a55e985da8f7674",
+    "removed": false
+  },
+  "Common_Data_Set_2012-2013_B.Enrollment_and_Persistence.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_B.Enrollment_and_Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:57:15 2026",
+    "md5": "478e9b3f7dd23fae7368efbff7675bd5",
+    "removed": false
+  },
+  "Common_Data_Set_2012-2013_C.1st_Time-1st_Year_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_C.1st_Time-1st_Year_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:57:16 2026",
+    "md5": "b2ff682ab6c1bb89ae6d33052e2f8255",
+    "removed": true
+  },
+  "Common_Data_Set_2012-2013_D.Transfer_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_D.Transfer_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:57:16 2026",
+    "md5": "86a7ddb70c88a7b4be4cbf477bbec474",
+    "removed": true
+  },
+  "Common_Data_Set_2012-2013_E.Academic_Offerings_and_Policies.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_E.Academic_Offerings_and_Policies.pdf",
+    "retrieved": "Tue Dec 22 19:57:17 2026",
+    "md5": "11638d1c5d8e400931ebfd10a40d2c9c",
+    "removed": true
+  },
+  "Common_Data_Set_2012-2013_F.Student_Life.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_F.Student_Life.pdf",
+    "retrieved": "Tue Dec 22 19:57:18 2026",
+    "md5": "6d1dd36b81a5e33ae685ce2a1499c037",
+    "removed": true
+  },
+  "Common_Data_Set_2012-2013_G.Annual_Expenses.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_G.Annual_Expenses.pdf",
+    "retrieved": "Tue Dec 22 19:57:19 2026",
+    "md5": "d53ac98f42a9cb44d81aa228fe0080df",
+    "removed": false
+  },
+  "Common_Data_Set_2012-2013_H.Financial_Aid.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_H.Financial_Aid.pdf",
+    "retrieved": "Tue Dec 22 19:57:20 2026",
+    "md5": "07b11ed29d0c57cfac667b144526c227",
+    "removed": false
+  },
+  "Common_Data_Set_2012-2013_I.Instructional_Fac-Class_Size.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_I.Instructional_Fac-Class_Size.pdf",
+    "retrieved": "Tue Dec 22 19:57:20 2026",
+    "md5": "07226518bd1da46d184474edd4b1fda2",
+    "removed": true
+  },
+  "Common_Data_Set_2012-2013_J.Degrees_Conferred.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_J.Degrees_Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:57:21 2026",
+    "md5": "9cf236bbecad2ded38eac96243c0637d",
+    "removed": true
+  },
+  "Common_Data_Set_2012-2013_K.CDS_Definitions.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2012-2013_K.CDS_Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:57:22 2026",
+    "md5": "96892109193be4d393bca1fcd23d0e5d",
+    "removed": true
+  },
+  "Common_Data_Set_2011-2012_A.General_Information.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_A.General_Information.pdf",
+    "retrieved": "Tue Dec 22 19:57:23 2026",
+    "md5": "7bcb100269334a57e23887c79d2b5fbe",
+    "removed": false
+  },
+  "Common_Data_Set_2011-2012_B.Enrollment_and_Persistence.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_B.Enrollment_and_Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:57:24 2026",
+    "md5": "d32f314d17b264f4d44ae8d6b6ddda74",
+    "removed": false
+  },
+  "Common_Data_Set_2011-2012_C.1st_Time-1st_Year_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_C.1st_Time-1st_Year_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:57:25 2026",
+    "md5": "159f2e909fb045a8b6fdb55425cdf178",
+    "removed": true
+  },
+  "Common_Data_Set_2011-2012_D.Transfer_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_D.Transfer_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:57:26 2026",
+    "md5": "e2ff12c0b64a0d2579b342837b4d2e3d",
+    "removed": true
+  },
+  "Common_Data_Set_2011-2012_E.Academic_Offerings_and_Policies.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_E.Academic_Offerings_and_Policies.pdf",
+    "retrieved": "Tue Dec 22 19:57:26 2026",
+    "md5": "1a14cc3f7857596bf8189b922bf8e539",
+    "removed": true
+  },
+  "Common_Data_Set_2011-2012_F.Student_Life.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_F.Student_Life.pdf",
+    "retrieved": "Tue Dec 22 19:57:27 2026",
+    "md5": "ded35fbba7405df813b2d6ac5afc8cdf",
+    "removed": true
+  },
+  "Common_Data_Set_2011-2012_G.Annual_Expenses.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_G.Annual_Expenses.pdf",
+    "retrieved": "Tue Dec 22 19:57:28 2026",
+    "md5": "20d41ebfe96a32d1bce5f1d7aba6bc94",
+    "removed": false
+  },
+  "Common_Data_Set_2011-2012_H.Financial_Aid.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_H.Financial_Aid.pdf",
+    "retrieved": "Tue Dec 22 19:57:29 2026",
+    "md5": "76ba584533e0d615975a462899974c50",
+    "removed": false
+  },
+  "Common_Data_Set_2011-2012_I.Instructional_Fac-Class_Size.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_I.Instructional_Fac-Class_Size.pdf",
+    "retrieved": "Tue Dec 22 19:57:30 2026",
+    "md5": "541d23b948bcb948defb03ee12cfcb33",
+    "removed": true
+  },
+  "Common_Data_Set_2011-2012_J.Degrees_Conferred.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_J.Degrees_Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:57:30 2026",
+    "md5": "cd96d598de94d94a5660366eea3b08a9",
+    "removed": true
+  },
+  "Common_Data_Set_2011-2012_K.CDS_Definitions.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_K.CDS_Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:57:31 2026",
+    "md5": "823f2c0ae14be1334b6eeb42a8e912dd",
+    "removed": true
+  },
+  "Common_Data_Set_2011-2012_L.CDS_Changes.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2011-2012_L.CDS_Changes.pdf",
+    "retrieved": "Tue Dec 22 19:57:32 2026",
+    "md5": "b8c36eb542a9873f277c21d9687f1451",
+    "removed": true
+  },
+  "Common_Data_Set_2010-2011_A.General_Information.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_A.General_Information.pdf",
+    "retrieved": "Tue Dec 22 19:57:33 2026",
+    "md5": "5c3312f3201f12ed8e35c8633a46c4d4",
+    "removed": false
+  },
+  "Common_Data_Set_2010-2011_B.Enrollment_and_Persistence.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_B.Enrollment_and_Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:57:34 2026",
+    "md5": "ed613373b2d3039f3e7745337399607b",
+    "removed": false
+  },
+  "Common_Data_Set_2010-2011_C.1st_Time-1st_Year_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_C.1st_Time-1st_Year_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:57:35 2026",
+    "md5": "eee88f1688e287afb2932907b0b8835b",
+    "removed": true
+  },
+  "Common_Data_Set_2010-2011_D.Transfer_Admission.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_D.Transfer_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:57:36 2026",
+    "md5": "a4e73e1e90c166c1da593509ceadd4b5",
+    "removed": true
+  },
+  "Common_Data_Set_2010-2011_E.Academic_Offerings_and_Policies.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_E.Academic_Offerings_and_Policies.pdf",
+    "retrieved": "Tue Dec 22 19:57:37 2026",
+    "md5": "8f70a003738209eaab2394d6dc56c4e3",
+    "removed": true
+  },
+  "Common_Data_Set_2010-2011_F.Student_Life.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_F.Student_Life.pdf",
+    "retrieved": "Tue Dec 22 19:57:37 2026",
+    "md5": "6b854678593875482a10f711da624636",
+    "removed": false
+  },
+  "Common_Data_Set_2010-2011_G.Annual_Expenses.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_G.Annual_Expenses.pdf",
+    "retrieved": "Tue Dec 22 19:57:38 2026",
+    "md5": "17ef102a5d1d6ec2cb3bd97390ab0bf9",
+    "removed": false
+  },
+  "Common_Data_Set_2010-2011_H.Financial_Aid.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_H.Financial_Aid.pdf",
+    "retrieved": "Tue Dec 22 19:57:39 2026",
+    "md5": "3272d5a16a2cb0cb5d9e38eab6099b20",
+    "removed": false
+  },
+  "Common_Data_Set_2010-2011_I.Instructional_Fac-Class_Size.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_I.Instructional_Fac-Class_Size.pdf",
+    "retrieved": "Tue Dec 22 19:57:40 2026",
+    "md5": "4e1da2785c7ab3de3961fafdd9ce623e",
+    "removed": true
+  },
+  "Common_Data_Set_2010-2011_J.Degrees_Conferred.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_J.Degrees_Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:57:41 2026",
+    "md5": "94ba58988d0670b08cf8f67ac010d31e",
+    "removed": true
+  },
+  "Common_Data_Set_2010-2011_K.CDS_Definitions.pdf": {
+    "url": "https://www.lonestar.edu/departments/institutionaleffectiveness/Common_Data_Set_2010-2011_K.CDS_Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:57:42 2026",
+    "md5": "e427418b7b7b2f7e6dd9a1f1e06314f0",
+    "removed": true
+  }
+}

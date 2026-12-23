@@ -1,0 +1,32 @@
+{
+  "cds_2025-2026.pdf": {
+    "url": "http://oiraa.dw.sc.edu/cds/cds2025/cds_2025-2026.pdf",
+    "retrieved": "Tue Dec 22 19:36:00 2026",
+    "md5": "d9449320ff36f6cef0cbfc492d7ace0c",
+    "removed": false
+  },
+  "cds_2024-2025.pdf": {
+    "url": "http://oiraa.dw.sc.edu/cds/cds2024/cds_2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:36:02 2026",
+    "md5": "dd92a3b028a32e0cb7d5ab4b1838169a",
+    "removed": false
+  },
+  "cds_2023-2024.pdf": {
+    "url": "http://oiraa.dw.sc.edu/cds/cds2023/cds_2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:36:04 2026",
+    "md5": "4d72f3f0bd8277b19af8802a136c6b35",
+    "removed": false
+  },
+  "cds_2022-2023.pdf": {
+    "url": "http://oiraa.dw.sc.edu/cds/cds2022/cds_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:36:08 2026",
+    "md5": "36296b548818413b9d5715520e46cbc8",
+    "removed": false
+  },
+  "cds_2021-2022.pdf": {
+    "url": "http://oiraa.dw.sc.edu/cds/cds2021/cds_2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:36:09 2026",
+    "md5": "ae64a586a7bcbf622ad34ed4f7a54eb0",
+    "removed": false
+  }
+}

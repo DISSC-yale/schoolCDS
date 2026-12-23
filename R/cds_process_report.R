@@ -26,7 +26,7 @@ cds_process_report <- function(school, file, ocr = FALSE, alternate = NULL) {
   if (!file.exists(file)) stop("file does not exist", call. = FALSE)
   specs <- jsonlite::read_json(system.file("spec.json", package = "schoolCDS"))
   text <- cds_read_text(file, ocr)
-  if (!any(grepl("address information|common data set|institutional enrollment", text, ignore.case = TRUE))) {
+  if (!any(grepl("address information|common data set|institutional enrollment|aid awarded to|expenses for a typical|required fees", text, ignore.case = TRUE))) {
     stop("file does not appear to be a Common Data Set report: ", file, call. = FALSE)
   }
   text_lower <- tolower(text)
@@ -79,6 +79,8 @@ cds_extract_item <- function(school, text, item, text_lower = tolower(text)) {
   is_noise <- grepl(paste(c(
     "^[^\\w$]*(?:cds[^ ]*)?\\s*(?:p\\s*a\\s*g\\s*e\\s*\\|?\\s*)?(?!0\\b)\\d{1,3}(?: of \\d+)?\\W*$",
     "\\bpage\\s+[a-z]?-?\\d+(?:\\s+of\\s+\\d+)?\\s*$",
+    "^\\W*cds\\W+[a-j]\\W+\\d{1,3}\\s*$",
+    "^\\s*\\d{1,3}\\s+\\d{1,2}-[a-z]{3}-\\d{2,4}\\s*$",
     "common data set(?! question| item)",
     paste0("^\\W*", tolower(school)),
     "https?://|www\\.",
@@ -94,7 +96,7 @@ cds_extract_item <- function(school, text, item, text_lower = tolower(text)) {
 
 # Checks each reported total against its parts, where both are present.
 cds_check_sums <- function(item, values) {
-  groups <- paste(rep(c("men", "women", "other"), each = 2L), c("full", "part"), sep = "_")
+  groups <- paste(rep(c("men", "women", "other", "unknown"), each = 2L), c("full", "part"), sep = "_")
   parts <- if (item == "B1") {
     c(
       unlist(lapply(groups, function(g) {
@@ -108,7 +110,7 @@ cds_check_sums <- function(item, values) {
       }), FALSE),
       list(
         undergrad = paste0(groups, "_total_undergrad"),
-        grad = paste0(groups, "_total_", rep(c("professional", "grad"), each = 6L)),
+        grad = paste0(groups, "_total_", rep(c("professional", "grad"), each = length(groups))),
         total = c("undergrad", "grad")
       )
     )
@@ -139,10 +141,14 @@ cds_read_text <- function(file, ocr = FALSE) {
   } else {
     readLines(file, warn = FALSE, encoding = "UTF-8")
   }
-  text <- gsub("[\u2010-\u2015\u2212\u2796\u00ad]", "-", enc2utf8(text))
+  text <- gsub("[\u2010-\u2015\u2212\u2796\u00ad]", "-", iconv(enc2utf8(text), "UTF-8", "UTF-8", " "))
   text <- gsub("[\u2018\u2019\u02bc]", "'", gsub("[\u201c\u201d]", '"', text))
   text <- gsub("\ufb01", "fi", gsub("\ufb00", "ff", gsub("\ufb03", "ffi", text)))
-  text <- gsub("[^ -~]", " ", text)
+  text <- cds_decode_text(gsub("[^ -~]", " ", text))
+  # some forms repeat all answers as a list next to the original tables
+  if (sum(grepl("\\S\\s{2,}[A-J]\\.\\d{3}\\s", text, perl = TRUE)) > 5L) {
+    text <- sub("(?:^|\\s+)[A-J]\\.\\d{3}\\s.*$", "", text, perl = TRUE)
+  }
   text[grepl("[^ ]", text)]
 }
 
@@ -155,7 +161,7 @@ cds_locate_item <- function(text, item) {
       end = "racial|^\\W*(?:cds[ -]*)?b3\\b"
     ),
     G1 = c(
-      start = "^\\W*(?:cds[ -]*)?g1\\b|full[- ]time,? tuition,? (?:and )?(?:required )?fees",
+      start = "^\\W*(?:cds[ -]*)?g1\\b|full[- ]time,? tuition,? (?:and )?(?:required )?fees|do not include optional fees",
       anchor = "in[- ]+district|(?:private|public) institution|undergraduates?\\s*$",
       end = "^\\W*(?:cds[ -]*)?g2\\b|credits per term"
     ),
@@ -254,4 +260,37 @@ cds_read_markdown <- function(file) {
     }
   }
   text
+}
+
+# Some fonts have the wrong character codes, which leaves letters shifted by 29 places, without spaces.
+cds_decode_text <- function(lines) {
+  if (!any(grepl("7RWDO|6WXGHQW|&RPPRQ|JUDGXDWH|ILUVW", lines))) {
+    return(lines)
+  }
+  terms <- paste0(
+    "total|undergrad|graduate|student|gender|unknown|another|degree|seeking|first|year|other|men|full|",
+    "part|time|enroll|instit|federal|state|scholar|grant|loan|need|parent|tuition|fees|food|housing|room|",
+    "board|required|books|suppl|transport|expense|resident|commuter|athletic|award|self|help|work|aid|",
+    "common|data|external|campus|home|private|public|district|address|information|elsewhere|report|racial|minimum|maximum|estimated|applicable|^(?:set|not|and)$"
+  )
+  # check marks and bullets
+  lines <- sub("^(\\s*)9(?=\\s|$)", "\\1 ", lines, perl = TRUE)
+  found <- gregexpr("[!-\\]]{3,}(?![a-z])", lines, perl = TRUE)
+  has_any <- which(vapply(found, "[[", 0L, 1L) != -1L)
+  lines[has_any] <- vapply(has_any, function(i) {
+    line <- lines[[i]]
+    runs <- regmatches(line, found[i])[[1L]]
+    decoded <- vapply(runs, function(run) intToUtf8(utf8ToInt(run) + 29L), "")
+    is_text <- grepl("^[A-Za-z]+$", decoded) & grepl(terms, decoded, perl = TRUE, ignore.case = TRUE) & grepl("[a-z]{2}", decoded)
+    if (!any(is_text)) {
+      return(line)
+    }
+    runs[is_text] <- paste0(gsub("(?<=[a-z])(?=[A-Z])", " ", decoded[is_text], perl = TRUE), "~")
+    regmatches(line, found[i]) <- list(runs)
+    line <- gsub("~", " ", gsub("~(?= |$)", "", line, perl = TRUE), fixed = TRUE)
+    # keep values under their headers
+    extra <- nchar(line) - nchar(lines[[i]])
+    sub(sprintf("(?<=\\S)(\\s{2,}) {%d}(?=\\s*\\S)", extra), "\\1", line, perl = TRUE)
+  }, "")
+  gsub("*raduate", "Graduate", lines, fixed = TRUE)
 }

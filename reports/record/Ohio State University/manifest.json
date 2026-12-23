@@ -1,0 +1,80 @@
+{
+  "CDS-2025-2026-OSU-Columbus-Campus.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2026/03/CDS-2025-2026-OSU-Columbus-Campus.pdf",
+    "retrieved": "Tue Dec 22 19:29:55 2026",
+    "md5": "7e038bfaecace880ce1354cf10eb0164",
+    "removed": false
+  },
+  "IPEDS-2025-Columbus.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2026/03/IPEDS-2025-Columbus.pdf",
+    "retrieved": "Tue Dec 22 19:29:57 2026",
+    "md5": "ab9c16b9a22d3738f30aeafdd1dfa3a9",
+    "removed": true
+  },
+  "2024-25.pdf": {
+    "url": "https://irp.osu.edu/media/276#2024-25",
+    "retrieved": "Tue Dec 22 19:29:59 2026",
+    "md5": "13beaaa6d1623bd05d85ff5c9e4c13c3",
+    "removed": false
+  },
+  "2023-24.pdf": {
+    "url": "https://irp.osu.edu/media/270#2023-24",
+    "retrieved": "Tue Dec 22 19:30:02 2026",
+    "md5": "8cf0d5034d5cc17b1ad5e00d447dc5c3",
+    "removed": false
+  },
+  "2022-23.pdf": {
+    "url": "https://irp.osu.edu/media/264#2022-23",
+    "retrieved": "Tue Dec 22 19:30:03 2026",
+    "md5": "18a1ee6ec0389b3928cdd374d3a842e7",
+    "removed": false
+  },
+  "2021-22.pdf": {
+    "url": "https://irp.osu.edu/media/220#2021-22",
+    "retrieved": "Tue Dec 22 19:30:04 2026",
+    "md5": "ba366468a193625d515fb1aaa199e17a",
+    "removed": false
+  },
+  "2020-21.pdf": {
+    "url": "https://irp.osu.edu/media/214#2020-21",
+    "retrieved": "Tue Dec 22 19:30:05 2026",
+    "md5": "5b8ff0046b2c11b0446bade652ab8853",
+    "removed": false
+  },
+  "2019-20.pdf": {
+    "url": "https://irp.osu.edu/media/208#2019-20",
+    "retrieved": "Tue Dec 22 19:30:07 2026",
+    "md5": "01915b14da781aafbfa13600d9d32a6d",
+    "removed": false
+  },
+  "2018-19.pdf": {
+    "url": "https://irp.osu.edu/media/202#2018-19",
+    "retrieved": "Tue Dec 22 19:30:08 2026",
+    "md5": "7ccd8af1d3d44c4b0380573202349bc9",
+    "removed": false
+  },
+  "2017-18.pdf": {
+    "url": "https://irp.osu.edu/media/197#2017-18",
+    "retrieved": "Tue Dec 22 19:30:09 2026",
+    "md5": "2223186dba73eb138535288d88debc0e",
+    "removed": false
+  },
+  "2016_17.pdf": {
+    "url": "https://irp.osu.edu/media/192#2016%E2%80%9117",
+    "retrieved": "Tue Dec 22 19:30:10 2026",
+    "md5": "e70d383538b7236032cb3eb13cca1101",
+    "removed": false
+  },
+  "2015-16.pdf": {
+    "url": "https://irp.osu.edu/media/186#2015-16",
+    "retrieved": "Tue Dec 22 19:30:11 2026",
+    "md5": "3ca2706b3bc795742713557c8b69d8c4",
+    "removed": false
+  },
+  "2014-15.pdf": {
+    "url": "https://irp.osu.edu/media/179#2014-15",
+    "retrieved": "Tue Dec 22 19:30:13 2026",
+    "md5": "e68967dd1aca7fb99b037ab0da1f6054",
+    "removed": false
+  }
+}

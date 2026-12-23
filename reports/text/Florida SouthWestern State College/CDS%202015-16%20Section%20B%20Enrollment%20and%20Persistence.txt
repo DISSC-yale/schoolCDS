@@ -1,0 +1,174 @@
+Common Data Set, Academic Year 2015-2016
+
+                                     B. ENROLLMENT AND PERSISTENCE
+
+B1.   Institutional Enrollment—Men and Women
+      Provide numbers of students for each of the following categories as of the institution’s official fall
+      reporting date or as of October 15, 2015. Note: Report students formerly designated as “first
+      professional” in the graduate cells.
+
+                                              FULL-TIME                              PART-TIME
+                                      Men                 Women               Men                Women
+ Undergraduate
+  Degree-seeking, first-time
+                                        826                   1,048            475                 630
+  freshmen
+  Other first-year, degree
+                                        247                    349             735               1,156
+  seeking
+
+  All other degree-seeking            1,108                   1,772          2,479               4,060
+
+ Total degree-seeking                 2,181                   3,169          3,689               5,846
+  All other undergraduates
+                                         12                     27             246                 572
+  enrolled in credit courses
+ Total undergraduates                 2,193                   3,196          3,935               6,418
+
+ Graduate
+
+  Degree-seeking, first-time
+
+  All other degree-seeking
+
+  All other graduates
+  enrolled in credit courses
+
+ Total graduate
+
+
+ Total all undergraduate: 15,742
+
+ Total all graduate: n/a
+
+ GRAND TOTAL ALL STUDENTS: 15,742
+
+
+
+
+                                                          3
+Common Data Set, Academic Year 2015-2016
+
+B2.      Enrollment by Racial/Ethnic Category
+         Provide numbers of undergraduate students for each of the following categories as of the
+         institution’s official fall reporting date or as of October 15, 2015. Include international students only in
+         the category "Nonresident aliens." Complete the “Total Undergraduates” column only if you cannot
+         provide data for the first two columns. Report as your institution reports to IPEDS: persons who are
+         Hispanic should be reported only on the Hispanic line, not under any race, and persons who are non-
+         Hispanic multi-racial should be reported only under "Two or more races."
+
+
+                                                                                                  Total
+                                                   Degree-           Degree-seeking
+                                                                                            Undergraduates
+                                                    seeking          Undergraduates
+                                                                                           (both degree- and
+                                                   first-time       (include first-time
+                                                                                              non-degree-
+                                                    first year           first-year)
+                                                                                                seeking)
+ Nonresident aliens                                     77                  319                    337
+ Hispanic/Latino                                       950                4,085                   4,257
+ Black or African American, non-
+                                                       363                1,618                   1,689
+ Hispanic
+ White, non-Hispanic                                 1,347                7,464                   7,924
+ American Indian or Alaska Native,                       6                   41                      45
+ non-Hispanic
+ Asian, non-Hispanic                                    48                  283                     304
+ Native Hawaiian or other Pacific
+                                                         4                   23                      25
+ Islander, non-Hispanic
+ Two or more races, non-Hispanic                        76                  301                     307
+ Race and/or ethnicity unknown                         108                  751                     854
+ Total                                               2,979                14,885                 15,742
+
+Persistence
+
+B3. Number of degrees awarded by your institution from July 1, 2014, to June 30, 2015.
+      Certificate/diploma:                                240
+      Associate degrees:                                1,942
+      Bachelor’s degrees:                                 341
+      Post-bachelor’s certificates:
+      Master’s degrees:
+      Post-master’s certificates:
+      Doctoral degrees – research/scholarship:
+      Doctoral degrees – professional practice:
+      Doctoral degrees – other:
+
+
+
+
+                                                             4
+Common Data Set, Academic Year 2015-2016
+
+Graduation Rates
+
+The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+System’s Graduation Rate Survey (GRS). For complete instructions and definitions of data elements, see the
+IPEDS GRS instructions and glossary on the 2015 Web-based survey.
+
+                                               For Two-Year Institutions
+
+Please provide data for the 2012 cohort if available. If 2012 cohort data are not available, provide data for
+the 2011 cohort.
+
+                        2012 Cohort                                                      2011 Cohort
+
+ B12.   Initial 2012 cohort, total of first-time, full-time       B12.   Initial 2011 cohort, total of first-time, full-time
+        degree/certificate-seeking students: 1,539                       degree/certificate-seeking students:
+
+ B13.   Of the initial 2012 cohort, how many did not              B13.   Of the initial 2011 cohort, how many did not
+        persist and did not graduate for the following                   persist and did not graduate for the following
+        reasons: death, permanently disability, or                       reasons: death, permanently disability, or
+        service in the armed forces, foreign aid service                 service in the armed forces, foreign aid service
+        of the federal government, or official church                    of the federal government, or official church
+        missions; total allowable exclusions: 1                          missions; total allowable exclusions:
+
+ B14.   Final 2012 cohort, after adjusting for allowable          B14.   Final 2011 cohort, after adjusting for allowable
+        exclusions(Subtract question B13 from question                   exclusions (Subtract question B13 from
+        B12): 1,538                                                      question B12):
+
+ B15.   Completers of programs of less than two                   B15.   Completers of programs of less than two
+        years duration (total): 7                                        years duration (total):
+
+ B16.   Completers of programs of less than two                   B16.   Completers of programs of less than two
+        years within 150 percent of normal time: 7                       years within 150 percent of normal time:
+
+ B17.   Completers of programs of at least two                    B17.   Completers of programs of at least two
+        but less than four years (total): 348                            but less than four years (total):
+
+ B18.   Completers of programs of at least two but                B18.   Completers of programs of at least two but
+        less than four-years within 150 percent of                       less than four-years within 150 percent of
+        normal time: 348                                                 normal time:
+
+ B19.   Total transfers-out (within three years) to               B19.   Total transfers-out (within three years) to
+        other institutions: 229                                          other institutions:
+
+ B20.   Total transfers to two-year institutions: 43              B20.     Total transfers to two-year institutions:
+
+ B21.    Total transfers to four-year institutions: 186           B21.     Total transfers to four-year institutions:
+
+
+
+
+                                                              5
+Common Data Set, Academic Year 2015-2016
+
+Retention Rates
+
+Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+students who entered in Fall 2014 (or the preceding summer term). The initial cohort may be adjusted for
+students who departed for the following reasons: death, permanent disability, or service in the armed
+forces, foreign aid service of the federal government or official church missions. No other adjustments to
+the initial cohort should be made.
+
+B22.   For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate students who
+       entered your institution as freshmen in Fall 2014 (or the preceding summer term), what percentage
+       was enrolled at your institution as of the date your institution calculates its official enrollment in Fall
+       2015? 65.4%
+
+
+
+
+                                                        6

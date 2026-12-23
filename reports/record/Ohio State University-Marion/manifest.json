@@ -1,0 +1,86 @@
+{
+  "2025-26.pdf": {
+    "url": "https://irp.osu.edu/media/305#2025-26",
+    "retrieved": "Tue Dec 22 19:30:02 2026",
+    "md5": "fd126a4616f9ed0c3b6bafec6b283b03",
+    "removed": false
+  },
+  "2024-25.pdf": {
+    "url": "https://irp.osu.edu/media/279#2024-25",
+    "retrieved": "Tue Dec 22 19:30:04 2026",
+    "md5": "9cecef5f8a0348e9200c1e54afd3ba17",
+    "removed": false
+  },
+  "2023-24.pdf": {
+    "url": "https://irp.osu.edu/media/273#2023-24",
+    "retrieved": "Tue Dec 22 19:30:06 2026",
+    "md5": "5711e44c71ca7b521b42875c5afb55e0",
+    "removed": false
+  },
+  "2022-23.pdf": {
+    "url": "https://irp.osu.edu/media/267#2022-23",
+    "retrieved": "Tue Dec 22 19:30:07 2026",
+    "md5": "c91013ac80ea872363f9ba16135fc83d",
+    "removed": false
+  },
+  "2021-22.pdf": {
+    "url": "https://irp.osu.edu/media/223#2021-22",
+    "retrieved": "Tue Dec 22 19:30:08 2026",
+    "md5": "3aae8572a788cd4008ed4a2b859ebb67",
+    "removed": false
+  },
+  "2020-21.pdf": {
+    "url": "https://irp.osu.edu/media/217#2020-21",
+    "retrieved": "Tue Dec 22 19:30:10 2026",
+    "md5": "3826e8e9a4a8a5f50afd8fc70fa65122",
+    "removed": false
+  },
+  "2019-20.pdf": {
+    "url": "https://irp.osu.edu/media/211#2019-20",
+    "retrieved": "Tue Dec 22 19:30:11 2026",
+    "md5": "cdceaf2f363f101654fa0b400968b997",
+    "removed": false
+  },
+  "IRP_CDS_2018-2019_Marion.pdf": {
+    "url": "https://oaa.osu.edu/sites/default/files/uploads/irp/cds/marion/IRP_CDS_2018-2019_Marion.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "2017-18.pdf": {
+    "url": "https://irp.osu.edu/media/200#2017-18",
+    "retrieved": "Tue Dec 22 19:30:13 2026",
+    "md5": "9e2b43a63e59e964be529fc35fbfdda6",
+    "removed": false
+  },
+  "2016_17.pdf": {
+    "url": "https://irp.osu.edu/media/194#2016%E2%80%9117",
+    "retrieved": "Tue Dec 22 19:30:15 2026",
+    "md5": "7633344c60ecb80fcc52abb77bfaad00",
+    "removed": false
+  },
+  "2015_16.pdf": {
+    "url": "https://irp.osu.edu/media/188#2015%E2%80%9116",
+    "retrieved": "Tue Dec 22 19:30:16 2026",
+    "md5": "c93976ddd2bf91a4346566b62eeed6f3",
+    "removed": false
+  },
+  "2014_15.pdf": {
+    "url": "https://irp.osu.edu/media/182#2014%E2%80%9115",
+    "retrieved": "Tue Dec 22 19:30:17 2026",
+    "md5": "02e240ff6021127d6464d2bd459ac2f2",
+    "removed": false
+  },
+  "IPEDS-2025-Marion.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2026/03/IPEDS-2025-Marion.pdf",
+    "retrieved": "Tue Dec 22 19:30:18 2026",
+    "md5": "c3bdb4581e95b4b1e94286139c341d70",
+    "removed": true
+  },
+  "2022-Marion-IPEDS-Report.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2023/09/2022-Marion-IPEDS-Report.pdf",
+    "retrieved": "Tue Dec 22 19:30:19 2026",
+    "md5": "a5fd2e155315fbfc96d641871161c7de",
+    "removed": true
+  }
+}

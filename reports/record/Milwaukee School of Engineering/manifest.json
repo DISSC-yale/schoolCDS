@@ -1,0 +1,98 @@
+{
+  "cds-final-pdf-25-26-1.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/cds-final-pdf-25-26-1.pdf",
+    "retrieved": "Tue Dec 22 19:28:42 2026",
+    "md5": "76606a91277c91ec08364db305848121",
+    "removed": false
+  },
+  "cds-msoe-23-24.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/cds-msoe-23-24.pdf",
+    "retrieved": "Tue Dec 22 19:28:43 2026",
+    "md5": "701e711336eb165b7ecfb4ab5e5305a4",
+    "removed": false
+  },
+  "msoe-cds-23-24.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/msoe-cds-23-24.pdf",
+    "retrieved": "Tue Dec 22 19:28:45 2026",
+    "md5": "83c8dc759f1528b1f09d030affc2eccc",
+    "removed": false
+  },
+  "final-cds-22-23.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/final-cds-22-23.pdf",
+    "retrieved": "Tue Dec 22 19:28:49 2026",
+    "md5": "705a123481d71d3883230fbd4cc85a92",
+    "removed": false
+  },
+  "final-cds-21-22.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/final-cds-21-22.pdf",
+    "retrieved": "Tue Dec 22 19:28:50 2026",
+    "md5": "96918282139a56c6a56e3b91333172ea",
+    "removed": false
+  },
+  "cds-2020-2021.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/cds-2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:28:51 2026",
+    "md5": "3e633c81f4345e09c113cea72d4a867b",
+    "removed": false
+  },
+  "cds-2019-2020-final.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/cds-2019-2020-final.pdf",
+    "retrieved": "Tue Dec 22 19:28:53 2026",
+    "md5": "00e5971b6f9dad6b640df60e15978bbe",
+    "removed": false
+  },
+  "2018-2019-common-data-set.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/2018-2019-common-data-set.pdf",
+    "retrieved": "Tue Dec 22 19:28:54 2026",
+    "md5": "08f142decdda7774e3d8fb106c170ed8",
+    "removed": false
+  },
+  "common-data-set-2017-2018.pdf": {
+    "url": "https://s3.amazonaws.com/msoe/files/resources/common-data-set-2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:28:55 2026",
+    "md5": "fc0e208a583d3bc22bf63a8af9562da1",
+    "removed": false
+  },
+  "common-data-set-2016-2017.pdf": {
+    "url": "https://s3.amazonaws.com/msoe/files/resources/common-data-set-2016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:28:56 2026",
+    "md5": "5ac97f676602e634a801beeadb44ce43",
+    "removed": false
+  },
+  "cds-2015-2016.pdf": {
+    "url": "https://s3.amazonaws.com/msoe/files/resources/cds-2015-2016.pdf",
+    "retrieved": "Tue Dec 22 19:28:57 2026",
+    "md5": "9d8af7fae1e8c3b55e6bf1aa441eaa24",
+    "removed": false
+  },
+  "common-data-set-2014-2015-final.pdf": {
+    "url": "https://s3.amazonaws.com/msoe/files/resources/common-data-set-2014-2015-final.pdf",
+    "retrieved": "Tue Dec 22 19:28:58 2026",
+    "md5": "a5e9cdc390b15c2ad964192781c9a0c4",
+    "removed": false
+  },
+  "common-data-set-2013-2014.pdf": {
+    "url": "https://s3.amazonaws.com/msoe/files/resources/common-data-set-2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:28:59 2026",
+    "md5": "aad5f06d2dbb08cfc7a1d62b7f5644f6",
+    "removed": false
+  },
+  "common-data-set-2012-2013.pdf": {
+    "url": "https://s3.amazonaws.com/msoe/files/resources/common-data-set-2012-2013.pdf",
+    "retrieved": "Tue Dec 22 19:29:00 2026",
+    "md5": "6151fe043a418b227c7815bf5bce89ba",
+    "removed": false
+  },
+  "common-data-set-2011-2012.pdf": {
+    "url": "https://s3.amazonaws.com/msoe/files/resources/common-data-set-2011-2012.pdf",
+    "retrieved": "Tue Dec 22 19:29:01 2026",
+    "md5": "36190f2ee1dbfe2d62f126bb8f9b5881",
+    "removed": false
+  },
+  "registrar-consumer-info-notification-120722.pdf": {
+    "url": "https://msoe.s3.amazonaws.com/files/resources/registrar-consumer-info-notification-120722.pdf",
+    "retrieved": "Tue Dec 22 19:29:03 2026",
+    "md5": "793e9e4f20437a034082962d1d272bb1",
+    "removed": true
+  }
+}

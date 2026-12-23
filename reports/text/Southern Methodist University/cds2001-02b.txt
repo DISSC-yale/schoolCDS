@@ -1,0 +1,136 @@
+                                             Common Data Set 2001-02
+                                         SOUTHERN METHODIST UNIVERSITY
+
+                            B. ENROLLMENT AND PERSISTENCE
+B1   Institutional Enrollment - Men and Women Provide numbers of students for each of the following
+     categories as of the institution's official fall reporting date or as of October 15, 2001.
+B1                                                       FULL-TIME                           PART-TIME
+B1                                                Men              Women                Men           Women
+B1   Undergraduates
+B1   Degree-seeking, first-time
+     freshmen                                            639                713                  1            0
+B1   Other first-year, degree-seeking                    257                261                 10           11
+B1   All other degree-seeking                          1,650             1,962                  90          127
+B1   Total degree-seeking                              2,546             2,936                101           138
+B1   All other undergraduates enrolled
+     in credit courses                                     5                 10                 15           85
+B1   Total undergraduates                              2,551             2,946                116           223
+B1   First-Professional
+B1   First-time, first-professional
+     students                                             168                134                 31           33
+B1   All other first-professionals                        311                286                 61           71
+B1   Total first-professional                             479                420                 92          104
+B1   Graduate
+B1   Degree-seeking, first-time                           308                171                280          170
+B1   All other degree-seeking                             262                170                968          495
+B1   All other graduates enrolled in
+     credit courses                                        15                 10                244          242
+B1   Total graduate                                       585                351              1492           907
+B1   Total all undergraduates                                                                             5,836
+B1   Total all graduate and professional students                                                         4,430
+B1   GRAND TOTAL ALL STUDENTS                                                                            10,266
+
+B2   Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the
+     following categories as of the institution's official fall reporting date or as of October 15, 2001. Complete
+     the "Total Undergraduates" column only if you cannot provide data for the first two columns.
+B2                                                                                                          Total
+                                                                                Degree-Seeking
+                                                           Degree-Seeking                             Undergraduates
+                                                                                Undergraduates
+                                                             First-Time                              (both degree- and
+                                                                               (include first-time
+                                                             First Year                                 non-degree-
+                                                                                   first-year)
+                                                                                                          seeking)
+B2   Nonresident aliens                                                  70                  241                  241
+B2   Black, non-Hispanic                                                 53                  323                  339
+B2   American Indian or Alaskan Native                                    9                   41                   43
+B2   Asian or Pacific Islander                                           64                  346                  348
+B2   Hispanic                                                            84                  463                  483
+B2   White, non-Hispanic                                              1,073                4,307                4,382
+B2   Race/ethnicity unknown                                               0                    0                    0
+B2   TOTAL                                                            1,353                5,721                5,836
+
+     Persistence
+B3   Number of degrees awarded from July 1, 2000 to June 30, 2001
+B3   Certificate/diploma
+B3   Associate degrees
+
+
+                                                           CDS-B                                                     Page 2
+
+                                            Common Data Set 2001-02
+                                        SOUTHERN METHODIST UNIVERSITY
+
+B3   Bachelor's degrees                           1179
+B3   Master's degrees                              867
+B3   Postbachelor's certificates                    66
+B3   Post-Master's certificates
+B3   Doctoral degrees                               53
+B3   First professional degrees                    300
+B3   First professional certificates
+
+     Graduation Rates
+     The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+     System's Graduation Rate Survey (GRS). For complete instructions and definitions of data elements, see
+     IPEDS GRS instructions and glossary on the 2001 Web-based survey.
+
+     For Bachelor's or Equivalent Programs
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+     students who entered in fall 1995. Include in the cohort those who entered your institution during the
+     summer term preceding fall 1995.
+B4   Initial 1995 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:                                                            1,229
+B5   Of the initial 1995 cohort, how many did not persist and did not graduate for the
+     following reasons: deceased, permanently disabled, armed forces, foreign aid service
+     of the federal government, or official church missions; total allowable exclusions:
+B6   Final 1995 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)                                                                                           1,229
+B7   Of the initial 1995 cohort, how many completed the program in four years or less (by
+     August 31, 1999):                                                                                        743
+B8   Of the initial 1995 cohort, how many completed the program in more than four years but
+     in five years or less (after August 31, 1999 and by August 31, 2000):                                    127
+B9   Of the initial 1995 cohort, how many completed the program in more than five years but
+     in six years or less (after August 31, 2000 and by August 31, 2001):                                      23
+B10 Total graduating within six years (sum of questions B7, B8, and B9):                                     893
+B11 Six-year graduation rate for 1995 cohort (question B10 divided by question B6):                          73%
+
+    For Two-Year Institutions:
+B12 Initial 1998 cohort, total of first-time, full-time degree/certificate-seeking students:
+B13 Of the initial 1998 cohort, how many did not persist and did not graduate for the
+    following reasons: deceased, permanently disabled, armed forces, foreign aid service
+    of the federal government, or official church missions; total allowable exclusions:
+B14 Final 1998 cohort, after adjusting for allowable exclusions (Subtract question B13 from
+    question B12):
+B15 Completers of programs of less than two years duration (total):
+B16 Completers of programs of less than two years within 150 percent of normal time:
+B17 Completers of programs of at least two but less than four years (total):
+B18 Completers of programs of at least two but less than four-years within 150 percent of
+    normal time:
+B19 Total transfers-out (within three years) to other institutions:
+B20 Total transfers to two-year institutions:
+B21 Total transfers to four-year institutions:
+
+     Retention Rates
+
+
+                                                         CDS-B                                                  Page 3
+
+                                            Common Data Set 2001-02
+                                        SOUTHERN METHODIST UNIVERSITY
+
+    Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered in fall 2000 (or the preceding summer term). The initial cohort may be adjusted for
+    students who departed for the following reasons: deceased, permanently disabled, armed forces, foreign
+    aid service of the federal government or official church missions. No other adjustments to the initial cohort
+    should be made.
+B22 For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered your institution as freshmen in fall 2000 (or the preceding
+    summer term), what percentage was enrolled at your institution as of the date your
+    institution calculates its official enrollment in fall 2001?                                              86%
+
+
+
+
+                                                         CDS-B                                                 Page 4
+

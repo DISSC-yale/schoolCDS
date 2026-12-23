@@ -1,0 +1,182 @@
+                                       Reed College Common Data Set 2015-2016
+
+
+
+                                B. ENROLLMENT AND PERSISTENCE
+B1
+     Institutional Enrollment - Men and Women Provide numbers of students for each of the following
+     categories as of the institution's official fall reporting date or as of October 15, 2015. Note: Report students
+     formerly designated as “first professional” in the graduate cells.
+B1                                                     FULL-TIME                                  PART-TIME
+B1                                              Men            Women                      Men                   Women
+B1   Undergraduates
+B1
+     Degree-seeking, first-time freshmen
+                                                       181              239                           0                      1
+B1   Other first-year, degree-seeking                    5                9                           0                      0
+B1   All other degree-seeking                          448              506                           4                      3
+B1   Total degree-seeking                              634              754                           4                      4
+B1   All other undergraduates enrolled in
+     credit courses                                      2                4                         11                      17
+B1   Total undergraduates                              636              758                         15                      21
+B1   Graduate
+B1   Degree-seeking, first-time                          0                    0                        4                      3
+B1   All other degree-seeking                            0                    0                        8                      8
+B1   All other graduates enrolled in credit
+     courses                                             0                    0                       0                      0
+B1   Total graduate                                      0                    0                      12                     11
+B1   Total all undergraduates                                                                                           1,430
+B1   Total all graduate                                                                                                    23
+B1   GRAND TOTAL ALL STUDENTS                                                                                           1,453
+
+B2
+     Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the
+     following categories as of the institution's official fall reporting date or as of October 15, 2015. Include
+     international students only in the category "Nonresident aliens." Complete the "Total Undergraduates"
+     column only if you cannot provide data for the first two columns. Report as your institution reports to
+     IPEDS: persons who are Hispanic should be reported only on the Hispanic line, not under any race, and
+     persons who are non-Hispanic multi-racial should be reported only under "Two or more races."
+
+B2                                                                                   Degree-Seeking                Total
+                                                             Degree-Seeking
+                                                                                     Undergraduates         Undergraduates (both
+                                                               First-Time
+                                                                                  (include first-time first- degree- and non-
+                                                               First Year
+                                                                                           year)              degree-seeking)
+B2   Nonresident aliens                                                  23                         96                    110
+B2   Hispanic/Latino                                                     48                        160                    160
+B2   Black or African American, non-Hispanic                             14                         31                     31
+B2   White, non-Hispanic                                                258                        844                    853
+B2   American Indian or Alaska Native, non-Hispanic                       1                          5                      5
+B2   Asian, non-Hispanic                                                 29                         74                     78
+B2   Native Hawaiian or other Pacific Islander, non-
+     Hispanic                                                             1                          4                      4
+B2   Two or more races, non-Hispanic                                     38                        107                    109
+B2   Race and/or ethnicity unknown                                        9                         75                     80
+B2   TOTAL                                                              421                      1,396                  1,430
+
+     Persistence
+B3   Number of degrees awarded from July 1, 2014 to June 30, 2015
+B3   Certificate/diploma
+B3   Associate degrees
+B3   Bachelor's degrees                         314
+B3   Postbachelor's certificates
+B3   Master's degrees                              5
+
+
+                                                        CDS-B                                                            Page 1
+
+                                       Reed College Common Data Set 2015-2016
+
+
+B3   Post-Master's certificates
+B3   Doctoral degrees –
+     research/scholarship
+B3   Doctoral degrees – professional
+     practice
+B3   Doctoral degrees – other
+
+     Graduation Rates
+     The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+     System's Graduation Rate Survey (GRS). For complete instructions and definitions of data elements, see the
+     IPEDS GRS instructions and glossary on the 2015 Web-based survey.
+
+
+     For Bachelor's or Equivalent Programs
+
+
+     Please provide data for the Fall 2009 cohort if available. If Fall 2009 cohort data are
+     not available, provide data for the Fall 2008 cohort.
+
+
+     Fall 2009 Cohort
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate students who
+     entered in Fall 2009. Include in the cohort those who entered your institution during the summer term preceding
+     Fall 2009.
+B4
+     Initial 2009 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:
+                                                                                                                    367
+B5
+     Of the initial 2009 cohort, how many did not persist and did not graduate for the following
+     reasons: death, permanent disability, service in the armed forces, foreign aid service of the
+     federal government, or official church missions; total allowable exclusions:
+                                                                                                                          0
+B6   Final 2009 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)
+                                                                                                                    367
+B7   Of the initial 2009 cohort, how many completed the program in four years or less (by August
+     31, 2013):
+                                                                                                                    253
+B8   Of the initial 2009 cohort, how many completed the program in more than four years but in five
+     years or less (after August 31, 2013 and by August 31, 2014):
+                                                                                                                      36
+B9
+     Of the initial 2009 cohort, how many completed the program in more than five years but in six
+     years or less (after August 31, 2014 and by August 31, 2015):
+                                                                                                                      11
+B10 Total graduating within six years (sum of questions B7, B8, and B9):
+                                                                                                                    300
+B11 Six-year graduation rate for 2009 cohort (question B10 divided by question B6):
+                                                                                                                    82%
+
+
+
+     Fall 2008 Cohort
+
+
+
+
+                                                           CDS-B                                                   Page 2
+
+                                       Reed College Common Data Set 2015-2016
+
+
+
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate students who
+     entered in Fall 2008. Include in the cohort those who entered your institution during the summer term preceding
+     Fall 2008.
+B4
+     Initial 2008 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:
+                                                                                                                      330
+B5
+     Of the initial 2008 cohort, how many did not persist and did not graduate for the following
+     reasons: death, permanent disability, service in the armed forces, foreign aid service of the
+     federal government, or official church missions; total allowable exclusions:
+                                                                                                                            1
+B6   Final 2008 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)
+                                                                                                                      329
+B7   Of the initial 2008 cohort, how many completed the program in four years or less (by August
+     31, 2012):
+                                                                                                                      219
+B8   Of the initial 2008 cohort, how many completed the program in more than four years but in five
+     years or less (after August 31, 2012 and by August 31, 2013):                                                     34
+B9
+     Of the initial 2008 cohort, how many completed the program in more than five years but in six
+     years or less (after August 31, 2013 and by August 31, 2014):
+                                                                                                                            8
+B10 Total graduating within six years (sum of questions B7, B8, and B9):
+                                                                                                                      261
+B11 Six-year graduation rate for 2008 cohort (question B10 divided by question B6):
+                                                                                                                      79%
+
+
+     Retention Rates
+     Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate students
+     who entered in Fall 2014 (or the preceding summer term). The initial cohort may be adjusted for students who
+     departed for the following reasons: death, permanent disability, service in the armed forces, foreign aid service of
+     the federal government or official church missions. No other adjustments to the initial cohort should be made.
+B22 For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered your institution as freshmen in Fall 2014 (or the preceding summer
+    term), what percentage was enrolled at your institution as of the date your institution
+    calculates its official enrollment in Fall 2015?
+                                                                                                                      88%
+
+
+
+
+                                                           CDS-B                                                     Page 3
+

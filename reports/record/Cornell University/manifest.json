@@ -30,9 +30,10 @@
     "md5": "78fc3bfeac90f9675ac5451a8d2129d9"
   },
   "CDS_2017-2018-v5.pdf": {
-    "url": "http://irptesting2.wpengine.com/wp-content/uploads/2018/05/CDS_2017-2018-v5.pdf",
-    "retrieved": "Wed Oct  9 07:43:00 2024",
-    "md5": "1754f9051c525f2cff68eeea389d3f7f"
+    "url": "https://irp.cornell.edu/wp-content/uploads/2018/05/CDS_2017-2018-v5.pdf",
+    "retrieved": "Tue Dec 22 18:44:01 2026",
+    "md5": "1754f9051c525f2cff68eeea389d3f7f",
+    "removed": false
   },
   "1000569.pdf": {
     "url": "https://irp.dpb.cornell.edu/wp-content/uploads/2024/04/1000569.pdf",
@@ -123,5 +124,131 @@
     "url": "https://irp.dpb.cornell.edu/wp-content/uploads/2024/04/1000012.pdf",
     "retrieved": "Wed Oct  9 07:43:03 2024",
     "md5": "c01e8d8563c1004326337dea65233843"
+  },
+  "Cornell-Common-Data-Set-2025-26.pdf": {
+    "url": "http://irp.cornell.edu/wp-content/uploads/2026/09/Cornell-Common-Data-Set-2025-26.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "a13fef82df1b77332b9613e5982f3cb8",
+    "removed": false
+  },
+  "CDS-2024-2025-v6-print.pdf": {
+    "url": "https://irp.dpb.cornell.edu/wp-content/uploads/2025/07/CDS-2024-2025-v6-print.pdf",
+    "retrieved": "Tue Dec 22 18:43:59 2026",
+    "md5": "57bcd6e0cd5911925c2be96670bda257",
+    "removed": false
+  },
+  "CDS_2022-2023_Cornell-University-v8.pdf": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2025/03/CDS_2022-2023_Cornell-University-v8.pdf",
+    "retrieved": "Tue Dec 22 18:45:28 2026",
+    "md5": "fb8f19ce6564d953a0d4c07211208bc2",
+    "removed": true
+  },
+  "CDS-Cornell-2025-2026-v2.xlsx": {
+    "url": "http://irp.cornell.edu/wp-content/uploads/2026/09/CDS-Cornell-2025-2026-v2.xlsx",
+    "retrieved": "Tue Dec 22 19:25:53 2026",
+    "md5": "8024cf6a47637ea0dd9a1298d9d9e63f",
+    "removed": false
+  },
+  "CDS_UNL2_2023_2024-v6.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/08/CDS_UNL2_2023_2024-v6.xlsx",
+    "retrieved": "Tue Dec 22 19:26:06 2026",
+    "md5": "617934f6376d0f599eff9798380b4ded",
+    "removed": false
+  },
+  "CDS_UNL2_2023_2024-v11.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/08/CDS_UNL2_2023_2024-v11.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "CDS_UNL2_2023_2024-v3.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/06/CDS_UNL2_2023_2024-v3.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "CDS_2022-2023_Cornell-University-v8.xlsx": {
+    "url": "https://irp.dpb.cornell.edu/wp-content/uploads/2025/03/CDS_2022-2023_Cornell-University-v8.xlsx",
+    "retrieved": "Tue Dec 22 19:26:11 2026",
+    "md5": "60077c5e63641e681f9ddc3197a3fa4e",
+    "removed": false
+  },
+  "CDS_2021-2022_V5.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2022/05/CDS_2021-2022_V5.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "CDS_2020-2021_FINAL.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2021/06/CDS_2020-2021_FINAL.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "CDS_2019-2020_FINAL.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2020/05/CDS_2019-2020_FINAL.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "CDS_2018-2019_v6.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2019/08/CDS_2018-2019_v6.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "CDS_2017-2018-v5.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2018/05/CDS_2017-2018-v5.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "1000570.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/04/1000570.xlsx",
+    "retrieved": "Tue Dec 22 19:26:14 2026",
+    "md5": "2734384e3cbed3d0ddbe4c699a923609",
+    "removed": false
+  },
+  "1000568.xls": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/04/1000568.xls",
+    "retrieved": "Tue Dec 22 19:26:17 2026",
+    "md5": "cd2161f322796657b039e1d3d5316d11",
+    "removed": false
+  },
+  "1000564.xlsx": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/04/1000564.xlsx",
+    "retrieved": "Tue Dec 22 19:26:19 2026",
+    "md5": "f8f23a370a0d0a7de6d84813a095cd05",
+    "removed": false
+  },
+  "1000555.xls": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/04/1000555.xls",
+    "retrieved": "Tue Dec 22 19:26:22 2026",
+    "md5": "0c5edbedf1de449161380632130713be",
+    "removed": false
+  },
+  "1000531.xls": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/04/1000531.xls",
+    "retrieved": "Tue Dec 22 19:26:24 2026",
+    "md5": "c1dd0f73c0f63694db51b588e4e96a2d",
+    "removed": false
+  },
+  "1000505.xls": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/04/1000505.xls",
+    "retrieved": "Tue Dec 22 19:26:26 2026",
+    "md5": "e27762ceb516345dd507487b72a3233f",
+    "removed": false
+  },
+  "1000463.xls": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/04/1000463.xls",
+    "retrieved": "Tue Dec 22 19:26:29 2026",
+    "md5": "4499d7a9b7ada365f921c91c4b673cdb",
+    "removed": false
+  },
+  "1000436.xls": {
+    "url": "https://irp.cornell.edu/wp-content/uploads/2024/04/1000436.xls",
+    "retrieved": "Tue Dec 22 19:26:31 2026",
+    "md5": "af4264e584e8f7c72f666bd59f3a276c",
+    "removed": false
   }
 }

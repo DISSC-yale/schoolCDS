@@ -1,0 +1,50 @@
+{
+  "2025-2026-CDS.xlsx": {
+    "url": "https://www.augie.edu/sites/default/files/documents/2026-06/2025-2026-CDS.xlsx",
+    "retrieved": "Tue Dec 22 19:23:58 2026",
+    "md5": "ca5f838162e3bfc85f4586a2b890250b",
+    "removed": false
+  },
+  "2024-25CDS.xlsx": {
+    "url": "https://www.augie.edu/sites/default/files/documents/2025-04/2024-25CDS.xlsx",
+    "retrieved": "Tue Dec 22 19:24:08 2026",
+    "md5": "14f8abd3a5e5e18c441279e632d4c4ac",
+    "removed": true
+  },
+  "CDS_2023_2024%20%283%29.xlsx": {
+    "url": "https://www.augie.edu/sites/default/files/documents/2025-01/CDS_2023_2024%20%283%29.xlsx",
+    "retrieved": "Tue Dec 22 19:24:13 2026",
+    "md5": "0e1bd01e1ee9c012ee4860f18f8c24dd",
+    "removed": false
+  },
+  "CDS2223-3.pdf": {
+    "url": "https://www.augie.edu/sites/default/files/documents/2023-03/CDS2223-3.pdf",
+    "retrieved": "Tue Dec 22 19:24:17 2026",
+    "md5": "f0405444bf8cb214fede7c7319497591",
+    "removed": false
+  },
+  "Common%20Data%20Set%202021-2022%20%281%29.pdf": {
+    "url": "https://www.augie.edu/sites/default/files/documents/2022-03/Common%20Data%20Set%202021-2022%20%281%29.pdf",
+    "retrieved": "Tue Dec 22 19:24:18 2026",
+    "md5": "6ee99376cd00039639381934ba1031b2",
+    "removed": false
+  },
+  "Common%20Data%20Set%202020-2021%20%281%29.pdf": {
+    "url": "https://www.augie.edu/sites/default/files/u72/pdf/Common%20Data%20Set%202020-2021%20%281%29.pdf",
+    "retrieved": "Tue Dec 22 19:24:19 2026",
+    "md5": "64c1cc89784aecf2d2a2606c2c49324f",
+    "removed": false
+  },
+  "Common%20Data%20Set%202019-20%20-%20corrected%202021-05-14%20%281%29.pdf": {
+    "url": "https://www.augie.edu/sites/default/files/u72/pdf/Common%20Data%20Set%202019-20%20-%20corrected%202021-05-14%20%281%29.pdf",
+    "retrieved": "Tue Dec 22 19:24:19 2026",
+    "md5": "a50cb52f583da289508e1bbb0c6a0aef",
+    "removed": false
+  },
+  "AU-Common-Data-Set-2018-19.pdf": {
+    "url": "https://www.augie.edu/sites/default/files/u7/AU-Common-Data-Set-2018-19.pdf",
+    "retrieved": "Tue Dec 22 19:24:21 2026",
+    "md5": "cae6db23692b01ffebddde9c0b1807f2",
+    "removed": false
+  }
+}

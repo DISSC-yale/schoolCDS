@@ -5,7 +5,7 @@
       "B1": {
         "label": "Enrollment by Sex",
         "slot_parts": [
-          {"men": "Men", "women": "Women", "other": "Another or unreported gender"},
+          {"men": "Men", "women": "Women", "other": "Another gender", "unknown": "Unknown or unreported gender"},
           {"full": "Full-time", "part": "Part-time"},
           {
             "new": "Degree-seeking, first-time",

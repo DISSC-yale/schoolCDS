@@ -1,0 +1,38 @@
+{
+  "common data set 2020-2021.xlsx": {
+    "url": "https://my.tlu.edu/ICS/Portlets/ICS/Handoutportlet/viewhandler.ashx?handout_id=001081c9-91b3-4138-be48-c4200678e3bc#common%20data%20set%202020-2021",
+    "retrieved": "Tue Dec 22 19:33:23 2026",
+    "md5": "f5557807c8fe81427052143a5496303a",
+    "removed": false
+  },
+  "tlu 2015-2016 cds.xlsx": {
+    "url": "https://my.tlu.edu/ICS/Portlets/ICS/Handoutportlet/viewhandler.ashx?handout_id=22ab0b23-049d-44f6-b4b8-e4eeb1ea4e61#tlu%202015-2016%20cds",
+    "retrieved": "Tue Dec 22 19:33:26 2026",
+    "md5": "5f3d1475cb7e77984a3273921d9a41c1",
+    "removed": false
+  },
+  "tlu 2014-2015 cds.xlsx": {
+    "url": "https://my.tlu.edu/ICS/Portlets/ICS/Handoutportlet/viewhandler.ashx?handout_id=d464fb44-972c-4422-b30e-26417171c3e7#tlu%202014-2015%20cds",
+    "retrieved": "Tue Dec 22 19:33:29 2026",
+    "md5": "2819adf70e4a1e0f7f219951d2ba8415",
+    "removed": false
+  },
+  "tlu 2013-2014 cds.xlsx": {
+    "url": "https://my.tlu.edu/ICS/Portlets/ICS/Handoutportlet/viewhandler.ashx?handout_id=73c8e867-79c4-410f-8b98-c3c8562adce0#tlu%202013-2014%20cds",
+    "retrieved": "Tue Dec 22 19:33:32 2026",
+    "md5": "bbd322cfcac4569a951abdc3335e1e82",
+    "removed": false
+  },
+  "tlu 2012-2013 cds.xlsx": {
+    "url": "https://my.tlu.edu/ICS/Portlets/ICS/Handoutportlet/viewhandler.ashx?handout_id=53fc800e-a04a-4aa3-9ff4-539dc7af53cd#tlu%202012-2013%20cds",
+    "retrieved": "Tue Dec 22 19:33:36 2026",
+    "md5": "ffe36447c747d3dad91f59253b754246",
+    "removed": false
+  },
+  "tlu 2011-2012 cds.pdf": {
+    "url": "https://my.tlu.edu/ICS/Portlets/ICS/Handoutportlet/viewhandler.ashx?handout_id=5f2c7f1c-84ca-4d11-be5d-4c63380dfef3#tlu%202011-2012%20cds",
+    "retrieved": "Tue Dec 22 19:33:39 2026",
+    "md5": "a3614fdbddfe9ef28134c2000b55fe97",
+    "removed": false
+  }
+}

@@ -1,0 +1,1770 @@
+                                State University of West Georgia
+                                        Common Data Set for
+                                                 2000-2001
+
+
+                                     A. GENERAL INFORMATION
+
+
+A1.   Address Information
+      Name of College or University: State University of West Georgia
+      Mailing Address: 1600 Maple Street, Carrollton, GA, 30117
+      Main Phone: (770) 836-6500
+      WWW Home Page Address: www.westga.edu
+      Admissions Phone Number: (770) 836-6416
+      Admissions Toll-Free Phone Number: N/A
+      Admissions Office Mailing Address: Same as above
+      Admissions FAX Number: (770) 836-4659
+      Is there a separate URL application site on the Internet? If so, please specify: www.westga.edu/~admiss
+
+
+A2.   Source of institutional control (check one only)
+         Y      Public
+                Private (nonprofit)
+                Proprietary
+
+A3.   Classify your undergraduate institution
+         Y      Coeducational college
+                Men’s college
+                Women’s college
+
+A4.   Academic year calendar
+         Y    Semester                                       4/1/04
+              Quarter                                        Continuous
+              Trimester                                      Differs by program (describe):
+              Other (describe):
+
+A5.   Degrees offered by your institution
+               Certificate                            Y      Post-bachelor’s certificate
+               Diploma                                Y      Master’s
+               Associate                                     Post-master’s certificate
+               Transfer                               Y      Doctoral
+               Terminal                                      First professional
+         Y     Bachelor’s                                    First professional certificate
+
+                                            State University of West Georgia
+                                                  Common Data Set for
+                                                       2000-2001
+
+
+                                      B. ENROLLMENT AND PERSISTENCE
+
+B1.          Institutional Enrollment—Men and Women Provide numbers of students reported on IPEDS Fall Enrollment
+             Survey2000 as of the institution’s official fall reporting date or as of October 15, 2000. References to
+             corresponding data elements formerly collected by IPEDS on the Fall Enrollment Survey 2000 (Part A) or
+             currently collected y the IPEDS web-based Data Collection System are supplied below.
+
+                                                FULL-TIME                                      PART-TIME
+                                     Men             Women         IPEDS         Men                Women          IPEDS
+                                 (IPEDS col. 15) (IPEDS col. 16)    line     (IPEDS col. 15)     (IPEDS col. 16)    line
+Undergraduates
+Degree-seeking, first-time
+                                     744              1,047         line 1          48                  79         Line 15
+freshmen
+Other first-year, degree-
+                                     446                682         line 2          94                 144         line 16
+seeking
+All other degree-seeking            1,126             1,816          lines         344                 546         lines
+                                                                     3-6                                           17-20
+Total degree-seeking                2,316              3545                        486                 769
+All other undergraduates
+                                                                    line 7                                         line 21
+enrolled in credit courses
+Total undergraduates                2,316             3,545         line 8         486                 769         line 22
+
+First-professional
+First-time, first-professional
+                                       0                 0         line 9            0                   0         line 23
+students
+All other first-professionals          0                 0         line 10           0                   0         line 24
+
+Total first-professional               0                 0                           0                   0
+
+Graduate
+Degree-seeking, first-time
+                                      28                 44        line 11          55                 239         line 25
+graduates
+All other degree-seeking
+                                      60                142        line 12         186                 631         line 26
+graduates
+All other graduates enrolled
+                                      17                 34        line 13          93                 321         line 27
+in credit courses
+Total graduate                       105                220                        334               1,191
+13 undergraduate students (6 women and 7 men) who are auditing some classes are not reflected in the
+grand total.
+
+
+
+Total all undergraduates (IPEDS sum of lines 8 and 22, cols. 15 and 16):                               7,116
+
+Total all graduate and professional students (IPEDS sum of lines 14
+and 28, cols. 15 and 16):                                                                              1,850
+
+
+
+GRAND TOTAL ALL STUDENTS (IPEDS line 29, sum of cols. 15 and 16):                                      8,966
+                                                                                                                        2
+
+                                          State University of West Georgia
+                                                Common Data Set for
+                                                     2000-2001
+
+B2.      Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the following
+         categories as of the institution’s official fall reporting date or as of October 15, 2000. References to corresponding
+         data elements formerly collected by IPEDS on the Fall Enrollment Survey 1999 (Part A) or currently collected by the
+         IPEDS Web-based Data Collection System are supplied below.
+
+                                                 Degree-seeking                   Degree-seeking                   Total
+                                               First time First year              Undergraduates               Undergraduates
+                                                       IPEDS                          IPEDS
+                                               sum of lines 1 and 15            Sum of lines 1-6 and
+                                                                                    Lines 15-20
+ Non-resident aliens
+                                                        11                                 72                          72
+ IPEDS cols. 1-2
+ Black, non-Hispanic
+                                                       424                              1,574                       1,574
+ IPEDS cols. 3-4
+ American Indian or Alaskan Native
+                                                         5                                 17                          17
+ IPEDS cols. 5-6
+ Asian or Pacific Islander
+                                                        22                                 62                          62
+ IPEDS cols. 7-8
+ Hispanic
+                                                        15                                 58                          58
+ IPEDS cols. 9-10
+ White, non-Hispanic
+                                                     1,415                              5,263                       5,263
+ IPEDS cols. 11-12
+ Race/ethnicity unknown
+                                                        26                                 70                          70
+ IPEDS cols. 13-14
+ Total
+                                                     1,918                              7,116                       7,116
+ IPEDS cols. 15-16
+
+                                                         Persistence
+B3.      Number of degrees awarded by your institution from July 1, 1999, to June 30, 2000.
+                      Certificate/diploma        0
+                        Associate degrees        1
+                       Bachelor’s degrees      870
+              Post-bachelor’s certificates       0
+                         Master’s degrees      434
+                Post-master’s certificates     127
+                         Doctoral degrees        0
+               First Professional degrees        0
+            First Professional certificates      0
+                                      Total  1,432
+Corrections made B3 to match the Board of Regents Degrees and Awards Conferred Report
+(correction made 11/8/2006)
+                                                     Graduation Rates
+The items in this section correspond to data elements formerly collected by IPEDS or currently collected by the IPEDS Web-
+based Data Collection System’s Graduate Rate Survey (GRS). For complete instructions and definitions of data elements, see
+the IPEDS GRS instructions and glossary on the 1999 paper-based survey or the 2000 Web-based survey.
+
+For Bachelor’s or Equivalent Programs
+Report for the cohort of full-time first-time bachelor’s (or equivalent) degree-seeking undergraduate students who entered in
+fall 1994. Include in the cohort those who entered your institution during the summer term preceding fall 1994.
+
+B4.      Initial 1994 cohort of first-time, full-time bachelor’s (or equivalent)
+         degree-seeking undergraduate students; total all students:                                 1,272
+         (IPEDS GRS, Section II, Part A, line 10, sum of columns 15 and 16)
+
+                                                                                                                                  3
+
+                                           State University of West Georgia
+                                                 Common Data Set for
+                                                      2000-2001
+B5.      Of the initial 1994 cohort, how many did not persist and did not
+                                                                                                                    0
+         graduate for the following reasons: deceased, permanently disabled,
+         armed forces, foreign aid service of the federal government, or official
+         church missions; total allowable exclusions:
+         (IPEDS GRS, Section II, Part C, line 45, sum of columns 15 and 16)
+
+B6.      Final 1994 cohort, after adjusting for allowable exclusions:                                             1,272
+         (Subtract question B5 from question B4)
+
+B7.      Of the initial 1994 initial cohort, how many completed the program
+         in four years or less (by August 31, 1998):                                                               126
+         (IPEDS GRS, Section II, Part A, line 19, sum of columns 15 and 16)
+
+B8.      Of the initial 1994 cohort, how may completed the program in more
+         than four years but in five years or less (after August 31, 1998 and
+         by August 31, 1999)
+                                                                                                                   153
+         (IPEDS GRS, Section II, Part A, line 20, sum of columns 15 and 16)
+
+B9.      Of the initial 1994 cohort, how many completed the program in more
+         than five years but in six years or less (after August 31, 1999 and
+         by August 31, 2000):
+                                                                                                                    52
+         (IPEDS GRS, Section II, Part A, line 21, sum of columns 15 and 16)
+
+B10.     Total graduating within six years (sum of questions B7, B8, and B9):
+         (IPEDS GRS, Section II, Part A, line 18, sum of columns 15 and 16)                                        331
+
+B11.     Six-year graduation rate for 1994 cohort (question B10 divided by
+         question B6):                                                                                            26%
+
+
+B12.     Total transfers to four-year institutions:
+         (IPEDS GRS-2, Section III, line 33, sum of columns 15 and 16)                                             N/A
+
+
+
+                                                       Retention Rates
+
+Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate students who entered
+in fall 1999 (or the preceding summer term). The initial cohort may be adjusted for students who departed for the following
+reasons: deceased, permanently disabled, armed forces, foreign aid service of the federal government or official church
+missions. No other adjustments to the initial cohort should be made.
+
+B22.     For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate
+         students who entered your institution as freshmen in fall 1999 (or the preceding summer                   66.16%
+         term), what percentage was enrolled at your institution as of the date your institution
+         calculates its official enrollment in fall 2000?
+
+
+
+
+                                                                                                                                  4
+
+                                         State University of West Georgia
+                                               Common Data Set for
+                                                    2000-2001
+
+                         C. FIRST-TIME, FIRST-YEAR (FRESHMAN) ADMISSION
+
+                                                       Applications
+
+C1.   First-time, first-year (freshman) students: Provide the number of degree-seeking students who applied, were
+      admitted, and enrolled (full- or part-time) in fall 2000. Include early decision, early action, and students who began
+      studies during summer in this cohort. Applicants include only those students who fulfilled the requirements for
+      consideration for admission (i.e., who completed actionable applications) and who have been notified of one of the
+      following actions: admission, non-admission, placement on waiting list, or application withdrawn (by applicant or
+      institution). Admitted applicants should include wait-listed students who were subsequently offered admission.
+
+             Total first-time, first-year (freshman) men who applied                       1,172
+             Total first-time, first-year (freshman) women who applied                     1,758
+
+             Total first-time, first-year (freshman) men who were admitted                   859
+             Total first-time, first-year (freshman) women who were admitted               1,290
+
+             Total full-time, first-time, first-year (freshman) men enrolled                  744
+             Total part-time, first-time, first-year (freshman) men enrolled                   48
+
+             Total full-time, first-time, first-year (freshman) women enrolled             1,047
+             Total part-time, first-time, first-year (freshman) women enrolled                79
+
+
+C2.   Freshman wait-listed students (students who met admission requirements but whose final admission was
+      contingent on space availability)
+
+      Do you have a policy of placing students on a waiting list?                       NO
+
+      If yes, please answer the questions below for fall 2000 admissions:
+      Number of qualified applicants placed on waiting list                             N/A
+      Number accepting a place on the waiting list                                      N/A
+      Number of wait-listed students admitted                                           N/A
+
+                                               Admission Requirements
+
+C3.   High school completion requirement
+      Check the appropriate box to identify your high school completion requirement for degree-seeking entering students
+               High school diploma is required and GED is accepted
+         Y     High school diploma is required and GED is not accepted
+               High school diploma or equivalent is not required
+
+C4.    Does your institution require or recommend a general college preparatory program for degree-seeking
+      students?
+         Y       Required
+                 Recommended
+                 Neither required nor recommended
+
+
+
+
+                                                                                                                               5
+
+                                         State University of West Georgia
+                                               Common Data Set for
+                                                    2000-2001
+C5.   Distribution of high school units required and/or recommended. Specify the distribution of academic
+      high school course units required and/or recommended of all or most degree-seeking students using Carnegie units
+      (one unit equals one year of study or its equivalent). If you use a different system for calculating units, please convert
+
+                                                Units required    Units recommended
+
+       Total academic units                           18
+       English                                         4
+       Mathematics                                     4
+       Science                                         3
+        Of these, units that must be lab               2
+       Foreign language                                2
+       Social studies                                  3
+       History
+       Academic electives                             2
+       Other (specify)                               None                 None
+
+
+                                                   Basis for Selection
+
+C6.   Do you have an open admission policy, under which virtually all secondary
+                                                                                                                          No
+      school graduates or students with GED equivalency diplomas are admitted without regard
+      to academic record, test scores, or other qualifications?
+
+      If so, check which applies:
+      Open admission policy as described above for all students
+      Open admission policy as described above for most students, but
+                selective admission for out-of-state students                    N/A
+                selective admission to some programs                             N/A
+                other (explain)                                                  N/A
+
+C7.   Relative importance of each of the following academic and nonacademic factors in your first-time, first- year,
+      degree-seeking (freshman) admission decisions.
+
+       Academic                             Very Important         Important           Considered          Not Considered
+       Secondary school record                     Y
+       Class rank                                                                                               Y
+       Recommendation(s)                                                                                        Y
+       Standardized test scores                      Y
+       Essay                                                                                                    Y
+
+
+
+
+                                                                                                                                   6
+
+                                            State University of West Georgia
+                                                  Common Data Set for
+                                                       2000-2001
+                                           Very Important            Important            Considered          Not Considered
+      Nonacademic
+      Interview                                                                                                     Y
+      Extracurricular activities                                                                                    Y
+      Talent/ability                                                                                                Y
+      Character/personal qualities                                                                                  Y
+      Alumni relation                                                                                               Y
+      Geographical residence                                                                                        Y
+      State residency                                                                                               Y
+      Religious affiliation/commitment                                                                              Y
+      Minority status                                                                                               Y
+      Volunteer work                                                                                                Y
+      Work experience                                                                                               Y
+
+                                                      SAT and ACT Policies
+C8.      Entrance exams
+         a. Does your institution make use of SAT I, SAT II, or ACT scores in admission              YES
+             decisions for first-time, first-year, degree-seeking applicants?
+
+          If yes, place check marks in the appropriate boxes below to reflect your institution’s policies for use in admission.
+
+                                                                        ADMISSION
+                                            Require      Recommend       Require for        Considered if     Not used
+                                                                           some              submitted
+          SAT I
+          ACT
+          SAT I or ACT (no preference)         Y
+          SAT I or ACT--SAT I preferred
+          SAT I or ACT--ACT preferred
+          SAT I and SAT II
+          SAT I and SAT II or ACT
+          SAT II
+
+          In addition, Does your institution use applicants' test scores for placement or counseling?
+          Placement                               NO
+          Counseling                              NO
+
+         b. If used for placement, place check marks in the appropriate boxes below to reflect your institution’s policies for
+         use in placement:
+                                                          PLACEMENT
+                                             Require     Recommend Require for
+                                                                     some
+          SAT I
+          SAT II
+          ACT
+          SAT I or ACT
+          Other (specify):
+
+         c.   Latest date by which SAT I or ACT scores must be received for fall-term admission                     July 31
+
+              Latest date by which SAT II scores must be received for fall-term admission                             N/A
+         d.   If necessary, use this space to clarify your test policies (e.g., if tests recommended for some
+              students, or if tests not required of some students ) For Fall 2000: Applicants required to take
+              collegiate placement exam .
+
+
+                                                                                                                                  7
+
+                                             State University of West Georgia
+                                                   Common Data Set for
+                                                        2000-2001
+
+                                                        Freshman Profile
+
+Provide percentages for ALL enrolled degree-seeking full-time and part-time, first-time, first-year (freshman) students
+enrolled in fall 2000, including students who began studies during summer, international students/non-resident aliens, and
+students admitted under special arrangements. (Total =1798)
+
+C9.       Percent and number of first-time, first-year (freshman) students enrolled in fall 1999 who submitted national
+          standardized (SAT/ACT) test scores. Include information for ALL enrolled, first-time, first-year (freshman)
+          degree-seeking students who submitted test scores. Do not include partial test scores (e.g., mathematics scores but
+          not verbal for a category of students) or combine other standardized test results (such as TOEFL) in this item. SAT
+          scores should be recentered scores. The 25th percentile is the score that 25 percent scored at or below; the 75th
+          percentile score is the one that 25 percent scored at or above.
+            Percent submitting SAT scores                   92           Number submitting SAT scores                  1,654
+            Percent submitting ACT scores                   25           Number submitting ACT scores                    448
+
+                                  25th percentile     75th percentile           Number of Students                Mean
+            SAT I Verbal               440                 540                       1,654                         498
+            SAT I Math                 440                 540                       1,654                         491
+            ACT Composite               17                  21                        448                         19.66
+            ACT English                 16                  22                        448                         19.38
+            ACT Math                    17                  21                        448                         19.27
+
+
+      Percent of first-time, first-year (freshman) students with scores in each range
+
+                               SAT I Verbal            Number of                   SAT I Math             Number of Students
+                                                     Students Verbal                                           Math
+            700-800                            1                   13                              1.2                    20
+            600-699                            9                  156                              8.2                   136
+            500-599                           35                  580                             33.2                   550
+            400-499                           52                  853                               51                   841
+            300-399                            3                   52                              6.4                   106
+            200-299                            0                     0                               0                     1
+
+                            ACT        Number of    ACT English Number of      ACT Math       Numbers of
+                            Composite Students                    Students                    Students
+                                       Composite                  English                     Math
+          30-36                      1            5             2            7            .67                               3
+          24-29                  12.5            56            13           59          12.05                              54
+          18-23                  58.5          262             49          220          50.67                             227
+          12-17                    28          125             34          153          36.61                             164
+          6-11                       0            0             2            9              0                               0
+          below 6                    0            0             0            0              0                               0
+
+C10.      Percent of all degree-seeking, first-time, first-year (freshman) students who had high school class rank within
+          each of the following ranges (report information for those students from whom you collected high school rank
+          information).
+            Percent in top 10th of high school graduating class                                                 N/A
+            Percent in top quarter of high school graduating class                                              N/A
+            Percent in top half of high school graduating class                                                 N/A
+            Percent in bottom half of high school graduating class                                              N/A
+            Percent in bottom quarter of high school graduating class                                           N/A
+            Percent of total first-time, first-year (freshman) students who submitted high school class         N/A
+            rank
+
+                                                                                                                                8
+
+                                         State University of West Georgia
+                                               Common Data Set for
+                                                    2000-2001
+
+C11.   Percentage of all enrolled, degree-seeking first-time, first-year (freshman) students who had high school grade-
+       point averages within each of the following ranges (using 4.0 scale); report information only for those students
+       from whom you collected high school GPA
+                                                                               Percent                   Number
+        Percent who had GPA of 3.0 and higher                                   50.58                      877
+        Percent who had GPA between 2.0 and 2.9                                 46.02                      798
+        Percent who had GPA between 1.0 and 1.99                                 3.40                       59
+        Percent who had GPA below 1.0                                              -                         0
+        Total number of students                                                                          1,734
+
+C12.   Average high school GPA of all degree-seeking first-time, first-year (freshman)                   2.98
+       students who submitted GPA:
+
+       Percent of total first-time, first-year (freshman) students who submitted high school GPA         96%
+
+                                                    Admission Policies
+
+C13.   Application fee
+       Does your institution have an application fee?                                              YES
+       Amount of application fee                                   $20.00
+       Can it be waived for applicants with financial need?                                        YES
+
+C14.   Application closing date
+       Does your institution have an application closing date?                                     YES
+       Application closing date (fall)                             July 31
+       Priority date:                                              Transfers June 15
+C15.   Are first-time, first-year students accepted for terms other than the fall?                 YES
+
+C16.   Notification to applicants of admission decision sent (fill in one only)
+       On a rolling basis beginning (date) July 1
+       By (date)__________
+       Other __________
+
+C17.   Reply policy for admitted applicants (fill in one only)
+       Must reply by (date)
+       No set date                YES
+       Must reply by: May 1        or within _____ weeks if notified thereafter__________
+       Other __________
+
+C18.   Deferred admission: Does your institution allow students to postpone enrollment after admission?           YES
+        If yes, maximum period of postponement: 1 year
+
+C19.    Early admission of high school students: Does your institution allow high school students                 YES
+       to enroll as full-time, first-time, first-year (freshman) students one year or more before high
+       school graduation?
+
+C20.   Common application: Will you accept the Common Application distributed by the National Association of
+        Secondary School Principals if submitted?                                YES
+       If “yes,” are supplemental forms required?                                YES
+       Is your college a member of the Common Application Group?                  NO
+
+
+
+                                                                                                                        9
+
+                                          State University of West Georgia
+                                                Common Data Set for
+                                                     2000-2001
+                                          Early Decision and Early Action Plans
+
+C21.   Early decision: Does your institution offer an early decision plan (an admission plan that permits       NO
+       students to apply and be notified of an admission decision well in advance of the regular notification
+       date and that asks students to commit to attending if accepted) for first-time, first-year (freshman)
+       applicants for fall enrollment?
+       If “yes,” please complete the following :
+       First or only early decision plan closing date                                          N/A
+       First or only early decision plan notification date                                     N/A
+
+       Other early decision plan closing date                                                  N/A
+
+       Other early decision plan notification date                                             N/A
+
+       For the Fall 2000 Entering class:
+
+       Number of early decision applications received by your institution                      N/A
+
+       Number of applicants admitted under early decision plan                                 N/A
+
+       Please provide significant details about your early decision plan                       N/A
+
+
+C22.   Early action: Do you have a non-binding early action plan whereby students are             NO
+       notified of an admission decision well in advance of the regular notification date
+       but do not have to commit to attending your college?
+       If “yes,” please complete the following :
+       Early action closing date:                                                              N/A
+
+       Early action notification date:                                                         N/A
+
+
+
+
+                                                                                                                     10
+
+                                          State University of West Georgia
+                                                Common Data Set for
+                                                     2000-2001
+
+                                             D. TRANSFER ADMISSION
+
+                                                      Fall Applicants
+
+D1.      Does your institution enroll transfer students?                 YES
+         (If no, please skip to Section E)
+         If yes, may transfer students earn advanced standing credit by transferring credits earned from course work completed
+         at other colleges/universities?                                 YES
+
+D2.      Provide the number of students who applied, were admitted, and enrolled as degree-seeking transfer students
+         in fall 2000.
+
+                     Applicants      Admitted applicants       Enrolled applicants
+          Men            341                  273                       195
+          Women          499                  428                       305
+          Total          840                  701                       500
+
+
+                                                 Application for Admission
+
+D3.      Indicate terms for which transfers may enroll:
+        Y Fall            Winter      Y Spring        Y       Summer
+
+D4.      Must a transfer applicant have a minimum number of credits completed                     YES
+         or else must apply as a an entering freshman?
+
+
+         If yes, what is the minimum number of credits and the unit of measure?                          30 semester hours
+
+D5.      Indicate all items required of transfer students to apply for admission:
+
+                                       Required of    Recommended         Recommended        Required for        Not required
+                                       all            for all             for some           some
+      High school transcript                                                                        Y
+      College transcript(s)                  Y
+      Essay or personal statement                                                                                       Y
+      Interview                                                                                                         Y
+      Standardized test scores                                                                       Y
+      Statement of good standing             Y
+      from prior institution(s)
+
+D6.      If a minimum high school grade point average is required of transfer applicants, specify
+         (on a 4.0 scale):                                                                                      N/A
+
+
+D7.      If a minimum college grade point average is required of transfer applicants, specify                    2.0
+         (on a 4.0 scale):
+
+
+D8.      List any other application requirements specific to transfer applicants:
+         Certificate of Immunization
+
+
+
+
+                                                                                                                             11
+
+                                        State University of West Georgia
+                                              Common Data Set for
+                                                   2000-2001
+D9.    List application priority, closing, notification, and candidate reply dates for transfer students. If applications
+       are reviewed on a continuous or rolling basis, place a check mark in the “Rolling admission” column.
+
+                      Priority date      Closing date     Notification date   Reply date      Rolling admission
+        Fall              June 15                                                                     Y
+        Winter                                                                                        Y
+        Spring          November 1                                                                    Y
+        Summer            April 1                                                                     Y
+
+D10.   Does an open admission policy, if reported, apply to transfer students?                   NO
+
+D11.   Describe additional requirements for transfer admission, if applicable:
+       Admission to the University does not guarantee admission to the degree programs and upper level courses —
+       departmental policies stated in catalog.
+
+D12.   Report the lowest grade earned for any course that may be transferred for credit:                  “D”- overall 2.0
+
+D13.   Maximum number of credits or courses that may be transferred from a two-year
+       institution :                                                                                  60 semester hours
+
+
+D14.   Maximum number of credits or courses that may be transferred from a four-year                   90 semester Hours
+       institution:
+
+
+D15.   Minimum number of credits that transfers must complete at your institution to earn                           N/A
+       an associate’s degree:
+
+
+D16.   Minimum number of credits that transfers must complete at your institution to earn
+                                                                                                      33 semester hours
+       bachelor’s degree:
+
+
+D17.   Describe other transfer credit policies:
+       Transfer credit is normally awarded for all college work earned through any college or university approved by its
+       regional accrediting association, provided the courses presented reasonably parallels the curriculum of West Georgia.
+
+       No more than a combined total of 30 semester hours of extension and correspondence work will be accepted.
+       Students who have completed the Core Curriculum at another unit of the University System of Georgia will receive
+       transfer credit for all Core courses provided they don’t change their major. Students who have only partially
+       completed Core requirements will receive credit for the Courses in which they earned passing grades.
+
+       "C" or better in English Composition courses.
+
+
+
+
+                                                                                                                             12
+
+                                          State University of West Georgia
+                                                Common Data Set for
+                                                     2000-2001
+
+                                  E. ACADEMIC OFFERINGS AND POLICIES
+
+E1.     Special study options: Identify those programs available at your institution. Refer to the glossary for definitions.
+          Y    Accelerated program                             Y     Honors program
+          Y    Cooperative (work-study) program                Y     Independent study
+               Cross-registration                              Y     Internships
+          Y    Distance learning                                     Liberal arts/career combination
+          Y    Double major                                          Student-designed major
+          Y    Dual enrollment                                 Y     Study abroad
+               English as a Second Language                    Y     Teacher certification program
+               Exchange student program (domestic)             Y     Weekend college
+          Y    External degree program
+               Other (specify):
+
+E2.     Areas in which all or most students are required to complete some course work prior to graduation.
+            Arts/fine arts                                      Y   Humanities
+            Computer literacy                                   Y   Mathematics
+          Y English (including composition)                     Y   Philosophy
+            Foreign languages                                   Y   Sciences (biological or physical)
+          Y History                                             Y   Social science
+            Other (describe):
+
+
+                                                    Library Collections
+
+Report the number of holdings at the end of fiscal year 2000. Refer to IPEDS Library Survey, Part, D for corresponding
+equivalents.
+
+E3.      Books, serial back files, electronic documents and government documents (titles) that are
+        accessible through the library’s catalog                                                               292,883
+        (lines 27 and 29, column 2)
+
+
+E4.     Current serials subscriptions (paper, microform, electronic):
+        (sum of lines 30 and 31, column 2)                                                                      2,095
+
+
+E5.     Microforms (units): (line 31, column 2)                                                               1,040,266
+
+
+E6.      Audiovisual material (unit): (line 32 column 2)                                           ****This is included in
+                                                                                                   E3,E4 and E5 totals.
+
+
+
+
+                                                                                                                               13
+
+                                        State University of West Georgia
+                                              Common Data Set for
+                                                   2000-2001
+                                                  F. STUDENT LIFE
+
+F1.   Percentages of first-time, first-year (freshman) students and all degree-seeking undergraduates enrolled in fall
+      2000 who fit the following categories
+
+                                                                                  First-time, first-year
+                                                                                  (freshman) students      Undergraduates
+      Percent who are from out of state (exclude internat’l/nonresident aliens)            3%                   4%
+      Percent of men who join fraternities                                                18%                   14%
+      Percent of women who join sororities                                                13%                    9%
+      Percent who live in college-owned, -operated, or -affiliated housing                67%                   31%
+      Percent who live off campus or commute                                              33%                   69%
+      Percent of students age 25 and older                                                 3%                   14%
+      Average age of full-time students                                                   18                     21
+      Average age of all students (full- and part-time)                                   19                     22
+
+
+F2.   Activities offered Identify those programs available at your institution.
+
+       Y     Choral groups         Y     Marching band           Y     Student government
+       Y     Concert band          Y     Music ensembles         Y     Student newspaper
+       Y     Dance                 Y     Musical theater               Student-run film society
+       Y     Drama/theater         Y     Opera                         Symphony orchestra
+       Y     Jazz band             Y     Pep band                Y     Television station
+       Y     Literary magazine     Y     Radio station                 Yearbook
+
+F3.   ROTC (program offered in cooperation with Reserve Officers’ Training Corps)
+
+      Army ROTC is offered:
+       Y On campus
+           At cooperating institution (name):
+
+      Naval ROTC is offered:
+            On campus
+            At cooperating institution (name):
+
+
+      Air Force ROTC is offered:
+            On campus
+            At cooperating institution (name):
+
+F4.   Housing: Check all types of college-owned, -operated, or -affiliated housing available for undergraduates at
+      your institution.
+        Y    Coed dorms                                 Special housing for disabled students
+        Y    Men’s dorms                                Special housing for international students
+        Y    Women’s dorms                        Y     Fraternity/sorority housing
+             Apartments for married students            Cooperative housing
+             Apartments for single students
+             Other housing options (specify):
+
+
+
+
+                                                                                                                            14
+
+                                         State University of West Georgia
+                                               Common Data Set for
+                                                    2000-2001
+
+                                               G. ANNUAL EXPENSES
+
+Provide 2000-2001 academic year costs for the following categories that are applicable to your institution.
+
+G1.     Undergraduate full-time tuition, required fees, room and board
+        List the typical tuition, required fees, and room and board for a full-time undergraduate student for the FULL 2000-
+        2001 academic year. A full academic year refers to the period of time generally extending from September to June;
+        usually equated to two semesters or trimesters, three quarters, or the period covered by a four-one-four plan.
+        Required fees include only charges that all full-time students must pay that are not included in tuition (e.g.,
+        registration, health, or activity fees.) Do not include optional fees (e.g., parking, laboratory use).
+
+                                                  FIRST-YEAR                  UNDERGRADUATES
+        PRIVATE INSTITUTION
+                                                         --                           N/A--
+        PUBLIC INSTITUTIONS
+                                                         --                           $1,876
+        In-district:
+        In-state (out-of-district):                   $1,876                          $1,876
+
+                                                  FIRST-YEAR                  UNDERGRADUATES
+        Out-of-state:
+                                                      $7,674                          $7,674
+        NONRESIDENT ALIENS:
+                                                      $7,674                          $7,674
+
+        REQUIRED FEES:
+                                                       $518                            $518
+
+        ROOM AND BOARD:
+                                                      $3,854                          $3,854
+        (on-campus)
+        ROOM ONLY:
+                                                      $2,074                          $2,074
+        (on-campus)
+        BOARD ONLY:
+                                                      $1,780                          $1,780
+        (on-campus meal plan)
+
+        Comprehensive tuition/room/board fee (if your college cannot provide separate tuition/room/board/fees):
+
+        Other ____________________________________________________________________________
+
+
+G2.     Number of credits per term a student can take for the stated full-time tuition          12 minimum ___maximum
+
+G3.     Do tuition and fees vary by year of study (e.g., sophomore, junior, senior)?                       NO
+
+G4.     If tuition and fees vary by undergraduate instructional program, describe briefly:                      N/A
+
+
+G5.     Provide the estimated expenses for a typical full-time undergraduate student:
+                                         Residents              Commuters          Commuters
+                                                             (living at home)  (not living at home)
+        Books and supplies:                 $600                   $600                 $600
+        Room only:                        $2,074                    N/A               $2,988
+        Board only:                       $1,780                    N/A               $2,550
+        Transportation:                      N/A                    N/A                  N/A
+        Other expenses:                      N/A                    N/A               $2,508
+       **UWG does not estimate living expenses for students living at home.
+
+
+                                                                                                                               15
+
+                                    State University of West Georgia
+                                          Common Data Set for
+                                               2000-2001
+G6.   Undergraduate per-credit-hour charges:
+
+      PRIVATE INSTITUTIONS:
+
+      PUBLIC INSTITUTIONS
+                                               $78
+      In-district:
+      In-state (out-of-district):
+                                               $78
+      Out-of-state:
+                                               $313
+      NON-RESIDENT ALIENS:
+                                               $313
+
+
+
+
+                                                                       16
+
+                                           State University of West Georgia
+                                                 Common Data Set for
+                                                      2000-2001
+                                                    H. FINANCIAL AID
+
+                                         Aid Awarded to Enrolled Undergraduates
+
+H1.      Enter total dollar amount awarded to full-time and part-time degree-seeking undergraduates (using the same
+         cohort reported in CDS Question B1, “total degree-seeking” undergraduates) in the following categories.
+         Include aid awarded to international students (i.e., those not qualifying for federal aid). Aid that is non-need-
+         based but that was used to meet need should be reported in the need-based aid columns. (For a suggested order
+         of precedence in assigning categories of aid to cover need, see the definition section.)
+
+
+         Indicate academic year for which data are reported items H1, H2, H2A, and H6 Below:
+         2000-2001 estimate ✔ , or 1999-2000___.final
+
+                                                                  Need-based aid           Non-need-based aid
+
+                                                                         $                          $
+      Scholarships/Grants
+       Federal                                                            4,908,504                        0
+       State                                                              4,155,975                4,705,957
+       Institutional (endowment, other institutional awards)                161,433                  136,614
+       and external funds awarded by the college excluding
+       athletic aid and tuition waivers (which are reported
+       below
+       Scholarships/grants from external sources (e.g.,                      218,996
+                                                                                                     126,086
+       Kiwanis, National Merit) not awarded by the college
+      Total Scholarships/Grants                                           9,444,908                4,968,657
+      Self-Help
+       Student loans from all sources (excluding parent                   6,027,734                4,919,088
+       loans)
+       Federal Work Study                                                 2,134,851                         0
+       State and other work study/
+       employment
+      Total Self-Help                                                     8,162,585                4,919,088
+      Parent Loans                                                           80,888                  212,281
+      Tuition Waiver
+      Athletic Awards                                                        238,426                 262,203
+
+
+
+
+                                                                                                                        17
+
+                                           State University of West Georgia
+                                                 Common Data Set for
+                                                      2000-2001
+                                   Number of Enrolled Students Receiving Aid, Fall 2000
+
+H2.        List the number of degree-seeking full-time and less-than-full-time undergraduates who applied for and
+           received financial aid. Aid that is non-need-based but that was used to meet need should be counted as need-
+           based aid. Numbers should reflect the cohort receiving the dollars reported in H1.
+           Note: In the chart below, students may be counted in more than one row, and full-time freshmen should also be
+           counted as full-time undergraduates.
+
+                                  Need-based Awards                                  First-time    Full-time      Less than
+                                                                                     Full-time    Undergrad       Full-time
+                                                                                     Freshmen     (inc. Fresh)    Undergrad
+      a)   Number of degree-seeking students (CDS Item B1 if reporting on Fall
+                                                                                      1701           5861         1268
+           2000 cohort).
+
+      b) Number of students in line a who were financial aid applicants (include
+                                                                                      1540           4675          583
+         applicants for all types of aid).
+      c)   Number of students in line b who were determined to have financial
+                                                                                        857          2876          416
+           need.
+      d) Number of students in line c who received any financial aid                    852          2850          409
+      e)   Number of students in line d who received any need-based gift aid.           808          2435          279
+      f)   Number of students in line d who received any need-based self-help aid.      691          2559          397
+      g)   Number of students in line d who received any non-need-based gift aid.       122           249           10
+      h)   Number of students in line d whose need was fully met (exclude PLUS
+                                                                                        361           979          100
+           loans unsubsidized loans, and private alternative loans).
+      i)   On average, the percentage of need that was met of students who
+           received any need-based aid. Exclude any resources that were awarded
+                                                                                       87%           86%          70%
+           to replace EFC (PLUS loans unsubsidized loans and private
+           alternative loans).
+      j)   The average financial aid package of those in line d. Exclude any
+           resources that were awarded to replace EFC (PLUS loans unsubsidized       $6,930        $6,802        $7,018
+           loans and private alternative loans).
+      k) Average need-based gift award of those in line e.                           $3,958        $3,680        $3,293
+      l)
+       Average need-based self-help award (excluding PLUS loans
+                                                                                    $3,726        $4,597       $5,074
+       unsubsidized loans and private alternative loans) of those in line f.
+    m) Average need-based loan (excluding PLUS loans unsubsidized loans
+       and private alternative loans) of those in line f who received a need-       $2,355        $3,241       $3,566
+       based loan.
+H2A. Number of Enrolled Students Receiving Non-need-based Grants and Scholarships: List the number of degree-
+      seeking full-time and le-than-full-time undergraduates who had no financial need and who received non-need-based
+      gift aid. Numbers should reflect the cohort receiving the dollars reported in H1. Not: In the chart below, students
+      may be counted in more than one row, and full-time freshmen should also be counted as full-time undergraduates.
+
+      n) Number of students in line a who had no financial need who received            759          1685           122
+         non-need-based gift aid (exclude those receiving athletic awards and
+         tuition benefits).
+                                                                                      $2,643        $2,676         $2,584
+      o) Average dollar amount of non-need-based gift aid warded to students in
+         line n.
+      p) Number of students in line a who received a non-need-based athletic            16            71             0
+         grant or scholarship.
+      q) Average dollar amount of non-need based athletic grants and                  $2,977        $3,264           0
+         scholarships awarded to students in line p.
+
+
+                                                                                                                            18
+
+                                         State University of West Georgia
+                                               Common Data Set for
+                                                    2000-2001
+H3.     Which needs-analysis methodology does your institution use in awarding institutional aid?
+
+         ✔ Federal Methodology (FM)
+        ____Institutional Methodology (IM)
+        ____Both FM and IM
+
+H4.     Percent of 2000 undergraduate class who graduated and
+        borrowed through any loan programs (federal, state, subsidized, unsubsidized,
+        private, etc.; exclude parent loans). include only students who borrowed while enrolled         76%
+        at your institution.:
+
+
+H5.     Average per-borrower cumulative undergraduate indebtedness of those in line H4;                 N/A
+        Do not include money borrowed at other institutions:
+
+
+Aid to Undergraduate Degree-seeking Nonresident Aliens (Note: Report numbers of dollar amounts for the same
+Academic year checked in item H1.)
+
+H6.     Indicate your institution’s policy regarding financial aid for undergraduate degree-seeking nonresident alien :
+
+                    College-administered need-based financial aid is available
+                    College-administered non-need-based financial aid is available
+            Y       College-administered financial aid is not available
+
+        If college-administered financial aid is available for undergraduate degree-seeking nonresident alien,
+        provide the number of undergraduate degree-seeking nonresident alien who received need-
+        or non-need-based aid:                                                                           N/A
+        Average dollar amount awarded to undergraduate degree-seeking nonresident alien:                      N/A
+
+        Total dollar amount of financial aid from all sources awarded to all undergraduate degree-seeking     N/A
+        non-resident alien.
+
+                                        Process for First-Year/freshman Students
+
+H7.     Check off all financial aid forms domestic first-year (freshman) financial aid applicants must submit:
+
+            Y       FAFSA
+                    Institution’s own financial aid form
+                    CSS/Financial Aid PROFILE
+                    State aid form
+                    Noncustodial (Divorced/Separated) Parent’s Statement
+                    Business/Farm Supplement
+                    Other: ___________________________________________
+                    ______________________________________________________
+
+H8.     Check off all financial aid forms non-resident alien first-year financial aid applicants must submit:
+
+                    Institution’s own financial aid form
+                    CSS/Financial Aid PROFILE
+                    Foreign Student’s Financial Aid Application
+                    Foreign Student’s Certification of Finances
+                    Other: Must apply directly to the department.
+
+
+
+
+                                                                                                                      19
+
+                                            State University of West Georgia
+                                                  Common Data Set for
+                                                       2000-2001
+H9.      Indicate filing dates for first-year (freshman) students:
+
+         Priority date for filing required financial aid forms:                                       April 1
+
+         Deadline for filing required financial aid forms:                                            None
+
+         No deadline for filing required forms (applications processed on a rolling basis):            Yes
+
+H10.     Indicate notification dates for first-year (freshman) students (answer a or b):
+
+         a. Students notified on or about (date):                                                     June 1
+
+                                                                                                      May 15
+         b. Students notified on a rolling basis: YES If yes, starting date:
+
+H11.     Indicate reply dates: N/A
+
+         Students must reply by (date): ______________ or within        4    weeks of notification.
+
+
+                                                      Types of Aid Available
+
+Please check off all types of aid available to undergraduates at your institution:
+
+H12.     Loans
+
+          FEDERAL DIRECT STUDENT LOAN PROGRAM (DIRECT LOAN)
+            Y    Direct Subsidized Stafford Loans
+            Y    Direct Unsubsidized Stafford Loans
+            Y    Direct PLUS Loans
+
+          FEDERAL FAMILY EDUCATION LOAN PROGRAM (FFEL)
+                 FFEL Subsidized Stafford Loans
+                 FFEL Unsubsidized Stafford Loans
+                 FFEL PLUS Loans
+
+
+             Y       Federal Perkins Loans
+                     Federal Nursing Loans
+                     State Loans
+             Y       College/university loans from institutional funds
+                     Other (specify): Graduate Health Professions Loan (Title 7)
+
+H13.     Scholarships and Grants
+
+          Need-based:
+            Y      Federal Pell
+            Y      SEOG
+            Y      State scholarships/grants
+            Y      Private scholarships
+            Y      College/university gift aid from institutional funds
+                   United Negro College Fund
+                   Federal Nursing Scholarship
+                   Other (specify):
+
+
+
+
+                                                                                                                20
+
+                                       State University of West Georgia
+                                             Common Data Set for
+                                                  2000-2001
+
+H14.   Check off criteria used in awarding institutional aid. Check all that apply.
+
+         Non-Need       Need -Based                             Non-Need       Need -Based
+             Y               Y         Academics                    Y                 Y      Leadership
+             Y               Y         Alumni Affiliation           Y                 Y      Minority Status
+                                       Art                                                   Music/Drama
+             Y               Y         Athletics                                             Religious Affiliation
+                                       Job Skills                                            State/District Residency
+                                       ROTC
+
+
+
+
+                                                                                                                        21
+
+                                      State University of West Georgia
+                                            Common Data Set for
+                                                 2000-2001
+
+                                                     FINAL
+
+                           I.   INSTRUCTIONAL FACULTY AND CLASS SIZE
+
+I.1 Please report number of instructional faculty members in each category for Fall 2000.
+
+   The following definition of instructional faculty is used by the American Association of University Professors
+   (AAUP) in its annual Faculty Compensation Survey. Instructional Faculty is defined as those members of the
+   instructional-research staff whose major regular assignment is instruction including those with released time for
+   research. Institutions are asked to EXCLUDE:
+   (a) instructional faculty in pre-clinical and clinical medicine.
+   (b) administrative officers with titles such as dean of students, librarian, registrar, coach, and the like, even
+        though they may devote part of their time to classroom instruction and may have faculty status,
+   (c) undergraduate or graduate students who assist in the instruction of courses, but have titles such as teaching
+        assistant, teaching fellow, and the like
+   (d) faculty on leave without pay, and
+   (e) replacement faculty and sabbatical leave.
+
+   Full-time: faculty employed on a full-time basis
+   Part-time: faculty teaching less than two semesters, three quarters, two trimesters, or two four-month sessions.
+   Also includes adjuncts and part-time instructors.
+   Minority faculty: includes faculty who designate themselves as black, non-Hispanic; American Indian or
+   Alaskan native; Asian or Pacific Islander; or Hispanic.
+   Doctorate: includes Ph.D., Ed.D in education, DMA in musical arts, DBA in business administration, D. Eng or
+   DES in engineering.
+   First-professional: includes the fields of dentistry (DDS or DMD), medicine (MD), optometry (OD),
+   osteopathic medicine (DO), pharmacy (Dpharm or Bpharm), podiatric medicine (DPM), veterinary medicine
+   (DVM), chiropractic (DC or DCM), law (JD) and theological professions (Mdiv, MHL).
+
+   Terminal degree: the highest degree in a field: example, M> Arch (architecture) and MFA (master of fine arts).
+
+                                                                                 Full time    Part time    Total
+    Total number instructional faculty                                              338           72        410
+    Total number who are members of minority groups                                  29            6        35
+    Total number who are women                                                      160           37        197
+    Total number who are men                                                        178           35        213
+    Total number who are non-resident aliens (international)                          5            0         5
+    Total number with doctorate, first professional, or other terminal degree       272           28        300
+    Total number whose highest degree is a master’s but not a terminal               64           37        101
+    master’s
+    Total number whose highest degree is a bachelor’s                                 1            2          3
+    Total Number whose highest degree is unknown or other (Note Items f, g,           1            5          6
+    h, and i must sum up to item a.)
+
+
+
+
+                                                                                                                   22
+
+                                          State University of West Georgia
+                                                Common Data Set for
+                                                     2000-2001
+I.1 Student to Faculty Ratio
+    Report the Fall 2000 ratio of full-time equivalent students (full-time plus 1/3 part time) to full-time equivalent
+    instructional faculty (full time plus 1/3 part time). In the ratio calculations, exclude both faculty and students in
+    stand-alone graduate or professional programs such as medicine, law, veterinary, dentistry, social work,
+    business, or public health in which faculty teach virtually only graduate level students. Do not count
+    undergraduate or graduate student teaching assistants as faculty.
+
+    Fall 2000 Student Faculty ratio:           17      to 1.
+(based on 5861 ug full-time + (1255 part-time /3) = 6279 students and 338 full-time + (72 part-time /3) = 362 faculty).
+6279 ug students divided by 362 faculty = 17
+
+
+                                                               FINAL
+
+I.1 Undergraduate Class Size
+
+    In the table below, please use the following definitions to report information about the size of classes and class
+    sections offered in the Fall 2000 term.
+
+    Class Sections: A class section is an organized course offered for credit, identified by discipline and number,
+    meeting at a stated time or times in a classroom or similar setting, and not a subsection such as a laboratory or
+    discussion session. Undergraduate class sections are defined as any sections in which at least one degree-
+    seeking undergraduate student is enrolled for credit. Exclude distance learning classes and noncredit classes
+    and individual instruction such as dissertation or thesis research, music instruction, or one-to-one readings.
+    Exclude students in independent study, co-operative programs, internships, foreign language taped tutor
+    sessions, practicums, and all students in one-on-one classes. Each class section should be counted only once
+    and should not be duplicated because of course catalog cross-listings.
+
+    Class Subsections; A class subsection includes may subsection of a course, such as laboratory, recitation, and
+    discussion subsections that are supplementary in nature and are scheduled to meet separately from the lecture
+    portion of the course. Undergraduate subsections are defined as any subsections of courses in which degree-
+    seeking undergraduate students enrolled for credit. As above, exclude noncredit classes and individual
+    instruction such as dissertation or thesis research, music instruction, or one-to-one reading. Each class
+    subsection should be counted only once and should not be duplicated because of cross-listings.
+
+    Using the above definitions, please report for each of the following class-size intervals the number of class
+    sections and class subsections offered in Fall 2000. For example, a lecture class with 800 students who met at
+    another time in 40 separate labs with 20 students should be counted once in the “100+” column in the class
+    section column and 40 times under the “20-29” column of the class subsections table.
+
+                              Number of Class Sections with Undergraduates Enrolled.
+                                   Undergraduate Class Size (provide numbers)
+                               2-9        10-19       20-29     30-39     40-49    50-99                    100+          Total
+CLASS                          95          183         308       173       64        84                      21           928
+SECTIONS
+
+                           Less than 10        10-19           20-29     30-39       40-49       50-99      100+          Total
+CLASS SUB-                      84              47              56        15          10           2          1           215
+SECTIONS
+Note: Section I-3 was re-calculated due to class section coding error. 10/29/2013
+
+
+
+
+                                                                                                                              23
+
+                                       State University of West Georgia
+                                             Common Data Set for
+                                                  2000-2001
+
+                                                       FINAL
+
+
+                                           J. DEGREES CONFERRED
+
+Reference: IPEDS Completions, Part A
+
+For each of the following discipline areas, provide the percentage of diplomas/certificates, associate, and bachelor’s
+degrees awarded.
+
+Category                                              Diploma/       Associate   Bachelor’s      CIP Categories to
+                                                      Certificates                               include here
+Agriculture                                                                                      1 and 2
+Architecture                                                                                     4
+Area and ethnic studies                                                                          5
+Biological/life sciences                                                                  2.5    26
+Business/marketing                                                                       26.4    8 and 52
+Communications/communication technologies                                                   3    9 and 10
+Computer and information sciences                                                           1    11
+Education                                                                                30.8    13
+Engineering /engineering technologies                                                            14 and 15
+English                                                                                   3.3    23
+Foreign languages and literature                                                           .7    16
+Health professions and related sciences                                                   7.4    51
+Home economics and vocational home economics                                                     19 and 20
+Interdisciplinary studies                                                                        30
+Law/legal studies                                                                                22
+Liberal arts/general studies                                                                     24
+Library science                                                                                  25
+Mathematics                                                                                 .4   27
+Military science and technologies                                                                28 and 29
+Natural resources/environmental science                                                          3
+Parks and recreation                                                                      1.5    31
+Personal and miscellaneous services                                                              12
+Philosophy, religion, theology                                                             .7    38 and 39
+Physical sciences                                                                           1    40- and 41
+Protective services/public administration                                                 2.5    43 and 44
+Psychology                                                                                6.9    42
+Social Sciences and history                                                                 9    45
+Trade and industry                                                                               46,47,48, and 49
+Visual and performing arts                                                                2.9    50
+                    Other
+                    TOTAL                                                               100%
+
+
+
+
+                                                                                                                     24
+
+                                            State University of West Georgia
+                                                  Common Data Set for
+                                                       2000-2001
+
+
+                                                      Common Data Set
+                                                        Definitions
+                                                                Associate’s degree: An award that normally requires at
+•   All definitions related to the financial aid                least two but less than four years of full-time equivalent
+    section appear at the end of the Definitions                college work.
+    document.
+                                                                Bachelor’s degree: An award (baccalaureate or
+•   Items preceded by an asterisk (*) represent                 equivalent degree, as determined by the Secretary, U.S.
+    definitions agreed to among publishers which do             Department of Education) that normally requires at least
+    not appear on the CDS document but document                 four years but not more than five years of full-time
+                                                                equivalent college-level work. This includes ALL
+    but may be present on individual publishers’
+                                                                bachelor’s degrees conferred in a five-year cooperative
+    surveys.                                                    (work-study plan) program. A cooperative plan provides
+                                                                for alternate class attendance and employment in business,
+*Academic advisement: Plan under which each student             industry, or government; thus, it allows students to
+is assigned to a faculty member or a trained adviser, who,      combine actual work experience with their college studies.
+through regular meetings, helps the student plan and            Also, it includes bachelor’s degrees in which the normal
+implement immediate and long-term academic and                  four years of work are completed in three years.
+vocational goals.
+Accelerated program: Completion of a college program            Black, non-Hispanic: A person having origins in any of
+of study in fewer than the usual number of years, most          the black racial groups of Africa (except those of Hispanic
+often by attending summer sessions and carrying extra           origin).
+courses during the regular academic term.
+                                                                Board (charges): Assume average cost for 19 meals per
+Admitted student: Applicant who is offered admission to         week or the maximum meal plan.
+a degree-granting program at your institution.
+                                                                Books and supplies (costs): Average cost of books and
+*Adult student services: Admission assistance, support,         supplies. Do not include unusual costs for special groups
+orientation, and other services expressly for adults who        of students (e.g., engineering or art majors), unless they
+have started college for the first time, or who are re-         constitute the majority of students at your institution.
+entering after a lapse of a few years.
+American Indian or Alaska native: A person having               Calendar system: The method by which an institution
+origins in any of the original peoples of North America         structures most of its courses for the academic year.
+and who maintains cultural identification through tribal
+                                                                *Career and placement services: A range of services,
+affiliation or community recognition.
+                                                                including (often) the following: coordination of visits of
+                                                                employers to campus; aptitude and vocational testing;
+Applicant (first-time, first year): An individual who has       interest inventories, personal counseling; help in resume
+fulfilled the institution’s requirements to be considered for   writing, interviewing, launching the job search; listings for
+admission (including payment or waiving of the                  those desiring students employment and those seeking
+application fee, if any) and who has been notified of one of    permanent positions; establishment of a permanent
+the following actions: admission, nonadmission, placement       reference folder; career resource materials.
+on waiting list, or application withdrawn (by applicant or
+institution).                                                   Carnegie units: One year of study or the equivalent in a
+                                                                secondary school subject.
+Application fee: That amount of money that an institution
+charges for processing a student’s application for              Certificate: See Postsecondary award, certificate, or
+acceptance. This amount is not creditable toward tuition        diploma.
+and required fees, nor is it refundable if the student is not
+admitted to the institution.                                    Class rank: The relative numerical position of a student
+                                                                in his or her graduating class, calculated by the high school
+Asian or Pacific Islander: A person having origins in           on the basis of grade-point average, whether weighted or
+any of the original peoples of the Far East, Southeast Asia,    unweighted.
+the Indian Subcontinent, or Pacific Islands. This includes
+people from China, Japan, Korea, the Philippine Islands,        College preparatory program: Courses in academic
+American Samoa, India, and Vietnam.                             subjects (English, history and social studies, foreign
+
+                                                                                                                             25
+
+                                            State University of West Georgia
+                                                  Common Data Set for
+                                                       2000-2001
+languages, mathematics, science, and the arts) that stress       hours needed for completing the requirements of a degree,
+preparation for college or university study.                     diploma, certificate, or other formal award.
+
+Common Application: The standard application form                Cross-registration: A system whereby students enrolled
+distributed by the National Association of Secondary             at one institution may take courses at another institution
+School Principals for a large number of private colleges         without having to apply to the second institution.
+who are members of the Common Application Group.
+                                                                 Deferred admission: The practice of permitting admitted
+*Community service program: Referral center for
+                                                                 students to postpone enrollment, usually for a period of
+students wishing to perform volunteer work in the
+                                                                 one academic term or one year.
+community or volunteer activities coordinated by
+academic departments.
+                                                                 Degree: An award conferred by a college, university, or
+Commuter: A student who lives off campus in housing              other postsecondary education institution as official
+that is not owned by, operated by, or affiliated with the        recognition for the successful completion of a program of
+college. This category includes students who commute             studies.
+from home and students who have moved to the area to
+attend college.                                                  Degree-seeking students: Students enrolled in courses
+                                                                 for credit who are recognized by the institution as seeking
+Contact hour: A unit of measure that represents an hour          a degree or formal award. At the undergraduate level, this
+of scheduled instruction given to students. Also referred to     is intended to include students enrolled in vocational or
+as clock hour.                                                   occupational programs.
+
+Continuous basis (for program enrollment): A calendar            Differs by program (calendar system): A calendar
+system classification that is used by institutions that enroll   system classification that is used by institutions that have
+students at any time during the academic year. For               occupational/vocational programs of varying length. These
+example, a cosmetology school or a word processing               schools may enroll students at specific times depending on
+school might allow students to enroll and begin studies at       the program desired. For example, a school might offer a
+various times, with no requirement that classes begin on a       two-month program in January, March, May, September,
+certain date.                                                    and November; and a three-month program in January,
+                                                                 April, and October.
+Cooperative housing: College-owned, -operated, or -
+affiliated housing in which students share room and board        Diploma: See Postsecondary award, certificate, or
+expenses and participate in household chores to reduce           diploma.
+living expenses.
+                                                                 Distance learning: An option for earning course credit at
+Cooperative (work-study plan) program: A program                 off-campus locations via cable television, internet, satellite
+that provides for alternate class attendance and                 classes, videotapes, correspondence courses, or other
+employment in business, industry, or government.                 means.
+
+*Counseling service: Activities designed to assist               Doctoral degree: The highest award a student can earn
+students in making plans and decisions related to their          for graduate study. The doctoral degree classification
+education, career, or personal development.                      includes such degrees as Doctor of Education, Doctor of
+                                                                 Juridical Science, Doctor of Public Health, and the Doctor
+Credit: Recognition of attendance or performance in an           of Philosophy degree in any field such as agronomy, food
+instructional activity (course or program) that can be           technology, education, engineering, public administration,
+applied by a recipient toward the requirements for a             ophthalmology, or radiology. For the Doctor of Public
+degree, diploma, certificate, or other formal award.             Health degree, the prior degree is generally earned in the
+                                                                 closely related field of medicine or in sanitary engineering.
+Credit course: A course that, if successfully completed,
+can be applied toward the number of courses required for         Double major: Program in which students may complete
+achieving a degree, diploma, certificate, or other formal        two undergraduate programs of study simultaneously.
+award.
+                                                                 Dual enrollment: A program through which high school
+Credit hour: A unit of measure representing an hour (50          students may enroll in college courses while still enrolled
+minutes) of instruction over a 15-week period in a               in high school. Students are not required to apply for
+semester or trimester system or a 10-week period in a            admission to your college in order to participate.
+quarter system. It is applied toward the total number of
+
+
+                                                                                                                            26
+
+                                             State University of West Georgia
+                                                   Common Data Set for
+                                                        2000-2001
+Early action plan: An admission plan that allows
+students to apply and be notified of an admission decision
+well in advance of the regular notification dates. If            First-time student: A student attending any institution
+admitted, the candidate is not committed to enroll; the          for the first time at the level enrolled. Includes students
+student may reply to the offer under the college’s regular       enrolled in the fall term who attended a postsecondary
+reply policy.                                                    institution for the first time at the same level in the prior
+                                                                 summer term. Also includes students who entered with
+Early admission: A policy under which students who               advanced standing (college credit earned before graduation
+have not completed high school are admitted and enroll           from high school).
+full time in college, usually after completion of their junior
+year.                                                            First-time, first-year (freshman) student: A student
+                                                                 attending any institution for the first time at the
+Early decision plan: A plan that permits students to             undergraduate level. Includes students enrolled in the fall
+apply and be notified of an admission decision (and              term who attended college for the first time in the prior
+financial aid offer if applicable) well in advance of the        summer term. Also includes students who entered with
+regular notification date. Applicants agree to accept an         advanced standing (college credits earned before
+offer of admission and, if admitted, to withdraw their           graduation from high school).
+applications from other colleges. There are three possible
+decisions for early decision applicants: admitted, denied,       First-year student: A student who has completed less
+or not admitted but forwarded for consideration with the         than the equivalent of 1 full year of undergraduate work;
+regular applicant pool, without prejudice.                       that is, less than 30 semester hours (in a 120-hour degree
+                                                                 program) or less than 900 contact hours.
+English as a Second Language (ESL): A course of study
+designed specifically for students whose native language is      Freshman: A first-year undergraduate student.
+not English.
+                                                                 *Freshman/new student orientation: Orientation
+                                                                 addressing the academic, social, emotional, and intellectual
+Exchange student program-domestic: Any arrangement
+                                                                 issues involved in beginning college. May be a few hours
+between a student and a college that permits study for a
+                                                                 or a few days in length; at some colleges, there is a fee.
+semester or more at another college in the United States
+without extending the amount of time required for a              Full-time student (undergraduate): A student enrolled
+degree. See also Study abroad.                                   for 12 or more semester credits, or 12 or more quarter
+                                                                 credits, or 24 or more contact hours a week each term.
+External degree program: A program of study in which
+students earn credits toward a degree through independent        Geographical residence (as admission factor): Special
+study, college courses, proficiency examinations, and            consideration in the admission process given to students
+personal experience. External degree programs require            from a particular region, state, or country of residence.
+minimal or no classroom attendance.
+                                                                 Grade-point average (academic high school GPA): The
+Extracurricular activities (as admission factor):                sum of grade points a student has earned in secondary
+Special consideration in the admissions process given for        school divided by the number of courses taken. The most
+participation in both school and nonschool-related               common system of assigning numbers to grades counts
+activities of interest to the college, such as clubs, hobbies,   four points for an A, three points for a B, two points for a
+student government, athletics, performing arts, etc.             C, one point for a D, and no points for an E or F.
+                                                                 Unweighted GPAs assign the same weight to each course.
+First professional certificate (postdegree): An award            Weighting gives students additional points for their grades
+that requires completion of an organized program of study        in advanced or honors courses.
+designed for persons who have completed the first
+professional degree. Examples could be refresher courses         Graduate student: A student who holds a bachelor’s or
+or additional units of study in a specialty or subspecialty.     first professional degree, or equivalent, and is taking
+                                                                 courses at the post-baccalaureate level.
+First professional degree: An award in one of the
+                                                                 *Health services: Free or low cost on-campus primary
+following fields: Chiropractic (DC, DCM), dentistry
+                                                                 and preventive health care available to students.
+(DDS, DMD), medicine (MD), optometry (OD),
+osteopathic medicine (DO), rabbinical and Talmudic               High school diploma or recognized equivalent: A
+studies (MHL, Rav), Pharmacy (B.Pharm, Pharm.D),                 document certifying the successful completion of a
+podiatry (PodD, DP, DPM), veterinary medicine (DVM),             prescribed secondary school program of studies, or the
+law (LLB, JD), divinity/ministry (BD, MDiv).                     attainment of satisfactory scores on the Tests of General
+
+
+                                                                                                                              27
+
+                                            State University of West Georgia
+                                                  Common Data Set for
+                                                       2000-2001
+Educational Development (GED) or another state specified         *On-campus day care: Licensed day care for children of
+examination.                                                     students (usually 3 and up); usually for a fee.
+                                                                 Open admission: Admission policy under which virtually
+Hispanic: A person of Mexican, Puerto Rican, Cuban,
+                                                                 all secondary school graduates or students with GED
+Central or South American, or other Spanish culture or
+                                                                 equivalency diplomas are admitted without regard to
+origin, regardless of race.
+                                                                 academic record, test scores, or other qualifications.
+Honors program: Any special program for very able
+                                                                 Other expenses (costs): Include average costs for
+students offering the opportunity for educational
+                                                                 clothing, laundry, entertainment, medical (if not a required
+enrichment, independent study, acceleration, or some
+                                                                 fee), and furnishings.
+combination of these.
+                                                                 Out-of-state tuition: The tuition charged by institutions
+Independent study: Academic work chosen or designed
+                                                                 to those students who do not meet the institution’s or
+by the student with the approval of the department
+                                                                 state’s residency requirements.
+concerned, under an instructor’s supervision, and usually
+undertaken outside of the regular classroom structure.
+                                                                 Part-time student (undergraduate): A student enrolled
+                                                                 for less than 12 credits per semester or quarter, or less than
+In-state tuition: The tuition charged by institutions to
+                                                                 24 contact hours a week each term.
+those students who meet the state’s or institution’s
+residency requirements.                                          *Personal counseling: One-on-one or group counseling
+                                                                 with trained professionals for student who want to explore
+International student: See Nonresident alien.                    personal, educational, or vocational problems.
+                                                                 Post-baccalaureate certificate: An award that requires
+Internship: Any short-term, supervised work experience
+                                                                 completion of an organized program of study requiring 18
+usually related to a student’s major field, for which the        credit hours beyond the bachelor’s; designed for persons
+student earns academic credit. The work can be full or part      who have completed a baccalaureate degree but do not
+time, on- or off-campus, paid or unpaid.
+                                                                 meet the requirements of academic degrees carrying title
+*Learning center: Center offering assistance through             of master.
+tutors, workshops, computer programs or audiovisual
+equipment in reading, writing, math, and skills such as          Post-master’s certificate: An award that requires
+taking notes, managing time, taking tests.                       completion of an organized program of study of 24 credit
+                                                                 hours beyond the master’s degree but does not meet the
+*Legal services: Free or low cost legal advice for a range       requirements of academic degrees at the doctoral level.
+of issues (personal and other).
+                                                                 Postsecondary award, certificate, or diploma:. Includes
+Liberal arts/career combination: Program in which a
+                                                                 the flowing three IPEDS definitions for postsecondary
+student earns undergraduate degrees in two separate fields,
+                                                                 awards, certificates, and diplomas of varying durations and
+one in a liberal arts major and the other in a professional or
+                                                                 credit/contact hour requirement —
+specialized major, whether on-campus or through
+cross-registration.
+                                                                      Less than 1 Academic Year: Requires completion of
+                                                                      an organized program of study at the postsecondary
+Master’s degree: An award that requires the successful
+                                                                      level (below the baccalaureate degree) in less than 1
+completion of a program of study of at least the full-time
+                                                                      academic year (2 semesters or 3 quarters) or in less
+equivalent of one but not more than two academic years of
+                                                                      than 900 contact hours by a student enrolled full-
+work beyond the bachelor’s degree.
+                                                                      time.
+Minority affiliation (as admission factor): Special
+                                                                      At least 1 But Less Than 2 Academic Years: Requires
+consideration in the admission process for members of
+                                                                      completion of an organized program of study at the
+designated racial/ethnic minority groups.
+                                                                      postsecondary level (below the baccalaureate degree)
+*Minority student center: Center with programs,                       in at least 1 but less than 2 full-time equivalent
+activities, and/or services intended to enhance the college           academic years, or designed for completion in at least
+experience of students of color.                                      30 but less than 60 credit hours, or in at least 900 but
+                                                                      less than 1,800 contact hours.
+Nonresident alien: A person who is not a citizen or
+                                                                      At Least 2 But Less Than 4 Academic: Years:
+national of the United States and who is in this country on
+                                                                      Requires completion of an organized program of
+a visa or temporary basis and does not have the right to
+                                                                      study at the postsecondary level (below the
+remain indefinitely.
+                                                                      baccalaureate degree) in at least 2 but less than 4 full-
+                                                                                                                            28
+
+                                            State University of West Georgia
+                                                  Common Data Set for
+                                                       2000-2001
+     time equivalent academic years, or designed for            for a regular postsecondary curriculum and educational
+     completion in at least 60 but less than 120 credit         setting.
+     hours, or in at least 1,800 but less than 3, 600 contact
+     hours.                                                     Required fees: Fixed sum charged to students for items
+                                                                not covered by tuition and required of such a large
+Private institution: An educational institution controlled      proportion of all students that the student who does NOT
+by a private individual(s) or by a non-governmental             pay is the exception. Do not include application fees,
+agency, usually supported primarily by other than public        registration fees, student activity, or health fees.
+funds, and operated by other than publicly elected or
+appointed officials.                                            Resident alien or other eligible noncitizen: A person
+                                                                who is not a citizen or national of the United States and
+Private for-profit institution: A private institution in        who has been admitted as a legal immigrant for the
+which the individual(s) or agency in control receives           purpose of obtaining permanent resident alien status (and
+compensation, other than wages, rent, or other expenses         who holds either an alien registration card [Form I-551 or
+for the assumption of risk.                                     I-151], a Temporary Resident Card [Form I-688], or an
+                                                                Arrival-Departure Record [Form I-94] with a notation that
+Private nonprofit institution: A private institution in         conveys legal immigrant status, such as Section 207
+which the individual(s) or agency in control receives no        Refugee, Section 208 Asylee, Conditional Entrant Parolee
+compensation, other than wages, rent, or other expenses         or Cuban-Haitian).
+for the assumption of risk. These include both independent
+nonprofit schools and those affiliated with a religious         Room and board (charges)—on campus: Assume
+organization.                                                   double occupancy in institutional housing and 19 meals
+                                                                per week (or maximum meal plan).
+Proprietary institution: See Private nonprofit
+institution.                                                    Secondary school record (as admission factor):
+                                                                Information maintained by the secondary school that may
+Public institution: An educational institution whose            include such things as the student’s high school transcript,
+programs and activities are operated by publicly elected or     class rank, GPA, and teacher and counselor
+appointed school officials, and which is supported              recommendations.
+primarily by public funds.
+                                                                Semester calendar system: A calendar system that
+Quarter calendar system: A calendar system in which             consists of two semesters during the academic year with
+the academic year consists of three sessions called quarters    about 16 weeks for each semester of instruction. There
+of about 12 weeks each. The range may be from 10 to 15          may be an additional summer session.
+weeks. There may be an additional quarter in the summer.
+                                                                Student-designed major. A program of study based on
+Race/ethnicity: Category used to describe groups to             individual interests, designed with the assistance of an
+which individuals belong, identify with, or belong in the       adviser.
+eyes of the community. The categories do not denote
+scientific definitions of anthropological origins. A person     Study abroad: Any arrangement by which a student
+may be counted in only one group.                               completes part of the college program studying in another
+                                                                county. Can be at a campus abroad or through a
+Race/ethnicity unknown: Category used to classify               cooperative agreement with some other U.S. college or an
+students or employees whose race/ethnicity is not known         institution of another country.
+and whom institutions are unable to place in one of the
+specified racial/ethnic categories.                             *Summer session: A summer session is shorter than a
+                                                                regular semester and not considered part of the academic
+Religious affiliation/commitment (as admission factor):         year. It is not the third term of an institution operating on a
+Affiliation with a certain church or faith/religion,            trimester system or the fourth term of an institution
+commitment to a religious vocation, or observance of            operating on a quarter calendar system. The institution
+certain religious tenets/lifestyle.                             may have 2 or more sessions occurring in the summer
+                                                                months. Some schools, such as vocational and beauty
+*Religious counseling: One-on-one or group counseling           schools, have year-round classes with no separate summer
+with trained professionals for student who want to
+                                                                session.
+religious problems or issues.
+*Remedial services: Instructional courses designed for          Talent/ability (as admission factor): Special
+students deficient in the general competencies necessary        consideration given to students with demonstrated
+
+
+                                                                                                                            29
+
+                                                State University of West Georgia
+                                                      Common Data Set for
+                                                           2000-2001
+talent/abilities in areas of interest to the institution (e.g.,    or a vocational or technical program below the
+sports, the arts, languages, etc.).                                baccalaureate.
+                                                                   *Veteran’s counseling: Helps veterans and their
+Teacher certification program: Program designed to
+                                                                   dependents obtain benefits for their selected program and
+prepare students to meet the requirements for certification
+                                                                   provides certifications to the Veteran’s Administration.
+as teachers in elementary and secondary schools.
+                                                                   May also provide personal counseling on the transition
+Transfer applicant: An individual who has fulfilled the            from the military to a civilian life.
+institution’s requirements to be considered for admission
+                                                                   *Visually impaired: Any person whose sight loss is
+(including payment or waiving of the application fee, if
+                                                                   sufficiently severe and not correctable, and adversely
+any) and who has previously attended another college or
+                                                                   affects educational performance.
+university and earned college-level credit.
+                                                                   Volunteer work (as admission factor): Special
+Transfer student: A student entering the institution for
+                                                                   consideration given to students for activity done on a
+the first time but known to have previously attended a
+                                                                   volunteer basis (e.g., tutoring, hospital care, working with
+postsecondary institution at the same level (e.g.,
+                                                                   the elderly or disabled) as a service to the community or
+undergraduate). The student may transfer with or without
+                                                                   the public in general.
+credit.
+Transportation (costs): Assume two round trips to                  Wait list: List of students who meet the admission
+student’s hometown per year for students in institutional          requirements but will only be offered a place in the class if
+housing or daily travel to and from your institution.              space becomes available.
+
+Trimester calendar system: An academic year consisting             Weekend college: A program that allows students to take
+of 3 terms of about 15 weeks each.                                 a complete course of study and attend classes only on
+                                                                   weekends.
+Tuition: Amount of money charged to students for
+instructional services. Tuition may be charged per term,
+                                                                   White, non-Hispanic: A person having origins in any of
+per course, or per credit.
+                                                                   the original peoples of Europe, North Africa, or the Middle
+                                                                   East (except those of Hispanic origin).
+*Tutoring: May range from one-on-one tutoring in
+specific subjects to tutoring in an area such as math,             *Women’s center: Center with programs, academic
+reading, or writing. Most tutors are college students; at          activities, and/or services intended to promote an
+some colleges, they are specially trained and certified.           understanding of the evolving roles of women.
+                                                                   Work experience (as admission factor): Special
+Unit: a standard of measurement representing hours of              consideration given to students who have been employed
+academic instruction (e.g., semester credit, quarter credit,       prior to application, whether for relevance to major,
+contact hour).                                                     demonstration of employment-related skills, or as
+                                                                   explanation of student’s academic and extracurricular
+Undergraduate: A student enrolled in a four- or five-year
+                                                                   record.
+bachelor’s degree program, an associate’s degree program,
+
+
+
+
+                                                                                                                             30
+
+                                            State University of West Georgia
+                                                  Common Data Set for
+                                                       2000-2001
+
+                                                     Common Data Set
+                                                  Financial Aid Definitions
+
+
+
+Financial aid applicant: Any applicant who submits the institutionally required financial aid application/form, such as the
+FAFSA.
+
+Indebtedness: Aggregate dollar amount borrowed through any loan programs (federal, state, subsidized, unsubsidized,
+private, etc.’ excluding parent loans) while the student was enrolled at an institution.
+
+Financial need: As determined by your institution using the federal methodology and/or your institution's own standards.
+
+Need-based aid: College-funded or college-administered award from institutional, state, federal, or other sources for which a
+student must have financial need to qualify. This includes both institutional and non-institutional student aid (grants, jobs, and
+loans).
+
+Need-based gift aid: Scholarships and grants from institutional, state, federal or other sources for which a student must have
+financial need to qualify. Do not include athletic scholarships, outside awards, or awards construed as personnel benefits, i.e.,
+scholarships to children of faculty and staff.
+
+Need based self-help aid: Loans and job from institutional, state, federal, or other sources for which a student must
+demonstrate financial need to qualify.
+
+Non-need-based gift aid: Scholarships and grants, gifts, or merit-based aid from institutional, state, federal, or other sources
+(including unrestricted funds or gifts and endowment income) awarded solely on the basis of academic achievement, merit, or
+any other non-need-based reason. When reporting questins H1 and H2, non-need-based aid that is used to meet need should be
+counted as need-based aid.
+
+Note: Suggested order of precedence for counting non-need money as need-based:
+Non-need institutional grants
+Non-need tuition waivers
+Non-need athletic awards
+Non-need federal grants
+Non-need state grants
+Non-need outside grants
+Non-need student loans
+Non-need parent loans
+Non-need work
+
+Non-need-based self-help aid: Loans and jobs from institutional, state, or other sources for which a student need not
+demonstrate financial need to qualify.
+
+Scholarship/grants from external sources: Monies received from outside (private) sources that the student brings with (e.g.,
+Kiwanis, National Merit scholarships). The institution may process paperwork to receive the dollars, but it has not role in
+determining the recipient or the dollar amount awarded.
+
+Work study and employment: Federal and state work study aid, and any employment packaged by your institution in
+financial aid awards.
+
+
+
+
+                                                                                                                                31
+

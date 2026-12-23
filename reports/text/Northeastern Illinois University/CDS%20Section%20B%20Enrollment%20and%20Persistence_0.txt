@@ -1,0 +1,313 @@
+Common Data Set 2022-2023
+
+
+
+
+                                          B. ENROLLMENT AND PERSISTENCE
+B1 Institutional Enrollment - Men and Women
+   Provide numbers of students for each of the following categories as of the institution's official fall reporting date or as of October 19,
+   2022.
+   • Note: Report students formerly designated as “first professional” in the graduate cells.
+   • For information on reporting study abroad students please see: This Document at NCES.GOV
+   • If your institution collects and reports non-binary gender data, please use the "Another Gender" category.
+   • In cases where gender information is not provided, please distribute across the two-binary categories.
+                                                         FULL-TIME                                                  PART-TIME
+                                           Men            Women    Another Gender                   Men               Women        Another Gender
+     Undergraduates
+     Degree-seeking, first-time, first-
+     year                                         217              281                                        8             10
+     Other first-year, degree-seeking             98               102                                       42             63
+     All other degree-seeking                    719             1,069                                      595            858
+     Total degree-seeking                      1,034             1,452                   0                  645            931                  0
+     All other undergraduates
+     enrolled in credit courses                   16                23                                       34              72
+     Total undergraduates                      1,050             1,475                   0                  679           1,003                 0
+     Graduate
+     Degree-seeking, first-time                    43               84                                        57            130
+     All other degree-seeking                      72              165                                       190            470
+     All other graduates enrolled in
+     credit courses                                35                23                                       93             187
+     Total graduate                               150               272                   0                  340             787                 0
+     Total all students                        1,200             1,747                   0                1,019           1,790                 0
+
+     Total all undergraduates                  4,207
+     Total all graduate                         1549
+     GRAND TOTAL ALL STUDENT                   5,756
+
+B2 Enrollment by Racial/Ethnic Category.
+   Provide numbers of undergraduate students for each of the following categories as of the institution’s official fall reporting date or as
+   of October 19, 2022.
+     •   Include international students only in the category "Nonresidents."
+     •   Complete the “Total Undergraduates” column only if you cannot provide data for the first two columns.
+     •   Report as your institution reports to IPEDS: persons who are Hispanic should be reported only on the
+         Hispanic line, not under any race, and persons who are non-Hispanic multi-racial should be reported only
+         under "Two or more races."
+     •   New guidance from IPEDS for reporting aggregate data:
+     Racial/ethnic designations are requested only for United States citizens, residents, and other eligible non-citizens.
+     Eligible non-citizens include all students who completed high school or a GED equivalency within the United States
+     (including DACA and undocumented students) and who were not on an F-1 non-immigrant student visa at the time of
+     high school graduation.
+
+     More information about other eligible (for financial aid purposes) non-citizens is available at
+     https://studentaid.gov/understandaid/eligibility/requirements/non-us-citizens.
+
+     Nonresident - A person who is not a citizen or national of the United States and who is in this country on a student visa
+     or temporary basis and does not have the right to remain indefinitely. Do not include DACA, undocumented, or other
+     eligible noncitizens in this category.
+
+     NOTE - Nonresidents are to be reported separately, in the boxes provided, rather than included in any of the seven
+     racial/ethnic categories or in race/ethnicity unknown.
+                                                                           Degree-Seeking            Total
+                                                        Degree-Seeking
+                                                                            Undergraduates      Undergraduates
+                                                          First-Time
+                                                                          (include first-time (both degree & non-
+                                                           First Year
+                                                                              first-year)       degree-seeking)
+     Nonresidents                                                    6                 35                    73
+     Hispanic/Latino                                               244              1,677                 1,719
+     Black or African American, non-Hispanic                       105                485                   505
+     White, non-Hispanic                                            67                898                   916
+     American Indian or Alaska Native, non-Hispanic                  0                  4                     4
+     Asian, non-Hispanic                                            39                400                   419
+
+
+
+
+CDS-B                                                                                                                                                Page 1
+
+Common Data Set 2022-2023
+
+
+
+
+    Native Hawaiian or other Pacific Islander, non-H                          2                 9                      9
+    Two or more races, non-Hispanic                                           9                83                     83
+    Race and/or ethnicity unknown                                            44               471                    479
+    TOTAL                                                                   516             4,062                  4,207
+
+     Persistence
+B3 Number of degrees awarded by your institution from July 1, 2021, to June 30, 2022.
+   Certificate/diploma
+   Associate degrees
+   Bachelor's degrees             1257
+   Postbachelor's certificates
+   Master's degrees                558
+   Post-Master's certificates
+   research/scholarship
+   Doctoral degrees –
+   professional practice
+   Doctoral degrees – other
+    B4-B21: Graduation Rates
+    The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection System’s Graduation Rate
+    Survey (GRS).
+
+    •    For complete instructions and definitions of data elements, see the IPEDS GRS Forms and Instructions
+         for the 2022-2023 Survey. https://nces.ed.gov/ipeds/use-the-data/survey-components/9/graduation-rates
+
+    In the following section for bachelor’s or equivalent programs, please disaggregate the Fall 2015 and Fall 2016 cohorts
+    (formerly CDS B4-B11) into four groups:
+    • Students who received a Federal Pell Grant*
+    • Recipients of a subsidized Stafford Loan who did not receive a Pell Grant
+    • Students who did not receive either a Pell Grant or a subsidized Stafford Loan
+    • Total (all students, regardless of Pell Grant or subsidized loan status)
+
+    *Students who received both a Federal Pell Grant and a subsidized Stafford Loan should be reported in the "Recipients of a Federal
+    Pell Grant" column.
+
+    For each graduation rate grid below, the numbers in the first three columns for Questions A-G should sum to the cohort total in the
+    fourth column (formerly CDS B4-B11).
+
+                                           For Bachelor’s or Equivalent Programs
+
+    Please provide data for the Fall 2016 cohort if available. If Fall 2016 cohort data are not available, provide data for
+    the Fall 2015 cohort.
+
+                                                       Fall 2016 Cohort
+
+                                                                 Recipients of a   Students who
+                                                                   Subsidized      did not receive         Total
+                                               Recipients of a
+                                                                 Stafford Loan      either a Pell
+                                                Federal Pell
+                                                                   who did not       Grant or a      (sum of 3 columns
+                                                   Grant
+                                                                  receive a Pell     subsidized          to the left)
+                                                                      Grant        Stafford Loan
+A   Initial 2016 cohort of first-time, full-
+    time, bachelor's (or equivalent)
+                                                                                                     0
+    degree-seeking undergraduate
+    students
+B
+    Of the initial 2016 cohort, how
+    many did not persist and did not
+    graduate for the following reasons:
+    • Deceased
+    • Permanently Disabled                                                                           0
+    • Armed Forces
+    • Foreign Aid Service of the Federal
+    Government
+    • Official church missions
+    • Report Total Allowable Exclusions
+
+C   Final 2016 cohort, after adjusting
+                                               0                 0                 0                 0
+    for allowable exclusions
+
+
+
+
+CDS-B                                                                                                                                     Page 2
+
+Common Data Set 2022-2023
+
+
+
+
+D   Of the initial 2015 cohort, how
+    many completed the program in
+                                                                                                     0
+    four years or less (by Aug. 31,
+    2020)
+E   Of the initial 2016 cohort, how
+    many completed the program in
+    more than four years but in five                                                                 0
+    years or less (after Aug. 31, 2020
+    and by Aug. 31, 2021)
+F
+    Of the initial 2016 cohort, how
+    many completed the program in
+    more than five years but in six                                                                  0
+    years or less (after Aug. 31, 2021
+    and by Aug. 31, 2022)
+G
+    Total graduating within six years
+                                               0                 0                 0                 0
+    (sum of lines D, E, and F)
+
+H
+    Six-year graduation rate for 2016
+    cohort (G divided by C)
+
+
+
+
+                                                          Fall 2015 Cohort
+
+                                                                 Recipients of a   Students who
+                                                                   Subsidized      did not receive         Total
+                                               Recipients of a
+                                                                 Stafford Loan      either a Pell
+                                                Federal Pell
+                                                                   who did not       Grant or a      (sum of 3 columns
+                                                   Grant
+                                                                  receive a Pell     subsidized          to the left)
+                                                                      Grant        Stafford Loan
+
+    Initial 2015 cohort of first-time, full-
+    time, bachelor's (or equivalent)
+A                                                   409                33               266                708
+    degree-seeking undergraduate
+    students
+
+    Of the initial 2015 cohort, how
+    many did not persist and did not
+    graduate for the following reasons:
+    • Deceased
+B   • Permanently Disabled                           1                 0                 1                  2
+    • Armed Forces
+    • Foreign Aid Service of the Federal
+    Government
+    • Official church missions
+    • Report Total Allowable Exclusions
+
+
+    Final 2015 cohort, after adjusting
+C                                                   408                33               265                706
+    for allowable exclusions
+
+    Of the initial 2015 cohort, how
+    many completed the program in
+D                                                    14                3                 15                 32
+    four years or less (by Aug. 31,
+    2019)
+
+    Of the initial 2015 cohort, how
+    many completed the program in
+E   more than four years but in five                 46                10                20                 76
+    years or less (after Aug. 31, 2019
+    and by Aug. 31, 2020)
+
+    Of the initial 2015 cohort, how
+    many completed the program in
+F   more than five years but in six                  28                5                 14                 47
+    years or less (after Aug. 31, 2020
+    and by Aug. 31, 2021)
+
+    Total graduating within six years
+G                                                    88                18                49                155
+    (sum of lines D, E, and F)
+
+
+
+
+CDS-B                                                                                                                    Page 3
+
+Common Data Set 2022-2023
+
+
+
+
+      Six-year graduation rate for 2015
+H                                                 21.57%              54.55%              18.49%     21.95%
+      cohort (G divided by C)
+
+
+      For Two-Year Institutions
+
+      Please provide data for the 2019 cohort if available. If 2019 cohort data are not available, provide data for the 2018 cohort.
+
+                                                                                                   2019 Cohort       2018 Cohort
+B12 Initial cohort, total of first-time, full-time degree/certificate-seeking students:
+
+B13 Of the initial cohort, how many did not persist and did not graduate for the following
+      reasons:
+      • Death
+      • Permanently Disability
+      • Service in the armed forces,
+      • Foreign aid service of the federal government
+      • Official church missions
+      • Report total allowable exclusions
+
+B14 Final cohort, after adjusting for allowable exclusions:                                                      0                 0
+B15 Completers of programs of less than two years duration (total):
+B16 Completers of programs of less than two years within 150 percent of normal time:
+
+B17 Completers of programs of at least two but less than four years (total):
+B18 Completers of programs of at least two but less than four-years within 150 percent of
+      normal time:
+B19 Total transfers-out (within three years) to other institutions:
+B20 Total transfers to two-year institutions:
+B21 Total transfers to four-year institutions:
+      B22. Retention Rates
+      Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate students who entered in Fall
+      2021 (or the preceding summer term).
+      •    The initial cohort may be adjusted for students who departed for the following reasons:
+      * Death
+      * Permanent Disability
+      * Service in the armed forces
+      * Foreign aid service of the federal government
+      * Official church missions
+      * No other adjustments to the initial cohort should be made.
+
+B22 For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate students who
+    entered your institution as first-year students in Fall 2021 (or the preceding summer term), what
+    percentage was enrolled at your institution as of the date your institution calculates its official
+    enrollment in Fall 2022.
+
+
+
+
+CDS-B                                                                                                                                           Page 4
+

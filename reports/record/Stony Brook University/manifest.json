@@ -1,0 +1,92 @@
+{
+  "CDS_2012-2013_revised_6_2_2015.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2012-2013_revised_6_2_2015.xlsx",
+    "retrieved": "Tue Dec 22 19:33:03 2026",
+    "md5": "d060479763c70e91caa715e114ff7ef9",
+    "removed": true
+  },
+  "CDS_2013-2014_revised_6_2_2015.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2013-2014_revised_6_2_2015.xlsx",
+    "retrieved": "Tue Dec 22 19:33:03 2026",
+    "md5": "1d09206fdb58dab8eedae6b189313160",
+    "removed": true
+  },
+  "CDS_2014-2015_revised_6_2_2015.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2014-2015_revised_6_2_2015.xlsx",
+    "retrieved": "Tue Dec 22 19:33:04 2026",
+    "md5": "44ac9d57e5e86a8791742859afe640da",
+    "removed": false
+  },
+  "CDS_2015-2016_updated.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2015-2016_updated.xlsx",
+    "retrieved": "Tue Dec 22 19:33:08 2026",
+    "md5": "bd4c7a37b7c5b095115a22c8ce696a6c",
+    "removed": false
+  },
+  "CDS_2016-2017.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2016-2017.xlsx",
+    "retrieved": "Tue Dec 22 19:33:14 2026",
+    "md5": "f4404c364f783af203888cd96acc0401",
+    "removed": false
+  },
+  "CDS_2017-2018_Rev.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2017-2018_Rev.xlsx",
+    "retrieved": "Tue Dec 22 19:33:16 2026",
+    "md5": "38b2eb93606b5d6ceb1d25df5ad2f02a",
+    "removed": false
+  },
+  "CDS_2018-2019-Preliminary_v1.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2018-2019-Preliminary_v1.xlsx",
+    "retrieved": "Tue Dec 22 19:33:20 2026",
+    "md5": "fa5beb48d8f57a4affe24c9b9db96627",
+    "removed": false
+  },
+  "CDS_2019-2020.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2019-2020.xlsx",
+    "retrieved": "Tue Dec 22 19:33:23 2026",
+    "md5": "2d1c24b5bd3524075ccd1e0a5a0d42b8",
+    "removed": false
+  },
+  "CDS_2020-2021.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2020-2021.xlsx",
+    "retrieved": "Tue Dec 22 19:33:26 2026",
+    "md5": "b5cfc6d4a84d26afa2c4fac0cbff5274",
+    "removed": false
+  },
+  "CDS_2021-2022.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2021-2022.xlsx",
+    "retrieved": "Tue Dec 22 19:33:29 2026",
+    "md5": "5426478766ae56b73364f384822b16fc",
+    "removed": false
+  },
+  "CDS_2022-2023.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2022-2023.xlsx",
+    "retrieved": "Tue Dec 22 19:33:32 2026",
+    "md5": "65611c234cdf2476912ec06e33fd9571",
+    "removed": false
+  },
+  "CDS_2023_2024.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2023_2024.xlsx",
+    "retrieved": "Tue Dec 22 19:33:36 2026",
+    "md5": "460146f74fb4053e562f905c6b88c6e1",
+    "removed": false
+  },
+  "CDS_2024-2025.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2024-2025.xlsx",
+    "retrieved": "Tue Dec 22 19:33:40 2026",
+    "md5": "ccbc744aca7e26eecf3a4601f53a6477",
+    "removed": false
+  },
+  "CDS_2025-2026.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx",
+    "retrieved": "Tue Dec 22 19:33:43 2026",
+    "md5": "15e572e3c3e9721a2a8acb988d356760",
+    "removed": false
+  },
+  "CDS-Excel-2026-2027-Prelim.xlsx": {
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS-Excel-2026-2027-Prelim.xlsx",
+    "retrieved": "Tue Dec 22 19:33:46 2026",
+    "md5": "9cee410fa51a4882318d6dfa9d63793a",
+    "removed": false
+  }
+}

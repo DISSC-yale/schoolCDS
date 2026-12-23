@@ -1,0 +1,50 @@
+{
+  "common-data-sets-2014-2015.pdf": {
+    "url": "https://www.alfred.edu/_docs/about/common-data-sets-2014-2015.pdf",
+    "retrieved": "Tue Dec 22 19:23:52 2026",
+    "md5": "fb46f0474988dbc6b1d31ad012334bc5",
+    "removed": false
+  },
+  "cds_2017-2018-1.pdf": {
+    "url": "https://www.alfred.edu/_docs/about/cds_2017-2018-1.pdf",
+    "retrieved": "Tue Dec 22 19:23:53 2026",
+    "md5": "8be1d9dd8dec611826b27376ec462014",
+    "removed": false
+  },
+  "dataset2018-2019.pdf": {
+    "url": "https://www.alfred.edu/_docs/about/dataset2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:23:55 2026",
+    "md5": "5b3b37a2e0d618f9e57021f9e20627bd",
+    "removed": false
+  },
+  "cds_2019-2020.pdf": {
+    "url": "https://www.alfred.edu/_docs/about/cds_2019-2020.pdf",
+    "retrieved": "Tue Dec 22 19:23:56 2026",
+    "md5": "a5c3c212fde8ab92291a62065619c25b",
+    "removed": false
+  },
+  "alfred-university-common-data-set-2020-2021.pdf": {
+    "url": "https://rs.alfred.edu/_docs/about/alfred-university-common-data-set-2020-2021.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "alfred-university-common-data-set-2021-2022.pdf": {
+    "url": "https://www.alfred.edu/_docs/about/alfred-university-common-data-set-2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:23:57 2026",
+    "md5": "fee5f69f19ff993c92e0968f6c5c5fad",
+    "removed": false
+  },
+  "alfred-university-common-data-set-2022-2023.pdf": {
+    "url": "https://www.alfred.edu/_docs/about/alfred-university-common-data-set-2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:23:59 2026",
+    "md5": "da7984a74859b8ce2dd6a3c2cb336d4b",
+    "removed": false
+  },
+  "alfred-university-all-completed-20240212-3.pdf": {
+    "url": "https://www.alfred.edu/_docs/about/alfred-university-all-completed-20240212-3.pdf",
+    "retrieved": "Tue Dec 22 19:24:00 2026",
+    "md5": "dd0f27740cb6df3d27f4e90b350e4a84",
+    "removed": true
+  }
+}

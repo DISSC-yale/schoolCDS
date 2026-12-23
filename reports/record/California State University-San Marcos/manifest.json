@@ -1,0 +1,32 @@
+{
+  "cds_2025-2026.xlsx": {
+    "url": "https://www.csusm.edu/ipa/cds-files/cds-doc/cds_2025-2026.xlsx",
+    "retrieved": "Tue Dec 22 19:25:00 2026",
+    "md5": "095137540fb840279eabbae07126af4e",
+    "removed": false
+  },
+  "cds_2024-2025.xlsx": {
+    "url": "https://www.csusm.edu/ipa/cds-files/cds-doc/cds_2024-2025.xlsx",
+    "retrieved": "Tue Dec 22 19:25:17 2026",
+    "md5": "539d203920c015f945ff4e6d5c88fa04",
+    "removed": false
+  },
+  "cds_2023_2024.xlsx": {
+    "url": "https://www.csusm.edu/ipa/cds-files/cds-doc/cds_2023_2024.xlsx",
+    "retrieved": "Tue Dec 22 19:25:20 2026",
+    "md5": "692202a51e6352793d1e9e247e03eb7b",
+    "removed": false
+  },
+  "cds_2022-2023.xlsx": {
+    "url": "https://www.csusm.edu/ipa/cds-files/cds-doc/cds_2022-2023.xlsx",
+    "retrieved": "Tue Dec 22 19:25:26 2026",
+    "md5": "f6e640f26a078d7c14ab908480718775",
+    "removed": false
+  },
+  "cds_2021-2022.xlsx": {
+    "url": "https://www.csusm.edu/ipa/cds-files/cds-doc/cds_2021-2022.xlsx",
+    "retrieved": "Tue Dec 22 19:25:30 2026",
+    "md5": "8cca51832024b9f9f65dfcd68e8593a6",
+    "removed": false
+  }
+}

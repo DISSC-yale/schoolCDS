@@ -1,0 +1,914 @@
+{
+  "CDS_secA_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secA_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:08 2026",
+    "md5": "83649ef772894818ec22f176f80f5181",
+    "removed": false
+  },
+  "CDS_secA_202526.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secA_202526.pdf",
+    "retrieved": "Tue Dec 22 19:31:09 2026",
+    "md5": "3edcd72f66713f2d3d93334a7b76fc7d",
+    "removed": false
+  },
+  "CDS_secB_202526.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secB_202526.pdf",
+    "retrieved": "Tue Dec 22 19:31:10 2026",
+    "md5": "a745b8c4c5a85d09a6f8e8ebf7f66def",
+    "removed": false
+  },
+  "CDS_secC_202526.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secC_202526.pdf",
+    "retrieved": "Tue Dec 22 19:31:11 2026",
+    "md5": "b264ea729ef26395b0a7f71321bd9362",
+    "removed": true
+  },
+  "CDS_secD_202526.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secD_202526.pdf",
+    "retrieved": "Tue Dec 22 19:31:12 2026",
+    "md5": "16f4f82cbb54daccef8b32f4ac5ad7df",
+    "removed": true
+  },
+  "CDS_secE_202526.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secE_202526.pdf",
+    "retrieved": "Tue Dec 22 19:31:12 2026",
+    "md5": "d4b33d06c4d3cea5d37fe89075b24b25",
+    "removed": true
+  },
+  "CDS_secF_202526.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secF_202526.pdf",
+    "retrieved": "Tue Dec 22 19:31:13 2026",
+    "md5": "faaf1e6303e66ba359006362082a755f",
+    "removed": true
+  },
+  "CDS_secG_202526_20260511.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secG_202526_20260511.pdf",
+    "retrieved": "Tue Dec 22 19:31:14 2026",
+    "md5": "03a66803eeedc40ce03ac372918ac68e",
+    "removed": false
+  },
+  "CDS_secH_202526_20260407.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secH_202526_20260407.pdf",
+    "retrieved": "Tue Dec 22 19:31:15 2026",
+    "md5": "e9e6dbf81cf3c84b3a0c5c5c337092b2",
+    "removed": false
+  },
+  "CDS_secI_202526.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secI_202526.pdf",
+    "retrieved": "Tue Dec 22 19:31:16 2026",
+    "md5": "58ad24d10dd4a3fa263c7ca2b85ca5f5",
+    "removed": true
+  },
+  "CDS_secJ_202526.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secJ_202526.pdf",
+    "retrieved": "Tue Dec 22 19:31:16 2026",
+    "md5": "5abcba1b74d61e2f00bdf049e25a9744",
+    "removed": true
+  },
+  "CDS_secA_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secA_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:17 2026",
+    "md5": "2f9c21c23cae5dd1ea55d8a70e50353c",
+    "removed": false
+  },
+  "CDS_secB_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secB_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:18 2026",
+    "md5": "72fcb59e5350f7aa2dccfb788fe587f4",
+    "removed": false
+  },
+  "CDS_secC_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secC_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:19 2026",
+    "md5": "4b14922a4c212e4a09f435c28ea1eb82",
+    "removed": true
+  },
+  "CDS_secD_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secD_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:20 2026",
+    "md5": "69a8fb24bd1957465a1c66751532f05f",
+    "removed": true
+  },
+  "CDS_secE_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secE_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:21 2026",
+    "md5": "4da1be33169428b3f50d080b51b65c8b",
+    "removed": true
+  },
+  "CDS_secF_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secF_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:22 2026",
+    "md5": "c5adcb53ff261aa807c39e5cab82aefc",
+    "removed": true
+  },
+  "CDS-secG_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS-secG_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:23 2026",
+    "md5": "10c6dfbf8c11a0b32227cda73252ab5d",
+    "removed": false
+  },
+  "CDS_secH_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secH_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:24 2026",
+    "md5": "da35209378e46e84eec7f1174589aa0d",
+    "removed": false
+  },
+  "CDS_secI_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secI_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:25 2026",
+    "md5": "1e9b8c70d63ebb5fd0c909b9f10e80b4",
+    "removed": true
+  },
+  "CDS_secJ_202425.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2425/CDS_secJ_202425.pdf",
+    "retrieved": "Tue Dec 22 19:31:25 2026",
+    "md5": "13742bde2e76cce78b663f302118b86c",
+    "removed": true
+  },
+  "CDS_secB_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secB_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:26 2026",
+    "md5": "43cc1e71842f918bc5987fac530d6414",
+    "removed": true
+  },
+  "CDS_secC_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secC_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:27 2026",
+    "md5": "02c42cbe35c4fb512a98546a0a8f7431",
+    "removed": true
+  },
+  "CDS_secD_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secD_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:28 2026",
+    "md5": "624001353492587d660efa361dd8687f",
+    "removed": true
+  },
+  "CDS_secE_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secE_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:29 2026",
+    "md5": "1f53197fdc04a5580783e9346f15345e",
+    "removed": true
+  },
+  "CDS_secF_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secF_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:30 2026",
+    "md5": "31919ddf9e5d489e09f5d6bab5d51aa5",
+    "removed": true
+  },
+  "CDS_secG_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secG_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:31 2026",
+    "md5": "4d0e1e7d06b26b3c2813648b09a28383",
+    "removed": false
+  },
+  "CDS_secH_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secH_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:32 2026",
+    "md5": "a5f107cf4057f12db4f1deb20d100031",
+    "removed": false
+  },
+  "CDS_secI_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secI_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:34 2026",
+    "md5": "8b56feb853f5a0ce0e8a9ef56c712c90",
+    "removed": true
+  },
+  "CDS_secJ_202324.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2324/CDS_secJ_202324.pdf",
+    "retrieved": "Tue Dec 22 19:31:35 2026",
+    "md5": "f27324f055a83150e3787d7625124e6d",
+    "removed": true
+  },
+  "CDS_secA_2022-2023.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secA_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:31:36 2026",
+    "md5": "174df237e96ba5588b8ad2e8bb71581f",
+    "removed": false
+  },
+  "CDS_secB_202223.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secB_202223.pdf",
+    "retrieved": "Tue Dec 22 19:31:37 2026",
+    "md5": "5b42627168f8de7b358166b484e3bda8",
+    "removed": false
+  },
+  "CDS_secC_202223.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secC_202223.pdf",
+    "retrieved": "Tue Dec 22 19:31:38 2026",
+    "md5": "131b786920c83bc05d40bf8f356ef11c",
+    "removed": true
+  },
+  "CDS_secD_202223.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secD_202223.pdf",
+    "retrieved": "Tue Dec 22 19:31:39 2026",
+    "md5": "ea218f90626bd62a004955d02d968356",
+    "removed": true
+  },
+  "CDS_secE_202223.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secE_202223.pdf",
+    "retrieved": "Tue Dec 22 19:31:40 2026",
+    "md5": "91ac8ed7172844313dd2046ce7484407",
+    "removed": true
+  },
+  "CDS_secF_202223.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secF_202223.pdf",
+    "retrieved": "Tue Dec 22 19:31:41 2026",
+    "md5": "fc4dd43e26119f084bf38ea5cf6917cc",
+    "removed": true
+  },
+  "CDS_secG_202223.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secG_202223.pdf",
+    "retrieved": "Tue Dec 22 19:31:42 2026",
+    "md5": "2214818d48faa5296bd5c1a143b01c62",
+    "removed": false
+  },
+  "CDS_secH_2022-2023.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secH_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:31:43 2026",
+    "md5": "7fed4b1afe4859bf00a45ebe2ee20721",
+    "removed": false
+  },
+  "CDS_secI_2022-2023.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secI_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:31:44 2026",
+    "md5": "e3b5ee3b4e301ec4dc6409304b38fe5c",
+    "removed": true
+  },
+  "CDS_secJ_2022-2023.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2223/CDS_secJ_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:31:45 2026",
+    "md5": "bf3162a8865b28a936e6dcdfa5b75228",
+    "removed": true
+  },
+  "cdsseca202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdsseca202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:45 2026",
+    "md5": "7037c863c38d714c8c5f1686573d8ab9",
+    "removed": false
+  },
+  "cdssecb202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdssecb202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:46 2026",
+    "md5": "5f17d02f8efa7040c42e34c4c809da02",
+    "removed": false
+  },
+  "cdssecc202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdssecc202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:47 2026",
+    "md5": "12014263429531fe6ee1b708fdf5b46e",
+    "removed": true
+  },
+  "cdssecd202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdssecd202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:49 2026",
+    "md5": "c1613e39a3907b0e9dff4f316733e271",
+    "removed": true
+  },
+  "cdssece202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdssece202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:49 2026",
+    "md5": "c21018ea87d17a75c20926685ea8a80e",
+    "removed": true
+  },
+  "cdssecf202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdssecf202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:50 2026",
+    "md5": "c47a951cee39eb53da6589714c954cf9",
+    "removed": true
+  },
+  "cdssecg202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdssecg202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:51 2026",
+    "md5": "54845746eddb175e18d7464beda1d62a",
+    "removed": false
+  },
+  "cdssech202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdssech202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:52 2026",
+    "md5": "c11ca9241a8d2c7810c3d30e674b1c8d",
+    "removed": false
+  },
+  "cdsseci202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdsseci202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:53 2026",
+    "md5": "5de372e17819a95c59115d0c5c02d609",
+    "removed": true
+  },
+  "cdssecj202122.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2122/cdssecj202122.pdf",
+    "retrieved": "Tue Dec 22 19:31:54 2026",
+    "md5": "b89432ffd16d8376c629d55b16452b7a",
+    "removed": true
+  },
+  "cdsseca202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdsseca202021.pdf",
+    "retrieved": "Tue Dec 22 19:31:55 2026",
+    "md5": "90e2a312c018ac8414c724bd762447f4",
+    "removed": false
+  },
+  "cdssecb202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdssecb202021.pdf",
+    "retrieved": "Tue Dec 22 19:31:56 2026",
+    "md5": "f247704a2671ebeadbbd5d607d50a80b",
+    "removed": false
+  },
+  "cdssecc202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdssecc202021.pdf",
+    "retrieved": "Tue Dec 22 19:31:57 2026",
+    "md5": "5bc18c5d17403ee893b6555eb6149a62",
+    "removed": true
+  },
+  "cdssecd202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdssecd202021.pdf",
+    "retrieved": "Tue Dec 22 19:31:58 2026",
+    "md5": "2c87cca77175b894f5d0969f184dcfbf",
+    "removed": true
+  },
+  "cdssece202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdssece202021.pdf",
+    "retrieved": "Tue Dec 22 19:31:59 2026",
+    "md5": "bcb061c1631a47ba43d0f9010df3c4c7",
+    "removed": true
+  },
+  "cdssecf202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdssecf202021.pdf",
+    "retrieved": "Tue Dec 22 19:32:00 2026",
+    "md5": "5d75d06fcd44f7df7b55e42865456d45",
+    "removed": true
+  },
+  "cdssecg202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdssecg202021.pdf",
+    "retrieved": "Tue Dec 22 19:32:01 2026",
+    "md5": "0443c95397758eb29fb87dce8d21f69f",
+    "removed": false
+  },
+  "cdssech202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdssech202021.pdf",
+    "retrieved": "Tue Dec 22 19:32:02 2026",
+    "md5": "191f5309dfe126ea7b320a7199ae8845",
+    "removed": false
+  },
+  "cdsseci202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdsseci202021.pdf",
+    "retrieved": "Tue Dec 22 19:32:03 2026",
+    "md5": "b1794d54936e1828fb6a74d352067e2b",
+    "removed": true
+  },
+  "cdsseci202021-20210813.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdsseci202021-20210813.pdf",
+    "retrieved": "Tue Dec 22 19:32:04 2026",
+    "md5": "5bf6afe7b75b29299c7511cfafa0b773",
+    "removed": true
+  },
+  "cdssecj202021.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds2021/cdssecj202021.pdf",
+    "retrieved": "Tue Dec 22 19:32:05 2026",
+    "md5": "98a41008e6fa739fab58d7ab286144ce",
+    "removed": true
+  },
+  "cdsseca201920.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdsseca201920.pdf",
+    "retrieved": "Tue Dec 22 19:32:06 2026",
+    "md5": "0530121ecd399140c526701c47e163ab",
+    "removed": false
+  },
+  "cdssecb201920.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdssecb201920.pdf",
+    "retrieved": "Tue Dec 22 19:32:07 2026",
+    "md5": "49fdc788f493e2b5227a6e71ccd3590b",
+    "removed": false
+  },
+  "cdssecc201920.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdssecc201920.pdf",
+    "retrieved": "Tue Dec 22 19:32:08 2026",
+    "md5": "1e54bc2c0d1b79c5a772b1feb63931ca",
+    "removed": true
+  },
+  "cdssecd201920.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdssecd201920.pdf",
+    "retrieved": "Tue Dec 22 19:32:09 2026",
+    "md5": "4bcc3657c084078c7c677737a8f5849a",
+    "removed": true
+  },
+  "cdssece201920.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdssece201920.pdf",
+    "retrieved": "Tue Dec 22 19:32:10 2026",
+    "md5": "47f70056109172a87c3309b782d870f7",
+    "removed": true
+  },
+  "cdssecf201920.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdssecf201920.pdf",
+    "retrieved": "Tue Dec 22 19:32:11 2026",
+    "md5": "ada878621fdb5af36a12f916351e3b1b",
+    "removed": true
+  },
+  "cdssecg201920-20201019.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdssecg201920-20201019.pdf",
+    "retrieved": "Tue Dec 22 19:32:11 2026",
+    "md5": "275207cafaf9cbb63c14c18ff102f332",
+    "removed": false
+  },
+  "cdssech201920-20200430.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdssech201920-20200430.pdf",
+    "retrieved": "Tue Dec 22 19:32:12 2026",
+    "md5": "640e886e1aebee2771b5eba4173561bf",
+    "removed": false
+  },
+  "cdsseci201920.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdsseci201920.pdf",
+    "retrieved": "Tue Dec 22 19:32:13 2026",
+    "md5": "03e9349bbf5a2ac57546249dd1b5b094",
+    "removed": true
+  },
+  "cdssecj201920.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1920/cdssecj201920.pdf",
+    "retrieved": "Tue Dec 22 19:32:14 2026",
+    "md5": "933b6767a7d84c47896da3dd63603d31",
+    "removed": true
+  },
+  "cdsseca201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdsseca201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:15 2026",
+    "md5": "11c879691df7825738a8dce7a36e1e93",
+    "removed": false
+  },
+  "cdssecb201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdssecb201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:16 2026",
+    "md5": "16e529c95a0356c595b6ed1ac6b17a7b",
+    "removed": false
+  },
+  "cdssecc201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdssecc201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:17 2026",
+    "md5": "809888322db6066140c90d927471e0c3",
+    "removed": true
+  },
+  "cdssecd201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdssecd201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:18 2026",
+    "md5": "e9540584e6a92155b5348be08cf09d64",
+    "removed": true
+  },
+  "cdssece201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdssece201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:18 2026",
+    "md5": "674ddb148a39bfe2129fb77a56b770bc",
+    "removed": true
+  },
+  "cdssecf201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdssecf201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:19 2026",
+    "md5": "a85bf05d1b13629976aa0251a7c4a84c",
+    "removed": true
+  },
+  "cdssecg201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdssecg201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:20 2026",
+    "md5": "f7527e5acd6ad6e09a07df9233105d5a",
+    "removed": false
+  },
+  "cdssech201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdssech201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:21 2026",
+    "md5": "e0e1f7267fc3967b2c82a03062b3a5b7",
+    "removed": false
+  },
+  "cdsseci201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdsseci201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:22 2026",
+    "md5": "9dfe64a14562d47d646db8e12ec56c94",
+    "removed": true
+  },
+  "cdssecj201819.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1819/cdssecj201819.pdf",
+    "retrieved": "Tue Dec 22 19:32:23 2026",
+    "md5": "102e07bdd917c9faf9b1c42369fae668",
+    "removed": true
+  },
+  "cdsseca201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdsseca201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:24 2026",
+    "md5": "6740e62f33b78188697a4c242e4d43fe",
+    "removed": false
+  },
+  "cdssecb201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdssecb201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:25 2026",
+    "md5": "a75dc4e3ca4cc8b5170ad56a6ed45506",
+    "removed": false
+  },
+  "cdssecc201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdssecc201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:26 2026",
+    "md5": "8f2f6907dc9cf37e61f5675acb374313",
+    "removed": true
+  },
+  "cdssecd201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdssecd201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:26 2026",
+    "md5": "e0325ffc21abcffa31850264a2ede814",
+    "removed": true
+  },
+  "cdssece201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdssece201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:27 2026",
+    "md5": "c483d9130c6de341a9cd6fadfbc50b2d",
+    "removed": true
+  },
+  "cdssecf201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdssecf201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:28 2026",
+    "md5": "64c2d476973667bc1f3b1a5eb91a698e",
+    "removed": true
+  },
+  "cdssecg201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdssecg201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:29 2026",
+    "md5": "fa77d4930a7f52023e12915e5718ed69",
+    "removed": false
+  },
+  "cdssech201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdssech201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:30 2026",
+    "md5": "74c9390125ee0b44cac1caf0a2b4735f",
+    "removed": false
+  },
+  "cdsseci201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdsseci201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:31 2026",
+    "md5": "43d705d8cdffe173d894f4b4ad75df7d",
+    "removed": true
+  },
+  "cdssecj201718.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1718/cdssecj201718.pdf",
+    "retrieved": "Tue Dec 22 19:32:32 2026",
+    "md5": "7d7517955c7eafd2726fd78904c14701",
+    "removed": true
+  },
+  "cdsseca201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdsseca201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:33 2026",
+    "md5": "ec4c05cbd26ed27b1c927dd809e08b53",
+    "removed": false
+  },
+  "cdssecb201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdssecb201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:34 2026",
+    "md5": "111b4903ce4ccb4f4872029882fba9a4",
+    "removed": false
+  },
+  "cdssecc201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdssecc201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:35 2026",
+    "md5": "64d2838789292ae6e067f15142e0505a",
+    "removed": true
+  },
+  "cdssecd201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdssecd201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:36 2026",
+    "md5": "b88a68f50c9c6d3bd50887ccd4d0a5c6",
+    "removed": true
+  },
+  "cdssece201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdssece201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:37 2026",
+    "md5": "715ec5d816996692768bf129fa441d62",
+    "removed": true
+  },
+  "cdssecf201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdssecf201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:38 2026",
+    "md5": "655d4186118f4d657f5432a3e2a45e22",
+    "removed": true
+  },
+  "cdssecg201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdssecg201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:38 2026",
+    "md5": "0723ad993419e9ee2b4f1dd37f3f9188",
+    "removed": false
+  },
+  "cdssech201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdssech201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:39 2026",
+    "md5": "98cc2ba6710b0cd0acb69a4ab1c35e7d",
+    "removed": false
+  },
+  "cdsseci201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdsseci201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:40 2026",
+    "md5": "40330d49258bf6eb0e6f97f9176bebe8",
+    "removed": true
+  },
+  "cdssecj201617.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1617/cdssecj201617.pdf",
+    "retrieved": "Tue Dec 22 19:32:41 2026",
+    "md5": "90d26b9dd2bfff8334b4c253bc0560ab",
+    "removed": true
+  },
+  "cdsseca201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdsseca201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:42 2026",
+    "md5": "4e71143282b40bc77e13c39052c4c274",
+    "removed": false
+  },
+  "cdssecb201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdssecb201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:43 2026",
+    "md5": "4cac7d75b84d8906dee83dcafb0f1d95",
+    "removed": false
+  },
+  "cdssecc201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdssecc201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:44 2026",
+    "md5": "3ff3a9947f265c558b9cdeeac4f89ae5",
+    "removed": true
+  },
+  "cdssecd201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdssecd201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:45 2026",
+    "md5": "86d03cbbf278cbe7e717cc7c682fd871",
+    "removed": true
+  },
+  "cdssece201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdssece201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:46 2026",
+    "md5": "a2eb15c61bd7c78853125cca1cb8bfd2",
+    "removed": true
+  },
+  "cdssecf201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdssecf201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:47 2026",
+    "md5": "e96c3179e009ecf0b5ecfdf442050ef3",
+    "removed": true
+  },
+  "cdssecg201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdssecg201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:48 2026",
+    "md5": "b55e7259f4fbcc71205ff9300c5e8ded",
+    "removed": false
+  },
+  "cdssech201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdssech201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:49 2026",
+    "md5": "53705dde1a26eec97895fd02642b0b82",
+    "removed": false
+  },
+  "cdsseci201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdsseci201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:50 2026",
+    "md5": "1e056be8b51289ae7f95b6d89e66849a",
+    "removed": true
+  },
+  "cdssecj201516.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1516/cdssecj201516.pdf",
+    "retrieved": "Tue Dec 22 19:32:51 2026",
+    "md5": "e8fe1587ddd9ceac18b75f0248c03384",
+    "removed": true
+  },
+  "cdsseca201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdsseca201415.pdf",
+    "retrieved": "Tue Dec 22 19:32:52 2026",
+    "md5": "812afa058c3b50fd0cd8807047dde615",
+    "removed": false
+  },
+  "cdssecb201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdssecb201415.pdf",
+    "retrieved": "Tue Dec 22 19:32:53 2026",
+    "md5": "749ceaf116e13726525807c418aef73f",
+    "removed": false
+  },
+  "cdssecc201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdssecc201415.pdf",
+    "retrieved": "Tue Dec 22 19:32:55 2026",
+    "md5": "0b70677339e223493f1b7edc8e0d2c15",
+    "removed": true
+  },
+  "cdssecd201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdssecd201415.pdf",
+    "retrieved": "Tue Dec 22 19:32:56 2026",
+    "md5": "f8a1854771c635537eb0b66e30b1c1ca",
+    "removed": true
+  },
+  "cdssece201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdssece201415.pdf",
+    "retrieved": "Tue Dec 22 19:32:57 2026",
+    "md5": "4bb112e9e6311e910d0d4fedce1931f8",
+    "removed": true
+  },
+  "cdssecf201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdssecf201415.pdf",
+    "retrieved": "Tue Dec 22 19:32:57 2026",
+    "md5": "9f841ad08478c260e9c2c313ce625d2e",
+    "removed": true
+  },
+  "cdssecg201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdssecg201415.pdf",
+    "retrieved": "Tue Dec 22 19:32:58 2026",
+    "md5": "7f6a6f6800a63fcb815f147613d67a64",
+    "removed": false
+  },
+  "cdssech201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdssech201415.pdf",
+    "retrieved": "Tue Dec 22 19:32:59 2026",
+    "md5": "869ed767482d5b57b399e0864788d221",
+    "removed": false
+  },
+  "cdsseci201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdsseci201415.pdf",
+    "retrieved": "Tue Dec 22 19:33:00 2026",
+    "md5": "9ef6f7326651bb7f131e1afd72b6108c",
+    "removed": true
+  },
+  "cdssecj201415.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1415/cdssecj201415.pdf",
+    "retrieved": "Tue Dec 22 19:33:01 2026",
+    "md5": "dc49e1d1f65724f29cd41d6c22d6b7fd",
+    "removed": true
+  },
+  "cdsseca201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdsseca201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:02 2026",
+    "md5": "2abdc5d27eaa40ca524b9298c8958343",
+    "removed": false
+  },
+  "cdssecb201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdssecb201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:03 2026",
+    "md5": "8529c52bb6a5edc2d63817311ff5b756",
+    "removed": false
+  },
+  "cdssecc201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdssecc201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:04 2026",
+    "md5": "304d1caa635e5ed239e15c65cd63918d",
+    "removed": true
+  },
+  "cdssecd201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdssecd201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:06 2026",
+    "md5": "2e4f09faa1c64d282137aa9b94262658",
+    "removed": true
+  },
+  "cdssece201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdssece201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:07 2026",
+    "md5": "87b1280939fb4879162ed9a1e66e8c43",
+    "removed": true
+  },
+  "cdssecf201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdssecf201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:08 2026",
+    "md5": "4b187769ad76b364f10e86818f1a5e40",
+    "removed": true
+  },
+  "cdssecg201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdssecg201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:08 2026",
+    "md5": "e68eaa3399fc652dcf7258255b6d3d55",
+    "removed": false
+  },
+  "cdssech201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdssech201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:09 2026",
+    "md5": "dd776f32784b4496d717c6e6ad7e0416",
+    "removed": false
+  },
+  "cdsseci201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdsseci201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:10 2026",
+    "md5": "ff6f61c2735ecf2db2d54a9939185011",
+    "removed": true
+  },
+  "cdssecj201314.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1314/cdssecj201314.pdf",
+    "retrieved": "Tue Dec 22 19:33:11 2026",
+    "md5": "a1d4c8f37c5fa909843f5d200d21544e",
+    "removed": true
+  },
+  "cdsseca201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdsseca201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:12 2026",
+    "md5": "0f3e69e5d5d69ffd56e92a819047ba0d",
+    "removed": false
+  },
+  "cdssecb201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdssecb201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:13 2026",
+    "md5": "c32ba09dc0f4a064d28c2b2ee291fad9",
+    "removed": false
+  },
+  "cdssecc201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdssecc201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:14 2026",
+    "md5": "e41655df14a58686998fd49aeb98a414",
+    "removed": true
+  },
+  "cdssecd201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdssecd201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:15 2026",
+    "md5": "5835238af7c264c48e59ecffd22559eb",
+    "removed": true
+  },
+  "cdssece201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdssece201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:16 2026",
+    "md5": "93d9c1de1a895fd4a7a7dbee81a0caff",
+    "removed": true
+  },
+  "cdssecf201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdssecf201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:17 2026",
+    "md5": "a7d5bdd000c56843d9d0c3338a9f0522",
+    "removed": true
+  },
+  "cdssecg201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdssecg201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:18 2026",
+    "md5": "fc38d29929a14632d44b235055774cea",
+    "removed": false
+  },
+  "cdssech201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdssech201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:19 2026",
+    "md5": "c62c04574f9b5045f65a55a40054f34c",
+    "removed": false
+  },
+  "cdsseci201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdsseci201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:20 2026",
+    "md5": "7de58b8bd3e61eb28eaa811adb4de20c",
+    "removed": true
+  },
+  "cdssecj201213.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1213/cdssecj201213.pdf",
+    "retrieved": "Tue Dec 22 19:33:21 2026",
+    "md5": "fadeb28acac794b17cb0a3a9beea5f14",
+    "removed": true
+  },
+  "cdsseca201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdsseca201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:21 2026",
+    "md5": "f742e9d6c478ab5a4341879c8b442782",
+    "removed": false
+  },
+  "cdssecb201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdssecb201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:22 2026",
+    "md5": "ea10a04eeb7fc28de24098f90a282e68",
+    "removed": false
+  },
+  "cdssecc201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdssecc201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:23 2026",
+    "md5": "c805a8a91e406289d0401bebd62e74e7",
+    "removed": true
+  },
+  "cdssecd201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdssecd201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:24 2026",
+    "md5": "c27ec6849bdd97194381511b4a33a2cb",
+    "removed": true
+  },
+  "cdssece201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdssece201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:25 2026",
+    "md5": "c95ec100d0d2bbbc52f915b92562d971",
+    "removed": true
+  },
+  "cdssecf201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdssecf201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:26 2026",
+    "md5": "beac7b8cc4d0d09489662c191ad33a0c",
+    "removed": true
+  },
+  "cdssecg201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdssecg201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:27 2026",
+    "md5": "420917516187e67426035e9869641b31",
+    "removed": false
+  },
+  "cdssech201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdssech201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:28 2026",
+    "md5": "6677ff3ef095ebbf721046dd25fe586d",
+    "removed": false
+  },
+  "cdsseci201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdsseci201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:29 2026",
+    "md5": "de66ec70fa1d82c55cca1b39da49fbe2",
+    "removed": true
+  },
+  "cdssecj201112.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds1112/cdssecj201112.pdf",
+    "retrieved": "Tue Dec 22 19:33:30 2026",
+    "md5": "26bbce195e6a57549041458448a7a4f3",
+    "removed": true
+  },
+  "Reed%20College%20CDS%202006_07.pdf": {
+    "url": "https://www.reed.edu/ir/cds/cds0607/Reed%20College%20CDS%202006_07.pdf",
+    "retrieved": "Tue Dec 22 19:33:33 2026",
+    "md5": "254a1e99d6ee2e827bd6b0e8ca7036a3",
+    "removed": false
+  }
+}

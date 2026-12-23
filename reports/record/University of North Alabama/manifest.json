@@ -18,5 +18,23 @@
     "url": "https://www.una.edu/research/Institutional%20Data//research/Institutional Data/cds-2020-2021.pdf",
     "retrieved": "Thu Oct 10 03:57:11 2024",
     "md5": "0567de61a888cb7995ab4bd59aaa4c6d"
+  },
+  "una-common-data-set-2025-2026.pdf": {
+    "url": "https://www.una.edu/research/Institutional%20Data/una-common-data-set-2025-2026.pdf",
+    "retrieved": "Tue Dec 22 18:43:56 2026",
+    "md5": "96e6e6d5cf6ff88fed8f3093f1ba5aa2",
+    "removed": false
+  },
+  "2024-2025-cds-university-of-north-alabama.pdf": {
+    "url": "https://www.una.edu/research/Institutional%20Data/2024-2025-cds-university-of-north-alabama.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "68b88f208f35906d7f9fc22a8f18853b",
+    "removed": false
+  },
+  "2023-2024-common-data-set2.pdf": {
+    "url": "https://www.una.edu/research/Institutional%20Data/2023-2024-common-data-set2.pdf",
+    "retrieved": "Tue Dec 22 18:43:58 2026",
+    "md5": "72810f119060d8067dc0000d8c995b9c",
+    "removed": false
   }
 }

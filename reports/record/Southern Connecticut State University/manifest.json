@@ -1,0 +1,44 @@
+{
+  "CDS_2025-2026.xlsx": {
+    "url": "https://go.southernct.edu/docs/drupal/CDS_2025-2026.xlsx",
+    "retrieved": "Tue Dec 22 19:32:13 2026",
+    "md5": "02d42075d92e00add8d672c964557b53",
+    "removed": false
+  },
+  "CDS_2024-2025.xlsx": {
+    "url": "https://inside.southernct.edu/sites/default/files/inline-files/CDS_2024-2025.xlsx",
+    "retrieved": "Tue Dec 22 19:32:22 2026",
+    "md5": "ebfd2e9efe3787a26d7e96cb1071b18d",
+    "removed": false
+  },
+  "CDS_2023-2024_Jun_13_2024.xlsx": {
+    "url": "https://inside.southernct.edu/sites/default/files/inline-files/CDS_2023-2024_Jun_13_2024.xlsx",
+    "retrieved": "Tue Dec 22 19:32:27 2026",
+    "md5": "f20e09677634670d977e9dca50a3c978",
+    "removed": false
+  },
+  "SCSU_CDS_2022-23.xlsx": {
+    "url": "https://inside.southernct.edu/sites/default/files/a/inside-southern/ir/common-data-set/SCSU_CDS_2022-23.xlsx",
+    "retrieved": "Tue Dec 22 19:32:32 2026",
+    "md5": "1ac27657438ee8e01549dad00dee7639",
+    "removed": false
+  },
+  "CDS_2021-2022.xlsx": {
+    "url": "https://inside.southernct.edu/sites/default/files/a/inside-southern/ir/common-data-set/CDS_2021-2022.xlsx",
+    "retrieved": "Tue Dec 22 19:32:37 2026",
+    "md5": "9cee87fe91e0ac1762ef1b92fedb1ee3",
+    "removed": false
+  },
+  "ir_CDS_2024-2025.xlsx": {
+    "url": "https://inside.southernct.edu/ir/CDS_2024-2025.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "ir_CDS_2023-2024_Jun_13_2024.xlsx": {
+    "url": "https://inside.southernct.edu/ir/CDS_2023-2024_Jun_13_2024.xlsx",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

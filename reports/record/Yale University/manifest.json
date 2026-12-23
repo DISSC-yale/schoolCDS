@@ -78,5 +78,17 @@
     "url": "https://oir.yale.edu/sites/default/files/cds2008_2009_1.pdf",
     "retrieved": "Wed Aug 28 08:55:35 2024",
     "md5": "76115ffe2a8420e86faccd8299062fe6"
+  },
+  "yale_cds_2025-26_md_20260616.pdf": {
+    "url": "https://oir.yale.edu/sites/default/files/yale_cds_2025-26_md_20260616.pdf",
+    "retrieved": "Tue Dec 22 18:43:59 2026",
+    "md5": "a4e82b3ec89b1c2e3620c471055055fb",
+    "removed": false
+  },
+  "yale_cds_2024-25_rmd_20250612.pdf": {
+    "url": "https://oir.yale.edu/sites/default/files/yale_cds_2024-25_rmd_20250612.pdf",
+    "retrieved": "Tue Dec 22 18:44:00 2026",
+    "md5": "03891110cecabf8c7492a539f0e1f36b",
+    "removed": false
   }
 }

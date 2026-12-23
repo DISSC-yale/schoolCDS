@@ -1,0 +1,20 @@
+{
+  "PSFR2018-UPIKE.pdf": {
+    "url": "https://www.upike.edu/wp-content/uploads/2019/03/PSFR2018-UPIKE.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "common-data-set-2025.pdf": {
+    "url": "https://www.upike.edu/wp-content/uploads/2025/11/common-data-set-2025.pdf",
+    "retrieved": "Tue Dec 22 19:35:44 2026",
+    "md5": "127c71175ce930e8e09a53d70f90c05f",
+    "removed": false
+  },
+  "pc-cds2024.pdf": {
+    "url": "https://upike.edu/wp-content/uploads/2024/10/pc-cds2024.pdf",
+    "retrieved": "Tue Dec 22 19:35:45 2026",
+    "md5": "ad609e51af17f26a5a2a0732d61d8451",
+    "removed": false
+  }
+}

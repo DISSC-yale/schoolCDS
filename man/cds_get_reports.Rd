@@ -13,7 +13,7 @@ cds_get_reports(school, out_dir, extract = TRUE, check = TRUE,
 \item{out_dir}{Path to an output directory, which should contain the output of
 \code{\link{cds_get_links}} in a \code{record/{school}} sub-directory.}
 
-\item{extract}{Logical; if \code{FALSE}, will not save text from the PDF file.}
+\item{extract}{Logical; if \code{FALSE}, will not save text from the report file.}
 
 \item{check}{Logical; if \code{FALSE}, will not check if the file is a Common Data Set report.}
 
@@ -31,7 +31,7 @@ A list with an entry for each report, which is also saved as
 }
 }
 \description{
-Download the CDS PDF reports from a given school,
+Download the CDS reports (PDF or Excel files) from a given school,
 using URLs retrieved with \code{\link{cds_get_links}}.
 }
 \examples{

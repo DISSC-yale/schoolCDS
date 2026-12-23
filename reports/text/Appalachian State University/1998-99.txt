@@ -1,0 +1,2088 @@
+Common Data Set: Appalachian State University                                   file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                                          Appalachian State University
+
+                                                       Common Data Set: September 1998
+
+                                                                    H. FINANCIAL AID
+
+
+
+         Aid Awarded to Enrolled Undergraduates
+
+         H1. Enter total dollar amounts awarded to full-time and less than full-time degree-seeking undergraduates (using the same cohort
+         reported in CDS Question B1, "total degree-seeking" undergraduates) in the following categories. Include aid awarded to
+         international students (i.e., those not qualifying for federal aid). Aid that is non-need-based but that was used to meet need should
+         be reported in the need-based aid columns. (For a suggested order of precedence in assigning categories of aid to cover need,
+         see the definitions section.)
+
+         Indicate academic year for which data are reported: 98-99 actual __ 98-99 estimated __ 97-98 actual x_
+
+
+                                                          Need-based            Non-need-based
+
+                                                                $                      $
+
+           Scholarships/Grants
+
+           Federal                                                  3,540,168               65,754
+
+           State                                                    1,202,842          1,206,656
+
+           Institutional (endowment, alumni, or                      498,280               895,719
+           other institutional awards) and external
+           funds awarded by the college
+           excluding athletic aid and tuition
+           waivers (which are reported below)
+
+           Scholarships/grants from external                         534.624               572,783
+           sources (e.g., Kiwanis, NMSQT) not
+           awarded by the college
+
+           Total Scholarships/Grants                                5,775,914          2,740,910
+
+           Self-Help
+
+           Student loans from all sources                       13,397,103             3,492,024
+
+           Federal Work-Study                                        507,880
+
+           State and other work-study/                                     0           2,841,727
+
+           employment
+
+           Total Self-Help                                      13,904,983             3,492,024
+
+           Parent Loans                                             2,638,412          1,479,844
+
+           Tuition waivers                                             8,738                31,464
+
+           Athletic awards                                           387,907               825,063
+
+
+
+
+1 of 6                                                                                                                                3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                   file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+
+         Number of Enrolled Students Receiving Aid
+
+         H2. List the number of degree-seeking full-time and less-than-full-time undergraduates who applied for and received financial aid. Aid
+         that is non-need-based but that was used to meet need should be counted as need-based aid. Numbers should reflect the cohort
+         receiving the dollars reported in H1.
+
+         Note: In the chart below, students may be counted in more than one row, and full-time freshmen should also be counted as
+         full-time undergraduates.
+
+
+                               Need-based awards                            First-time    Full-time      Less than
+                                                                            Full-time    Undergrad
+                                                                            Freshmen     (inc. fresh)    Full-time
+
+                                                                                                        Undergrad
+
+
+                 a) Number of degree-seeking undergraduate students              2,311        10,609            510
+                 (CDS Item B1 if reporting on Fall 1998 cohort)
+
+
+                 b) Number of students in line a who were financial aid          1,711          6,148           467
+                 applicants (include applicants for all types of aid)
+
+
+                 c) Number of students in line b who were determined              946           3,636           351
+                 to have financial need
+
+
+                 d) Number of students in line c who received any                 847           3,321           307
+                 financial aid
+
+
+                 e) Number of students in line d who received any                 598           2,171           200
+                 need-based gift aid
+
+
+                 f) Number of students in line d who received any                 672           2,849           272
+                 need-based self-help aid
+
+
+                 g) Number of students in line d who received any                 421           1,357             42
+                 non-need-based gift aid
+
+
+                 h) Number of students in line d whose need was fully             307           1,743           133
+                 met (exclude PLUS loans and private alternative
+                 loans).
+
+
+                 i) On average, the percentage of need that was met of            76%            83%            78%
+                 students who received any need-based aid. Exclude
+                 any resources that were awarded to replace EFC
+                 (PLUS loans and private alternative loans).
+
+
+
+
+2 of 6                                                                                                                                3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                     file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                 j) The average financial aid package of those in line d.          3,859         4,199         4,232
+                 Exclude any resources that were awarded to replace
+                 EFC (PLUS loans and private alternative loans.)
+
+
+                 k) Average need-based gift award of those in line d               2,682         2,366         2,044
+                 who received a need-based gift award
+
+
+                 l) Average need-based self-help award (excluding                  2,477         3,092         3,274
+                 PLUS loans and private alternative loans) of those
+                 in line d who received need-based self-help
+
+
+                 m) Average need-based loan (excluding PLUS loans                  2,146         2,948         3,222
+                 and private alternative loans) of those in line d who
+                 received a need-based loan
+
+
+
+
+           Non-need-based awards                                            First-time      Full-time    Less than
+                                                                            Full-time      Undergrad
+                                                                            Freshmen                     Full-time
+                                                                                           Inc. fresh.
+                                                                                                         Undergrad
+
+
+           n) Number of students in line a who had no financial need               602          2,127           97
+           who received non-need-based aid (exclude those
+           receiving athletic awards and tuition benefits)
+
+           o) Average award to students in line (n)                               2,452         3,029         2,689
+
+           p) Number of students in line a who received a                            43           100             2
+           non-need-based athletic award
+
+           q) Average non-need-based athletic award to those in line              3,826         4,040         1,389
+           (p)
+
+
+
+
+         H3: Which needs-analysis methodology does your institution use in awarding institutional aid?
+
+         _x Federal methodology (FM)
+
+         ___ Institutional methodology (IM)
+
+         ___ Both FM and IM
+
+
+
+
+         H4.
+         Percent of 1998 graduating undergraduate class who have borrowed through any loan programs (federal, state, subsidized,
+         unsubsidized, private etc.; exclude parent loans). Include only students who borrowed while enrolled at your institution.
+         ____48____%
+
+
+
+
+3 of 6                                                                                                                               3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                     file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+         H5. Average per-borrower cumulative undergraduate indebtedness of those in line H4; do not include money borrowed
+         at other institutions: $___9,450____
+
+
+
+
+         Aid to Undergraduate International Students
+
+         H6. Indicate your institution's policy regarding financial aid for undergraduate international (nonresident alien) students:
+
+                   College-administered need-based financial aid is available for undergraduate international students
+
+                   College-administered non-need-based financial aid is available for undergraduate international
+                   students
+
+                   College-administered financial aid is not available for undergraduate international students
+
+                If college-administered financial aid is available for undergraduate international students, provide the number of undergraduate
+                international students who received need- or non-need-based aid: _________________
+
+         Average dollar amount awarded to undergraduate international students: $ ______________
+
+         Total dollar amount of financial aid from all sources awarded to all undergraduate international students: $ ____________
+
+
+
+         Process for First-Year/Freshman Students
+
+         H7. Check off all financial aid forms domestic first-year (freshman) financial aid applicants must submit:
+
+                FAFSA
+                Institution's own financial aid form
+                CSS/Financial Aid PROFILE
+                State aid form
+                Noncustodial (Divorced/Separated) Parent's Statement
+                Business/Farm Supplement
+                Other:
+
+
+
+
+         H8. Check off all financial aid forms international (nonresident alien) first-year financial aid applicants must submit:
+
+                 Institution's own financial aid form
+                 CSS/Financial Aid PROFILE
+                 Foreign Student's Financial Aid Application
+                 Foreign Student's Certification of Finances
+                 Other:
+
+
+
+
+         H9. Indicate filing dates for first-year (freshman) students:
+
+                         Priority date for filing required financial aid forms:_March 15_______
+
+                         Deadline for filing required financial aid forms: _____________
+
+                         No deadline for filing required forms (applications processed on a rolling basis): ____X_______
+
+
+
+
+4 of 6                                                                                                                                  3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                      file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+
+         H10. Indicate notification dates for first-year (freshman) students:
+
+                       Students notified on or about (date): _____________
+
+                       Students notified on a rolling basis: yes/no If yes, starting date: April 15
+
+
+
+         H11. Indicate reply dates:
+
+                       Students must reply by (date): ______________ or within __3____ weeks of notification.
+
+
+
+
+         Types of Aid Available
+
+         Please check off all types of aid available to undergraduates at your institution:
+
+
+
+
+         H12. Loans
+
+
+                FEDERAL DIRECT STUDENT LOAN PROGRAM (DIRECT LOAN)
+
+                 Direct Subsidized Stafford Loans
+                 Direct Unsubsidized Stafford Loans
+                 Direct PLUS Loans
+
+                FEDERAL FAMILY EDUCATION LOAN PROGRAM (FFEL)
+
+                  FFEL Subsidized Stafford Loans
+                  FFEL Unsubsidized Stafford Loans
+                  FFEL PLUS Loans
+                  Federal Perkins Loans
+                  Federal Nursing Loans
+                  State Loans
+                  College/university loans from institutional funds
+                  Other (specify):
+
+
+
+
+         H13. Scholarships and Grants
+
+         NEED-BASED:
+
+                 Federal Pell
+                 SEOG
+                 State scholarships/grants
+                 Private scholarships
+                 College/university gift aid from institutional funds
+
+
+
+
+5 of 6                                                                                                                          3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                  file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+                 United Negro College Fund
+                 Federal Nursing Scholarship
+                 Other (specify): ______________________
+
+
+
+
+         H14. Check off criteria used in awarding institutional aid. Check all that apply.
+
+
+           Non-need    Need-based                             Non-need     Need-based
+
+           X                          Academics               X                              Leadership
+
+           X                          Alumni affiliation      X                              Minority status
+
+           X                          Art                     X                              Music/drama
+
+           X                          Athletics               X                              Religious affiliation
+
+           X                          Job skills              X                              State/district
+                                                                                             residency
+
+           X                          ROTC
+
+
+
+
+6 of 6                                                                                                                      3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                   file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                                        Appalachian State University
+
+                                                      Common Data Set: September 1998
+
+                                                B. ENROLLMENT AND PERSISTENCE
+
+         B1. Institutional Enrollment-Men and Women
+         Provide numbers of students reported on IPEDS Fall Enrollment Survey 1998 as of the institution's official fall reporting date or
+         as of October 15, 1998. Refer to IPEDS EF-1 Part A or IPEDS EF-2 Part A (undergraduates only) survey.
+
+
+                                                      FULL-TIME                                       PART-TIME
+
+                                           Men              Women         IPEDS            Men                 Women         IPEDS
+                                        (IPEDS col.       (IPEDS col.      Line        (IPEDS col. 15)       (IPEDS col.       line
+                                            15)               16)                                                16)
+
+           Undergraduates
+
+           Degree-seeking,                      1,119            1,192    Line 1                         5              4       line 15
+           first-time freshmen
+
+           Other first-year,                      523              366    Line 2                      13               15       line 16
+           degree-seeking
+
+           All other                            3,635            3,774    lines                      266              244        lines
+           degree-seeking
+                                                                          3-6                                                    17-20
+
+
+
+           Total degree-seeking                 5,277            5,332                               284              263
+
+           All other                               37               36    line 7                     193              272       line 21
+           undergraduates
+           enrolled in credit
+           courses
+
+           Total undergraduates                 5,314            5,368    line 8                     477              535       line 22
+
+
+           First-professional
+
+           First-time,                                                    line 9                                                line 23
+           first-professional
+           students
+
+           All other                                                      line 10                                               line 24
+           first-professionals
+
+           Total first-professional
+
+           Graduate
+
+           Degree-seeking,                        112              160    line 11                     20               77       line 25
+           first-time
+
+           All other                              121              237    Line 12                    117              296       line 26
+           degree-seeking
+
+
+
+
+1 of 5                                                                                                                             3/21/2008 3:15 PM
+
+Common Data Set: Appalachian State University                                 file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+           All other graduates                          0            0    line 13                      0                  0    line 27
+           enrolled in credit
+           courses
+
+
+
+
+           Total graduate                         233              397                               137              373
+
+
+         Total all undergraduates (IPEDS sum of lines 8 and 22, cols. 15 and 16): _11,694______________
+
+         Total all graduate and professional students (IPEDS sum of lines 14 and 28, cols. 15 and 16): __1,140_________
+
+         GRAND TOTAL ALL STUDENTS (IPEDS line 29, sum of cols. 15 and 16): ___12,834_________
+
+
+
+         B2. Enrollment by Racial/Ethnic Category. Provide numbers of degree-seeking undergraduate students reported on IPEDS
+         Fall Enrollment Survey 1998 as of the institution's official fall reporting date or as of October 15, 1998. Refer to IPEDS EF-1
+         Part A or IPEDS EF-2 Part A surveys based on column and line numbers in grid for totals.
+
+
+
+                                                                        Degree-seeking               Degree-seeking
+                                                                      First-time first year          undergraduates
+
+                                                                           IPEDS                         IPEDS
+                                                                     Sum of lines 1 and 15         sum of lines 1-6 and
+                                                                                                       lines 15-20
+
+                            Nonresident aliens                                                6                        40
+
+                            IPEDS cols. 1-2
+
+                            Black, non-Hispanic                                               73                      314
+
+                            IPEDS cols. 3-4
+
+
+
+                            American Indian or Alaskan Native                                  7                       41
+
+                            IPEDS cols. 5-6
+
+                            Asian or Pacific Islander                                         21                       99
+
+                            IPEDS cols. 7-8
+
+                            Hispanic                                                          20                       88
+
+                            IPEDS cols. 9-10
+
+                            White, non-Hispanic                                         2,193                      10,574
+
+                            IPEDS cols. 11-12
+
+
+
+
+2 of 5                                                                                                                            3/21/2008 3:15 PM
+
+Common Data Set: Appalachian State University                                  file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                          Race/ethnicity unknown                                               0                            0
+
+                          IPEDS cols. 13-14
+
+                          Total                                                            2,320                      11,156
+
+                          IPEDS cols. 15-16
+
+
+
+
+         Persistence
+
+         B3. Number of degrees awarded by your institution from July 1, 1997, to June 30, 1998.
+
+
+                 Certificate/diploma               _____
+
+                 Associate degrees                 _____
+
+                 Bachelor's degrees                _2,116
+
+                 Postbachelor's certificates       _____
+
+                 Master's degrees                  __477
+
+                 Post-master's certificates        ____8
+
+                 Doctoral degrees                  ____6
+
+                 First professional degrees        _____
+
+                 First professional certificates   _____
+
+
+
+
+         Graduation Rates
+
+         The information in this section comes from the IPEDS Graduation Rate Survey (GRS). For complete instructions and definitions
+         of data elements, see the IPEDS GRS instructions and glossary.
+
+         For Bachelor's or Equivalent Programs
+
+         Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate students who entered in fall
+         1992. Include in the cohort those who entered your institution during the summer term preceding fall 1992.
+
+                B4.
+                Initial 1992 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking undergraduate students; total all
+                students: ______2,049_______
+
+                (IPEDS GRS, Section II, Part A, line 10, sum of columns 15 and 16)
+
+                B5.
+                Of the initial 1992 cohort, how many did not persist and did not graduate for the following reasons: deceased, permanently
+                disabled, armed forces, foreign aid service of the federal government, or official church missions; total allowable
+                exclusions: ______N/A_____________
+
+                (IPEDS GRS, Section II, Part C, line 45, sum of columns 15 and 16)
+
+
+
+3 of 5                                                                                                                                3/21/2008 3:15 PM
+
+Common Data Set: Appalachian State University                                 file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+                B6. Final 1992 cohort, after adjusting for allowable exclusions: __2,049________
+
+         (Subtract question B5 from question B4)
+
+                B7. Of the initial 1992 cohort, how many completed the program in four years or less (by August 31, 1996): ____621
+
+                (IPEDS GRS, Section II, Part A, line 19, sum of columns 15 and 16)
+
+                B8. Of the initial 1992 cohort, how many completed the program in more than four years but in five years or less (after
+                August 31, 1996 and by August 31, 1997): ______561
+
+                (IPEDS GRS, Section II, Part A, line 20, sum of columns 15 and 16)
+
+                B9.
+                Of the initial 1992 cohort, how many completed the program in more than five years but in six years or less (after August
+                31, 1997 and by August 31, 1998): _90_
+
+                (IPEDS GRS, Section II, Part A, line 21, sum of columns 15 and 16)
+
+                B10. Total graduating within six years (sum of questions B7, B8, and B9): _ 1,272
+
+         (IPEDS GRS, Section II, Part A, line 18, sum of columns 15 and 16)
+
+         B11. Six-year graduation rate for 1992 cohort (question B10 divided by question B6): ___62.1____
+
+
+
+
+         For Two-Year Institutions:
+
+         The information in this section comes from the IPEDS Graduation Rate Survey (IPEDS GRS-2). For complete instructions and
+         definitions of data elements, see the IPEDS GRS-2 instructions and glossary.
+
+         B12. Initial 1995 cohort, total of first-time, full-time degree/certificate-seeking students: __________________
+
+         (IPEDS GRS-2, Section III, line 10, sum of columns 15 and 16)
+
+         B13.
+         Of the initial 1995 cohort, how many did not persist and did not graduate for the following reasons: deceased, permanently
+         disabled, armed forces, foreign aid service of the federal government, or official church missions); total allowable exclusions:
+         ____________
+
+         (IPEDS GRS-2, Section III, line 45, sum of columns 15 and 16)
+
+         B14. Final 1995 cohort, after adjusting for allowable exclusions___________________
+
+         (Subtract question B13 from question B12)
+
+         B15. Completers of programs of less than two years duration (total): ___________________
+
+         (IPEDS GRS-2, Section III, line 11, sum of columns 15 and 16)
+
+         B16. Completers of programs of less than two years within 150 percent of normal time: ____________
+
+         (IPEDS GRS-2, Section III, line 11A, sum of columns 15 and 16)
+
+         B17. Completers of programs of at least two but less than four years (total): _______________
+
+         (IPEDS GRS-2, Section III, line 12, sum of columns 15 and 16)
+
+         B18. Completers of programs of at least two but less than four-years within 150 percent of normal time: ____________
+
+
+
+4 of 5                                                                                                                              3/21/2008 3:15 PM
+
+Common Data Set: Appalachian State University                                 file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+         (IPEDS GRS-2, Section III, line 12A, sum of columns 15 and 16)
+
+         B19. Total transfers-out (within three years) to other institutions: _________________
+
+         (IPEDS GRS-2, Section III, line 30, sum of columns 15 and 16)
+
+         B20. Total transfers to two-year institutions: __________________
+
+         (IPEDS GRS-2, Section III, line 32, sum of columns 15 and 16)
+
+         B21. Total transfers to four-year institutions: __________________
+
+         (IPEDS GRS-2, Section III, line 33, sum of columns 15 and 16)
+
+
+
+
+         Retention Rates
+
+         Report for the cohort of all full-time, first-time bachelor's (or equivalent) degree-seeking undergraduate students who entered in
+         fall 1997 (or the preceding summer term). The initial cohort may be adjusted for students who departed for the following reasons:
+         deceased, permanently disabled, armed forces, foreign aid service of the federal government or official church missions. No other
+         adjustments to the initial cohort should be made.
+
+         B22.
+         For the cohort of all full-time bachelor's (or equivalent) degree-seeking undergraduate students who entered your institution as
+         freshmen in fall 1997 (or the preceding summer term), what percentage was enrolled at your institution as of the date your
+         institution calculates its official enrollment in fall 1998? ____82.9%_
+
+
+
+
+5 of 5                                                                                                                             3/21/2008 3:15 PM
+
+Common Data Set: Appalachian State University                                 file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                                        Appalachian State University
+
+                                                    Common Data Set: September 1998
+
+
+                                    C. FIRST-TIME, FIRST-YEAR (FRESHMAN) ADMISSION
+
+                Applications
+
+                C1. First-time, first-year (freshman) students:
+                Provide the number of degree-seeking students who applied, were admitted, and enrolled (full- or part-time) in fall 1998.
+                Include early decision, early action, and students who began studies during summer in this cohort. Applicants include all
+                students who fulfilled the requirements for consideration for admission (including payment or waiving of the application
+                fee, if any) and who have been notified of one of the following actions: admission, nonadmission, placement on waiting
+                list, or application withdrawn (by applicant or institution). Admitted applicants should include wait-listed students who
+                were subsequently offered admission.
+
+                Total men applied _3,944
+
+                Total women applied _4,019
+
+                Total men admitted _2,617
+
+                Total women admitted _3,134
+
+                Total full-time, first-time, first-year (freshman) men enrolled _1,119
+
+                Total part-time, first-time, first-year (freshman) men enrolled ____4
+
+                Total full-time, first-time, first-year (freshman) women enrolled _1,192
+
+                Total part-time, first-time, first-year (freshman) women enrolled _____1
+
+
+
+
+                C2.
+                Freshman wait-listed students (students who met admission requirements but whose final admission was
+                contingent on space availability)
+
+                Do you have a policy of placing students on a waiting list? Yes: _x_ No: ___
+
+                If yes, please answer the questions below for fall 1998 admissions:
+
+                Number of qualified applicants placed on waiting list ___905
+
+                Number accepting a place on the waiting list ___308
+
+                Number of wait-listed students admitted ____38
+
+
+
+
+         Admission Requirements
+
+         C3. High school completion requirement
+
+         Check the appropriate box to identify your high school completion requirement for degree-seeking entering students:
+
+                          High school diploma is required and GED is accepted
+
+
+
+1 of 9                                                                                                                           3/21/2008 3:16 PM
+
+Common Data Set: Appalachian State University                                    file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+                             High school diploma is required and GED is not accepted
+
+                             High school diploma or equivalent is not required
+
+
+
+         C4. Does your institution require or recommend a general college-preparatory program for degree-seeking students?
+
+                             Required
+
+                             Recommended
+
+                             Neither required nor recommended
+
+
+
+         C5. Distribution of high school units required and/or recommended. Specify the distribution of academic high school course
+         units required and/or recommended of all or most degree-seeking students using Carnegie units (one unit equals one year of
+         study or its equivalent). If you use a different system for calculating units, please convert.
+
+
+                                                  Units required          Units
+                                                                      recommended
+
+           Total academic units
+
+           English                                        4
+
+           Mathematics                                    3
+
+           Science                                        3
+
+           Of these, units that must be lab               1
+
+           Foreign language                                           2
+
+           Social studies                                 1
+
+           History                                        1
+
+           Academic electives
+
+           Other (specify)
+
+
+
+
+         Basis for Selection
+
+         C6.
+         Do you have an open admission policy, under which virtually all secondary school graduates or students with GED equivalency
+         diplomas are admitted without regard to academic record, test scores, or other qualifications? If so, check which applies:
+
+         Open admission policy as described above for all students___
+
+
+
+
+2 of 9                                                                                                                        3/21/2008 3:16 PM
+
+Common Data Set: Appalachian State University                               file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+         Open admission policy as described above for most students, but
+
+         selective admission for out-of-state students___
+
+         selective admission to some programs___
+
+         other (explain) ________________________________________________________________________
+
+
+         C7.
+         Relative importance of each of the following academic and nonacademic factors in your first-time, first- year,
+         degree-seeking (freshman) admission decisions.
+
+
+                                                          Very             Important     Considered          Not
+                                                        important                                         Considered
+
+          Academic
+
+          Secondary school record
+
+
+          Class rank
+
+
+          Recommendation(s)
+
+
+          Standardized test scores
+
+
+          Essay
+
+
+                                                          Very             Important     Considered          Not
+                                                        important                                         Considered
+
+          Nonacademic
+
+          Interview
+
+
+          Extracurricular activities
+
+
+          Talent/ability
+
+
+          Character/personal qualities
+
+
+          Alumni/ae relation
+
+
+          Geographical residence
+
+
+          State residency
+
+
+          Religious affiliation/commitment
+
+
+          Minority status
+
+
+
+
+3 of 9                                                                                                                    3/21/2008 3:16 PM
+
+Common Data Set: Appalachian State University                                  file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+          Volunteer work
+
+
+          Work experience
+
+
+
+
+         SAT and ACT Policies
+
+         C8. Entrance exams
+
+            A. Does your institution make use of SAT I, SAT II, or ACT scores in admission decisions for first-time, first-year,
+                degree-seeking applicants?
+
+                         Yes       No
+                               If yes, place check marks in the appropriate boxes below to reflect your institution's policies for use in
+                               admission.
+
+                                                                               ADMISSION
+
+                                                         Require    Recommend        Require      Considered    Not
+                                                                                       for            if        used
+                                                                                      some        submitted
+
+          SAT I
+
+          ACT
+
+          SAT I or ACT (no preference)
+
+
+          SAT I or ACT--SAT I preferred
+
+          SAT I or ACT--ACT preferred
+
+          SAT I and SAT II
+
+          SAT I and SAT II or ACT
+
+          SAT II
+
+                                 In addition, does your institution use applicants' test scores for placement or counseling?
+
+                                                 Placement                           Yes     No
+
+
+                                                 Counseling                          Yes     No
+
+
+
+         B: Does your institution use the SAT I or II or the ACT for placement only? If so, please mark the appropriate boxes below:
+
+
+
+                                                                                      PLACEMENT
+
+                                                                       Require     Recommend         Require
+                                                                                                     for some
+
+
+
+
+4 of 9                                                                                                                                3/21/2008 3:16 PM
+
+Common Data Set: Appalachian State University                                    file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                         SAT I
+
+                                         SAT II
+
+                                         ACT
+
+                                         SAT I or ACT
+
+
+
+
+         C. Latest date by which SAT I or ACT scores must be received for fall-term admission_April (updates received until August)
+
+         Latest date by which SAT II scores must be received for fall-term admission_________
+
+
+
+         D. If necessary, use this space to clarify your test policies (e.g., if tests are recommended for some students, or if tests are not
+         required of some students):_____________________________________________________________
+
+
+
+
+         Freshman Profile
+
+         Provide percentages for ALL enrolled degree-seeking full-time and part-time, first-time, first-year (freshman) students
+         enrolled in fall 1998, including students who began studies during summer, international students/nonresident aliens, and
+         students admitted under special arrangements.
+
+                C9.
+                Percent and number of first-time, first-year (freshman) students enrolled in fall 1998 who submitted national
+                standardized (SAT/ACT) test scores. Include information for ALL enrolled, first-time, first-year (freshman)
+                degree-seeking students who submitted test scores. Do not include partial test scores (e.g., mathematics scores but not
+                verbal for a category of students) or combine other standardized test results (such as TOEFL) in this item. SAT scores
+                should be recentered scores. The 25th percentile is the score that 25 percent scored at or below; the 75th percentile score
+                is the one that 25 percent scored at or above.
+
+                Percent submitting SAT scores _99.78 Number submitting SAT scores _2,311
+
+                Percent submitting ACT scores _16.23 Number submitting ACT scores ___376
+
+
+                                25th percentile      75th percentile
+
+           SAT I Verbal         490                  590
+
+           SAT I Math           480                  580
+
+           ACT Composite        19                   24
+
+           ACT English          N/A
+
+           ACT Math             N/A
+
+
+
+
+                Percent of first-time, first-year (freshman) students with scores in each range:
+
+
+
+
+5 of 9                                                                                                                                  3/21/2008 3:16 PM
+
+Common Data Set: Appalachian State University                                    file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                         SAT I            SAT I Math
+                         Verbal
+
+           700-800                 2.25           1.08
+
+           600-699                17.10          15.63
+
+           500-599                46.55          46.24
+
+           400-499                31.74          34.59
+
+           300-399                 2.12           2.20
+
+           200-299                  .04            .04
+
+
+
+
+                               ACT                ACT English       ACT Math
+                               Composite
+
+           30-36                           .35
+
+           24-29                          3.24
+
+           18-23                          5.79
+
+           12-17                          6.61
+
+           6-11                            .26
+
+           Below 6
+
+
+
+
+         C10.
+         Percent of all degree-seeking, first-time, first-year (freshman) students who had high school class rank within each of the
+         following ranges (report information for those students from whom you collected high school rank information).
+
+                  Percent in top 10th of high school graduating class. 11.87%
+
+                  Percent in top quarter of high school graduating class 44.60%
+
+                  Percent in top half of high school graduating class 84.84%
+
+                  Percent in bottom half of high school graduating class 8.81%
+
+                  Percent in bottom quarter of high school graduating class .35%
+
+                  Percent of total first-time, first-year (freshman) students who submitted high school class rank: __93.65
+
+
+
+
+         C11.
+         Percentage of all enrolled, degree-seeking first-time, first-year (freshman) students who had high school grade-point
+         averages within each of the following ranges (using 4.0 scale); report information only for those students from whom you
+
+
+
+6 of 9                                                                                                                        3/21/2008 3:16 PM
+
+Common Data Set: Appalachian State University                               file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+         collected high school GPA.
+
+                Percent who had GPA of 3.0 and higher: 84.33%
+
+                Percent who had GPA between 2.0 and 2.9: 14.34%
+
+                Percent who had GPA between 1.0 and 1.99: _____
+
+                Percent who had GPA below 1.0: _____
+
+
+         C12. Average high school GPA of all degree-seeking first-time, first-year (freshman)
+
+                students who submitted GPA: 3.46
+
+         Percent of total first-time, first-year (freshman) students who submitted high school GPA: _98.6%
+
+
+
+
+         Admission Policies
+
+         C13. Application fee
+
+                Does your institution have an application fee?
+
+                  Yes     No
+
+                Amount of application fee____$35.00
+
+                Can it be waived for applicants with financial need?
+
+                  Yes     No
+
+
+         C14. Application closing date
+
+                Does your institution have an application closing date?
+
+                  Yes     No
+
+                Application closing date (fall)__________
+
+                Priority date__October 15
+
+
+         C15. Are first-time, first-year students accepted for terms other than the fall?
+
+                  Yes     No
+
+         C16. Notification to applicants of admission decision sent (fill in one only)
+
+                On a rolling basis beginning (date)__November 16
+
+                By (date)__________
+
+                Other__________
+
+
+         C17. Reply policy for admitted applicants (fill in one only)
+
+
+
+7 of 9                                                                                                                   3/21/2008 3:16 PM
+
+Common Data Set: Appalachian State University                                 file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+                Must reply by (date)__May 1___
+
+                No set date__________
+
+                Must reply by May 1 or within _____ weeks if notified thereafter
+
+                Other__________
+
+
+
+         C18. Deferred admission: Does your institution allow students to postpone enrollment after admission?
+
+                          Yes No
+                If yes, maximum period of postponement:__1 year
+
+         C19. Early admission of high school students: Does your institution allow high school students to enroll as full-time,
+         first-time, first-year (freshman) students one year or more before high school graduation?
+
+                   Yes    No
+
+         C20. Common application:
+         Will you accept the Common Application distributed by the National Association of Secondary School Principals if submitted?
+
+                   Yes    No
+
+                If "yes," are supplemental forms required?
+
+                   Yes    No
+
+                Is your college a member of the Common Application Group?
+
+                   Yes    No
+
+
+
+         Early Decision and Early Action Plans
+
+         C21. Early decision:
+         Does your institution offer an early decision plan (an admission plan that permits students to apply and be notified of an
+         admission decision well in advance of the regular notification date and that asks students to commit to attending if accepted) for
+         first-time, first-year (freshman) applicants for fall enrollment?
+
+                   Yes    No
+
+         If "yes," please complete the following:
+
+         First or only early decision plan closing date__________
+
+         First or only early decision plan notification date__________
+
+         Other early decision plan closing date__________
+
+         Other early decision plan notification date__________
+
+         Number of early decision applications received by your institution in Fall 1998__________
+
+         Number of applicants admitted under early decision plan in Fall 1998__________
+
+         Please provide significant details about your early decision plan:
+
+
+
+
+8 of 9                                                                                                                             3/21/2008 3:16 PM
+
+Common Data Set: Appalachian State University                               file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+
+         C22. Early action:
+         Do you have a nonbinding early action plan whereby students are notified of an admission decision well in advance of the
+         regular notification date but do not have to commit to attending your college?
+
+                           Yes No
+                If "yes," please complete the following:
+
+         Early action closing date__________
+
+         Early action notification date__________
+
+
+
+
+9 of 9                                                                                                                         3/21/2008 3:16 PM
+
+CD9902D                                                                        file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                                         Appalachian State University
+
+                                                     Common Data Set: September 1998
+
+                                                         D. TRANSFER ADMISSION
+
+
+
+
+          Fall Applicants
+
+          D1. Does your institution enroll transfer students?
+
+                             Yes         No
+
+          (If no, please skip to Section E)
+
+                  If yes, may transfer students earn advanced standing credit by transferring credits earned from course work completed
+                  at other colleges/universities?
+                            Yes       No
+
+
+
+          D2. Provide the number of students who applied, were admitted, and enrolled as degree-seeking transfer students in fall 1998.
+
+
+                           Applicants     Admitted applicants     Enrolled applicants
+
+            Men                    680                      526                  345
+
+            Women                  639                      539                  333
+
+            Total               1,319                   1,065                    678
+
+
+
+
+          Application for Admission
+
+          D3. Indicate terms for which transfers may enroll:
+
+
+                    Fall            Winter         Spring          Summer
+
+
+
+
+          D4. Must a transfer applicant have a minimum number of credits completed or else must apply as an entering freshman?
+
+                     Yes       No
+
+                  If yes, what is the minimum number of credits and the unit of measure? _30________________
+
+
+
+
+1 of 3                                                                                                                         3/21/2008 3:17 PM
+
+CD9902D                                                                        file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+          D5. Indicate all items required of transfer students to apply for admission:
+
+
+                                             Required      Recommended         Recommended        Required of         Not
+                                             of all        of all              of some            some                required
+
+            High school transcript               X
+
+            College transcript(s)                X
+
+            Essay or personal statement                                               X
+
+            Interview
+
+            Standardized test scores                                                                                        X
+
+            Statement of good standing           X
+            from prior institution(s)
+
+
+
+
+          D6. If a minimum high school grade point average is required of transfer applicants, specify (on a 4.0 scale): _None____
+
+
+
+
+          D7. If a minimum college grade point average is required of transfer applicants, specify (on a 4.0 scale): ___2.0_______
+
+
+
+          D8. List any other application requirements specific to transfer applicants:
+
+          Must meet UNC Minimum Admissions Requirements through courses taken in high school OR must present specific block
+
+          of courses OR AA/AS degree.________________________
+
+
+
+
+          D9. List application priority, closing, notification, and candidate reply dates for transfer students. If applications are reviewed
+          on a continuous or rolling basis, place a check mark in the "Rolling admission" column.
+                        Priority       Closing          Notification       Reply          Rolling
+                        date           date             date               date           admission
+
+            Fall                                                                                  X
+
+            Winter
+
+            Spring                                                                                X
+
+            Summer                                                                                X
+
+
+
+
+          D10. Does an open admission policy, if reported, apply to transfer students?
+
+
+
+2 of 3                                                                                                                              3/21/2008 3:17 PM
+
+CD9902D                                                                      file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+                           Yes      No
+
+
+          D11. Describe additional requirements for transfer admission, if applicable:
+          _________________________________________
+
+
+          Transfer Credit Policies
+
+          D12. Report the lowest grade earned for any course that may be transferred for credit: __D*________
+
+
+
+
+          D13. Maximum number of credits or courses that may be transferred from a two-year institution:
+
+                        Number _N/A__ Unit type ______________________
+
+
+          D14. Maximum number of credits or courses that may be transferred from a four-year institution: :
+
+                        Number _N/A__ Unit type ______________________
+
+
+
+
+          D15. Minimum number of credits that transfers must complete at your institution to earn an associate degree: ____________
+
+
+
+          D16. Minimum number of credits that transfers must complete at your institution to earn a bachelor's degree: _____30_____
+
+
+
+          D17. Describe other transfer credit policies:
+
+          Courses with a D grade may transfer to satisfy course requirements but credit hours will not count toward graduation.
+
+                 Students with D credit in English and/or mathematics must pass a proficiency test in English composition and/or____
+
+                 Mathematics in order to receive core curriculum credit. If an Appalachian department requires a grade of at least C__
+
+                 in a particular course, the course cannot be transferred._______________________________________________
+
+
+
+
+3 of 3                                                                                                                            3/21/2008 3:17 PM
+
+Common Data Set: Appalachian State University                                 file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                                         Appalachian State University
+
+                                                     Common Data Set: September 1998
+
+                                               E. ACADEMIC OFFERINGS AND POLICIES
+
+
+
+
+         E1. Special study options: Identify those programs available at your institution. Refer to definitions.
+
+            Accelerated program                         Honors program
+
+             Cooperative (work-study) program           Independent study
+
+             Cross-registration                         Internships
+
+             Distance learning                          Liberal arts/career combination
+
+             Double major                               Student-designed major
+
+             Dual enrollment                            Study abroad
+
+             English as a Second Language               Teacher certification program
+
+             Exchange student program (domestic)         Weekend college
+
+             External degree program                     Other (specify):
+
+         E2. Core curriculum: Must students complete a core curriculum prior to graduation?
+
+                   Yes        No
+
+
+         E3. Areas in which all or most students are required to complete some course work prior to graduation:
+
+             Arts/fine arts                              Humanities
+
+             Computer literacy                           Mathematics
+
+             English (including composition)             Philosophy
+
+             Foreign languages                           Sciences (biological or physical)
+
+             History                                     Social science
+
+             Other (describe):_______
+
+
+
+
+         Library Collections
+         Report the number of holdings at the end of fiscal year 1998. Refer to IPEDS Library Survey, Part, D for corresponding equivalents.
+
+         E4.
+         Books, serial backfiles, and government documents (titles) that are accessible through the library's catalog - include bound
+         periodicals and newspapers and exclude microforms: _564,252__ (sum of lines 27 [paper titles] and 29 [electronic titles], column 2)
+
+         E5. Current serials (titles): - include periodicals, newspapers, and government documents: 3,366____(sum of lines 30 [paper and
+         microform subscriptions] and 31 [electronic subscriptions], column 2)
+
+
+1 of 2                                                                                                                             3/21/2008 3:17 PM
+
+Common Data Set: Appalachian State University                               file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+         E6. Microforms (units): 1,030,496_(line 28, column 2)
+
+         E7. Audiovisual materials (units): _29,347___(line 32, column 2)
+
+
+
+
+2 of 2                                                                                                                   3/21/2008 3:17 PM
+
+Common Data Set: Appalachian State University                              file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                                        Appalachian State University
+
+                                                     Common Data Set: September 1998
+
+                                                               F. STUDENT LIFE
+
+
+
+                F1. Percentages of first-time, first-year (freshman) students and all degree-seeking undergraduates enrolled
+                in fall 1998 who fit the following categories:
+
+                                                                                               First-time,              Undergraduates
+                                                                                               first-year
+                                                                                               (freshman)
+                                                                                               students
+
+
+           Percent who are from out of state (exclude internat'l/nonresident                     15%                      11%
+           aliens)
+
+           Percent of men who join fraternities                                                                            8%
+
+           Percent of women who join sororities                                                                           10%
+
+           Percent who live in college-owned, -operated, or -affiliated housing                  98%                      48%
+
+           Percent who live off campus or commute                                                 2%                      52%
+
+           Percent of students age 25 and older                                                  30%                      5.86%
+
+           Average age of full-time students                                                      18                       21
+
+           Average age of all students (full- and part-time)                                      18                       21
+
+
+
+
+         F2. Activities offered Identify those programs available at your institution.
+
+                               Choral groups                                   Marching band              Student
+                                                                                                       government
+                               Concert band                                    Music ensembles           Student
+                                                                                                       newspaper
+                                Dance                                          Musical theater            Student-run
+                                                                                                       film society
+                                Drama/theater                                  Opera                      Symphony
+                                                                                                       orchestra
+                                Jazz band                                      Pep band                   Television
+                                                                                                       station
+                                Literary magazine                              Radio station             Yearbook
+
+
+
+
+         F3. ROTC (program offered in cooperation with Reserve Officers' Training Corps)
+
+
+
+1 of 2                                                                                                                            3/21/2008 3:18 PM
+
+Common Data Set: Appalachian State University                              file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+         Army ROTC is offered:
+
+                          On campus
+
+                          At cooperating institution (name):
+
+         Naval ROTC is offered
+
+
+                          On campus
+
+                          At cooperating institution (name):
+
+         Air Force ROTC is offered
+
+
+                          On campus
+
+                          At cooperating institution (name):
+
+
+
+         F4. Housing:
+         Check all types of college-owned, -operated, or -affiliated housing available for undergraduates at your institution.
+
+                                                   Coed dorms
+                                                   Men's dorms
+                                                   Women's dorms
+                                                   Apartments for married students
+                                                   Apartments for single students
+                                                  Special housing for disabled students
+                                                  Special housing for international students
+                                                  Fraternity/sorority housing
+                                                  Cooperative housing
+                                                  Other housing options (specify): ____________
+
+
+
+
+2 of 2                                                                                                                           3/21/2008 3:18 PM
+
+Common Data Set: Appalachian State University                                  file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                                         Appalachian State University
+
+                                                     Common Data Set: September 1998
+
+                                                           G. ANNUAL EXPENSES
+
+
+
+
+         Provide 1999-2000 academic year costs for the following categories that are applicable to your institution.
+
+                G1. Undergraduate full-time tuition, required fees, room and board
+                List the typical tuition, required fees, and room and board for a full-time undergraduate student for the FULL 1999-2000
+                academic year. A full academic year refers to the period of time generally extending from September to June; usually
+                equated to two semesters or trimesters, three quarters, or the period covered by a four-one-four plan. Room and board is
+                defined as double occupancy and 19 meals per week or the maximum meal plan. Required fees include only charges that
+                all full-time students must pay that are not included in tuition (e.g., registration, health, or activity fees.) Do not include
+                optional fees (e.g., parking, laboratory use).
+
+
+                                                         FIRST-YEAR          UNDERGRADUATES
+
+           PRIVATE INSTITUTIONS:
+
+           PUBLIC INSTITUTIONS
+
+           In-district:
+
+           In-state (out-of-district):                               962                           962
+
+           Out-of-state:                                           8,232                         8,232
+
+           NONRESIDENT ALIENS:                                     8,232                         8,232
+
+           REQUIRED FEES:                                          1,011                         1,011
+
+           ROOM AND BOARD:                                         3,340                         3,340
+
+           (on-campus)
+
+           ROOM ONLY:                                              1,960                         1,960
+
+           (on-campus)
+
+           BOARD ONLY:                                             1,380                         1,380
+
+           (on-campus meal plan)
+
+
+                                Comprehensive tuition/room/board fee (if your college cannot provide separate tuition/room/board/fees):
+                                ________________________________________
+
+                                Other: ___________________________________
+
+
+
+
+1 of 2                                                                                                                                3/21/2008 3:18 PM
+
+Common Data Set: Appalachian State University                               file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+         G2. Number of credits per term a student can take for the stated full-time tuition 12_minimum ___maximum
+
+
+         G3. Do tuition and fees vary by year of study (e.g., sophomore, junior, senior)?
+
+                           Yes     No
+
+         G4. If tuition and fees vary by undergraduate instructional program, describe briefly: ___________________________
+
+         G5. Provide the estimated expenses for a typical full-time undergraduate student:
+                                            Residents      Commuters               Commuters
+                                                           (not living at        (living at home)
+                                                              home)
+
+           Books and supplies:           450             450                   450
+
+           Room only:                                    2,280
+
+           Board only:                                   1,730                 1,730
+
+           Transportation:               750             1,150                 1,150
+
+           Other expenses:               1,300           1,300                 1,300
+
+
+         G6. Undergraduate per-credit-hour charges:
+
+
+           PRIVATE
+           INSTITUTIONS:
+
+           PUBLIC INSTITUTIONS
+
+           In-district:
+
+           In-state (out-of-district):
+
+           Out-of-state:
+
+           NONRESIDENT ALIENS:
+
+
+
+
+2 of 2                                                                                                                   3/21/2008 3:18 PM
+
+Common Data Set: Appalachian State University                                   file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                                                          Appalachian State University
+
+                                                       Common Data Set: September 1998
+
+                                                                    H. FINANCIAL AID
+
+
+
+         Aid Awarded to Enrolled Undergraduates
+
+         H1. Enter total dollar amounts awarded to full-time and less than full-time degree-seeking undergraduates (using the same cohort
+         reported in CDS Question B1, "total degree-seeking" undergraduates) in the following categories. Include aid awarded to
+         international students (i.e., those not qualifying for federal aid). Aid that is non-need-based but that was used to meet need should
+         be reported in the need-based aid columns. (For a suggested order of precedence in assigning categories of aid to cover need,
+         see the definitions section.)
+
+         Indicate academic year for which data are reported: 98-99 actual __ 98-99 estimated __ 97-98 actual x_
+
+
+                                                          Need-based            Non-need-based
+
+                                                                $                      $
+
+           Scholarships/Grants
+
+           Federal                                                  3,540,168               65,754
+
+           State                                                    1,202,842          1,206,656
+
+           Institutional (endowment, alumni, or                      498,280               895,719
+           other institutional awards) and external
+           funds awarded by the college
+           excluding athletic aid and tuition
+           waivers (which are reported below)
+
+           Scholarships/grants from external                         534.624               572,783
+           sources (e.g., Kiwanis, NMSQT) not
+           awarded by the college
+
+           Total Scholarships/Grants                                5,775,914          2,740,910
+
+           Self-Help
+
+           Student loans from all sources                       13,397,103             3,492,024
+
+           Federal Work-Study                                        507,880
+
+           State and other work-study/                                     0           2,841,727
+
+           employment
+
+           Total Self-Help                                      13,904,983             3,492,024
+
+           Parent Loans                                             2,638,412          1,479,844
+
+           Tuition waivers                                             8,738                31,464
+
+           Athletic awards                                           387,907               825,063
+
+
+
+
+1 of 6                                                                                                                                3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                   file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+
+         Number of Enrolled Students Receiving Aid
+
+         H2. List the number of degree-seeking full-time and less-than-full-time undergraduates who applied for and received financial aid. Aid
+         that is non-need-based but that was used to meet need should be counted as need-based aid. Numbers should reflect the cohort
+         receiving the dollars reported in H1.
+
+         Note: In the chart below, students may be counted in more than one row, and full-time freshmen should also be counted as
+         full-time undergraduates.
+
+
+                               Need-based awards                            First-time    Full-time      Less than
+                                                                            Full-time    Undergrad
+                                                                            Freshmen     (inc. fresh)    Full-time
+
+                                                                                                        Undergrad
+
+
+                 a) Number of degree-seeking undergraduate students              2,311        10,609            510
+                 (CDS Item B1 if reporting on Fall 1998 cohort)
+
+
+                 b) Number of students in line a who were financial aid          1,711          6,148           467
+                 applicants (include applicants for all types of aid)
+
+
+                 c) Number of students in line b who were determined              946           3,636           351
+                 to have financial need
+
+
+                 d) Number of students in line c who received any                 847           3,321           307
+                 financial aid
+
+
+                 e) Number of students in line d who received any                 598           2,171           200
+                 need-based gift aid
+
+
+                 f) Number of students in line d who received any                 672           2,849           272
+                 need-based self-help aid
+
+
+                 g) Number of students in line d who received any                 421           1,357             42
+                 non-need-based gift aid
+
+
+                 h) Number of students in line d whose need was fully             307           1,743           133
+                 met (exclude PLUS loans and private alternative
+                 loans).
+
+
+                 i) On average, the percentage of need that was met of            76%            83%            78%
+                 students who received any need-based aid. Exclude
+                 any resources that were awarded to replace EFC
+                 (PLUS loans and private alternative loans).
+
+
+
+
+2 of 6                                                                                                                                3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                     file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+                 j) The average financial aid package of those in line d.          3,859         4,199         4,232
+                 Exclude any resources that were awarded to replace
+                 EFC (PLUS loans and private alternative loans.)
+
+
+                 k) Average need-based gift award of those in line d               2,682         2,366         2,044
+                 who received a need-based gift award
+
+
+                 l) Average need-based self-help award (excluding                  2,477         3,092         3,274
+                 PLUS loans and private alternative loans) of those
+                 in line d who received need-based self-help
+
+
+                 m) Average need-based loan (excluding PLUS loans                  2,146         2,948         3,222
+                 and private alternative loans) of those in line d who
+                 received a need-based loan
+
+
+
+
+           Non-need-based awards                                            First-time      Full-time    Less than
+                                                                            Full-time      Undergrad
+                                                                            Freshmen                     Full-time
+                                                                                           Inc. fresh.
+                                                                                                         Undergrad
+
+
+           n) Number of students in line a who had no financial need               602          2,127           97
+           who received non-need-based aid (exclude those
+           receiving athletic awards and tuition benefits)
+
+           o) Average award to students in line (n)                               2,452         3,029         2,689
+
+           p) Number of students in line a who received a                            43           100             2
+           non-need-based athletic award
+
+           q) Average non-need-based athletic award to those in line              3,826         4,040         1,389
+           (p)
+
+
+
+
+         H3: Which needs-analysis methodology does your institution use in awarding institutional aid?
+
+         _x Federal methodology (FM)
+
+         ___ Institutional methodology (IM)
+
+         ___ Both FM and IM
+
+
+
+
+         H4.
+         Percent of 1998 graduating undergraduate class who have borrowed through any loan programs (federal, state, subsidized,
+         unsubsidized, private etc.; exclude parent loans). Include only students who borrowed while enrolled at your institution.
+         ____48____%
+
+
+
+
+3 of 6                                                                                                                               3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                     file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+         H5. Average per-borrower cumulative undergraduate indebtedness of those in line H4; do not include money borrowed
+         at other institutions: $___9,450____
+
+
+
+
+         Aid to Undergraduate International Students
+
+         H6. Indicate your institution's policy regarding financial aid for undergraduate international (nonresident alien) students:
+
+                   College-administered need-based financial aid is available for undergraduate international students
+
+                   College-administered non-need-based financial aid is available for undergraduate international
+                   students
+
+                   College-administered financial aid is not available for undergraduate international students
+
+                If college-administered financial aid is available for undergraduate international students, provide the number of undergraduate
+                international students who received need- or non-need-based aid: _________________
+
+         Average dollar amount awarded to undergraduate international students: $ ______________
+
+         Total dollar amount of financial aid from all sources awarded to all undergraduate international students: $ ____________
+
+
+
+         Process for First-Year/Freshman Students
+
+         H7. Check off all financial aid forms domestic first-year (freshman) financial aid applicants must submit:
+
+                FAFSA
+                Institution's own financial aid form
+                CSS/Financial Aid PROFILE
+                State aid form
+                Noncustodial (Divorced/Separated) Parent's Statement
+                Business/Farm Supplement
+                Other:
+
+
+
+
+         H8. Check off all financial aid forms international (nonresident alien) first-year financial aid applicants must submit:
+
+                 Institution's own financial aid form
+                 CSS/Financial Aid PROFILE
+                 Foreign Student's Financial Aid Application
+                 Foreign Student's Certification of Finances
+                 Other:
+
+
+
+
+         H9. Indicate filing dates for first-year (freshman) students:
+
+                         Priority date for filing required financial aid forms:_March 15_______
+
+                         Deadline for filing required financial aid forms: _____________
+
+                         No deadline for filing required forms (applications processed on a rolling basis): ____X_______
+
+
+
+
+4 of 6                                                                                                                                  3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                      file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+
+
+         H10. Indicate notification dates for first-year (freshman) students:
+
+                       Students notified on or about (date): _____________
+
+                       Students notified on a rolling basis: yes/no If yes, starting date: April 15
+
+
+
+         H11. Indicate reply dates:
+
+                       Students must reply by (date): ______________ or within __3____ weeks of notification.
+
+
+
+
+         Types of Aid Available
+
+         Please check off all types of aid available to undergraduates at your institution:
+
+
+
+
+         H12. Loans
+
+
+                FEDERAL DIRECT STUDENT LOAN PROGRAM (DIRECT LOAN)
+
+                 Direct Subsidized Stafford Loans
+                 Direct Unsubsidized Stafford Loans
+                 Direct PLUS Loans
+
+                FEDERAL FAMILY EDUCATION LOAN PROGRAM (FFEL)
+
+                  FFEL Subsidized Stafford Loans
+                  FFEL Unsubsidized Stafford Loans
+                  FFEL PLUS Loans
+                  Federal Perkins Loans
+                  Federal Nursing Loans
+                  State Loans
+                  College/university loans from institutional funds
+                  Other (specify):
+
+
+
+
+         H13. Scholarships and Grants
+
+         NEED-BASED:
+
+                 Federal Pell
+                 SEOG
+                 State scholarships/grants
+                 Private scholarships
+                 College/university gift aid from institutional funds
+
+
+
+
+5 of 6                                                                                                                          3/21/2008 3:19 PM
+
+Common Data Set: Appalachian State University                                  file:///M:/AA/IR/ThompsonV/web%20files%20to%20be%20renamed/...
+
+
+                 United Negro College Fund
+                 Federal Nursing Scholarship
+                 Other (specify): ______________________
+
+
+
+
+         H14. Check off criteria used in awarding institutional aid. Check all that apply.
+
+
+           Non-need    Need-based                             Non-need     Need-based
+
+           X                          Academics               X                              Leadership
+
+           X                          Alumni affiliation      X                              Minority status
+
+           X                          Art                     X                              Music/drama
+
+           X                          Athletics               X                              Religious affiliation
+
+           X                          Job skills              X                              State/district
+                                                                                             residency
+
+           X                          ROTC
+
+
+
+
+6 of 6                                                                                                                      3/21/2008 3:19 PM
+

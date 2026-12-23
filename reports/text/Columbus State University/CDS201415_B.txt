@@ -1,0 +1,235 @@
+                                                          Common Data Set 2014-2015
+
+
+
+
+                          B. ENROLLMENT AND PERSISTENCE
+B1   Institutional Enrollment - Men and Women Provide numbers of students for each of the following
+     categories as of the institution's official fall reporting date or as of October 15, 2014. Note: Report
+     students formerly designated as “first professional” in the graduate cells.
+B1                                               FULL-TIME                            PART-TIME
+B1                                         Men           Women                  Men            Women
+B1   Undergraduates
+B1   Degree-seeking, first-time
+     freshmen                                   342               485                    64                  40
+B1   Other first-year, degree-seeking           161               249                    96                 178
+B1   All other degree-seeking                 1,330             2,202                   662                 858
+B1   Total degree-seeking                     1,833             2,936                   822               1,076
+B1   All other undergraduates enrolled
+     in credit courses                           29                46                    48                  89
+B1   Total undergraduates                     1,862             2,982                   870               1,165
+B1   Graduate
+B1   Degree-seeking, first-time                   44                67                   113                 127
+B1   All other degree-seeking                    147               176                   249                 378
+B1   All other graduates enrolled in
+     credit courses                                0                 0                     6                   8
+B1   Total graduate                              191               243                   368                 513
+B1   Total all undergraduates                                                                             6,879
+B1   Total all graduate                                                                                   1,315
+B1   GRAND TOTAL ALL STUDENTS                                                                             8,194
+
+B2   Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the
+     following categories as of the institution's official fall reporting date or as of October 15, 2014.
+     Include international students only in the category "Nonresident aliens." Complete the "Total
+     Undergraduates" column only if you cannot provide data for the first two columns. Report as your
+     institution reports to IPEDS: persons who are Hispanic should be reported only on the Hispanic
+     line, not under any race, and persons who are non-Hispanic multi-racial should be reported only
+     under "Two or more races."
+B2                                                                                                    Total
+                                                                          Degree-Seeking
+                                                       Degree-Seeking                           Undergraduates
+                                                                          Undergraduates
+                                                         First-Time                            (both degree- and
+                                                                         (include first-time
+                                                         First Year                               non-degree-
+                                                                             first-year)
+                                                                                                    seeking)
+B2   Nonresident aliens                                            16                    62                  80
+B2   Hispanic/Latino                                               90                   372                 382
+B2   Black or African American, non-Hispanic                      622                 2,415               2,468
+B2   White, non-Hispanic                                          815                 3,469               3,584
+B2   American Indian or Alaska Native, non-Hispanic                 5                    27                  28
+B2   Asian, non-Hispanic                                           36                   143                 151
+B2   Native Hawaiian or other Pacific Islander, non-
+     Hispanic                                                       1                    17                  18
+B2   Two or more races, non-Hispanic                               26                   158                 164
+B2   Race and/or ethnicity unknown                                  4                     4                   4
+B2   TOTAL                                                      1,615                 6,667               6,879
+
+     Persistence
+B3   Number of degrees awarded from July 1, 2013 to June 30, 2014
+B3   Certificate/diploma                     130
+B3   Associate degrees                        38
+B3   Bachelor's degrees                      979
+B3   Postbachelor's certificates               9
+B3   Master's degrees                        359
+B3   Post-Master's certificates               43
+B3   Doctoral degrees –
+     research/scholarship                      5
+B3   Doctoral degrees – professional
+     practice
+B3   Doctoral degrees – other
+
+     Graduation Rates
+
+
+
+
+                                                                     B-Enroll                                      Page 1
+
+                                                              Common Data Set 2014-2015
+
+
+
+
+     The items in this section correspond to data elements collected by the IPEDS Web-based Data
+     Collection System's Graduation Rate Survey (GRS). For complete instructions and definitions of data
+     elements, see the IPEDS GRS instructions and glossary on the 2014 Web-based survey.
+
+
+     For Bachelor's or Equivalent Programs
+
+
+     Please provide data for the Fall 2008 cohort if available. If Fall 2008 cohort data are
+     not available, provide data for the Fall 2007 cohort.
+
+
+     Fall 2008 Cohort
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+     students who entered in Fall 2008. Include in the cohort those who entered your institution during the
+     summer term preceding Fall 2008.
+B4
+     Initial 2008 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:
+                                                                                                         1,110
+B5
+     Of the initial 2008 cohort, how many did not persist and did not graduate for the
+     following reasons: death, permanent disability, service in the armed forces, foreign
+     aid service of the federal government, or official church missions; total allowable
+     exclusions:
+                                                                                                              46
+B6   Final 2008 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)
+                                                                                                         1,064
+B7   Of the initial 2008 cohort, how many completed the program in four years or less (by
+     August 31, 2012):
+                                                                                                          132
+B8   Of the initial 2008 cohort, how many completed the program in more than four years
+     but in five years or less (after August 31, 2012 and by August 31, 2013):
+                                                                                                          155
+B9
+     Of the initial 2008 cohort, how many completed the program in more than five years
+     but in six years or less (after August 31, 2013 and by August 31, 2014):
+                                                                                                              72
+B10 Total graduating within six years (sum of questions B7, B8, and B9):
+                                                                                                          359
+B11 Six-year graduation rate for 2008 cohort (question B10 divided by question B6):
+                                                                                                          34%
+
+
+
+     Fall 2007 Cohort
+
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+     students who entered in Fall 2007. Include in the cohort those who entered your institution during the
+     summer term preceding Fall 2007.
+B4   Initial 2007 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:
+                                                                                                          982
+B5   Of the initial 2007 cohort, how many did not persist and did not graduate for the
+     following reasons: death, permanent disability, service in the armed forces, foreign
+     aid service of the federal government, or official church missions; total allowable
+     exclusions:                                                                                              17
+B6   Final 2007 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)
+                                                                                                          965
+B7   Of the initial 2007 cohort, how many completed the program in four years or less (by
+     August 31, 2011):
+                                                                                                          120
+B8   Of the initial 2007 cohort, how many completed the program in more than four years
+     but in five years or less (after August 31, 2011 and by August 31, 2012):                            115
+B9
+     Of the initial 2007 cohort, how many completed the program in more than five years
+     but in six years or less (after August 31, 2012 and by August 31, 2013):
+                                                                                                              65
+B10 Total graduating within six years (sum of questions B7, B8, and B9):
+                                                                                                          300
+
+
+
+
+                                                                         B-Enroll                                  Page 2
+
+                                                               Common Data Set 2014-2015
+
+
+
+B11 Six-year graduation rate for 2007 cohort (question B10 divided by question B6):
+                                                                                                          31%
+
+
+
+
+     For Two-Year Institutions
+
+     Please provide data for the 2011 cohort if available. If 2011 cohort data are not
+     available, provide data for the 2010 cohort.
+
+    2011 Cohort
+B12 Initial 2011 cohort, total of first-time, full-time degree/certificate-seeking students:
+B13 Of the initial 2011 cohort, how many did not persist and did not graduate for the
+    following reasons: death, permanent disability, service in the armed forces, foreign
+    aid service of the federal government, or official church missions; total allowable
+    exclusions:
+B14 Final 2011 cohort, after adjusting for allowable exclusions (Subtract question B13
+    from question B12):                                                                                       0
+B15 Completers of programs of less than two years duration (total):
+
+B16 Completers of programs of less than two years within 150 percent of normal time:
+
+B17 Completers of programs of at least two but less than four years (total):
+
+B18 Completers of programs of at least two but less than four-years within 150 percent of
+    normal time:
+B19 Total transfers-out (within three years) to other institutions:
+B20 Total transfers to two-year institutions:
+B21 Total transfers to four-year institutions:
+
+
+    2010 Cohort
+B12 Initial 2010 cohort, total of first-time, full-time degree/certificate-seeking students:
+B13 Of the initial 2010 cohort, how many did not persist and did not graduate for the
+    following reasons: death, permanent disability, service in the armed forces, foreign
+    aid service of the federal government, or official church missions; total allowable
+    exclusions:
+B14 Final 2010 cohort, after adjusting for allowable exclusions (Subtract question B13
+    from question B12):                                                                                       0
+B15 Completers of programs of less than two years duration (total):
+B16 Completers of programs of less than two years within 150 percent of normal time:
+B17 Completers of programs of at least two but less than four years (total):
+
+B18 Completers of programs of at least two but less than four-years within 150 percent of
+    normal time:
+B19 Total transfers-out (within three years) to other institutions:
+B20 Total transfers to two-year institutions:
+B21 Total transfers to four-year institutions:
+
+
+     Retention Rates
+     Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+     students who entered in Fall 2013 (or the preceding summer term). The initial cohort may be adjusted for
+     students who departed for the following reasons: death, permanent disability, service in the armed
+     forces, foreign aid service of the federal government or official church missions. No other adjustments to
+     the initial cohort should be made.
+
+B22 For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered your institution as freshmen in Fall 2013 (or the preceding
+    summer term), what percentage was enrolled at your institution as of the date your
+    institution calculates its official enrollment in Fall 2014?
+                                                                                                       73.00%
+
+
+
+
+                                                                          B-Enroll                                Page 3
+

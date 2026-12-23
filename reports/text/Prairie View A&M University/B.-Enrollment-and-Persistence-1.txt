@@ -1,0 +1,160 @@
+                                                  Common Data Set 2016-2017
+
+
+                           B. ENROLLMENT AND PERSISTENCE
+B1
+     Institutional Enrollment - Men and Women Provide numbers of students for each of the following
+     categories as of the institution's official fall reporting date or as of October 15, 2016. Note: Report
+     students formerly designated as “first professional” in the graduate cells.
+
+B1                                                     FULL-TIME                            PART-TIME
+B1                                               Men              Women               Men              Women
+B1   Undergraduates
+B1   Degree-seeking, first-time freshmen                 688           1,135                  9                   7
+B1   Other first-year, degree-seeking                    292             431                 39                  30
+B1   All other degree-seeking                          1,766           2,505                215                 300
+B1   Total degree-seeking                              2,746           4,071                263                 337
+B1   All other undergraduates enrolled in
+     credit courses(PB)                                    1               2                  4                  31
+B1   Total undergraduates                              2,747           4,073                267                 368
+B1   Graduate
+B1   Degree-seeking, first-time                           79              108                 42                 140
+B1   All other degree-seeking                            158              269                164                 347
+B1   All other graduates enrolled in credit
+     courses
+B1   Total graduate                                     237              377                206                 487
+B1   Total all undergraduates                                                                                 7,455
+B1   Total all graduates                                                                                      1,307
+B1   GRAND TOTAL OF ALL STUDENTS                                                                              8,762
+
+
+
+
+B2   Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the
+     following categories as of the institution's official fall reporting date or as of October 15, 2016.
+     Include international students only in the category "Nonresident aliens." Complete the "Total
+     Undergraduates" column only if you cannot provide data for the first two columns. Report as your
+     institution reports to IPEDS: persons who are Hispanic should be reported only on the Hispanic
+     line, not under any race, and persons who are non-Hispanic multi-racial should be reported only
+     under "Two or more races."
+B2                                                                                                         Total
+                                                                                 Degree-Seeking
+                                                               Degree-Seeking                        Undergraduates
+                                                                                 Undergraduates
+                                                                 First-Time                         (both degree- and
+                                                                                (include first-time
+                                                                 First Year                            non-degree-
+                                                                                    first-year)
+                                                                                                         seeking)
+B2   Nonresident aliens                                                    9                116                 116
+B2   Hispanic/Latino                                                     146                528                 531
+B2   Black or African American, non-Hispanic                           1,601              6,290               6,323
+B2   White, non-Hispanic                                                  21                175                 176
+B2   American Indian or Alaska Native, non-Hispanic                       14                 27                  27
+B2   Asian, non-Hispanic                                                  17                192                 193
+B2   Native Hawaiian or other Pacific Islander, non-
+     Hispanic                                                              1                  4                   4
+B2   Two or more races, non-Hispanic                                      22                 69                  69
+B2   Race and/or ethnicity unknown                                         8                 16                  16
+B2   TOTAL                                                             1,839              7,417               7,455
+
+
+
+
+                                                  CDS-B Enroll, deg., grad rates
+
+                                                    Common Data Set 2016-2017
+
+
+      Persistence
+     Number of degrees awarded from July 1, 2015 to June 30, 2016
+                                          MALE           FEMALE                      TOTAL
+B3   Certificate/diploma
+B3   Associate degrees
+B3   Bachelor's degrees                          413              676                          1089
+B3   Post bachelor's certificates
+B3   Master's degrees                            113              296                           409
+B3   Post-Master's certificates
+B3   Doctoral degrees –
+     research/scholarship                           9              14                            23
+B3   Doctoral degrees – professional
+     practice
+B3   Doctoral degrees – other
+                                                                                               1521
+
+     For Bachelor's or Equivalent Programs
+     Please provide data for the Fall 2010 cohort if available. If Fall 2010 cohort data are
+     not available, provide data for the Fall 2009 cohort.
+
+    Fall 2010 Cohort
+    Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+    students who entered in Fall 2010. Include in the cohort those who entered your institution during the
+    summer term preceding Fall 2010.
+B4 Initial 2010 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+    undergraduate students; total all students:                                                           1,733
+B5 Of the initial 2010 cohort, how many did not persist and did not graduate for the following
+    reasons: death, permanent disability, service in the armed forces, foreign aid service of
+    the federal government, or official church missions; total allowable exclusions:                          0
+B6 Final 2010 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+    question B4)                                                                                          1,733
+B7 Of the initial 2010 cohort, how many completed the program in four years or less (by
+    August 31, 2014):                                                                                       162
+B8 Of the initial 2010 cohort, how many completed the program in more than four years but
+    in five years or less (after August 31, 2014 and by August 31, 2015):                                   451
+B9 Of the initial 2010 cohort, how many completed the program in more than five years but
+    in six years or less (after August 31, 2015 and by August 31, 2016):                                    545
+B10 Total graduating within six years (sum of questions B7, B8, and B9):                                  1,158
+B11 Six-year graduation rate for 2010 cohort (question B10 divided by question B6):                         67%
+
+
+
+
+                                                   CDS-B Enroll, deg., grad rates
+
+                                                         Common Data Set 2016-2017
+
+
+
+
+    Fall 2009 Cohort
+    Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+    students who entered in Fall 2009. Include in the cohort those who entered your institution during the
+    summer term preceding Fall 2009.*
+B4 Initial 2009 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+    undergraduate students; total all students:                                                           1,640
+B5 Of the initial 2009 cohort, how many did not persist and did not graduate for the following
+    reasons: death, permanent disability, service in the armed forces, foreign aid service of
+    the federal government, or official church missions; total allowable exclusions:                          2
+B6 Final 2009 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+    question B4)                                                                                          1,638
+B7 Of the initial 2009 cohort, how many completed the program in four years or less (by
+    August 31, 2013):                                                                                       185
+B8 Of the initial 2009 cohort, how many completed the program in more than four years but
+    in five years or less (after August 31, 2013 and by August 31, 2014):                                   445
+B9  Of  the initial 2009 cohort, how many completed the program in more than five years but
+    in six years or less (after August 31, 2014 and by August 31, 2015):                                    558
+B10 Total graduating within six years (sum of questions B7, B8, and B9):                                  1,188
+B11 Six-year graduation rate for 2009 cohort (question B10 divided by question B6):                         73%
+    *These numbers are not the same from previous CDS data since we changed the retention charts
+
+      What percentage of students completing a bachelor's program in the last academic year
+      went directly on to a graduate/professional school?
+
+      B13-B21 is for 2 year institutions
+
+
+    Retention Rates
+B22 Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate students who
+      entered in Fall 2015 (or the preceding summer term). The initial cohort may be adjusted for students who departed for
+      the following reasons: death, permanent disability, service in the armed forces, foreign aid service of the federal
+      government or official church missions. No other adjustments to the initial cohort should be made.
+      For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate
+      students who entered your institution as freshmen in Fall 2015 (or the preceding summer
+      term), what percentage was enrolled at your institution as of the date your institution
+      calculates its official enrollment in Fall 2016?                                                                  69%
+
+
+
+
+                                                        CDS-B Enroll, deg., grad rates
+

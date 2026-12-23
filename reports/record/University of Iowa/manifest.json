@@ -1,0 +1,302 @@
+{
+  "CDS_2526.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2026-04/CDS_2526.pdf",
+    "retrieved": "Tue Dec 22 19:34:12 2026",
+    "md5": "a029e0e5c1e774efb3ba02aa22352297",
+    "removed": false
+  },
+  "cds_2425_0.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2025-09/cds_2425_0.pdf",
+    "retrieved": "Tue Dec 22 19:34:13 2026",
+    "md5": "29284fc9d08055b6e8f6d1bde8cc764f",
+    "removed": false
+  },
+  "cds_2324.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2024-11/cds_2324.pdf",
+    "retrieved": "Tue Dec 22 19:34:14 2026",
+    "md5": "38894e9675e0e603502b6cb8792c44ca",
+    "removed": false
+  },
+  "cds_2223.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2025-03/cds_2223.pdf",
+    "retrieved": "Tue Dec 22 19:34:14 2026",
+    "md5": "278159aeb4b523f2f19280f6c8ac9d89",
+    "removed": false
+  },
+  "cds_2122.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2022-05/cds_2122.pdf",
+    "retrieved": "Tue Dec 22 19:34:15 2026",
+    "md5": "1b3808418c2ddc2f3993dee04bb70e14",
+    "removed": false
+  },
+  "cds_2021_1.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-05/cds_2021_1.pdf",
+    "retrieved": "Tue Dec 22 19:34:16 2026",
+    "md5": "16622610167dbfaebd79c7b20f9d9624",
+    "removed": false
+  },
+  "cds_1920.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1920.pdf",
+    "retrieved": "Tue Dec 22 19:34:17 2026",
+    "md5": "f1f8216f17fcecb2f85dddddb5d85864",
+    "removed": false
+  },
+  "cds_1819.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1819.pdf",
+    "retrieved": "Tue Dec 22 19:34:17 2026",
+    "md5": "cba83c8c555355e306741196250f3928",
+    "removed": false
+  },
+  "cds_1718.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1718.pdf",
+    "retrieved": "Tue Dec 22 19:34:18 2026",
+    "md5": "b7a52550d8c5d1e7820334563632e545",
+    "removed": false
+  },
+  "cds_1617.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2026-04/cds_1617.pdf",
+    "retrieved": "Tue Dec 22 19:34:19 2026",
+    "md5": "c530c0b232facbccc225c9926ddd6463",
+    "removed": false
+  },
+  "cds_1516.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1516.pdf",
+    "retrieved": "Tue Dec 22 19:34:20 2026",
+    "md5": "5a2a5721a6bdfe56494e8ca4accd7fca",
+    "removed": false
+  },
+  "cds_1415.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1415.pdf",
+    "retrieved": "Tue Dec 22 19:34:20 2026",
+    "md5": "d85aebe75a3035d58215bc4bb55dd54f",
+    "removed": false
+  },
+  "cds_1314.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1314.pdf",
+    "retrieved": "Tue Dec 22 19:34:21 2026",
+    "md5": "21e065bfac3fa80881ec58399f61d063",
+    "removed": false
+  },
+  "cds_1213.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1213.pdf",
+    "retrieved": "Tue Dec 22 19:34:22 2026",
+    "md5": "5bf1213d2fa4de0df0e08d4e019059a6",
+    "removed": false
+  },
+  "cds_1112.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1112.pdf",
+    "retrieved": "Tue Dec 22 19:34:23 2026",
+    "md5": "19ca484e9a4314d07cf035c1d591dae9",
+    "removed": false
+  },
+  "cds_1011.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_1011.pdf",
+    "retrieved": "Tue Dec 22 19:34:24 2026",
+    "md5": "09e0072586e8c9f4ef5ce501af82cdba",
+    "removed": false
+  },
+  "cds_0910.xls": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_0910.xls",
+    "retrieved": "Tue Dec 22 19:34:24 2026",
+    "md5": "1a7eb07605138d3164496d3dcbebc3a7",
+    "removed": false
+  },
+  "cds_0809.xls": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_0809.xls",
+    "retrieved": "Tue Dec 22 19:34:27 2026",
+    "md5": "adf945d51afe6c72d3464f98646305fa",
+    "removed": false
+  },
+  "cds_0708.xls": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_0708.xls",
+    "retrieved": "Tue Dec 22 19:34:29 2026",
+    "md5": "a735d0233ccdcf6c163d57ca78eb9a65",
+    "removed": false
+  },
+  "cds_0607.xls": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_0607.xls",
+    "retrieved": "Tue Dec 22 19:34:30 2026",
+    "md5": "e026ae75668156dc9d42b06c9882527f",
+    "removed": false
+  },
+  "cds_0506.xls": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2021-01/cds_0506.xls",
+    "retrieved": "Tue Dec 22 19:34:33 2026",
+    "md5": "a7761376cd8c57fc0f0d0a335d7f86f7",
+    "removed": false
+  },
+  "cds_0405.xls": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2023-09/cds_0405.xls",
+    "retrieved": "Tue Dec 22 19:34:35 2026",
+    "md5": "a77c98a7e0e1a0a671dddb2d423a8c9e",
+    "removed": false
+  },
+  "cds_0304.xls": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2023-09/cds_0304.xls",
+    "retrieved": "Tue Dec 22 19:34:37 2026",
+    "md5": "dc55c92548c16139d5be514afe67193a",
+    "removed": false
+  },
+  "cds_0203.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2023-09/cds_0203.pdf",
+    "retrieved": "Tue Dec 22 19:34:39 2026",
+    "md5": "1b7aba5703ea3b20042434b0943cc999",
+    "removed": false
+  },
+  "cds_0102.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2023-09/cds_0102.pdf",
+    "retrieved": "Tue Dec 22 19:34:40 2026",
+    "md5": "543148cade19a024ef10baaa1f008e2e",
+    "removed": false
+  },
+  "cds_0001.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2023-09/cds_0001.pdf",
+    "retrieved": "Tue Dec 22 19:34:40 2026",
+    "md5": "85e8112ae3d36c95ac2baaadcbc580e3",
+    "removed": false
+  },
+  "cds_9900.pdf": {
+    "url": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2026-03/cds_9900.pdf",
+    "retrieved": "Tue Dec 22 19:34:41 2026",
+    "md5": "08291c18a799118a397d2b274505f0ca",
+    "removed": false
+  },
+  "data-and-reports_cds_2122.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_2122.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "cds_2021.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_2021.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1920.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1920.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1819.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1819.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1718.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1718.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1617.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1617.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1516.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1516.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1415.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1415.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1314.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1314.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1213.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1213.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1112.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1112.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_1011.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_1011.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0910.xls": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0910.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0809.xls": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0809.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0708.xls": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0708.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0607.xls": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0607.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0506.xls": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0506.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0405.xls": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0405.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0304.xls": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0304.xls",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0203.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0203.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0102.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0102.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_0001.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_0001.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "data-and-reports_cds_9900.pdf": {
+    "url": "https://provost.uiowa.edu/data-and-reports/cds_9900.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

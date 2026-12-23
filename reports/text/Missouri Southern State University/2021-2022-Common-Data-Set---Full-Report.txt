@@ -1,0 +1,1949 @@
+                                      COMMON DATA SET 2021-2022
+                                             PARTS A - J
+
+
+
+                                       A. GENERAL INFORMATION
+A1   Address Information
+     Name of College/ University:                    Missouri Southern State University
+     Mailing Address:                                3950 E Newman Road
+        City/State/Zip/Country:                      Joplin, MO 64801
+     Street Address (if different):
+        City/State/Zip/Country:
+     Main Phone Number:                              417-625-9300
+     WWW Home Page Address:                          www.mssu.edu
+     Admissions Phone Number:                        417-625-9378
+     Admissions Toll-Free Phone Number:              866-818-6778
+     Admissions Office Mailing Address:              3950 E Newman Road
+        City/State/Zip/Country:                      Joplin, MO 64801
+     Admissions Fax Number:                          417-659-4429
+     Admissions E-mail Address:                      admissions@mssu.edu
+     If there is a separate URL for your school's online application, please specify:
+     https://mssu.force.com/onlineapplication/
+     If you have a mailing address other than the above to which applications should be sent, please provide:
+     N/A
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 1 of 42
+
+                                      COMMON DATA SET 2021-2022
+                                             PARTS A - J
+
+
+A2   Source of Institutional Control (Check only
+     one):
+     Public                                        X
+     Private (nonprofit)
+     Proprietary
+
+A3   Classify your undergraduate institution:
+     Coeducational college                         X
+     Men's college
+     Women's college
+
+A4   Academic year calendar
+     Semester                                      X
+     Quarter
+     Trimester
+     4-1-4
+     Differs by program (describe):
+     Other (describe):
+
+A5   Degrees offered by your institution:
+     Certificate                                   X
+     Diploma
+     Associate                                     X
+     Transfer Associate
+     Terminal Associate
+     Bachelor's                                    X
+     Postbachelor's certificate                    X
+     Master's                                      X
+     Post-master's certificate
+     Doctoral degree research/scholarship
+     Doctoral degree - professional practice
+     Doctoral degree - other
+
+
+
+
+                                               MSSU Common Data Set
+                                                   Page 2 of 42
+
+                                       COMMON DATA SET 2021-2022
+                                              PARTS A - J
+
+                                   B. ENROLLMENT AND PERSISTENCE
+B1   Institutional Enrollment—Men and Women Provide numbers of students for each of the following
+     categories as of the institution’s official fall reporting date or as of October 15, 2021. Note: Report
+     students formerly designated as “first professional” in the graduate cells.
+                                                 FULL-TIME                      PART-TIME
+                                             Men            Women           Men           Women
+     Undergraduates
+     Degree-seeking, first-time                    223             308             24              23
+     freshmen
+     Other first-year, degree-seeking              112             112             40              64
+     All other degree-seeking                      718           1258             293            418
+     Total degree-seeking                         1053           1678             357            505
+     All other undergraduates enrolled                9             15            233            401
+     in credit courses
+     Total undergraduates                         1062           1693             590            906
+     Graduate
+     Degree-seeking, first-time                       5              9              7              15
+     All other degree-seeking                         7              7             16              41
+     All other graduates enrolled in                  0              0              0               0
+     credit courses
+     Total graduate                                 12              16             23              56
+
+     Total all undergraduates                       4251
+     Total all graduate                               107
+     GRAND TOTAL ALL STUDENTS                       4358
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 3 of 42
+
+                                   COMMON DATA SET 2021-2022
+                                          PARTS A - J
+
+B2   Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the following
+     categories as of the institution’s official fall reporting date or as of October 15, 2021. Include international
+     students only in the category "Nonresident aliens." Complete the “Total Undergraduates” column only if you
+     cannot provide data for the first two columns. Report as your institution reports to IPEDS: persons who are
+     Hispanic should be reported only on the Hispanic line, not under any race, and persons who are non-Hispanic
+     multi-racial should be reported only under "Two or more races."
+                                                    Degree-seeking          Degree-seeking               Total
+                                                  First-time First year     Undergraduates          Undergraduates
+                                                                           (include first-time     (both degree- and
+                                                                               first-year)        non-degree-seeking)
+
+     Nonresident Alien                                               11                      88                     108
+     Hispanic/Latino                                                 45                     312                     342
+     American Indian or Alaska Native                                21                     140                     148
+     Asian                                                           11                     102                     114
+     Black or African American                                       58                     276                     301
+     Native Hawaiian or Other Pacific Islander                         6                     21                         21
+     White                                                          406                    2506                    2973
+     Two or more races                                                 9                     70                         93
+     Race and ethnicity unknown                                      11                      78                     151
+     TOTAL                                                          578                    3593                    4251
+
+
+     Persistence
+B3   Number of degrees awarded from July 1, 2020 to June 30, 2021
+
+     Certificate/diploma                                    306
+     Associate degrees                                      141
+     Bachelor's degrees                                     924
+     Postbachelor's certificates                               0
+     Master's degrees                                         41
+     Post-Master's certificates
+     Doctoral degrees - research/scholarship
+     Doctoral degrees - professional practice
+     Doctoral degrees - other
+
+
+
+
+                                                 MSSU Common Data Set
+                                                     Page 4 of 42
+
+                                          COMMON DATA SET 2021-2022
+                                                 PARTS A - J
+
+Graduation Rates
+The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+System's Graduation Rate Survey (GRS). For complete instructions and definitions of data elements, see
+the IPEDS GRS instructions and glossary on the 2021 Web-based survey.
+
+
+For Bachelor's or Equivalent Programs
+In the following section for bachelor's or equivalent programs, please disaggregate the Fall Please provide
+data for the Fall 2014 and Fall 2015 cohorts (formerly CDS B4-B11) into four groups:
+
+     •     Students who received a Federal Pell Grant*
+     •     Recipients of a subsidized Stafford Loan who did not receive a Pell Grant
+     •     Students who did not receive either a Pell Grant or a subsidized Stafford Loan
+     •     Total (all students, regardless of Pell Grant or subsidized loan status)
+
+*Students who receive both a Federal Pell Grant and a subsidized Stafford Loan should be reported in the
+"Recipients of a Federal Pell Grant" column.
+
+For each graduation rate grid below, the numbers in the first three columns for Questions A-G should sum to
+the cohort total in the fourth column (formerly CDS B4-B11).
+
+Fall 2015 Cohort
+
+                                                                                  Students who
+                                                                   Recipients of
+                                                                                     did not
+                                                                   a Subsidized
+                                                    Recipients of                 receive either Total (sum of
+                                                                   Stafford Loan
+                                                    a Federal Pell                 a Pell Grant 3 columns to
+                                                                    who did not
+                                                        Grant                          or a        the left)
+                                                                   receive a Pell
+                                                                                   subsidized
+                                                                       Grant
+                                                                                  Stafford Loan
+A - Initial 2015 cohort of first-time, full-time    453            90            311            854
+bachelor's (or equivalent) degree-seeking
+undergraduate students
+
+
+B - Of the initial 2015 cohort, how many did not    0              0             0              0
+persist and did not graduate for the following
+reasons: death, permanent disability, service in
+the armed forces, foreign aid service of the
+federal government, or official church missions;
+total allowable exclusions
+
+C - Final 2015 cohort, after adjusting for          453            90            311            854
+allowable exclusions
+
+
+
+
+D - Of the initial 2015 cohort, how many            69             14            104            187
+completed the program in four years or less (by
+Aug. 31, 2019)
+
+
+E - Of the initial 2015 cohort, how many           48              12            41             101
+completed the program in more than four years
+but in five years or less (after Aug. 31, 2019 and
+by Aug. 31, 2020)
+
+F - Of the initial 2015 cohort, how many            11             3             6              20
+completed the program in more than five years
+but in six years or less (after Aug. 31, 2020 and
+by Aug. 31, 2021)
+
+
+
+
+                                                         MSSU Common Data Set
+                                                             Page 5 of 42
+
+                                          COMMON DATA SET 2021-2022
+                                                 PARTS A - J
+G - Total graduating within six years (sum of       128            29            151            308
+lines D, E, and F)
+
+
+
+
+H - Six-year graduation rate for 2015 cohort (G     28%            32%           49%            36%
+divided by C)
+
+
+
+
+Fall 2014 Cohort
+
+                                                                                  Students who
+                                                                   Recipients of
+                                                                                     did not
+                                                                   a Subsidized
+                                                    Recipients of                 receive either Total (sum of
+                                                                   Stafford Loan
+                                                    a Federal Pell                 a Pell Grant 3 columns to
+                                                                    who did not
+                                                        Grant                          or a        the left)
+                                                                   receive a Pell
+                                                                                   subsidized
+                                                                       Grant
+                                                                                  Stafford Loan
+A - Initial 2014 cohort of first-time, full-time    431            88            238            757
+bachelor's (or equivalent) degree-seeking
+undergraduate students
+
+
+B - Of the initial 2014 cohort, how many did not    1              0             1              2
+persist and did not graduate for the following
+reasons: death, permanent disability, service in
+the armed forces, foreign aid service of the
+federal government, or official church missions;
+total allowable exclusions
+
+C - Final 2014 cohort, after adjusting for          430            88            237            755
+allowable exclusions
+
+
+
+
+D - Of the initial 2014 cohort, how many            46             13            57             116
+completed the program in four years or less (by
+Aug. 31, 2018)
+
+
+E - Of the initial 2014 cohort, how many           47              14            36             97
+completed the program in more than four years
+but in five years or less (after Aug. 31, 2018 and
+by Aug. 31, 2019)
+
+F - Of the initial 2014 cohort, how many            21             3             9              33
+completed the program in more than five years
+but in six years or less (after Aug. 31, 2019 and
+by Aug. 31, 2020)
+
+G - Total graduating within six years (sum of       114            30            102            246
+lines D, E, and F)
+
+
+
+
+H - Six-year graduation rate for 2014 cohort (G     27%            34%           43%            33%
+divided by C)
+
+
+
+
+Retention Rates
+Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+students who entered in Fall 2020 (or the preceding summer term). The initial cohort may be adjusted for
+students who departed for the following reasons: death, permanent disability, service in the armed forces,
+
+
+                                                         MSSU Common Data Set
+                                                             Page 6 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+     foreign aid service of the federal government or official church missions. No other adjustments to the initial
+     cohort should be made.
+
+
+
+
+B22 For the cohort of all full-time bachelor’s (or equivalent) degree-seeking
+    undergraduate students who entered your institution as freshmen in Fall
+    2020 (or the preceding summer term), what percentage was enrolled at
+    your institution as of the date your institution calculates its official
+    enrollment in Fall 2021?                                                                 59%
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 7 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+
+                              C. FIRST-TIME, FIRST-YEAR (FRESHMAN) ADMISSION
+     Applications
+C1   First-time, first-year, (freshman) students: Provide the number of degree-seeking, first-time, first-year
+     students who applied, were admitted, and enrolled (full- or part-time) in Fall 2021. Include early decision, early
+     action, and students who began studies during summer in this cohort. Applicants should include only those
+     students who fulfilled the requirements for consideration for admission (i.e., who completed actionable
+     applications) and who have been notified of one of the following actions: admission, nonadmission, placement on
+     waiting list, or application withdrawn (by applicant or institution). Admitted applicants should include wait-listed
+     students who were subsequently offered admission.
+
+     Total first-time, first-year (freshman) women who applied                            1035
+     Total first-time, first-year (freshman) men who applied                                660
+
+     Total first-time, first-year (freshman) women were admitted                          1002
+     Total first-time, first-year (freshman) men were admitted                              640
+
+     Total part-time, first-time, first-year (freshman) men who enrolled                     24
+     Total full-time, first-time, first-year (freshman) men who enrolled                    223
+
+     Total part-time, first-time, first-year (freshman) women who enrolled                   23
+     Total full-time, first-time, first-year (freshman) women who enrolled                  308
+
+C2   Freshman wait-listed students (students who met admission requirement but whose final admission was
+     contingent on space availability)
+                                                                                                           Yes      No
+     Do you have a policy of placing students on a waiting list?                                                    x
+     If yes, please answer the questions below for Fall 2021 admissions.
+     Number of qualified applicants offered a place on waiting list
+     Number accepting a place on the waiting list
+     Number of wait-listed students admitted
+     Is your waiting list ranked?
+     If yes, do you release that information to students?
+     Do you release that information to school counselors?
+
+
+
+
+                                                 MSSU Common Data Set
+                                                     Page 8 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+
+     Admission Requirements
+C3   High school completion requirement
+     High school diploma is required and GED is accepted                                x
+     High school diploma is required and GED is not accepted
+     High school diploma or equivalent is not required
+
+
+C4   Does your institution require or recommend a general college-preparatory program for degree-
+     seeking students?
+     Require
+     Recommend                                                                          x
+     Neither require nor recommend
+
+
+C5   Distribution of high school units required and/or recommended. Specify the distribution of
+     academic high school course units required and/or recommended of all or most degree-seeking
+     students using Carnegie units (one unit equals one year of study or its equivalent). If you use a different
+     system for calculating units, please convert.
+                                                                                     Units           Units
+                                                                                    Required     Recommended
+     Total academic units                                                              18
+     English                                                                            4
+     Mathematics                                                                        4
+     Science                                                                            3
+         Of these, units that must be lab                                               1
+     Foreign language
+     Social studies                                                                     3
+     History
+     Academic electives                                                                 3
+     Computer Science
+     Visual/Performing Arts                                                             1
+     Other (specify)
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 9 of 42
+
+                                      COMMON DATA SET 2021-2022
+                                             PARTS A - J
+
+     Basis for Selection
+C6   Do you have an open admission policy, under which virtually all secondary school graduates or students
+     with GED equivalency diplomas are admitted without regard to academic record, test scores, or other
+     qualifications? If so, check which applies:
+     Open admission policy as described above for students
+     Open admission policy as described above for most students, but--
+         selective admission for out-of-state students
+         selective admission to some programs
+     Other (explain)
+
+
+C7   Relative importance of each of the following academic and nonacademic factors in first-time,
+     first-year, degree-seeking (freshman) admission decisions.
+                                              Very Important   Important      Considered    Not Considered
+
+     Academic
+         Rigor of secondary school record           x
+
+         Class rank                                 x
+         Academic GPA                               x
+         Standardized test scores                   x
+         Application Essay                                                                         x
+         Recommendation(s)                                                         x
+     Nonacademic
+         Interview                                                                                 x
+         Extracurricular activities                                                                x
+         Talent/ability                                                                            x
+         Character/personal qualities                                                              x
+         First generation                                                                          x
+         Alumni/ae relation                                                                        x
+         Geographical residence                                                                    x
+         State residency                                                                           x
+         Religious affiliation/commitment                                                          x
+         Racial/ethnic status                                                                      x
+         Volunteer work                                                                            x
+         Work experience                                                                           x
+         Level of applicant's interest                                                             x
+
+
+
+
+                                               MSSU Common Data Set
+                                                   Page 10 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+
+     SAT and ACT Policies
+C8   Entrance exams
+                                                                                          Yes             No
+
+C8A Does your institution make use of SAT, ACT, or SAT Subject Test scores
+    in admission decisions for first-time, first-year, degree-seeking applicants?          x
+
+
+     If yes, place check marks in the appropriate boxes below to reflect your institution's policies for use in
+     admission for Fall 2022.
+                                                                               ADMISSION
+
+                                                                                     Require for     Consider if
+                                                    Require      Recommended           Some          Submitted Not Used
+     SAT or ACT                                        x
+     ACT only                                                           x
+     SAT only                                                                                              x
+     SAT and SAT Subject Tests or ACT                  x
+     SAT Subject Tests only                                                                                       x
+
+
+C8B If your institution will make use of the ACT in admission decisions for first-time, first-year, degree-
+    seeking applicants for Fall 2022, please indicate which ONE of the following applies (regardless of
+    whether the writing score will be used in the admissions process):
+     ACT with writing required
+     ACT with writing recommended
+     ACT with or without writing accepted                               x
+
+
+C8B If your institution will make use of the SAT in admission decisions for first-time, first-year, degree-
+    seeking applicants for Fall 2022, please indicate which ONE of the following applies (regardless of
+    whether the Essay score will be used in the admissions process):
+     SAT with Essay component required
+     SAT with Essay component recommended
+     SAT with or without Essay component accepted                       x
+
+
+C8C Please indicate how your institution will use the SAT or ACT writing component; check all that apply:
+                                                                   SAT essay         ACT essay
+     For admissions
+     For placement
+     For advising
+     In place of an application essay
+     As a validity check on the application essay
+     No college policy as of now
+     Not using essay component                                                             x
+
+
+
+
+                                                 MSSU Common Data Set
+                                                     Page 11 of 42
+
+                                      COMMON DATA SET 2021-2022
+                                             PARTS A - J
+
+
+C8D In addition, does your institution use applicants' test scores for academic advising?
+                                                                          Yes                 No
+
+
+                                                                           x
+
+
+
+      Latest date by which SAT or ACT scores must be received for fall-term
+C8E                                                                                          Aug 1
+      admission
+      Latest date by which SAT Subject Test scores must be received for fall-
+      term admission
+
+
+      If necessary, use this space to clarify your test score policies (e.g., if tests are
+      recommended for some students, or if test are not required of some students):
+C8F
+      ACT is not required for first-time students age 21 or over.
+
+
+
+
+C8G Please indicate which tests your institution uses for placement (e.g., state tests):
+
+      SAT                                               x
+
+      ACT                                               x
+      SAT Subject Tests                                 x
+      AP                                                x
+      CLEP                                              x
+      Institutional Exam                                x
+      State Exam (specify):
+
+
+
+
+                                                   MSSU Common Data Set
+                                                       Page 12 of 42
+
+                                   COMMON DATA SET 2021-2022
+                                          PARTS A - J
+
+     Freshman Profile
+     Provide percentages for ALL enrolled, degree-seeking, full-time and part-time, first-time, first-year (freshman)
+     students enrolled in Fall 2021, including students who began studies during summer, international
+     students/nonresident aliens, and students admitted under special arrangements.
+
+
+C9   Percent and number of first-time, first-year (freshman) students enrolled in Fall 2021 who submitted
+     national standardized (SAT/ACT) test scores. Include information for ALL enrolled, degree-seeking, first-
+     time, first-year (freshman) students who submitted test scores. Do not include partial test scores (e.g.,
+     mathematics scores but not critical reading for a category of students) or combine other standardized tests
+     results (such as TOEFL) in this item. Do not convert SAT scores to ACT scores and vice versa. If a student
+     submitted multiple sets of scores for a single test, report this information according to how you use the data. For
+     example: If you consider the highest scores from either submission, use the highest combination of scores (e.g.,
+     verbal from one submission, math from the other). If you average the scores, use the average to report the
+     scores.
+
+     Percent submitting SAT scores                   6%        Number submitting SAT scores                     33
+     Percent submitting ACT scores                  80%        Number submitting ACT scores                    466
+
+
+                                                 25th Percentile      75th Percentile
+     SAT Composite                                      910                 1140
+     SAT Evidence-Based Critical Reading                470                  560
+     and Writing
+
+     SAT Math                                           480                  610
+     ACT Composite                                        18                 24
+     ACT English                                          16                 24
+     ACT Math                                             16                 24
+     ACT Writing
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 13 of 42
+
+                                     COMMON DATA SET 2021-2022
+                                            PARTS A - J
+
+     Percent of first-time, first-
+     year (freshman) student
+     with scores in each range:
+
+                                               SAT Composite
+     1400-1600                                              9.09%
+     1200-1399                                              9.09%
+     1000-1199                                             51.52%
+     800-999                                               21.21%
+     600-799                                                9.09%
+     Totals should = 100%                              100.00%
+
+
+                                              SAT Evidence-          SAT Math
+                                              Based Reading
+                                               and Writing
+     700-800                                               0.00%            12.12%
+     600-699                                            15.63%              18.18%
+     500-599                                            46.88%              39.39%
+     400-499                                            28.13%              18.18%
+     300-399                                               9.38%            12.12%
+     Totals should = 100%                             100.00%              100.00%
+
+                                             ACT Composite          ACT English       ACT Math
+     30 - 36                                               4.94%            8.15%               1.72%
+     24 - 29                                           24.03%              19.96%              24.25%
+     18 - 23                                           48.28%              38.84%              34.55%
+     12 - 17                                           22.75%              27.25%              39.27%
+     6-11                                                  0.00%            5.79%               0.21%
+     Totals should = 100%                             100.00%             100.00%          100.00%
+
+C10 Percent of all degree-seeking, first-time, first-year (freshman) students who
+    had high school class rank within each of the following ranges (report
+    information for those students from whom you collected high school rank
+    information).
+     Percent in top tenth of high school graduating class                     19%
+     Percent in top quarter of high school graduating class                   40%
+     Percent in top half of high school graduating class                      75% Top half +
+     Percent in bottom half of high school graduating class                   25% bottom half = 100%
+     Percent in bottom quarter of high school graduating                        6%
+     class
+     Percent of total first-time, first-year (freshmen) students who submitted high
+     school class rank:                                                                        98%
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 14 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+
+C11 Percent of all enrolled, degree-seeking, first-time, first-year (freshman) students
+    who had high school grade-point averages within each of the following ranges
+    (using a 4.0 scale). Report information only for those students from whom you
+    collected high school GPA.
+     Percent who had a GPA of 4.0                                                14.52%
+     Percent who had a GPA between 3.75 and 3.99                                 17.24%
+     Percent who had a GPA between 3.50 and 3.74                                 19.60%
+     Percent who had a GPA between 3.25 and 3.49                                 12.89%
+     Percent who had a GPA between 3.00 and 3.24                                 11.62%
+     Percent who had a GPA between 2.50 and 2.99                                 16.33%
+     Percent who had a GPA between 2.00 and 2.49                                      6.35%
+     Percent who had a GPA between 1.00 and 1.99                                      1.27%
+     Percent who had a GPA below 1.0                                                  0.18%
+
+
+C12 Average high school GPA of all degree-seeking, first-time, first-year (freshman)            3.39
+    students who submitted GPA:
+     Percent of total first-time, first-year (freshman) students who submitted high           95.33%
+     school GPA:
+
+     Admission Policies
+C13 Application Fee
+                                                                                        Yes       No
+     Does your institution have an application fee?                                       x
+     Amount of application fee: $30.00
+     Can it be waived for applicants with financial need?                                 x
+     If you have an application fee and an online application option,
+         Same fee                                                                         x
+         Free
+         Reduced
+     Can online application fee be waived for applicants with financial need?             x
+
+
+C14 Application closing date
+                                                                                        Yes       No
+     Does your institution have an application closing date?                                      x
+     Application closing date (fall): N/A
+     Priority date: August 1
+
+
+                                                                                        Yes       No
+C15 Are first-time, first-year students accepted for terms other than the                 x
+    fall?
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 15 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+
+C16 Notification to applicants of admission decision sent (fill in one
+    only)
+     On a rolling basis beginning (date): September 1                                 x
+     By (date):
+     Other:
+
+
+C17 Reply policy for admitted applicants (fill in one only)
+     Must reply by (date):
+     No set date:                                                                     x
+     Must reply by May 1 or within ___ weeks if notified thereafter
+     Other:
+
+
+     Deadline for housing deposit (MM/DD)                                          May 29
+     Amount of housing deposit                                                    $150.00
+     Refundable if student does not enroll?
+                                                                                By May 31 and
+         Yes, in full
+                                                                                    Oct 31
+         Yes, in part
+         No
+
+
+C18 Deferred admission
+                                                                                    Yes         No
+     Does your institution allow students to postpone enrollment after                x
+     admission?
+     If yes, maximum period of postponement: one semester
+
+
+C19 Early admission of high school students
+                                                                                    Yes         No
+     Does your institution allow high school students to enroll as full-time,                   x
+     first-time, first-year (freshman) students one year or more before high
+     school graduation?
+
+
+C20 Common Application: Question removed from CDS. (Initiated during 2006-2007 cycle)
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 16 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+
+    Early Decision and Early Action Plans
+C21 Early Decision
+                                                                                 Yes   No
+    Does your institution offer an early decision plan (an admission plan that         x
+    permits students to apply and be notified of an admission decision well
+    in advance of the regular notification date and that asks students to
+    commit to attending if accepted) for first-time, first-year (freshman)
+    applicants for fall enrollment?
+    If "Yes", please complete the following:
+    First or only early decision plan closing date
+    First or only early decision plan notification date
+    Other early decision plan closing date
+    Other early decision plan notification date
+    For the Fall 2021 entering class:
+    Number of early decision applications received by your institution
+    Number of applicants admitted under early decision plan
+    Please provide significant details about your early decision plan:
+
+
+
+
+                                                  MSSU Common Data Set
+                                                      Page 17 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+
+                                          D. TRANSFER ADMISSION
+     Fall Applicants
+D1                                                                              Yes              No
+     Does your institution enroll transfer students (If no, please
+     skip to Section E)                                                          x
+
+     If yes, may transfer students earn advanced standing credit
+     by transferring credits earned from course work completed at                x
+     other colleges/universities?
+
+
+D2   Provide number of students who applied, were admitted, and enrolled as degree-seeking transfer students in
+     Fall 2021
+
+                         Applicants        Admitted            Enrolled
+                                          Applicants         Applicants
+
+     Female                       426                400              201
+     Male                         240                228              140
+     Total                        666                628              341
+
+
+     Application for Admission
+D3   Indicate terms for which transfers may enroll:
+     Fall                     x
+     Winter
+     Spring                   x
+     Summer                   x
+
+
+D4                                                              Yes              No
+     Must a transfer applicant have a minimum
+     number of credits completed or else must apply                                  x
+     as an entering freshman?
+     If yes, what is the minimum number of credits
+     and the unit of measure?
+
+D5   Indicate all items required of transfer students to apply for admission:
+                                                           Recommended of   Recommended of
+                                         Required of All                                     Required of Some   Not Required
+                                                                All             Some
+
+     High school transcript                                                                         x
+     College transcript(s)                     x
+     Essay or personal statement                                                                                     x
+     Interview                                                                                                       x
+     Standardized test scores                                                                       x
+     Statement of good standing                x
+     from prior institution(s)
+
+
+
+
+                                                   MSSU Common Data Set
+                                                       Page 18 of 42
+
+                                      COMMON DATA SET 2021-2022
+                                             PARTS A - J
+D6    If a minimum high school grade point average is required of transfer applicants,
+                                                                                                   2.00
+      specify (on a 4.0 scale):
+
+
+D7    If a minimum high school grade point average is required of transfer applicants,
+      specify (on a 4.0 scale):                                                                    2.00
+
+
+D8    List any other application requirements specific to transfer applicants:
+
+
+D9    List application priority, closing, notification, and candidate reply dates for transfer students. If applications are
+      reviewed on a continuous or rolling basis, place a check mark in the "Rolling admission" column.
+
+                                            Priority Date    Closing Date    Notification Date   Reply Date    Rolling Admission
+
+      Fall                                                                                                            x
+      Winter
+      Spring                                                                                                          x
+      Summer                                                                                                          x
+
+
+D10                                                                                Yes              No
+      Does an open admission policy, if reported, apply to transfer                                  x
+      students?
+
+
+D11 Describe additional requirements for transfer admission, if applicable:
+
+
+      Transfer Credit Policies
+D12 Report the lowest grade earned for any course that may be
+    transferred for credit:                                                         D
+
+
+D13                                                           Number           Unit Type
+      Maximum number of credits or courses that
+      may be transferred from a two-year institution:          no limit
+
+
+D14                                                           Number           Unit Type
+      Maximum number of credits or courses that
+      may be transferred from a four-year institution:         no limit
+
+
+D15 Minimum number of credits that transfers must
+    complete at your institution to earn an associate       last 15 credit
+    degree:                                                     hours
+
+
+D16 Minimum number of credits that transfers must
+    complete at your institution to earn a bachelor's       last 30 credit
+    degree:                                                     hours
+
+
+
+
+                                                    MSSU Common Data Set
+                                                        Page 19 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+D17 Describe other transfer credit policies: No limit in the number of credit hours that
+    may be transferred.
+
+
+      Military Service Transfer Credit Policies
+
+D18 Does your institution accept the following military/veteran transfer credits:
+                                                              Yes              No
+      American Council on Education (ACE)                      X
+      College Level Examination Program (CLEP)                 X
+      DANTEST Subject Standardization Tests                    X
+      (DSST)
+
+
+D19                                                         Number         Unit Type
+      Maximum number of credits or courses that
+      may be transferred based on military education
+      evaluated by the American Council on                  no limit
+      Education (ACE):
+
+
+D20                                                         Number         Unit Type
+      Maximum number of credits or courses that
+      may be transferred based on Department of
+      Defense supporte prior learning assessments                          Semester
+                                                              30
+      (College Level Examination Program (CLEP) or                          hours
+      DANTES Subject Standardized Tests (DSST)):
+
+
+                                                              Yes              No
+D21 Are the military/veteran credit transfer policies
+    on your website?                                           X
+
+
+
+D22 If yes, please provide URL where they can be located:
+    https://catalog.mssu.edu/content.php?catoid=11&navoid=560
+
+
+
+
+                                                 MSSU Common Data Set
+                                                     Page 20 of 42
+
+                                     COMMON DATA SET 2021-2022
+                                            PARTS A - J
+D23 Describe other military/veteran transfer credit policies unique to your institution:
+
+     Military Service students who have completed basic training may be granted
+     credit for the following courses:
+          • KINE 103 Lifetime Wellness (2 credit hours)
+          • KINE 220 First Aid and Sport Safety (2 credit hours)
+          • KINE 101 Introduction to Physical Activity (Land Navigation/Recreation)
+              (1 credit hour)
+          • KINE 101 Introduction to Physical Activity (Self-Defense) (1 credit hour)
+          • KINE 101 Introduction to Physical Activity (Marksmanship) (1 credit
+              hour)
+
+     These requirements will be satisfied if the DD214 form and/or JST (Joint Service
+     Transcript) is submitted to the Missouri Southern Admissions Office. Credit may
+     also be granted for specific military schooling as recommended by the American
+     Council of Education. The credit granted will be based on applicability and will
+     carry the grade of “CR”. The veteran must present documentation designating
+     the military course, date and site of the course. Military transcripts can be
+     ordered from the following websites:
+     Air Force: Community College of the Air Force
+     All other branches: Joint Service Transcript (JST)
+
+     In addition, at the advisor’s request we will articulate elective credit up to 20
+     semester credit hours. The Registrar’s Office must have on file the student’s
+     official JST (Joint Service Transcript) to enter the approved hours into record.
+     Grades would be recorded as credit.
+
+
+
+
+                                                 MSSU Common Data Set
+                                                     Page 21 of 42
+
+                                     COMMON DATA SET 2021-2022
+                                            PARTS A - J
+
+                              E. ACADEMIC OFFERINGS AND POLICIES
+E1   Special Study Options: Identify those programs available at your institution. Refer to the glossary for
+     definitions.
+     Accelerated program                                                                                       x
+     Cooperative education program                                                                             x
+     Cross-registration
+     Distance learning                                                                                         x
+     Double major                                                                                              x
+     Dual enrollment                                                                                           x
+     English as a Second Language (ESL)                                                                        x
+     Exchange student program (domestic)                                                                       x
+     External degree program
+     Honors Program                                                                                            x
+     Independent study                                                                                         x
+     Internships                                                                                               x
+     Liberal arts/career combination                                                                           x
+     Student-designed major
+     Study abroad                                                                                              x
+     Teacher certification program                                                                             x
+     Weekend college                                                                                           x
+     Other (specify):
+
+
+E2   This question has been removed from the Common Data Set.
+
+
+E3   Areas in which all or most students are required to complete some course work prior to graduation:
+     Arts/fine arts                                                                                            x
+     Computer literacy                                                                                         x
+     English (including composition)                                                                           x
+     Foreign languages                                                                                         x
+     History                                                                                                   x
+     Humanities                                                                                                x
+     Mathematics                                                                                               x
+     Philosophy                                                                                                x
+     Sciences (biological or physical)                                                                         x
+     Social science                                                                                            x
+     Other (describe):
+
+
+
+
+                                               MSSU Common Data Set
+                                                   Page 22 of 42
+
+COMMON DATA SET 2021-2022
+       PARTS A - J
+
+
+
+
+      MSSU Common Data Set
+          Page 23 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+
+                                              F. STUDENT LIFE
+F1   Percentages of first-time, first-year (Freshman) degree-seeking students and degree-seeking
+     undergraduates enrolled in Fall 2021 who fit in the following categories:
+                                                                                    First-time,
+                                                                                     first-year
+                                                                                   (freshman)
+                                                                                     students     Undergraduates
+     Percent who are from out of state (exclude international/nonresident aliens      22%              25%
+     from the numerator and denominator)
+     Percent of men who join fraternities                                              2%              2%
+     Percent of women who join sororities                                              3%              2%
+     Percent who live in college-owned, -operated, or -affiliated housing             44%              16%
+     Percent who live off campus or commute                                           56%              84%
+     Percent of students age 25 and older                                              4%              22%
+     Average age of full-time students                                                 19              21
+     Average age of all students (full- and part-time)                                 19              22
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 24 of 42
+
+                                   COMMON DATA SET 2021-2022
+                                          PARTS A - J
+
+
+F2   Activities offered Identify those programs available at your institution
+     Campus Ministries                                                     x
+     Choral groups                                                         x
+     Concert band                                                          x
+     Dance                                                                 x
+     Drama/theater                                                         x
+     International Student Organization                                    x
+     Jazz band                                                             x
+     Literary magazine                                                     x
+     Marching band                                                         x
+     Model UN                                                              x
+     Music ensembles                                                       x
+     Musical theater                                                       x
+     Opera                                                                 x
+     Pep band                                                              x
+     Radio station                                                         x
+     Student government                                                    x
+     Student newspaper                                                     x
+     Student-run film society                                              x
+     Symphony orchestra                                                    x
+     Television station                                                    x
+     Yearbook
+
+F3   ROTC (program offered in cooperation with Reserve Officers' Training Corps)
+                                                     At Cooperating     Name of Cooperating
+                                     On Campus
+                                                        Institution         Institution
+     Army ROTC is offered:         National Guard
+     Naval ROTC is offered:
+     Air Force ROTC is offered:
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 25 of 42
+
+                                   COMMON DATA SET 2021-2022
+                                          PARTS A - J
+
+F4   Housing: Check all types of college-owned, -operated, or -affiliated housing
+     available for undergraduates at your institution.
+     Coed dorms                                                          x
+     Men's dorms                                                         x
+     Women's dorms                                                       x
+     Apartments for married students
+     Apartments for single students                                      x
+     Special housing for disabled students
+     Special housing for international students
+     Fraternity/Sorority housing
+     Cooperative housing
+     Theme housing
+     Wellness housing
+     Other housing options (specify):
+
+
+
+
+                                                  MSSU Common Data Set
+                                                      Page 26 of 42
+
+                                        COMMON DATA SET 2021-2022
+                                               PARTS A - J
+
+                                            G. ANNUAL EXPENSES
+G0   Please provide the URL of your institution's net price calculator:
+     https://www.mssu.edu/student-affairs/financial-aid/npcalc.htm
+
+
+     Provide 2022-2023 academic year costs of attendance for the following categories that are
+     applicable to your institution.
+
+
+              Check here if your institution's 2022-2023 academic year costs of attendance are not available
+              at this time and provide and approximate date (i.e., month/day) when your institution's final
+       x      2022-2023 academic year costs of attendance will be available: March 15
+
+              2021-2022 costs are listed until 2022-2023 costs are available
+
+
+G1   Undergraduate full-time tuition, required fees, room and board
+     List the typical tuition, required fees, and room and board for a full-time undergraduate student for the
+     FULL 2022-2023 academic year (30 semester hours or 45 quarter hours for institutions that derive
+     annual tuition by multiplying credit hour cost by number of credits). A full academic year refers to the
+     period of time generally extending from September to June; usually equated to two semesters, two
+     trimesters, or the period covered by a four-one-four plan. Room and board is defined as double
+     occupancy and 19 meals per week or the maximum meal plan. Required fees include only charges
+     that all full-time students must pay that are not included in tuition (e.g., registration, health, or activity
+     fees.) Do not include optional fees (e.g. parking, laboratory use).
+
+
+                                                         FIRST-YEAR                     UNDERGRADUATES
+              PRIVATE INSTITUTION
+              Tuition:
+              PUBLIC INSTITUTION
+              Tuition:
+                   In-district:                              $7,762                             $7,762
+                  In-state (out-of-district):                $7,762                             $7,762
+                  Out-of-state:                             $15,896                            $15,896
+              NONRESIDENT ALIEN:
+              Tuition:                                      $15,896                            $15,896
+
+
+              REQUIRED FEES:                                   $0                                 $0
+
+
+              ROOM AND BOARD:
+              (on-campus)                                    $2,550                             $2,550
+              ROOM ONLY:
+              (on-campus)
+              BOARD ONLY:
+              (on-campus)
+
+
+     Comprehensive tuition and room and board fee (if your college cannot
+     provide separate tuition and room and board fees):
+
+
+     Other:
+
+
+
+                                                  MSSU Common Data Set
+                                                      Page 27 of 42
+
+                                       COMMON DATA SET 2021-2022
+                                              PARTS A - J
+
+
+G2                                                                                Minimum         Maximum
+     Number of credits per term a student can take for the stated full-time            12            18
+     tuition
+
+
+G3                                                                                     Yes           No
+     Do tuition and fees vary by year of study (e.g., sophomore, junior                               x
+     senior)?
+
+
+G4                                                                                     Yes           No
+     Do tuition and fees vary by undergraduate instructional program?                                 x
+     If yes, what percentage of full-time undergraduates pay more than the
+     tuition and fees reported in G1?
+
+G5   Provide the estimated expenses for a typical full-time undergraduate student:
+
+                                                                          Commuters              Commuters
+                                                  Residents
+                                                                       (living at home)      (not living at home)
+     Books and supplies:                             $902                     $902                  $902
+     Room only:
+     Board only:                                                              $5,623
+     Room and board total (if your college
+     cannot provide separate room and
+                                                                                                   $7,108
+     board figures for commuters not living
+     at home):
+     Transportation:                                $1,160                    $1,800               $2,324
+     Other expenses:                                $2,229                    $2,229               $4,297
+
+
+G6   Undergraduate per-credit-hour charges (tuition only):
+     PRIVATE INSTITUTIONS:
+     PUBLIC INSTITUTIONS:
+        In-district:                               $258.73
+         In-state (out-of-district):               $258.73
+         Out-of-state:                             $529.86
+     NONRESIDENT ALIENS:                           $529.86
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 28 of 42
+
+                             COMMON DATA SET 2021-2022
+                                    PARTS A - J
+
+                             COMMON DATA SET                                                         05/10/2022
+
+
+                                        H. FINANCIAL AID
+      Aid Awarded to Enrolled Undergraduates
+      Enter total dollar amounts awarded to enrolled full-time and less than full-time degree-seeking
+      undergraduates (using the same cohort reported in CDS Question B1, “total degree-seeking”
+      undergraduates) in the following categories. (Note: If the data being reported are final figures for the
+      2020-2021 academic year (see the next item below), use the 2020-2021 academic year's CDS Question
+      B1 cohort.) Include aid awarded to international students (i.e., those not qualifying for federal aid). Aid
+      that is non-need-based but that was used to meet need should be reported in the need-based aid
+      columns. (For a suggested order of precedence in assigning categories of aid to cover need, see the
+      entry for “non-need-based scholarship or grant aid” on the last page of the definitions section.)
+
+H1                                                                                 2021-2022        2020-2021
+                                                                                   estimated           final
+H1    Indicate the academic year for which data are reported for items H1,              x
+      H2, H2A, and H6 below:
+H3    Which needs-analysis methodology does your institution use in awarding institutional aid?
+H3    Federal methodology (FM)
+H3    Institutional methodology (IM)                                         x
+H3    Both FM and IM
+
+
+H1                                                                               Need-based $ Non-need-
+                                                                                 (Include non-  based $
+                                                                                  need-based (Exclude non-
+                                                                                   aid used to need-based
+                                                                                  meet need.)  aid used to
+                                                                                               meet need.)
+H1    Scholarships/Grants
+H1    Federal                                                                         7,687,897
+H1    State (i.e., all states, not only the state in which your institution is
+      located)                                                                        1,854,415          181,537
+H1    Institutional: Endowed scholarships, annual gifts and tuition funded
+      grants, awarded by the college, excluding athletic aid and tuition
+      waivers (which are reported below).                                                              4,340,250
+H1    Scholarships/grants from external sources (e.g., Kiwanis, National
+      Merit) not awarded by the college                                                                  811,164
+H1    Total Scholarships/Grants                                                       9,542,312        5,332,951
+
+
+H1A   Distribution of Institutional Aid Awarded to Enrolled Undergraduates
+      (a) Provide percentage of Total Undergraduate Institutional Scholarships/Grants Dollars awarded to
+      degree-seeking undegraduates by Race / Ethnicity categories shown below. These categories are
+      based on the CDS B2 chart included in this survery.
+
+(a)   Non Resident Alien                                                                                   1.32%
+(b)   Hispanic / Latino (all races)                                                                        6.66%
+(c)   Black or African American, non-Hispanic                                                              2.01%
+
+
+                                           MSSU Common Data Set
+                                               Page 29 of 42
+
+                            COMMON DATA SET 2021-2022
+                                   PARTS A - J
+(d)   White, non-Hispanic                                                                            51.34%
+(e)   American Indian or Alaska Native, non-Hispanic                                                   0.87%
+(f)   Asian, non-Hispanic                                                                              2.43%
+(g)   Native Hawaiian or Other Pacific Islander, non-Hispanic                                          0.05%
+(h)   Two or More Races, non-Hispanic                                                                  0.67%
+(i)   Race and/or ethnicity unknown                                                                  34.63%
+(j)   Total (lines (a) thru (i) should sum to 100%                                                     100%
+      (b) Total Undergraduate Institutional Scholarships / Grants Dollars
+(a)   $0 to $30,000                                                                                  96.81%
+(b)   $30.001 to $48,000                                                                               1.32%
+(c)   $48,001 to $75,000                                                                               0.94%
+(d)   $75,001 to $110,000                                                                              0.56%
+(e)   $110,001 and over                                                                                0.35%
+(f)   Missing / Unknown                                                                                0.00%
+(g)   Total (lines (a) thru (f) should sum to 100%)                                                    100%
+      (c) Provide Percentage of Total Undergraduate Institutional Scholarships / Grants Dolars awarded that
+      are Endowed Scholarships.
+      Percentage of Total Undergraduate Institutioanl Scholarships/Grants that are Endowed           19.15%
+H1    Self-Help
+H1    Student loans from all sources (excluding parent loans)                      4,587,870       6,101,544
+H1    Federal Work-Study                                                             227,720
+H1    State and other (e.g., institutional) work-study/employment (Note:
+      Excludes Federal Work-Study captured above.)                                                   654,273
+H1    Total Self-Help                                                              4,815,590
+H1    Other
+H1    Parent Loans                                                                                   310,764
+H1    Tuition Waivers
+      Reporting is optional. Report tuition waivers in this row if you choose to
+      report them. Do not report tuition waivers elsewhere.
+                                                                                                     724,388
+H1    Athletic Awards                                                                              2,126,862
+
+
+
+
+                                        MSSU Common Data Set
+                                            Page 30 of 42
+
+                          COMMON DATA SET 2021-2022
+                                 PARTS A - J
+     Number of Enrolled Students Awarded Aid: List the number of degree-seeking full-time and less-than-
+     full-time undergraduates who applied for and were awarded financial aid from any source. Aid that is
+     non-need-based but that was used to meet need should be counted as need-based aid. Numbers
+H2
+     should reflect the cohort awarded the dollars reported in H1. Note: In the chart below, students may be
+     counted in more than one row, and full-time freshmen should also be counted as full-time
+     undergraduates.
+                                                             First-time       Full-time      Less Than
+H2                                                            Full-time    Undergraduate      Full-time
+                                                             Freshmen       (Incl. Fresh.) Undergraduate
+         Number of degree-seeking undergraduate
+H2    a) students (CDS Item B1 if reporting on Fall 2021        531             2735              858
+         cohort)
+         Number of students in line a who applied for
+H2    b) need-based financial aid                               525             2632              735
+
+         Number of students in line b who were
+H2    c) determined to have financial need                      369             2027              508
+
+           Number of students in line c who were awarded
+H2    d)                                                        357             1945              401
+           any financial aid
+           Number of students in line d who were awarded
+H2    e)                                                        267             1504              284
+           any need-based scholarship or grant aid
+           Number of students in line d who were awarded
+H2    f)   any need-based self-help aid                         161             1043              241
+
+         Number of students in line d who were awarded
+H2    g) any non-need-based scholarship or grant aid            240             1045               54
+
+         Number of students in line d whose need was
+H2    h) fully met (exclude PLUS loans, unsubsidized             69              338               50
+         loans, and private alternative loans)
+           On average, the percentage of need that was
+           met of students who were awarded any need-
+           based aid. Exclude any aid that was awarded in
+H2    i)   excess of need as well as any resources that        37.1%            41.3%            31.6%
+           were awarded to replace EFC (PLUS loans,
+           unsubsidized loans, and private alternative
+           loans)
+           The average financial aid package of those in
+           line d. Exclude any resources that were
+H2    j)   awarded to replace EFC (PLUS loans,                 $9,778          $10,358           $6,756
+           unsubsidized loans, and private alternative
+           loans)
+         Average need-based scholarship or grant
+H2    k) award of those in line e                              $5,456          $5,766            $3,023
+
+           Average need-based self-help award (excluding
+H2    l)   PLUS loans, unsubsidized loans, and private         $2,932          $3,838            $3,301
+           alternative loans) of those in line f
+        Average need-based loan (excluding PLUS
+        loans, unsubsidized loans, and private
+H2   m) alternative loans) of those in line f who were         $2,809          $3,626            $3,277
+        awarded a needbased loan
+
+
+
+
+                                      MSSU Common Data Set
+                                          Page 31 of 42
+
+                          COMMON DATA SET 2021-2022
+                                 PARTS A - J
+      Number of Enrolled Students Awarded Non-need-based Scholarships and Grants: List the number
+      of degreeseeking full-time and less-than-full-time undergraduates who had no financial need and who
+H2A   were awarded institutional non-need-based scholarship or grant aid. Numbers should reflect the cohort
+      awarded the dollars reported in H1. Note: In the chart below, students may be counted in more than one
+      row, and full-time freshmen should also be counted as full-time undergraduates.
+                                                             First-time       Full-time      Less Than
+H2A                                                           Full-time    Undergraduate      Full-time
+                                                             Freshmen       (Incl. Fresh.) Undergraduate
+
+          Number of students in line a who had no
+          financial need and who were awarded
+H2A    n) institutional non-need-based scholarship or           127              377              14
+          grant aid (exclude those who were awarded
+          athletic awards and tuition benefits)
+          Average dollar amount of institutional non-need-
+H2A    o) based scholarship and grant aid awarded to           $4,111          $4,111            $929
+          students in line n
+          Number of students in line a who were awarded
+H2A    p) an institutional non-need-based athletic               85              317              20
+          scholarship or grant
+
+          Average dollar amount of institutional non-need-
+H2A    q) based athletic scholarships and grants awarded       $5,469          $6,397           $4,943
+          to students in line p
+
+
+
+
+                                      MSSU Common Data Set
+                                          Page 32 of 42
+
+                          COMMON DATA SET 2021-2022
+                                 PARTS A - J
+
+H3   Incorporated into H1 above
+     Note: These are the graduates and loan types to include and exclude in order to fill out CDS H4 and
+     H5.
+     Include: * 2021 undergraduate class: all students who started at your institution as first- time students
+     and received a bachelor's degree between July 1, 2020 and June 30, 2021
+      * only loans made to students who borrowed while enrolled at your institution.
+      * co-signed loans.
+     Exclude: * students who transferred in.
+      * money borrowed at other institutions.
+      * parent loans
+      * students who did not graduate or who graduated with another degree or certificate (but no bachelor's
+     degree)
+
+     Provide the number of students in the undergraduate class who started at your
+H4   institution as first-time students and received a bachelor's degree between July 1,
+     2020 and June 30, 2021 . Exclude students who transferred into your institution                           435
+     Number and percent of students in class (defined in H4 above) borrowing from federal, non-federal, and
+     any loan sources, and the average (or mean) amount borrowed. NOTE: The “Average per-
+     undergraduate-borrower cumulative principal borrowed,” is designed to provide better information about
+     student borrowing from federal and nonfederal (institutional, state, commercial) sources. The numbers,
+H5
+     percentages, and averages for each row should be based only on the loan source specified for the
+     particular row. For example, the federal loans average (row b) should only be the cumulative average of
+     federal loans and the private loans average (row e) should only be the cumulative average of private
+     loans.
+
+                                                                                                    Average per-
+                                                                                Percent of the    undergraduate-
+                                                               Number in the
+                                                                                class (defined        borrower
+                                                               class (defined
+                                                                                  above) who         cumulative
+                                                                in H4 above)
+                                                                               borrowed from          principal
+                                                              who borrowed
+H5                    Source/Type of Loan
+                                                              from the types
+                                                                                 the types of      borrowed from
+                                                                               loans specified      the types of
+                                                                   of loans
+                                                                                   in the first   loans specified
+                                                              specified in the
+                                                                                     column          in the first
+                                                                first column
+                                                                                 (nearest 1%)     column (nearest
+                                                                                                         $1)
+
+         Any loan program: Federal Perkins, Federal
+         Stafford Subsidized and Unsubsidized,
+         institutional, state, private loans that your
+H5    a) institution is aware of, etc. Include both Federal        260              60%              $21,864
+         Direct Student Loans and Federal Family
+         Education Loans.
+         Federal loan programs: Federal Perkins,
+         Federal Stafford Subsidized and Unsubsidized.
+H5    b) Include both Federal Direct Student Loans and             258              59%              $20,910
+         Federal Family Education Loans.
+
+H5    c) Institutional loan programs.                               n/a              n/a                n/a
+H5    d) State loan programs.                                       n/a              n/a                n/a
+H5    e) Private student loans made by a bank or lender.            27               6%              $10,728
+
+
+
+
+                                        MSSU Common Data Set
+                                            Page 33 of 42
+
+                           COMMON DATA SET 2021-2022
+                                  PARTS A - J
+     Aid to Undergraduate Degree-seeking Nonresident Aliens
+H6   (Note: Report numbers and dollar amounts for the same
+     academic year checked in item H1.)
+     Indicate your institution’s policy regarding institutional
+H6   scholarship and grant aid for undergraduate degree-seeking
+     nonresident aliens:
+     Institutional need-based scholarship or
+H6
+     grant aid is available
+     Institutional non-need-based scholarship or
+H6                                                         x
+     grant aid is available
+     Institutional scholarship or grant aid is not
+H6
+     available
+
+
+     If institutional financial aid is available for
+     undergraduate degree-seeking nonresident
+     aliens, provide the number of
+H6                                                         31
+     undergraduate degree-seeking nonresident
+     aliens who were awarded need-based or
+     non-need-based aid:
+
+
+     Average dollar amount of institutional
+H6   financial aid awarded to undergraduate             $10,083
+     degree-seeking nonresident aliens:
+
+
+     Total dollar amount of institutional financial
+H6   aid awarded to undergraduate degree-              $312,567
+     seeking nonresident aliens:
+
+
+     Check off all financial aid forms nonresident alien first-year
+H7
+     financial aid applicants must submit:
+H7   Institution’s own financial aid form
+
+H7   CSS/Financial Aid PROFILE
+     International Student’s Financial Aid
+H7
+     Application
+     International Student’s Certification of
+H7
+     Finances
+H7   Other (specify):                                      x
+     I20
+
+
+
+
+                                        MSSU Common Data Set
+                                            Page 34 of 42
+
+                              COMMON DATA SET 2021-2022
+                                     PARTS A - J
+
+      Process for First-Year/Freshman Students
+
+H8    Check off all financial aid forms domestic first-year (freshman) financial aid applicants must submit:
+
+H8    FAFSA                                                                                             x
+H8    Institution's own financial aid form
+
+H8    CSS/Financial Aid PROFILE
+
+H8    State aid form
+
+H8    Noncustodial PROFILE
+
+H8    Business/Farm Supplement
+
+H8    Other (specify):
+
+
+H9    Indicate filing dates for first-year (freshman) students:
+
+H9    Priority date for filing required financial aid forms:
+
+H9    Deadline for filing required financial aid forms:
+
+H9    No deadline for filing required forms (applications processed on a rolling basis):                x
+
+
+H10   Indicate notification dates for first-year (freshman) students (answer a or b):
+
+H10    a) Students notified on or about (date):
+H10                                                                                     Yes            No
+H10    b) Students notified on a rolling basis:                                            x
+H10        If yes, starting date:                                                       3/15
+
+
+H11   Indicate reply dates:
+H11   Students must reply by (date):                                                                   5/1
+H11   or within _______ weeks of notification.
+
+
+
+
+                                         MSSU Common Data Set
+                                             Page 35 of 42
+
+                             COMMON DATA SET 2021-2022
+                                    PARTS A - J
+
+
+      Types of Aid Available
+      Please check off all types of aid available to undergraduates at your
+      institution:
+H12   Loans
+      FEDERAL DIRECT STUDENT LOAN PROGRAM
+H12
+      (DIRECT LOAN)
+H12   Direct Subsidized Stafford Loans                               x
+H12   Direct Unsubsidized Stafford Loans                             x
+H12   Direct PLUS Loans                                              x
+
+
+H12   Federal Perkins Loans                                          x
+H12   Federal Nursing Loans
+
+H12   State Loans
+
+H12   College/university loans from institutional funds
+
+H12   Other (specify):
+
+
+H13   Scholarships and Grants
+
+H13   NEED-BASED:
+
+H13   Federal Pell                                                   x
+H13   SEOG                                                           x
+H13   State scholarships/grants                                      x
+H13   Private scholarships                                           x
+      College/university scholarship or grant aid from
+H13                                                                  x
+      institutional funds
+H13   United Negro College Fund
+
+H13   Federal Nursing Scholarship
+
+H13   Other (specify):                                               x
+      TEACH Grant
+
+
+      Check off criteria used in awarding institutional aid. Check all that
+H14
+      apply.
+                                               Non-Need
+H14                                             Based
+                                                               Need-Based
+
+H14   Academics                                    x
+H14   Alumni affiliation                           x
+H14   Art                                          x
+H14   Athletics                                    x
+H14   Job skills                                   x
+H14   ROTC
+
+
+
+                                        MSSU Common Data Set
+                                            Page 36 of 42
+
+                              COMMON DATA SET 2021-2022
+                                     PARTS A - J
+H14   Leadership                                  x
+H14   Minority status                             x
+H14   Music/drama                                 x
+H14   Religious affiliation                       x
+H14   State/district residency                    x
+
+
+H15
+      If your institution has recently implemented any major financial aid
+      policy, program, or initiative to make your institution more
+      affordable to incoming students such as replacing loans with
+      grants, or waiving costs for families below a certain income level
+      please provide details below:
+
+
+
+
+                                       MSSU Common Data Set
+                                           Page 37 of 42
+
+                                            COMMON DATA SET 2021-2022
+                                                   PARTS A - J
+
+                                I. INSTRUCTIONAL FACULTY AND CLASS SIZE
+I1   Please report the number of instructional faculty members in each cetegory for
+     Fall 2021. Include faculty who are on your institution's payroll on the census date
+     your institution uses for IPEDS/AAUP.
+     The following definition of full-time instructional faculty is used by the American Association of University
+     Professors (AAUP) in its annual Faculty Compensation Survey (the part time definitions are not used by
+     AAUP). Instructional Faculty is defined as those members of the instructional-research staff whose major
+     regular assignment is instruction, including those with released time for research. Use the chart below to
+     determine inclusions and exclusions:
+                                                                                                                         Full-time Part-time
+     (a) instructional faculty in preclinical and clinical medicine, faculty who are not paid                            Exclude       Include only
+                                                                                                                                       if they
+     (e.g., those who donate their services or are in the military), or research-only faculty,
+                                                                                                                                       teach one
+     post-doctoral fellows, or pre-doctoral fellows                                                                                    or more
+                                                                                                                                       non-clinical
+                                                                                                                                       credit
+                                                                                                                                       courses
+     (b) administrative officers with titles such as dean of students, librarian, registrar,                             Exclude       Include only
+                                                                                                                                       if they
+     coach, and the like, even though they may devote part of their time to classroom
+                                                                                                                                       teach one
+     instruction and may have faculty status                                                                                           or more
+                                                                                                                                       non-clinical
+                                                                                                                                       credit
+                                                                                                                                       courses
+     (c) other administrators/staff who teach one or more non-clinical credit courses even                               Exclude       Include
+     though they do not have faculty status
+     (d) undergraduate or graduate students who assist in the instruction of courses, but                                Exclude       Exclude
+     have titles such as teaching assistant, teaching fellow, and the like
+     (e) faculty on sabbatical or leave with pay                                                                         Include       Exclude
+
+     (f) faculty on leave without pay                                                                                    Exclude       Exclude
+
+     (g) replacement faculty for faculty on sabbatical leave or leave with pay                                           Exclude       Include
+
+
+
+     Full-time instructional faculty: faculty employed on a full-time basis for instruction (including those with released time for research)
+
+     Part-time instructional faculty: Adjuncts and other instructors being paid solely for part-time classroom instruction. Also includes full-time
+     faculty teaching less than two semesters, three quarters, two trimesters, or two four-month sessions. Employees who are not
+     considered full-time instructional faculty but who teach one or more non-clinical credit courses may be counted as part-time faculty.
+
+     Minority faculty: includes faculty who designate themselves as Black, non-Hispanic; American Indian or Alaska Native; Asian, Native
+     Hawaiian or other Pacific Islander, or Hispanic.
+
+     Doctorate: includes such degrees as Doctor of Philosophy, Doctor of Education, Doctor of Juridical Science, and Doctor of Public
+     Health in any field such as arts, sciences, education, engineering, business, and public administration. Also includes terminal degrees
+     formerly designated as “first professional,” including dentistry (DDS or DMD), medicine (MD), optometry (OD), osteopathic medicine
+     (DO), pharmacy (DPharm or BPharm), podiatric medicine (DPM), veterinary medicine (DVM), chiropractic (DC or DCM), or law (JD).
+
+     Terminal degree: the highest degree in a field: example, M. Arch (architecture) and MFA (master of fine arts).
+
+
+
+
+                                                            MSSU Common Data Set
+                                                                Page 38 of 42
+
+                                     COMMON DATA SET 2021-2022
+                                            PARTS A - J
+
+I1                                                                       Full-time         Part-time            Total
+     a) Total number of instructional faculty                               169               89                258
+     b) Total number who are members of minority groups                      11                4                 15
+     c) Total number who are women                                           91               48                139
+     d) Total number who are men                                             78               41                119
+     e) Total number who are nonresident aliens (international)               7                1                 8
+     f)   Total number with doctorate, or other terminal degree
+     g) Total number whose highest degree is a master's but
+        not a terminal master's
+     h) Total number whose highest degree is a bachelor's
+     i)   Total number whose highest degree is unknown or
+          other (Note: Items f, g, h, and i must sum up to item a.)
+     j)   Total number in stand-alone graduate/professional
+          programs in which faculty teach virtually only graduate-
+          level students.
+
+
+
+I2   Student to Faculty Ratio
+     Report the Fall 2021 ratio of full-time equivalent students (full-time plus 1/3 part time) to full-time
+     equivalent instructional faculty (full time plus 1/3 part time). In the ratio calculations, exclude both
+     faculty and students in stand-alone graduate or professional programs such as medicine, law,
+     veterinary, dentistry, social work, business, or public health in which faculty teach virtually only
+     graduate-level students. Do not count undergraduate or graduate student teaching assistants as
+     faculty.
+     Fall 2021 Student to Faculty Ratio      15 to 1         (based on 3308 students and 214 faculty)
+
+
+
+
+                                                  MSSU Common Data Set
+                                                      Page 39 of 42
+
+                                    COMMON DATA SET 2021-2022
+                                           PARTS A - J
+I3   Undergraduate Class Size
+     In the table below, please use the following definitions to report information about the size of
+     classes and class sections offered in the Fall 2021 term.
+
+     Class Sections: A class section is an organized course offered for credit, identified by discipline
+     and number, meeting at a stated time or times in a classroom or similar setting, and not a
+     subsection such as a laboratory or discussion session. Undergraduate class sections are defined
+     as any sections in which at least one degree-seeking undergraduate student is enrolled for credit.
+     Exclude distance learning classes and noncredit classes and individual instruction such as
+     dissertation or thesis research, music instruction, or one-to-one readings. Exclude students in
+     independent study, co-operative programs, internships, foreign language taped tutor sessions,
+     practicums, and all students in one-on-one classes. Each class section should be counted only
+     once and should not be duplicated because of course catalog cross-listings.
+
+     Class Subsections: A class subsection includes any subsection of a course, such as laboratory,
+     recitation, and discussion subsections that are supplementary in nature and are scheduled to meet
+     separately from the lecture portion of the course. Undergraduate subsections are defined as any
+     subsections of courses in which degree-seeking undergraduate students enrolled for credit. As
+     above, exclude noncredit classes and individual instruction such as dissertation or thesis research,
+     music instruction, or one-to-one readings. Each class subsection should be counted only once and
+     should not be duplicated because of cross-listings.
+
+     Using the above definitions, please report for each of the following class-size intervals the number
+     of class sections and class subsections offered in Fall 2021. For example, a lecture class with 800
+     students who met at another time in 40 separate labs with 20 students should be counted once in
+     the “100+” column in the class section column and 40 times under the “20-29” column of the class
+     subsections table.
+
+
+I3                        Number of Class Sections with Undergraduates Enrolled
+
+
+                          Undergraduate Class Size (provide numbers)
+
+                    2-9     10-19     20-29     30-39    40-49     50-99     100+     Total
+Class Sections     148       229       161       62        10         5        1       616
+
+                    2-9     10-19     20-29     30-39    40-49     50-99     100+     Total
+Class Sub-
+Sections
+
+
+
+
+                                                MSSU Common Data Set
+                                                    Page 40 of 42
+
+                                       COMMON DATA SET 2021-2022
+                                              PARTS A - J
+
+                                       J. DEGREES CONFERRED
+J1   Degrees conferred between July 1, 2020 and June 30, 2021
+     For each of the following discipline areas, provide the percentage of diplomas/certificates, associate,
+     and bachelor’s degrees awarded. To determine the percentage, use majors, not headcount (e.g.,
+     students with one degree but a double major will be represented twice). Calculate the percentage
+     from your institution’s IPEDS Completions by using the sum of 1st and 2nd majors for each CIP code
+     as the numerator and the sum of the Grand Total by 1st Majors and the Grand Total by 2nd major as
+     the denominator. If you prefer, you can compute the percentages using 1st majors only.
+
+                                                                                           CIP 2010
+                                          Diploma/
+     Category                                             Associate       Bachelor's      Categories
+                                         Certificates
+                                                                                          to Include
+     Agriculture                                                                               1
+     Natural resources and
+                                                                                               3
+     conservation
+     Architecture                                                                              4
+     Area, ethnic, and gender studies                                                          5
+     Communication/journalism                                                2.6%              9
+     Communication technologies                                                               10
+     Computer and information
+                                                            19.0%            2.0%             11
+     sciences
+     Personal and culinary services                                                           12
+     Education                               6.2%                           10.3%             13
+     Engineering                                                                              14
+     Engineering technologies                7.8%            9.9%            1.3%             15
+     Foreign languages, literatures,
+                                             3.9%                            0.9%             16
+     and linguistics
+     Family and consumer sciences                                                             19
+     Law/legal studies                                                                        22
+     English                                 0.3%                            1.4%             23
+     Liberal arts/general studies                                            9.6%             24
+     Library science                                                                          25
+     Biological/life sciences                                                8.7%             26
+     Mathematics and statistics              2.9%                            0.4%             27
+     Military science and military
+                                                                                          28 and 29
+     technologies
+     Interdisciplinary studies               4.2%                                             30
+     Parks and recreation                    3.9%                            3.0%             31
+     Philosophy and religious studies                                                         38
+     Theology and religious vocations                                                         39
+     Physical sciences                                                       0.2%             40
+     Science technologies                    0.7%                                             41
+     Psychology                              5.9%                            4.5%             42
+
+
+                                                MSSU Common Data Set
+                                                    Page 41 of 42
+
+                                 COMMON DATA SET 2021-2022
+                                        PARTS A - J
+Homeland Security, law
+enforcement, firefighting, and       45.8%      39.4%         7.7%    43
+protective services
+Public administration and social
+                                                              3.0%    44
+services
+Social sciences                      0.7%                     1.0%    45
+Construction trades                                                   46
+Mechanic and repair technologies                                      47
+Precision production                                                  48
+Transportation and materials
+                                                                      49
+moving
+Visual and performing arts           5.6%                     2.8%    50
+Health professions and related
+                                     10.1%      31.7%         16.8%   51
+programs
+Business/marketing                   1.0%                     23.3%   52
+History                              1.0%                     0.5%    54
+Other
+Total
+
+
+
+
+                                       MSSU Common Data Set
+                                           Page 42 of 42
+

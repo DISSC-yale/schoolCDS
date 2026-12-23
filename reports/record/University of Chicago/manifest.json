@@ -1,0 +1,32 @@
+{
+  "UChicago_CDS_2021-22.pdf": {
+    "url": "https://data.uchicago.edu/files/2022/10/UChicago_CDS_2021-22.pdf",
+    "retrieved": "Tue Dec 22 19:33:53 2026",
+    "md5": "36fd8faf498260f1a5fdbca392f43ded",
+    "removed": false
+  },
+  "UChicago_CDS_2022-23.pdf": {
+    "url": "https://data.uchicago.edu/files/2024/06/UChicago_CDS_2022-23.pdf",
+    "retrieved": "Tue Dec 22 19:33:54 2026",
+    "md5": "b0f56cd3f29d9dcd2ac20a5eb65f9834",
+    "removed": false
+  },
+  "UChicago_CDS_2023-24.pdf": {
+    "url": "https://data.uchicago.edu/files/2024/06/UChicago_CDS_2023-24.pdf",
+    "retrieved": "Tue Dec 22 19:33:55 2026",
+    "md5": "da6572f2440db0c64374dd7181baaba1",
+    "removed": false
+  },
+  "CDS_2024-2025_to_publish.pdf": {
+    "url": "https://data.uchicago.edu/files/2025/08/CDS_2024-2025_to_publish.pdf",
+    "retrieved": "Tue Dec 22 19:33:56 2026",
+    "md5": "ca8dd222fc939a1491d4fd24de6e16e3",
+    "removed": false
+  },
+  "CDS_2025-2026_to_publish-1.pdf": {
+    "url": "https://data.uchicago.edu/files/2026/08/CDS_2025-2026_to_publish-1.pdf",
+    "retrieved": "Tue Dec 22 19:33:57 2026",
+    "md5": "324850a4cab16d412866e5a7f2d8d0af",
+    "removed": false
+  }
+}

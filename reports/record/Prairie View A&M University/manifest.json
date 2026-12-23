@@ -1,0 +1,728 @@
+{
+  "A.General-Information.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/A.General-Information.pdf",
+    "retrieved": "Tue Dec 22 19:35:10 2026",
+    "md5": "7aee6ddeadd9399ee3683d4aa3c7f7cc",
+    "removed": false
+  },
+  "A.-General-Information-4.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/A.-General-Information-4.pdf",
+    "retrieved": "Tue Dec 22 19:35:10 2026",
+    "md5": "5cf3e33ea643a3bf0ef19dfb24fda1d4",
+    "removed": false
+  },
+  "A.-General-Information-3.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/A.-General-Information-3.pdf",
+    "retrieved": "Tue Dec 22 19:35:11 2026",
+    "md5": "245dc8d194441478f0ccc4b65cc00f82",
+    "removed": false
+  },
+  "A.-General-Information-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/A.-General-Information-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:11 2026",
+    "md5": "d2f787e598ba23c463f0921c694095d8",
+    "removed": false
+  },
+  "A.-General-Information-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/A.-General-Information-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:12 2026",
+    "md5": "183957e127b7d223ac28179375291ddb",
+    "removed": false
+  },
+  "B.Enroll-Deg.GradRates-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/B.Enroll-Deg.GradRates-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:13 2026",
+    "md5": "8eb0385605ba5bf9699c3dc8b145273c",
+    "removed": false
+  },
+  "B.-Enrollment-and-Persistance-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/B.-Enrollment-and-Persistance-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:13 2026",
+    "md5": "b0a9e17353e73af2f2c6caf1e9351b19",
+    "removed": false
+  },
+  "B.-Enrollment-and-Persistance.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/B.-Enrollment-and-Persistance.pdf",
+    "retrieved": "Tue Dec 22 19:35:14 2026",
+    "md5": "464ba5e8d630bf851f42958d728e2e85",
+    "removed": false
+  },
+  "B.-Enrollment-and-Persistence-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/B.-Enrollment-and-Persistence-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:15 2026",
+    "md5": "2033276703bc2ae3d4dbf51f5b2b7ced",
+    "removed": false
+  },
+  "B.-Enrollment-and-Persistence-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/B.-Enrollment-and-Persistence-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:15 2026",
+    "md5": "5f4fe68a70d3a310f43f06d7fcdde792",
+    "removed": false
+  },
+  "C.FTFYFreshman.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/C.FTFYFreshman.pdf",
+    "retrieved": "Tue Dec 22 19:35:16 2026",
+    "md5": "5ca589b2210bc95564bdb9e2c143ba06",
+    "removed": true
+  },
+  "C.-First-Time-First-Year-Admission-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/C.-First-Time-First-Year-Admission-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:17 2026",
+    "md5": "06f3cce874b018b759885b3eed559dd7",
+    "removed": true
+  },
+  "C.-First-Time-First-Year-Admission.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/C.-First-Time-First-Year-Admission.pdf",
+    "retrieved": "Tue Dec 22 19:35:17 2026",
+    "md5": "160c7841aea6436e0ea9e3a25c51121c",
+    "removed": false
+  },
+  "C.-First-Time-First-Year-Freshmen-Admission-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/C.-First-Time-First-Year-Freshmen-Admission-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:18 2026",
+    "md5": "8c44e6577e7a6f371a8445b1112b6aa7",
+    "removed": true
+  },
+  "C.-First-Time-First-Year-Freshmen-Admission-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/C.-First-Time-First-Year-Freshmen-Admission-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:19 2026",
+    "md5": "c76f5b2d9743528997a6932281db3012",
+    "removed": true
+  },
+  "D.TransferAdmission.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/D.TransferAdmission.pdf",
+    "retrieved": "Tue Dec 22 19:35:20 2026",
+    "md5": "6e220d103bce4f8c1725104b4c1fed89",
+    "removed": true
+  },
+  "D.-Transfer-Admission-4.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/D.-Transfer-Admission-4.pdf",
+    "retrieved": "Tue Dec 22 19:35:20 2026",
+    "md5": "4b4819f4d093888c98e4f63f7e233da2",
+    "removed": true
+  },
+  "D.-Transfer-Admission-3.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/D.-Transfer-Admission-3.pdf",
+    "retrieved": "Tue Dec 22 19:35:21 2026",
+    "md5": "173da2ba360bb0bacb151a01a027b7d8",
+    "removed": false
+  },
+  "D.-Transfer-Admission-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/D.-Transfer-Admission-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:22 2026",
+    "md5": "1325118b04e2f67391035d57a5c819a9",
+    "removed": true
+  },
+  "D.-Transfer-Admission-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/D.-Transfer-Admission-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:22 2026",
+    "md5": "35fabeb3d8271ab68f210c79d1d58b5f",
+    "removed": true
+  },
+  "E.AcademicOffersLibrary.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/E.AcademicOffersLibrary.pdf",
+    "retrieved": "Tue Dec 22 19:35:23 2026",
+    "md5": "4907d6d3335ef08cff79f9293bebd532",
+    "removed": true
+  },
+  "E.-Academic-Offerings-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/E.-Academic-Offerings-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:24 2026",
+    "md5": "411e458588dfea8db7420a822dcf80d3",
+    "removed": true
+  },
+  "E.-Academic-Offerings.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/E.-Academic-Offerings.pdf",
+    "retrieved": "Tue Dec 22 19:35:24 2026",
+    "md5": "9877003f14098a8549518e93779fb9d9",
+    "removed": false
+  },
+  "E.-Academic-Offerings-and-Policies-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/E.-Academic-Offerings-and-Policies-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:25 2026",
+    "md5": "1e03a686d80b9649750e3849a3a91e56",
+    "removed": true
+  },
+  "E.-Academic-Offerings-and-Policies-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/E.-Academic-Offerings-and-Policies-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:26 2026",
+    "md5": "32aa442b4f1d505845622abd40858c9f",
+    "removed": true
+  },
+  "F.StudentLife.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/F.StudentLife.pdf",
+    "retrieved": "Tue Dec 22 19:35:26 2026",
+    "md5": "341c2ce0f8bac12cd1be5bdec59420c5",
+    "removed": true
+  },
+  "F.-Student-Life-4.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/F.-Student-Life-4.pdf",
+    "retrieved": "Tue Dec 22 19:35:27 2026",
+    "md5": "8ec9b1a7359c9c84ff21283c931885c8",
+    "removed": true
+  },
+  "F.-Student-Life-3.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/F.-Student-Life-3.pdf",
+    "retrieved": "Tue Dec 22 19:35:28 2026",
+    "md5": "0e6ee98f93bd640acff489bb19ebb945",
+    "removed": false
+  },
+  "F.-Student-Life-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/F.-Student-Life-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:28 2026",
+    "md5": "7518c80c5e96ba8da75d55d41b60129f",
+    "removed": true
+  },
+  "F.-Student-Life-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/F.-Student-Life-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:29 2026",
+    "md5": "41c2d6f646af3138435ee9baf451da69",
+    "removed": true
+  },
+  "G.AnnualExpenses-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/G.AnnualExpenses-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:30 2026",
+    "md5": "5b3c7055b42e21f1897ecdaa5dd611fc",
+    "removed": false
+  },
+  "G.-Annual-Expenses-5.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/G.-Annual-Expenses-5.pdf",
+    "retrieved": "Tue Dec 22 19:35:30 2026",
+    "md5": "9105b3f11e2fcdf13ff24f9b87177fae",
+    "removed": false
+  },
+  "G.-Annual-Expenses-3.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/G.-Annual-Expenses-3.pdf",
+    "retrieved": "Tue Dec 22 19:35:31 2026",
+    "md5": "5e603d25c0fa9a5937d5517d59ac1003",
+    "removed": false
+  },
+  "G.-Annual-Expenses-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/G.-Annual-Expenses-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:32 2026",
+    "md5": "c13046c69081cfa294391e2afd09dd5c",
+    "removed": false
+  },
+  "G.-Annual-Expenses-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/G.-Annual-Expenses-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:32 2026",
+    "md5": "920d53b1f87247082381dc0c913e71d8",
+    "removed": false
+  },
+  "H.FinancialAid-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/H.FinancialAid-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:33 2026",
+    "md5": "3ab7843959f777670859db26485be9df",
+    "removed": false
+  },
+  "H.-Financial-Aid-4.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/H.-Financial-Aid-4.pdf",
+    "retrieved": "Tue Dec 22 19:35:34 2026",
+    "md5": "0ce642dbb03522a58e17a9a10232c8c9",
+    "removed": false
+  },
+  "H.-Financial-Aid-3.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/H.-Financial-Aid-3.pdf",
+    "retrieved": "Tue Dec 22 19:35:34 2026",
+    "md5": "dd5778a696f9d14c450fdf11d5c40f80",
+    "removed": false
+  },
+  "H.-Financial-Aid-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/H.-Financial-Aid-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:35 2026",
+    "md5": "fed214579cd74e79dda87902700e7e31",
+    "removed": false
+  },
+  "H.-Financial-Aid-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/H.-Financial-Aid-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:36 2026",
+    "md5": "7aece1fb218c897a309cd76fc20f0561",
+    "removed": false
+  },
+  "I.Faculty-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/I.Faculty-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:36 2026",
+    "md5": "27df2f5d976ee3748107c14de103301f",
+    "removed": true
+  },
+  "I.-Instructional-Faculty-and-Class-Size-4.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/I.-Instructional-Faculty-and-Class-Size-4.pdf",
+    "retrieved": "Tue Dec 22 19:35:37 2026",
+    "md5": "3953facf3b3f9073b84eaff3df050e04",
+    "removed": true
+  },
+  "I.-Instructional-Faculty-and-Class-Size-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/I.-Instructional-Faculty-and-Class-Size-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:38 2026",
+    "md5": "4ee7d1ee2c1ffc5d8a86e3d57da513c6",
+    "removed": false
+  },
+  "I.-Insturctional-Faculty-and-Class-Size.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/I.-Insturctional-Faculty-and-Class-Size.pdf",
+    "retrieved": "Tue Dec 22 19:35:38 2026",
+    "md5": "5409b297627ca96f82811b42e4f51467",
+    "removed": true
+  },
+  "I.-Instructional-Faculty-and-Class-Size-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/I.-Instructional-Faculty-and-Class-Size-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:39 2026",
+    "md5": "2ae0d9898f6b29a052e12860d5b242f2",
+    "removed": true
+  },
+  "J.Degrees.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/J.Degrees.pdf",
+    "retrieved": "Tue Dec 22 19:35:40 2026",
+    "md5": "26999e27aa0603af775c9a230232e25b",
+    "removed": true
+  },
+  "J.-Degrees-Conferred-4.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/J.-Degrees-Conferred-4.pdf",
+    "retrieved": "Tue Dec 22 19:35:40 2026",
+    "md5": "11f320e657934c0e9c33ac79cc0b106c",
+    "removed": true
+  },
+  "J.-Degrees-Conferred-3.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/J.-Degrees-Conferred-3.pdf",
+    "retrieved": "Tue Dec 22 19:35:41 2026",
+    "md5": "9cbbf1a159dad037a33896a74709c968",
+    "removed": false
+  },
+  "J.-Degrees-Conferred-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/J.-Degrees-Conferred-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:42 2026",
+    "md5": "3f9fed355760b408b99135e3060389bd",
+    "removed": true
+  },
+  "J.-Degrees-Conferred-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/J.-Degrees-Conferred-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:42 2026",
+    "md5": "5cd334dc9e5d517a83f0472490f3b453",
+    "removed": true
+  },
+  "CDS-Definitions.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/CDS-Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:35:43 2026",
+    "md5": "9a65e33c72993a6ccbefb0e5ac40acec",
+    "removed": true
+  },
+  "Common-Data-Set-Definitions-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/Common-Data-Set-Definitions-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:44 2026",
+    "md5": "da20bc8c6e4c3cc56e8bb9e653f2a173",
+    "removed": true
+  },
+  "Common-Data-Set-Definitions.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/Common-Data-Set-Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:35:44 2026",
+    "md5": "e905da6b6290449602270d8fad6a108d",
+    "removed": false
+  },
+  "K.-Definitions-2.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/K.-Definitions-2.pdf",
+    "retrieved": "Tue Dec 22 19:35:45 2026",
+    "md5": "b27228b2736015a4a5d1608b1e5b91e8",
+    "removed": true
+  },
+  "K.-Definitions-1.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/K.-Definitions-1.pdf",
+    "retrieved": "Tue Dec 22 19:35:46 2026",
+    "md5": "3123cead8535985f1651599320d6079a",
+    "removed": true
+  },
+  "A.-General-Information.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/A.-General-Information.pdf",
+    "retrieved": "Tue Dec 22 19:35:47 2026",
+    "md5": "0fb4a39c2f464c052c16e9eb468bbd8a",
+    "removed": false
+  },
+  "A.-General-information.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/A.-General-information.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": false
+  },
+  "B.-Enrollment-and-Persistence.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/B.-Enrollment-and-Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:35:47 2026",
+    "md5": "8fde9c87b7bac622af09d7ff4d39873a",
+    "removed": false
+  },
+  "B.-Enrollment-and-Persisitence.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/B.-Enrollment-and-Persisitence.pdf",
+    "retrieved": "Tue Dec 22 19:35:48 2026",
+    "md5": "c5ccaaface8b46f06253efaeda5112cd",
+    "removed": false
+  },
+  "C.-First-Time-First-Year-Freshmen-Admission.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/C.-First-Time-First-Year-Freshmen-Admission.pdf",
+    "retrieved": "Tue Dec 22 19:35:49 2026",
+    "md5": "4bc89a237683c9b20b0b93efc4ff0c93",
+    "removed": true
+  },
+  "c-First-Time-First-Year-Freshmen-Admission.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/c-First-Time-First-Year-Freshmen-Admission.pdf",
+    "retrieved": "Tue Dec 22 19:35:49 2026",
+    "md5": "18f5c187004bc41a36297ee3ed7afd11",
+    "removed": true
+  },
+  "D.-Transfer-Admission1.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/D.-Transfer-Admission1.pdf",
+    "retrieved": "Tue Dec 22 19:35:50 2026",
+    "md5": "07f7a54c8955b86336ed8752c020d1da",
+    "removed": true
+  },
+  "D.-Transfer-Admission.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/D.-Transfer-Admission.pdf",
+    "retrieved": "Tue Dec 22 19:35:51 2026",
+    "md5": "85ab449537ffc843519e9f5efa92a9f8",
+    "removed": true
+  },
+  "E.-Academic-Offerings-and-Policies1.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/E.-Academic-Offerings-and-Policies1.pdf",
+    "retrieved": "Tue Dec 22 19:35:51 2026",
+    "md5": "f13af97a7dea8bbeb2c570db1f39b429",
+    "removed": true
+  },
+  "E.-Academic-Offerings-and-Policies.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/E.-Academic-Offerings-and-Policies.pdf",
+    "retrieved": "Tue Dec 22 19:35:52 2026",
+    "md5": "381676c7b14f0638819676b1cb3aa5c2",
+    "removed": true
+  },
+  "F.-Student-Life1.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/F.-Student-Life1.pdf",
+    "retrieved": "Tue Dec 22 19:35:53 2026",
+    "md5": "577c9ce38443dcc12e3117926de4a127",
+    "removed": true
+  },
+  "F.-Student-Life.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/F.-Student-Life.pdf",
+    "retrieved": "Tue Dec 22 19:35:53 2026",
+    "md5": "fafb381329074a341569b6901fd0e4f4",
+    "removed": true
+  },
+  "G.-Annual-Expenses.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/G.-Annual-Expenses.pdf",
+    "retrieved": "Tue Dec 22 19:35:54 2026",
+    "md5": "37ecda05cb5dd67c692279e6c2c37e16",
+    "removed": false
+  },
+  "g-annual-expenses.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/g-annual-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:35:54 2026",
+    "md5": "0f274809f2ff349c95df5ab651c09baf",
+    "removed": false
+  },
+  "H.-Financial-Aid1.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/H.-Financial-Aid1.pdf",
+    "retrieved": "Tue Dec 22 19:35:55 2026",
+    "md5": "8d420de3b0fb7b17524ecb58e0b453e6",
+    "removed": false
+  },
+  "H.-Financial-Aid.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/H.-Financial-Aid.pdf",
+    "retrieved": "Tue Dec 22 19:35:56 2026",
+    "md5": "33f9f6368797fc975fa8c84350d8577f",
+    "removed": false
+  },
+  "I.-Instructional-Faculty-and-Class-Size1.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/I.-Instructional-Faculty-and-Class-Size1.pdf",
+    "retrieved": "Tue Dec 22 19:35:57 2026",
+    "md5": "f8d0ce1e2701c76fd93a0a505e508be1",
+    "removed": true
+  },
+  "I.-Instructional-Faculty-and-Class-Size.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/I.-Instructional-Faculty-and-Class-Size.pdf",
+    "retrieved": "Tue Dec 22 19:35:57 2026",
+    "md5": "55246d9a7bb4d4eca2a9b3fb048a0ca5",
+    "removed": true
+  },
+  "J.-Degrees-Conferred1.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/J.-Degrees-Conferred1.pdf",
+    "retrieved": "Tue Dec 22 19:35:58 2026",
+    "md5": "066cacd8abc3b37581924eed2c77cbfc",
+    "removed": true
+  },
+  "J.-Degrees-Conferred.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/J.-Degrees-Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:35:59 2026",
+    "md5": "6024b54228998b38664ce058b9f424b1",
+    "removed": true
+  },
+  "K.-Definitions1.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/K.-Definitions1.pdf",
+    "retrieved": "Tue Dec 22 19:35:59 2026",
+    "md5": "1cc2af52c1f14f5d9feecae7f2d9bf2c",
+    "removed": true
+  },
+  "K.-Definitions.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/K.-Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:36:00 2026",
+    "md5": "9ebbd875985beb840cbfc99ae35922cb",
+    "removed": true
+  },
+  "1a_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1a_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:01 2026",
+    "md5": "23c82d3fe28f69e93cbfb3a33469ddc3",
+    "removed": false
+  },
+  "1b_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1b_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:01 2026",
+    "md5": "7910c1ae8a947a762e85a9769a29ff8a",
+    "removed": false
+  },
+  "1c_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1c_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:02 2026",
+    "md5": "8c1f4eccd455631874191faec023ee1d",
+    "removed": true
+  },
+  "1d_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1d_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:03 2026",
+    "md5": "f9d26e7065115bf6ad5699d284e2013c",
+    "removed": true
+  },
+  "1e_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1e_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:03 2026",
+    "md5": "153fd5226e985e3a44b2c9bd1c929e3f",
+    "removed": true
+  },
+  "1f_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1f_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:04 2026",
+    "md5": "4ac0ed01e3a9e949edac1de91e978f0e",
+    "removed": true
+  },
+  "1g_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1g_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:05 2026",
+    "md5": "d9cfaf8c593dc43b4d1536782200349f",
+    "removed": false
+  },
+  "1h_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1h_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:05 2026",
+    "md5": "d9992306adea1b2de79ebfd60d7d8e9f",
+    "removed": false
+  },
+  "1i_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1i_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:06 2026",
+    "md5": "a89bc97cf5582abb40bb82ada4afc229",
+    "removed": true
+  },
+  "1j_cds_2013-2014.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/1j_cds_2013-2014.pdf",
+    "retrieved": "Tue Dec 22 19:36:06 2026",
+    "md5": "9c1cd150f3905603e9d8bcc6adcdc7b0",
+    "removed": true
+  },
+  "cdsdef_2013-2014_.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/cdsdef_2013-2014_.pdf",
+    "retrieved": "Tue Dec 22 19:36:07 2026",
+    "md5": "c56bccc10ba62ca30ebe3dccb731a9bb",
+    "removed": true
+  },
+  "10.1A_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1A_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:08 2026",
+    "md5": "55dfb064f309a4ba22d096ebe4ff50ee",
+    "removed": false
+  },
+  "10.1B_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1B_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:09 2026",
+    "md5": "0fb892de8af3d38296d098cd4efb7150",
+    "removed": false
+  },
+  "10.1C_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1C_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:10 2026",
+    "md5": "7c07c6b77a5d09c98799d78e8f1d80b6",
+    "removed": true
+  },
+  "10.1D_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1D_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:10 2026",
+    "md5": "b1e163131b69eb8801c34690a110495b",
+    "removed": true
+  },
+  "10.1E_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1E_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:11 2026",
+    "md5": "521e575f26ce18929c6a4c0358b886fe",
+    "removed": true
+  },
+  "10.1F_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1F_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:12 2026",
+    "md5": "0d1b407607d3afc573e873857ab977d0",
+    "removed": true
+  },
+  "10.1G_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1G_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:13 2026",
+    "md5": "fb0ffd4b76bfac3efa653fa18b80f8de",
+    "removed": false
+  },
+  "10.1H_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1H_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:14 2026",
+    "md5": "7b3bef82e5ee99927f8ebd5515769b2c",
+    "removed": false
+  },
+  "10.1I_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1I_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:14 2026",
+    "md5": "6da189ee1f11984652096556546c74e8",
+    "removed": true
+  },
+  "10.1J_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1J_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:15 2026",
+    "md5": "b6a2413be4fcb67071fce6e22d5c7f4c",
+    "removed": true
+  },
+  "10.1K_Definitions_CDS_2012-13_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.1K_Definitions_CDS_2012-13_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:16 2026",
+    "md5": "50664e22719080d8c986080e492b63f4",
+    "removed": true
+  },
+  "10.2A_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2A_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:17 2026",
+    "md5": "1737a648c3b5797e974721537ef70d2e",
+    "removed": false
+  },
+  "10.3A_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3A_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:18 2026",
+    "md5": "d1d2ca51dd13e1c54936fa03ce224284",
+    "removed": false
+  },
+  "10.2B_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2B_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:19 2026",
+    "md5": "f4c60b1a9a7287da1ce3de521316f5cb",
+    "removed": false
+  },
+  "10.3B_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3B_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:20 2026",
+    "md5": "0e621107f1fe3aef175bd3aba108b652",
+    "removed": false
+  },
+  "10.2C_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2C_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:20 2026",
+    "md5": "6e3d7d1ac4de8ef98acb51768734417c",
+    "removed": true
+  },
+  "10.3C_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3C_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:21 2026",
+    "md5": "996c1bd39e3d93394704d72976181f2d",
+    "removed": true
+  },
+  "10.2D_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2D_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:22 2026",
+    "md5": "be8f3ff13ed3b685ea24a9b48b53b397",
+    "removed": true
+  },
+  "10.3D_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3D_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:23 2026",
+    "md5": "ae6e204505a9a80bebd826aa8b36675b",
+    "removed": true
+  },
+  "10.2E_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2E_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:24 2026",
+    "md5": "f3343e9fe8902058fc6ea6250d474488",
+    "removed": true
+  },
+  "10.3E_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3E_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:25 2026",
+    "md5": "a6ade09c110932ee63e4c75d174e6b15",
+    "removed": true
+  },
+  "10.2F_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2F_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:25 2026",
+    "md5": "ed0218413e73722ea0963a3968232352",
+    "removed": true
+  },
+  "10.3F_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3F_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:26 2026",
+    "md5": "99e125cad363f8acad3be0137a08e1d3",
+    "removed": true
+  },
+  "10.2G_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2G_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:27 2026",
+    "md5": "bdb5f8836c5ac83eb94a4247b446de09",
+    "removed": false
+  },
+  "10.3G_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3G_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:27 2026",
+    "md5": "d47059cdad3efede87082c2944194923",
+    "removed": false
+  },
+  "10.2H_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2H_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:28 2026",
+    "md5": "32dc2250216bd003123889e75875b3df",
+    "removed": false
+  },
+  "10.3H_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3H_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:29 2026",
+    "md5": "7ca7abc92165a44b22e95cd5c0f87d64",
+    "removed": false
+  },
+  "10.2I_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2I_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:29 2026",
+    "md5": "41f9665d747847e73f0faebb7c52ec71",
+    "removed": true
+  },
+  "10.3I_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3I_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:30 2026",
+    "md5": "af0b4f224d4931385b6a5da751a5daa6",
+    "removed": true
+  },
+  "10.2J_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2J_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:31 2026",
+    "md5": "e8628f63cd156d3ac1ff082e5f841574",
+    "removed": true
+  },
+  "Degrees-Conferred-2010-2011.pdf": {
+    "url": "http://www.pvamu.edu/ir/wp-content/uploads/sites/98/Degrees-Conferred-2010-2011.pdf",
+    "retrieved": "Tue Dec 22 19:36:32 2026",
+    "md5": "6d3e3e62eb4f9d193c50149bfddf6c9e",
+    "removed": true
+  },
+  "10.2K_Definitions_CDS_2011-12_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.2K_Definitions_CDS_2011-12_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:33 2026",
+    "md5": "da76aa71ee8e8a9e34449cd106577d7a",
+    "removed": true
+  },
+  "10.3K_Definitions_CDS_2010-11_Final.pdf": {
+    "url": "https://www.pvamu.edu/ir/wp-content/uploads/sites/98/10.3K_Definitions_CDS_2010-11_Final.pdf",
+    "retrieved": "Tue Dec 22 19:36:33 2026",
+    "md5": "63d3fc7c5ea537e40c8c7510dd6fd7a2",
+    "removed": true
+  }
+}

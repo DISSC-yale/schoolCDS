@@ -1,0 +1,62 @@
+{
+  "CDS_2024-2025.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2024-2025.xlsx",
+    "retrieved": "Tue Dec 22 19:36:13 2026",
+    "md5": "1de8a1ac1f5a8c5b670d8d8991255684",
+    "removed": false
+  },
+  "CDS_2023-2024.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2023-2024.xlsx",
+    "retrieved": "Tue Dec 22 19:36:17 2026",
+    "md5": "d281e678eaaceb9ca69e361fc8405d36",
+    "removed": false
+  },
+  "CDS_2022-2023.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2022-2023.xlsx",
+    "retrieved": "Tue Dec 22 19:36:24 2026",
+    "md5": "3d1b2518e8a1d7f099167049f4af6333",
+    "removed": false
+  },
+  "CDS_2021-2022.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2021-2022.xlsx",
+    "retrieved": "Tue Dec 22 19:36:29 2026",
+    "md5": "ba5093989fd6bf3504d2035e5a48de67",
+    "removed": false
+  },
+  "CDS_2020-2021.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2020-2021.xlsx",
+    "retrieved": "Tue Dec 22 19:36:32 2026",
+    "md5": "4063c8eefebdb00c526ae262c05969c1",
+    "removed": false
+  },
+  "CDS_2019-2020.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2019-2020.xlsx",
+    "retrieved": "Tue Dec 22 19:36:43 2026",
+    "md5": "879f1e41d028421635e3c92561ed21d0",
+    "removed": false
+  },
+  "CDS_2018-2019.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2018-2019.xlsx",
+    "retrieved": "Tue Dec 22 19:36:47 2026",
+    "md5": "702146fab04bd113dd9c443de801fa75",
+    "removed": false
+  },
+  "CDS_2017-2018.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2017-2018.xlsx",
+    "retrieved": "Tue Dec 22 19:36:51 2026",
+    "md5": "44c5970269d8eb9f5e0dff43b48a87b5",
+    "removed": false
+  },
+  "CDS_2016-2017.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2016-2017.xlsx",
+    "retrieved": "Tue Dec 22 19:36:55 2026",
+    "md5": "2a235db72ba2f5700137c6b66a3ad3fd",
+    "removed": false
+  },
+  "CDS_2015-2016.xlsx": {
+    "url": "https://www.utsa.edu/ir/docs/resources/commonDataSet/CDS_2015-2016.xlsx",
+    "retrieved": "Tue Dec 22 19:36:59 2026",
+    "md5": "0fec5fca29511ce41fc2c3f95cdfb2f6",
+    "removed": false
+  }
+}

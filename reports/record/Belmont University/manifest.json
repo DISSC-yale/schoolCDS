@@ -58,5 +58,17 @@
     "url": "https://www.belmont.edu/irsa/facts-figures/../_files/data-sets/cds-2012-2013.pdf",
     "retrieved": "Mon Oct 14 17:50:08 2024",
     "md5": "686eb70bde5fcfa72da76446bfeaf380"
+  },
+  "cds-2024-2025.pdf": {
+    "url": "https://www.belmont.edu/irsa/_files/data-sets/cds-2024-2025.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "fcb061f0fc0445f8c6811d620818c0b4",
+    "removed": false
+  },
+  "cds-2025-2026.pdf": {
+    "url": "https://www.belmont.edu/irsa/_files/data-sets/cds-2025-2026.pdf",
+    "retrieved": "Tue Dec 22 18:45:27 2026",
+    "md5": "4bf0711257692c5076db3f39046ed454",
+    "removed": false
   }
 }

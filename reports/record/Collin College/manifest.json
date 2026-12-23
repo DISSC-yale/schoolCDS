@@ -1,0 +1,38 @@
+{
+  "cds-2023-2024-collin-college.pdf": {
+    "url": "https://www.collin.edu/about/statistics/pdf_common_data_set/cds-2023-2024-collin-college.pdf",
+    "retrieved": "Tue Dec 22 19:55:28 2026",
+    "md5": "f0007304c16931442fb8a5efd93b7be7",
+    "removed": false
+  },
+  "CDS_2022-2023_Collin-College.pdf": {
+    "url": "https://www.collin.edu/about/statistics/pdf_common_data_set/CDS_2022-2023_Collin-College.pdf",
+    "retrieved": "Tue Dec 22 19:55:29 2026",
+    "md5": "35c84fe0b0b987d13dc1c516553e6a97",
+    "removed": false
+  },
+  "2021-2022%20CDS%20Collin%20College.pdf": {
+    "url": "https://www.collin.edu/about/statistics/pdf_common_data_set/2021-2022%20CDS%20Collin%20College.pdf",
+    "retrieved": "Tue Dec 22 19:55:30 2026",
+    "md5": "e235d2463878794165356324c5ce9439",
+    "removed": false
+  },
+  "CDS_2020_2021.pdf": {
+    "url": "https://www.collin.edu/about/statistics/pdf_common_data_set/CDS_2020_2021.pdf",
+    "retrieved": "Tue Dec 22 19:55:31 2026",
+    "md5": "40fe687f9bd3e248bbc74695fb702fb4",
+    "removed": false
+  },
+  "CDS_2019-2020%20Collin.pdf": {
+    "url": "https://www.collin.edu/about/statistics/pdf_common_data_set/CDS_2019-2020%20Collin.pdf",
+    "retrieved": "Tue Dec 22 19:55:33 2026",
+    "md5": "3a0779ef917ba88636db84f8660b9477",
+    "removed": false
+  },
+  "CDS_Definitions.pdf": {
+    "url": "https://www.collin.edu/about/statistics/pdf_common_data_set/CDS_Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:55:34 2026",
+    "md5": "5fa9579c01304cdce5189cb0fef432c5",
+    "removed": true
+  }
+}

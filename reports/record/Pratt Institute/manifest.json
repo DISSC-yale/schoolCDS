@@ -1,0 +1,86 @@
+{
+  "2025-2026-CDS.xlsx": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2026/02/2025-2026-CDS.xlsx",
+    "retrieved": "Tue Dec 22 19:30:43 2026",
+    "md5": "218fa749f6f2fdf72a5ccc294af5091c",
+    "removed": false
+  },
+  "2024-2025-CDS-Final_for_Publication.xlsx": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2025/03/2024-2025-CDS-Final_for_Publication.xlsx",
+    "retrieved": "Tue Dec 22 19:30:47 2026",
+    "md5": "47e0b3f1a63d0d79f6a8a0558c680adc",
+    "removed": true
+  },
+  "Pratt-Institute-Commom-Data-Set-2023-2024.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2024/04/Pratt-Institute-Commom-Data-Set-2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:30:52 2026",
+    "md5": "59e8fe70781dfa41d4489452242f9147",
+    "removed": false
+  },
+  "CDS_2022-2023_Pratt.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2023/05/CDS_2022-2023_Pratt.pdf",
+    "retrieved": "Tue Dec 22 19:30:53 2026",
+    "md5": "4268c3206cdd3a0c81b1a2d8ab447f84",
+    "removed": false
+  },
+  "CDS_2021-2022_Pratt.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2022/09/CDS_2021-2022_Pratt.pdf",
+    "retrieved": "Tue Dec 22 19:30:54 2026",
+    "md5": "c8cf27e8b744ed2c5948c36afad1d83a",
+    "removed": false
+  },
+  "CDS_2020_2021_Pratt.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2022/09/CDS_2020_2021_Pratt.pdf",
+    "retrieved": "Tue Dec 22 19:30:56 2026",
+    "md5": "bb2121f752d1580ce545ed2d84cfcd03",
+    "removed": false
+  },
+  "CDS-2019-2020-Pratt.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2022/07/CDS-2019-2020-Pratt.pdf",
+    "retrieved": "Tue Dec 22 19:30:57 2026",
+    "md5": "9ceccf67115cc81fb02ed2e6f1a2644c",
+    "removed": false
+  },
+  "CDS-2018-2019-Pratt.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2022/07/CDS-2018-2019-Pratt.pdf",
+    "retrieved": "Tue Dec 22 19:30:58 2026",
+    "md5": "6bd759a3c7616856903941eebc79a8c4",
+    "removed": false
+  },
+  "CDS-2017-2018-Pratt.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2022/07/CDS-2017-2018-Pratt.pdf",
+    "retrieved": "Tue Dec 22 19:30:59 2026",
+    "md5": "0a3d5e258fa33013d0546094b0310e74",
+    "removed": false
+  },
+  "Pratt-Institute-Institutional-Profile-2022-2023.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2024/04/Pratt-Institute-Institutional-Profile-2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:31:00 2026",
+    "md5": "ea51acfccf0db06e4ca223df101b7bff",
+    "removed": true
+  },
+  "InstitutionProfile.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2022/07/InstitutionProfile.pdf",
+    "retrieved": "Tue Dec 22 19:31:01 2026",
+    "md5": "1e616228964f7183085242d885f334da",
+    "removed": true
+  },
+  "Institution-Profile-2020-21.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2022/09/Institution-Profile-2020-21.pdf",
+    "retrieved": "Tue Dec 22 19:31:02 2026",
+    "md5": "11b31ad5f428961cf495ae973172314d",
+    "removed": true
+  },
+  "Institution-Profile-2021-2022.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2023/05/Institution-Profile-2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:31:03 2026",
+    "md5": "ab18141e970f116531fbddc50ba451a3",
+    "removed": true
+  },
+  "Institution-Data-Profile-Pratt-Institute-Main-2023-2024.pdf": {
+    "url": "https://www.pratt.edu/wp-content/uploads/2024/11/Institution-Data-Profile-Pratt-Institute-Main-2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:31:04 2026",
+    "md5": "815fb34f6c9f99def89f5081107b0996",
+    "removed": true
+  }
+}

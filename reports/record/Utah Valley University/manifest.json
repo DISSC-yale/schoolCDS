@@ -1,0 +1,32 @@
+{
+  "cds2025-26.pdf": {
+    "url": "https://www.uvu.edu/data/docs/common-data-sets/cds2025-26.pdf",
+    "retrieved": "Tue Dec 22 19:37:03 2026",
+    "md5": "a349442d946fa83a21719e8a4b36545c",
+    "removed": false
+  },
+  "cds2024-25.pdf": {
+    "url": "https://www.uvu.edu/data/docs/common-data-sets/cds2024-25.pdf",
+    "retrieved": "Tue Dec 22 19:37:05 2026",
+    "md5": "699647414a59e40095eaed66dbb3a9f1",
+    "removed": false
+  },
+  "cds2023-24.pdf": {
+    "url": "https://www.uvu.edu/data/docs/common-data-sets/cds2023-24.pdf",
+    "retrieved": "Tue Dec 22 19:37:07 2026",
+    "md5": "43b49aa9b4a9eeadf901404830672af7",
+    "removed": false
+  },
+  "cds2022-23.pdf": {
+    "url": "https://www.uvu.edu/data/docs/common-data-sets/cds2022-23.pdf",
+    "retrieved": "Tue Dec 22 19:37:08 2026",
+    "md5": "3b712188d7440d48e8324315120515e7",
+    "removed": false
+  },
+  "cds2021-22.pdf": {
+    "url": "https://www.uvu.edu/data/docs/common-data-sets/cds2021-22.pdf",
+    "retrieved": "Tue Dec 22 19:37:09 2026",
+    "md5": "2b44a41c66e03de263fa893b15b3cb28",
+    "removed": false
+  }
+}

@@ -1,0 +1,229 @@
+                                                      Common Data Set 2019-2020
+
+
+
+
+                                     B. ENROLLMENT AND PERSISTENCE
+
+B1   Institutional Enrollment - Men and Women Provide numbers of students for each of the following categories as of the
+     institution's official fall reporting date or as of October 15, 2019. Note: Report students formerly designated as “first
+     professional” in the graduate cells.
+
+
+B1                                                                 FULL-TIME                                    PART-TIME
+B1                                                          Men                 Women                    Men                  Women
+B1   Undergraduates
+B1   Degree-seeking, first-time freshmen                             483               1,204                       11                    29
+B1   Other first-year, degree-seeking                               248                  488                       21                    33
+B1   All other degree-seeking                                     1,828                3,250                      218                   296
+B1   Total degree-seeking                                         2,559                4,942                      250                   358
+B1   All other undergraduates enrolled in credit
+     courses
+B1   Total undergraduates                                         2,559                4,942                      250                   358
+B1   Graduate
+B1   Degree-seeking, first-time                                       47                  66                        20                    59
+B1   All other degree-seeking                                        112                 161                       123                   243
+B1
+     All other graduates enrolled in credit courses
+B1   Total graduate                                                  159                 227                       143                   302
+B1   Total all undergraduates                                                                                                         8,109
+B1   Total all graduate                                                                                                                 831
+B1   GRAND TOTAL ALL STUDENTS                                                                                                         8,940
+
+
+
+B2
+     Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the following categories as
+     of the institution's official fall reporting date or as of October 15, 2019. Include international students only in the category
+     "Nonresident aliens." Complete the "Total Undergraduates" column only if you cannot provide data for the first two
+     columns. Report as your institution reports to IPEDS: persons who are Hispanic should be reported only on the Hispanic
+     line, not under any race, and persons who are non-Hispanic multi-racial should be reported only under "Two or more
+     races."
+
+
+B2
+                                                                                                                                Total
+                                                                            Degree-Seeking          Degree-Seeking
+                                                                                                                         Undergraduates (both
+                                                                              First-Time        Undergraduates (include
+                                                                                                                           degree- and non-
+                                                                              First Year          first-time first-year)
+                                                                                                                           degree-seeking)
+
+B2   Nonresident aliens                                                                     3                      92                    92
+B2   Hispanic/Latino                                                                     139                      726                   726
+B2   Black or African American, non-Hispanic                                           1,511                    6,842                 6,842
+B2   White, non-Hispanic                                                                  19                      111                   111
+B2   American Indian or Alaska Native, non-Hispanic                                        9                       20                    20
+B2   Asian, non-Hispanic                                                                   8                      133                   133
+B2
+     Native Hawaiian or other Pacific Islander, non-Hispanic
+                                                                                                                    5                     5
+B2   Two or more races, non-Hispanic                                                      33                      143                   143
+B2   Race and/or ethnicity unknown                                                         5                       37                    37
+B2   TOTAL                                                                             1,727                    8,109                 8,109
+
+
+
+
+                                                      CDS-B Enroll, deg., grad rates                                                       Page 1
+
+                                                                             Common Data Set 2019-2020
+
+
+
+
+           Persistence
+B3         Number of degrees awarded from July 1, 2018 to June 30, 2019
+B3         Certificate/diploma
+B3         Associate degrees
+B3         Bachelor's degrees                                    1146
+B3         Postbachelor's certificates
+B3         Master's degrees                                        374
+B3         Post-Master's certificates
+B3         Doctoral degrees – research/scholarship                  21
+B3         Doctoral degrees – professional practice
+B3         Doctoral degrees – other
+
+
+
+
+           Graduation Rates
+
+           The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection System’s Graduation
+
+           For Bachelor's or Equivalent Institutions
+
+           In the following section for bachelor’s or equivalent programs, please disaggregate the Fall 2012 and Fall 2013 cohorts (formerly
+           CDS B4-B11) into four groups:
+           • Students who received a Federal Pell Grant*
+
+           Fall 2013 Cohort
+
+                                                                              Recipients of a      Recipients of a    Students who did      Total (sum of 3
+                                                                             Federal Pell Grant     Subsidized       not receive either a   columns to the
+Formerly   A- Initital 2013 cohort of first-time, full-time bachelor's
+B4         (or equivalent) degree seeking undergraduate-students
+                                                                                   1043                  161                 232                 1436
+           B- Of the initial 2013 cohort, how many did not persist and did
+Formerly
+           not graduate for the following reasons: deceased, permanently
+B5         disabled, armed forces, foreign aid service of the federal                0                    0                   0                   0
+           government, or official church missions; total allowable
+           exclusions
+Formerly   C- Final 2013 cohort, after adjusting for allowable
+           exclusions
+                                                                                   1043                  161                 232                 1436
+B6
+Formerly   D - Of the initial 2013 cohort, how many completed the
+B7         program in four years or less (by Aug. 31, 2015)
+                                                                                    77                   27                  61                  165
+
+Formerly
+B8         E - Of the initial 2013 cohort, how many completed the
+           program in more than four years but in five years or less
+                                                                                    183                  28                  45                  256
+           (after Aug. 31, 2016 and by Aug. 31, 2017)
+Formerly
+B9         F - Of the initial 2013 cohort, how many completed the
+           program in more than five years but in six years or less
+                                                                                    65                   12                  18                   95
+           (after Aug. 31, 2017 and by Aug. 31, 2018)
+Formerly   G - Total graduating within six years (sum of lines D, E,
+           and F)
+                                                                                    325                  67                  124                 516
+B10
+Formerly   H - Six-year graduation rate for 2013 cohort (G divided
+           by C)
+                                                                                  31.16%               41.61%              53.45%              35.93%
+B11
+
+
+
+
+                                                                             CDS-B Enroll, deg., grad rates                                               Page 2
+
+                                                                              Common Data Set 2019-2020
+
+
+
+
+           Fall 2012 Cohort
+
+                                                                                                   Recipients of a   Students who did
+                                                                                                     Subsidized     not receive either a   Total (sum of 3
+                                                                               Recipients of a
+                                                                                                 Stafford Loan who    Pell Grant or a      columes to the
+                                                                              Federal Pell Grant
+                                                                                                  did not receive a subsidized Stafford          left)
+                                                                                                     Pell Grant            Loan
+
+Formerly
+            A- Initital 2012 cohort of first-time, full-time bachelor's
+B4         (or equivalent) degree seeking undergraduate-students
+                                                                                    1149                  191               245                 1585
+
+Formerly    B- Of the initial 2012 cohort, how many did not persist and did
+B5          not graduate for the following reasons: deceased, permanently
+               disabled, armed forces, foreign aid service of the federal             3                    0                 0                   3
+                government, or official church missions; total allowable
+                                       exclusions
+
+Formerly      C- Final 2012 cohort, after adjusting for allowable
+                                                                                    1146                  191               245                 1582
+B6                              exclusions
+Formerly
+            D - Of the initial 2012 cohort, how many completed the
+B7                                                                                   112                  25                 46                 183
+               program in four years or less (by Aug. 31, 2015)
+
+Formerly
+B8          E - Of the initial 2012 cohort, how many completed the
+           program in more than four years but in five years or less                 176                  37                 53                 266
+                  (after Aug. 31, 2015 and by Aug. 31, 2016)
+
+Formerly   F - Of the initial 2012 cohort, how many completed the
+B9         program in more than five years but in six years or less                  70                   16                 17                 103
+           (after Aug. 31, 2016 and by Aug. 31, 2017)
+Formerly   G - Total graduating within six years (sum of lines D, E,
+B10        and F)
+                                                                                     358                  78                116                 552
+
+Formerly   H - Six-year graduation rate for 2012 cohort (G divided
+B11        by C)
+                                                                                   31.24%               40.84%             47.35%             34.89%
+
+
+
+           For Two-Year Institutions
+           B13-B21 is for 2 year institutions
+
+
+           Retention Rates
+
+           Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate students who entered in Fall
+           2018 (or the preceding summer term). The initial cohort may be adjusted for students who departed for the following reasons:
+           death, permanent disability, service in the armed forces, foreign aid service of the federal government or official church missions.
+           No other adjustments to the initial cohort should be made.
+
+
+
+B22        For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate students who entered
+           your institution as freshmen in Fall 2018 (or the preceding summer term), what percentage was enrolled at your
+           institution as of the date your institution calculates its official enrollment in Fall 2019?
+
+
+                                                                                                                                                       66%
+
+
+
+
+                                                                              CDS-B Enroll, deg., grad rates                                             Page 3
+
+Common Data Set 2019-2020
+
+
+
+
+CDS-B Enroll, deg., grad rates   Page 4
+

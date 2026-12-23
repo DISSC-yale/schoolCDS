@@ -1,0 +1,20 @@
+{
+  "CDS_2024-2025_508.pdf": {
+    "url": "https://api.sites.provost.virginia.edu/assets/285/CDS_2024-2025_508.pdf",
+    "retrieved": "Tue Dec 22 19:36:36 2026",
+    "md5": "fda86f46eed1208bf97219e097dea5c5",
+    "removed": false
+  },
+  "cds-2023-2024_508.pdf": {
+    "url": "https://api.sites.provost.virginia.edu/assets/286/cds-2023-2024_508.pdf",
+    "retrieved": "Tue Dec 22 19:36:37 2026",
+    "md5": "9faa52a2aba991519bb7b3b9e730d22c",
+    "removed": false
+  },
+  "cds-2022-2023_508.pdf": {
+    "url": "https://api.sites.provost.virginia.edu/assets/287/cds-2022-2023_508.pdf",
+    "retrieved": "Tue Dec 22 19:36:39 2026",
+    "md5": "47bd6186660b76b5a632e716836314cf",
+    "removed": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "cds_2025-2026_tacoma.pdf": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2025-2026_tacoma.pdf",
+    "retrieved": "Tue Dec 22 19:36:42 2026",
+    "md5": "be3c4737b97f25cc869a6baf793d8e6b",
+    "removed": false
+  },
+  "cds_2024-2025_tacoma.pdf": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2024-2025_tacoma.pdf",
+    "retrieved": "Tue Dec 22 19:36:45 2026",
+    "md5": "a3a9ec62ffb76192cdec755ee377ae82",
+    "removed": false
+  },
+  "cds_tacoma_2023_2024.xlsx": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_tacoma_2023_2024.xlsx",
+    "retrieved": "Tue Dec 22 19:36:47 2026",
+    "md5": "bbd48992425a115384918908701f2f60",
+    "removed": false
+  },
+  "cds_2022-2023_tacoma.xlsx": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2022-2023_tacoma.xlsx",
+    "retrieved": "Tue Dec 22 19:36:54 2026",
+    "md5": "7548ded25f9610fd2d374491e0496175",
+    "removed": false
+  },
+  "cds_2021-2022_tacoma.xlsx": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2021-2022_tacoma.xlsx",
+    "retrieved": "Tue Dec 22 19:36:58 2026",
+    "md5": "94db1e36da150ad118c0317ca5997ba0",
+    "removed": false
+  },
+  "cds_2020-2021_tacoma.xlsx": {
+    "url": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2020-2021_tacoma.xlsx",
+    "retrieved": "Tue Dec 22 19:37:01 2026",
+    "md5": "d1518b9f0d4355e2a34273e5670fc0a0",
+    "removed": false
+  }
+}

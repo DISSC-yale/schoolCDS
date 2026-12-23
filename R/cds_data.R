@@ -19,6 +19,10 @@
 #' They are \code{NA} where a report is blank, or gives something other than a single number
 #' (such as a range). Totals are only included if they are in the report.
 #'
+#' Reports that were published as separate files for each section are combined, in which case
+#' \code{source} and \code{md5} are separated by spaces. Some schools published multiple versions of a
+#' year's report; each version is included if its values differ.
+#'
 #' Years refer to the report rather than to each value: Costs (G1 and G5) are generally for the
 #' following academic year, and financial aid (H1) may be for the previous academic year.
 #' @examples

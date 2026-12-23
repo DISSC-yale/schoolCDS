@@ -272,5 +272,17 @@
     "retrieved": "Tue Oct 29 16:37:38 2024",
     "md5": "962c3b8356562a69933e58272dca63b4",
     "removed": true
+  },
+  "CDS2425_UDelaware.pdf": {
+    "url": "https://ire.udel.edu/files/2025/07/CDS2425_UDelaware.pdf",
+    "retrieved": "Tue Dec 22 18:43:58 2026",
+    "md5": "6d34ab466bfbe7ea73ea2b1f80d630a1",
+    "removed": false
+  },
+  "CDS2526_UDelaware.pdf": {
+    "url": "https://ire.udel.edu/files/2026/10/CDS2526_UDelaware.pdf",
+    "retrieved": "Tue Dec 22 18:45:28 2026",
+    "md5": "29e903392852ed130802544ccf06ba75",
+    "removed": false
   }
 }

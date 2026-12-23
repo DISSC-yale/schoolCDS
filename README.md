@@ -23,6 +23,19 @@ And load the package:
 library(schoolCDS)
 ```
 
+## Sources
+
+Schools are listed in [reports/sources.csv](reports/sources.csv), with a link to the page (or pages, in separate rows)
+where each publishes its reports. If a page lists the reports of multiple campuses, `filter` is a regular expression
+that a school's links must match. Schools that publish reports which could not be collected are in
+[reports/sources_unavailable.csv](reports/sources_unavailable.csv).
+
+The [process.R](process.R) script collects any new reports from these pages, then processes all reports.
+It uses the installed version of the package, so reinstall the package after making changes to it.
+
+Reports can be PDF or Excel files. Some PDF files have no text, or have text that is missing characters; these
+need Optical Character Recognition to be processed.
+
 ## Alternate OCR Method
 
 The [process_mistral.py](process_mistral.py) script uses the [Mistral API](https://docs.mistral.ai/api/#tag/ocr)

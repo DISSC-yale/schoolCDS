@@ -1,0 +1,86 @@
+{
+  "CDS-2025-2026-OSU-Wooster-ATI-Campus.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2026/03/CDS-2025-2026-OSU-Wooster-ATI-Campus.pdf",
+    "retrieved": "Tue Dec 22 19:30:09 2026",
+    "md5": "7cc5f7bf46e19f38ede7b5564e9a07d1",
+    "removed": false
+  },
+  "2024-25.pdf": {
+    "url": "https://irp.osu.edu/media/281#2024-25",
+    "retrieved": "Tue Dec 22 19:30:13 2026",
+    "md5": "1a81a5be8c3569359327c080d2c3e586",
+    "removed": false
+  },
+  "2023-24.pdf": {
+    "url": "https://irp.osu.edu/media/275#2023-24",
+    "retrieved": "Tue Dec 22 19:30:17 2026",
+    "md5": "fd78e6b6f94fb5c28c7ce2c79be27476",
+    "removed": false
+  },
+  "2022-23.pdf": {
+    "url": "https://irp.osu.edu/media/269#2022-23",
+    "retrieved": "Tue Dec 22 19:30:19 2026",
+    "md5": "cee5d089f9956a0c7ef293dd96a15e3d",
+    "removed": false
+  },
+  "2021-22.pdf": {
+    "url": "https://irp.osu.edu/media/225#2021-22",
+    "retrieved": "Tue Dec 22 19:30:20 2026",
+    "md5": "0314311091963ae74cadfc0d3a4fcfe8",
+    "removed": false
+  },
+  "2020-21.pdf": {
+    "url": "https://irp.osu.edu/media/219#2020-21",
+    "retrieved": "Tue Dec 22 19:30:21 2026",
+    "md5": "c3c830dafc617cfff7ca2a1f48ac5209",
+    "removed": false
+  },
+  "2019-20.pdf": {
+    "url": "https://irp.osu.edu/media/213#2019-20",
+    "retrieved": "Tue Dec 22 19:30:23 2026",
+    "md5": "b716ca6778e1f53cfd26130e0d79260d",
+    "removed": false
+  },
+  "2018-19.pdf": {
+    "url": "https://irp.osu.edu/media/207#2018-19",
+    "retrieved": "Tue Dec 22 19:30:24 2026",
+    "md5": "2ea683fa8c6d42bf863810bcd19ea3c9",
+    "removed": false
+  },
+  "2017-18.pdf": {
+    "url": "https://irp.osu.edu/media/196#2017-18",
+    "retrieved": "Tue Dec 22 19:30:26 2026",
+    "md5": "5063e7b677ba2e224d6696f8c320f473",
+    "removed": false
+  },
+  "2016_17.pdf": {
+    "url": "https://irp.osu.edu/media/190#2016%E2%80%9117",
+    "retrieved": "Tue Dec 22 19:30:28 2026",
+    "md5": "b2bd566d9d83b56e2ffa02c268aa00d8",
+    "removed": false
+  },
+  "2015_16.pdf": {
+    "url": "https://irp.osu.edu/media/184#2015%E2%80%9116",
+    "retrieved": "Tue Dec 22 19:30:29 2026",
+    "md5": "20933856eda819a2a3b4ea148eb9faff",
+    "removed": false
+  },
+  "2014_15.pdf": {
+    "url": "https://irp.osu.edu/media/178#2014%E2%80%9115",
+    "retrieved": "Tue Dec 22 19:30:30 2026",
+    "md5": "9be40f41cdacadc9cd062dc17824e7ee",
+    "removed": false
+  },
+  "IPEDS-2025-ATI-Wooster.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2026/03/IPEDS-2025-ATI-Wooster.pdf",
+    "retrieved": "Tue Dec 22 19:30:32 2026",
+    "md5": "7bffeb569e47d58a069e8ee404e1c53b",
+    "removed": true
+  },
+  "2022-ATI-IPEDS-Report.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2023/09/2022-ATI-IPEDS-Report.pdf",
+    "retrieved": "Tue Dec 22 19:30:33 2026",
+    "md5": "a1e5e20fee711fa0557540163937c84f",
+    "removed": true
+  }
+}

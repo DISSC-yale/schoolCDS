@@ -1,0 +1,74 @@
+{
+  "irma.depaul.edu_CallReport.asp.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_A.pdf",
+    "retrieved": "Tue Dec 22 19:26:11 2026",
+    "md5": "441775fb57e5305c6a4cad469c3eb519",
+    "removed": false
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_B.pdf",
+    "retrieved": "Tue Dec 22 19:26:11 2026",
+    "md5": "fd493db498ddbd0a69230f1e040b01e8",
+    "removed": false
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_3.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_C.pdf",
+    "retrieved": "Tue Dec 22 19:26:12 2026",
+    "md5": "b1d280fbac668bc03ce2674c548b49f0",
+    "removed": true
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_4.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_D.pdf",
+    "retrieved": "Tue Dec 22 19:26:14 2026",
+    "md5": "441824ba53d012dff905beb8083d5152",
+    "removed": true
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_5.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_E.pdf",
+    "retrieved": "Tue Dec 22 19:26:14 2026",
+    "md5": "6486e27ec0bbaa106ac7f4da40e2ad41",
+    "removed": true
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_6.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_F.pdf",
+    "retrieved": "Tue Dec 22 19:26:15 2026",
+    "md5": "21c385d05fa833cc47d8749b65c5fa56",
+    "removed": true
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_7.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_G.pdf",
+    "retrieved": "Tue Dec 22 19:26:17 2026",
+    "md5": "f2074111bda582bd0ded3a8dae197585",
+    "removed": false
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_8.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_H.pdf",
+    "retrieved": "Tue Dec 22 19:26:17 2026",
+    "md5": "6f0e3c0e80ff1e6ab5deb41a09ffa052",
+    "removed": false
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_9.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_I.pdf",
+    "retrieved": "Tue Dec 22 19:26:18 2026",
+    "md5": "6ea5196ec41050587ec09fff0d2ed71e",
+    "removed": true
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_10.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_J.pdf",
+    "retrieved": "Tue Dec 22 19:26:19 2026",
+    "md5": "675206fb8122a6c8bf3a85284d16bd4d",
+    "removed": true
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_11.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/2025CDS_definition.pdf",
+    "retrieved": "Tue Dec 22 19:26:20 2026",
+    "md5": "23926e2a9a50f16d880d237727f072d7",
+    "removed": true
+  },
+  "irma.depaul.edu_irma.depaul.edu_CallReport.asp_12.pdf": {
+    "url": "https://irma.depaul.edu/CallReport.asp?backguy=/cds/2025/CDS_Changes_2025.pdf",
+    "retrieved": "Tue Dec 22 19:26:21 2026",
+    "md5": "036daca021ad87dfed93251a68ebbb61",
+    "removed": true
+  }
+}

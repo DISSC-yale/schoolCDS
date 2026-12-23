@@ -1,0 +1,68 @@
+{
+  "Common-Data-Set-Definitions.pdf": {
+    "url": "https://www.tarleton.edu/institutional-data-analytics/wp-content/uploads/sites/397/2025/05/Common-Data-Set-Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:33:08 2026",
+    "md5": "f00da0fcf3e73d32f5d5901db07e59ed",
+    "removed": true
+  },
+  "TSU-Common-Dataset-Fall-2015.pdf": {
+    "url": "https://www.tarleton.edu/iaea/wp-content/uploads/sites/96/2022/05/TSU-Common-Dataset-Fall-2015.pdf",
+    "retrieved": "Tue Dec 22 19:33:09 2026",
+    "md5": "9190936852afaf1b071f1cd55e3347a3",
+    "removed": false
+  },
+  "TSU-Common-Dataset-Fall-2016.pdf": {
+    "url": "https://www.tarleton.edu/iaea/wp-content/uploads/sites/96/2022/05/TSU-Common-Dataset-Fall-2016.pdf",
+    "retrieved": "Tue Dec 22 19:33:10 2026",
+    "md5": "fc5d9cd654f706cda6de4e1a37005e00",
+    "removed": false
+  },
+  "TSU-Common-Dataset-Fall-2017.pdf": {
+    "url": "https://www.tarleton.edu/iaea/wp-content/uploads/sites/96/2022/05/TSU-Common-Dataset-Fall-2017.pdf",
+    "retrieved": "Tue Dec 22 19:33:12 2026",
+    "md5": "8ddb08cc5dcbfb3ab75c270ecf7f183f",
+    "removed": false
+  },
+  "TSU-Common-Dataset-Fall-2018.pdf": {
+    "url": "https://www.tarleton.edu/iaea/wp-content/uploads/sites/96/2022/05/TSU-Common-Dataset-Fall-2018.pdf",
+    "retrieved": "Tue Dec 22 19:33:13 2026",
+    "md5": "9fe5ef76109c04683d1bc1c3bbd5cdca",
+    "removed": false
+  },
+  "TSU-Common-Dataset-Fall-2019.pdf": {
+    "url": "https://www.tarleton.edu/iaea/wp-content/uploads/sites/96/2022/05/TSU-Common-Dataset-Fall-2019.pdf",
+    "retrieved": "Tue Dec 22 19:33:14 2026",
+    "md5": "efe3c98871af0940908211782f7539a1",
+    "removed": false
+  },
+  "cds_2020-2021.pdf": {
+    "url": "https://www.tarleton.edu/iaea/wp-content/uploads/sites/96/2023/02/cds_2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:33:15 2026",
+    "md5": "bc730a5617604b60650d7766e8e96098",
+    "removed": false
+  },
+  "CDS_2021-2022-1.pdf": {
+    "url": "https://www.tarleton.edu/iaea/wp-content/uploads/sites/96/2023/07/CDS_2021-2022-1.pdf",
+    "retrieved": "Tue Dec 22 19:33:16 2026",
+    "md5": "1f9957508c4280f4d722ce2ba8ce33d6",
+    "removed": false
+  },
+  "CDS_2022-2023.pdf": {
+    "url": "https://www.tarleton.edu/institutional-data-analytics/wp-content/uploads/sites/397/2025/05/CDS_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:33:17 2026",
+    "md5": "2f810b0f151e858e26791d335bb5e88c",
+    "removed": false
+  },
+  "CDS_2023_2024_Web.pdf": {
+    "url": "https://www.tarleton.edu/institutional-data-analytics/wp-content/uploads/sites/397/2026/07/CDS_2023_2024_Web.pdf",
+    "retrieved": "Tue Dec 22 19:33:18 2026",
+    "md5": "fe3d5a411cdee58e517ee3af1c8567ef",
+    "removed": false
+  },
+  "CDS-2024-2025.pdf": {
+    "url": "https://www.tarleton.edu/institutional-data-analytics/wp-content/uploads/sites/397/2025/05/CDS-2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:33:19 2026",
+    "md5": "2d821f903628cbe83e1526ad5e1d1617",
+    "removed": false
+  }
+}

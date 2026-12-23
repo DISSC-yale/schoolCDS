@@ -1,0 +1,818 @@
+{
+  "CDS_Definitions.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/CDS_Definitions.pdf",
+    "retrieved": "Tue Dec 22 19:25:49 2026",
+    "md5": "ccac0203d96ae72761cd0e04af6e256d",
+    "removed": true
+  },
+  "cds-2024-2025.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:25:50 2026",
+    "md5": "9b1977b7f0707ce67bcbfc3b5faf11b8",
+    "removed": false
+  },
+  "cds-2023-2024.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2023-2024.pdf",
+    "retrieved": "Tue Dec 22 19:25:51 2026",
+    "md5": "f6c3f95f47eec1e3690f11672bb61e8e",
+    "removed": false
+  },
+  "cds-2022-2023.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:25:53 2026",
+    "md5": "0580c4a0ab1484e8bf92df3a741a549f",
+    "removed": false
+  },
+  "cds-2021-2022.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2021-2022.pdf",
+    "retrieved": "Tue Dec 22 19:25:54 2026",
+    "md5": "537feca03f273a07036853930c2f9b6f",
+    "removed": false
+  },
+  "cds-2020-2021.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020-2021.pdf",
+    "retrieved": "Tue Dec 22 19:25:55 2026",
+    "md5": "8a3b808dc67c1c4ecf1e19f67034efe3",
+    "removed": false
+  },
+  "GeneralInfo.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/GeneralInfo.pdf",
+    "retrieved": "Tue Dec 22 19:25:56 2026",
+    "md5": "961081b2c535b5c56cc58366eb2149c4",
+    "removed": false
+  },
+  "EnrollmentandPersistence.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/EnrollmentandPersistence.pdf",
+    "retrieved": "Tue Dec 22 19:25:56 2026",
+    "md5": "dbc0e306f7bd23e4dc3db2b11726fbff",
+    "removed": false
+  },
+  "FTFYAdmission.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/FTFYAdmission.pdf",
+    "retrieved": "Tue Dec 22 19:25:57 2026",
+    "md5": "290d2727fa799a57294bb57674daa7f0",
+    "removed": true
+  },
+  "TransferAdmission.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/TransferAdmission.pdf",
+    "retrieved": "Tue Dec 22 19:25:58 2026",
+    "md5": "76ca5f48e92fe70500b89839089f64a9",
+    "removed": true
+  },
+  "AcademicOfferingsandPolicies.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/AcademicOfferingsandPolicies.pdf",
+    "retrieved": "Tue Dec 22 19:25:59 2026",
+    "md5": "2549c10e7d1b06ee174ce496af0282e5",
+    "removed": true
+  },
+  "StudentLife.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/StudentLife.pdf",
+    "retrieved": "Tue Dec 22 19:25:59 2026",
+    "md5": "cbc8aa9822c0b0b47a7f5dbc4c30481b",
+    "removed": true
+  },
+  "AnnualExpense.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/AnnualExpense.pdf",
+    "retrieved": "Tue Dec 22 19:26:00 2026",
+    "md5": "da1a74314cfb554d48fd8edbb1866ff3",
+    "removed": false
+  },
+  "FinancialAid.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/FinancialAid.pdf",
+    "retrieved": "Tue Dec 22 19:26:01 2026",
+    "md5": "47fb2e9f5af6a22a1ddd061227718b30",
+    "removed": false
+  },
+  "FacultyandClassSize.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/FacultyandClassSize.pdf",
+    "retrieved": "Tue Dec 22 19:26:01 2026",
+    "md5": "303f15a992fdd3b2fe1b5a22e8902b97",
+    "removed": true
+  },
+  "DegreeConferred.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2020/DegreeConferred.pdf",
+    "retrieved": "Tue Dec 22 19:26:02 2026",
+    "md5": "e3323cb3057adbde39d21fbbfe673732",
+    "removed": true
+  },
+  "CDS_General_Information.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_General_Information.pdf",
+    "retrieved": "Tue Dec 22 19:26:03 2026",
+    "md5": "55b83fa233bd4384620f55ec1303c4b9",
+    "removed": false
+  },
+  "CDS_Enrollment_Persistence.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_Enrollment_Persistence.pdf",
+    "retrieved": "Tue Dec 22 19:26:04 2026",
+    "md5": "0167edb1e4a70d616d9b1c4ff90fc56c",
+    "removed": false
+  },
+  "FT_FY_Freshman_Admission.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/FT_FY_Freshman_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:26:04 2026",
+    "md5": "4c31d3d00b12672690dc3910f85ccbad",
+    "removed": true
+  },
+  "CDS_Transfer_Admission.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_Transfer_Admission.pdf",
+    "retrieved": "Tue Dec 22 19:26:05 2026",
+    "md5": "b5a009c13801865257f5073095668961",
+    "removed": true
+  },
+  "CDS_Academic_Offerings_Policies.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_Academic_Offerings_Policies.pdf",
+    "retrieved": "Tue Dec 22 19:26:06 2026",
+    "md5": "5db95199da35c070d06f775dabcc4bc3",
+    "removed": true
+  },
+  "CDS_StudentLife.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_StudentLife.pdf",
+    "retrieved": "Tue Dec 22 19:26:07 2026",
+    "md5": "1d74e8db174132b3cc29242831cb47b6",
+    "removed": true
+  },
+  "CDS_AnnualExpenses.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_AnnualExpenses.pdf",
+    "retrieved": "Tue Dec 22 19:26:07 2026",
+    "md5": "da45eee26f3acda0d56897f938e248c2",
+    "removed": false
+  },
+  "CDS_FinancialAid.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_FinancialAid.pdf",
+    "retrieved": "Tue Dec 22 19:26:08 2026",
+    "md5": "be54516901c0544713949292a8435615",
+    "removed": false
+  },
+  "CDS_Faculty_Class_Size.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_Faculty_Class_Size.pdf",
+    "retrieved": "Tue Dec 22 19:26:09 2026",
+    "md5": "c9a48c80a0aafbe8123e63efbf407270",
+    "removed": true
+  },
+  "CDS_Degree_Conferred.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2019/CDS_Degree_Conferred.pdf",
+    "retrieved": "Tue Dec 22 19:26:09 2026",
+    "md5": "884f5a31fcae91651e187cfca66acc0e",
+    "removed": true
+  },
+  "CDSGenInfo.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSGenInfo.pdf",
+    "retrieved": "Tue Dec 22 19:26:10 2026",
+    "md5": "30b0c58e3991d99bf928efc65e1a0a57",
+    "removed": false
+  },
+  "CDSGenEnrollPersistence.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSGenEnrollPersistence.pdf",
+    "retrieved": "Tue Dec 22 19:26:10 2026",
+    "md5": "7161dbb4071ba9895beb3f5bd85ea396",
+    "removed": false
+  },
+  "CDSFTFreshmanAdmission.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSFTFreshmanAdmission.pdf",
+    "retrieved": "Tue Dec 22 19:26:11 2026",
+    "md5": "0dab8cc1c905a1f8d9b32d1d4c93bf7b",
+    "removed": true
+  },
+  "CDSTransferAdmission.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSTransferAdmission.pdf",
+    "retrieved": "Tue Dec 22 19:26:12 2026",
+    "md5": "64dbae01c46471b281fa58da5ed6663f",
+    "removed": true
+  },
+  "CDSAcademicOfferings.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSAcademicOfferings.pdf",
+    "retrieved": "Tue Dec 22 19:26:12 2026",
+    "md5": "538cea4b71fafe9a1f10fdcb593b71c7",
+    "removed": true
+  },
+  "CDSStudentLife.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSStudentLife.pdf",
+    "retrieved": "Tue Dec 22 19:26:13 2026",
+    "md5": "b0b30b41e115c64c371f2a9033535e53",
+    "removed": true
+  },
+  "CDSAnnualExpenses.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSAnnualExpenses.pdf",
+    "retrieved": "Tue Dec 22 19:26:14 2026",
+    "md5": "a22e93604b74b91d22e3bcf9289a522e",
+    "removed": false
+  },
+  "CDSFinancialAid.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSFinancialAid.pdf",
+    "retrieved": "Tue Dec 22 19:26:14 2026",
+    "md5": "c24f58d3f7085fb19e40a538d5452488",
+    "removed": false
+  },
+  "CDSFacultyClass_Size.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSFacultyClass_Size.pdf",
+    "retrieved": "Tue Dec 22 19:26:15 2026",
+    "md5": "938033741b8a66d86e9ab3e70853b479",
+    "removed": true
+  },
+  "CDSDegreesConferred.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2018/CDSDegreesConferred.pdf",
+    "retrieved": "Tue Dec 22 19:26:16 2026",
+    "md5": "5a16643719dcf33098fb0be54af35d1b",
+    "removed": true
+  },
+  "CDS201617-gen.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-gen.pdf",
+    "retrieved": "Tue Dec 22 19:26:16 2026",
+    "md5": "d1b3979ded7ee0d0a8abbdc27f5f7387",
+    "removed": false
+  },
+  "CDS201617-enroll.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-enroll.pdf",
+    "retrieved": "Tue Dec 22 19:26:17 2026",
+    "md5": "03125f5ad05efd23b78e272a4de6979d",
+    "removed": false
+  },
+  "CDS201617-admission.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-admission.pdf",
+    "retrieved": "Tue Dec 22 19:26:18 2026",
+    "md5": "52afb5f05fae66f1a321a3a5a21f86c4",
+    "removed": true
+  },
+  "CDS201617-transfer.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-transfer.pdf",
+    "retrieved": "Tue Dec 22 19:26:18 2026",
+    "md5": "dd610f93454c6bd7ba73a83d01ba1a87",
+    "removed": true
+  },
+  "CDS201617-academic_offering.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-academic_offering.pdf",
+    "retrieved": "Tue Dec 22 19:26:19 2026",
+    "md5": "3a5831b0d2fe0ec015ed8cc39ef0646b",
+    "removed": true
+  },
+  "CDS201617-stu_life.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-stu_life.pdf",
+    "retrieved": "Tue Dec 22 19:26:20 2026",
+    "md5": "eeb83cd3a6ae5ebae7c08a81c40604b6",
+    "removed": true
+  },
+  "CDS201617-expenses.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:26:20 2026",
+    "md5": "308b7ddda137eca899a2dcd607fe81cb",
+    "removed": false
+  },
+  "CDS201617-Financial_Aid.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-Financial_Aid.pdf",
+    "retrieved": "Tue Dec 22 19:26:21 2026",
+    "md5": "dbe2183c076047ad60f640570dc6e0d2",
+    "removed": false
+  },
+  "CDS201617-Instructional.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-Instructional.pdf",
+    "retrieved": "Tue Dec 22 19:26:22 2026",
+    "md5": "39de41db2b9afd17ea1673ad199b37be",
+    "removed": true
+  },
+  "CDS201617-Degree.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2017/CDS201617-Degree.pdf",
+    "retrieved": "Tue Dec 22 19:26:22 2026",
+    "md5": "087b77705bbf58eff49cbba5eebb7a39",
+    "removed": true
+  },
+  "CDS201516-gen.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-gen.pdf",
+    "retrieved": "Tue Dec 22 19:26:23 2026",
+    "md5": "b498ffcbad5e3ca5f0f4e8e561560310",
+    "removed": false
+  },
+  "CDS201516-enroll.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-enroll.pdf",
+    "retrieved": "Tue Dec 22 19:26:23 2026",
+    "md5": "33261bb29d3e7a28454abf3d8d7e9b9d",
+    "removed": false
+  },
+  "CDS201516-admission.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-admission.pdf",
+    "retrieved": "Tue Dec 22 19:26:24 2026",
+    "md5": "35b5231666515942cf5b58cfdc87c4a3",
+    "removed": true
+  },
+  "CDS201516-transfer.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-transfer.pdf",
+    "retrieved": "Tue Dec 22 19:26:25 2026",
+    "md5": "9bb60c1be603d323b5d3f5cd45b2ac16",
+    "removed": true
+  },
+  "CDS201516-academic.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-academic.pdf",
+    "retrieved": "Tue Dec 22 19:26:25 2026",
+    "md5": "43a9245c753730175cd3b4b22427330d",
+    "removed": true
+  },
+  "CDS201516-stu_life.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-stu_life.pdf",
+    "retrieved": "Tue Dec 22 19:26:26 2026",
+    "md5": "4dc00199a1707490268d7cee47c16e2d",
+    "removed": true
+  },
+  "CDS201516-expenses.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:26:27 2026",
+    "md5": "1896768c8c3fc575dbfe96cab6575a1a",
+    "removed": false
+  },
+  "CDS201516-fin-aid.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-fin-aid.pdf",
+    "retrieved": "Tue Dec 22 19:26:27 2026",
+    "md5": "c3b867b428f9a0c3c221876b36efd3be",
+    "removed": false
+  },
+  "CDS201516-IFCS.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-IFCS.pdf",
+    "retrieved": "Tue Dec 22 19:26:28 2026",
+    "md5": "b5bb5788fdbcb6a5b0812fd9068652b5",
+    "removed": true
+  },
+  "CDS201516-degrees.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2016/CDS201516-degrees.pdf",
+    "retrieved": "Tue Dec 22 19:26:29 2026",
+    "md5": "61b1ddc1ac7681235815505d240896a2",
+    "removed": true
+  },
+  "CDS201415_A.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_A.pdf",
+    "retrieved": "Tue Dec 22 19:26:29 2026",
+    "md5": "f37d576b311570b2c30b5b46c8857646",
+    "removed": false
+  },
+  "CDS201415_B.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_B.pdf",
+    "retrieved": "Tue Dec 22 19:26:30 2026",
+    "md5": "6c2798e96a62a4c778c8be1efe7e881e",
+    "removed": false
+  },
+  "CDS201415_C.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_C.pdf",
+    "retrieved": "Tue Dec 22 19:26:31 2026",
+    "md5": "0311584448b0c53d34ba3934bcc89071",
+    "removed": true
+  },
+  "CDS201415_D.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_D.pdf",
+    "retrieved": "Tue Dec 22 19:26:31 2026",
+    "md5": "206a26a22424f5d23537485490ecb7fd",
+    "removed": true
+  },
+  "CDS201415_E.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_E.pdf",
+    "retrieved": "Tue Dec 22 19:26:32 2026",
+    "md5": "16ab51d9633d2a3a2e78a070c879d767",
+    "removed": true
+  },
+  "CDS201415_F.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_F.pdf",
+    "retrieved": "Tue Dec 22 19:26:32 2026",
+    "md5": "651faa748391ada7855aca291438ff8e",
+    "removed": true
+  },
+  "CDS201415G-Exp.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415G-Exp.pdf",
+    "retrieved": "Tue Dec 22 19:26:33 2026",
+    "md5": "9ca0e0e841301a0bb326512e955e1094",
+    "removed": false
+  },
+  "CDS201415_H.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_H.pdf",
+    "retrieved": "Tue Dec 22 19:26:34 2026",
+    "md5": "407d69cea65f25aa76a9c4baa626849f",
+    "removed": false
+  },
+  "CDS201415_I.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_I.pdf",
+    "retrieved": "Tue Dec 22 19:26:34 2026",
+    "md5": "c366af7a62ab9ad2b1c7b633d3ecb421",
+    "removed": true
+  },
+  "CDS201415_J.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2015/CDS201415_J.pdf",
+    "retrieved": "Tue Dec 22 19:26:35 2026",
+    "md5": "1f1104811d25c9c76d9a37ca411cefca",
+    "removed": true
+  },
+  "CDS201314-gen.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314-gen.pdf",
+    "retrieved": "Tue Dec 22 19:26:36 2026",
+    "md5": "2f6f0322c41705b27abde2cdd5aa1b29",
+    "removed": false
+  },
+  "CDS201314-enrollment.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314-enrollment.pdf",
+    "retrieved": "Tue Dec 22 19:26:36 2026",
+    "md5": "124a6042d02b3d14ac71df95d8be8c51",
+    "removed": false
+  },
+  "CDS201314first.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314first.pdf",
+    "retrieved": "Tue Dec 22 19:26:37 2026",
+    "md5": "29428a4b6bd8568f2944a26c87baf50c",
+    "removed": true
+  },
+  "CDS201314transfer.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314transfer.pdf",
+    "retrieved": "Tue Dec 22 19:26:38 2026",
+    "md5": "77b4daac4a2e49220dd9fe31b200b746",
+    "removed": true
+  },
+  "CDS201314-aop.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314-aop.pdf",
+    "retrieved": "Tue Dec 22 19:26:39 2026",
+    "md5": "1d15ba78c9c79ff3ed219c24691f66e0",
+    "removed": true
+  },
+  "CDS201314student.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314student.pdf",
+    "retrieved": "Tue Dec 22 19:26:39 2026",
+    "md5": "8cfbe158cd4cec356a4fbf5e296183ae",
+    "removed": true
+  },
+  "CDS201314-annual.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314-annual.pdf",
+    "retrieved": "Tue Dec 22 19:26:40 2026",
+    "md5": "ddc466a983ce6e273e852e05ee8266cb",
+    "removed": false
+  },
+  "CDS201314-financial-aid.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314-financial-aid.pdf",
+    "retrieved": "Tue Dec 22 19:26:41 2026",
+    "md5": "3b3d57ec95eb5801f75b9f19649d49dd",
+    "removed": false
+  },
+  "CDS201314instruc.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314instruc.pdf",
+    "retrieved": "Tue Dec 22 19:26:42 2026",
+    "md5": "c8022a6de49d1163109997f129e85581",
+    "removed": true
+  },
+  "CDS201314-degree.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2014/CDS201314-degree.pdf",
+    "retrieved": "Tue Dec 22 19:26:42 2026",
+    "md5": "a41f86b8e43ead7085403b1aaebedc8c",
+    "removed": true
+  },
+  "A-Gen_Info.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/A-Gen_Info.pdf",
+    "retrieved": "Tue Dec 22 19:26:43 2026",
+    "md5": "b788c273151a80889945a0b72c6e3bc5",
+    "removed": false
+  },
+  "B-Enroll.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/B-Enroll.pdf",
+    "retrieved": "Tue Dec 22 19:26:44 2026",
+    "md5": "88e919a8ea37294b296fb8bb2b68a95a",
+    "removed": false
+  },
+  "C-Fr_Adm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/C-Fr_Adm.pdf",
+    "retrieved": "Tue Dec 22 19:26:44 2026",
+    "md5": "57cbcc27ceb7b9688f1d1319c48bf976",
+    "removed": true
+  },
+  "D-Tr_Adm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/D-Tr_Adm.pdf",
+    "retrieved": "Tue Dec 22 19:26:45 2026",
+    "md5": "e2e38e45777905affd1821c761950661",
+    "removed": true
+  },
+  "E-Acad.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/E-Acad.pdf",
+    "retrieved": "Tue Dec 22 19:26:46 2026",
+    "md5": "166148ce2a1c8f30c41616ede95928cc",
+    "removed": true
+  },
+  "F-Stu.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/F-Stu.pdf",
+    "retrieved": "Tue Dec 22 19:26:46 2026",
+    "md5": "ab71e663a5056010ab431b48836a3fb8",
+    "removed": true
+  },
+  "G-Exp.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/G-Exp.pdf",
+    "retrieved": "Tue Dec 22 19:26:47 2026",
+    "md5": "7d7e07f271adcad48b05af3423bb1a8f",
+    "removed": false
+  },
+  "H-FA.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/H-FA.pdf",
+    "retrieved": "Tue Dec 22 19:26:48 2026",
+    "md5": "f20fcf9375bfdeb98b4f1ff21effaac7",
+    "removed": false
+  },
+  "I-Faculty.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/I-Faculty.pdf",
+    "retrieved": "Tue Dec 22 19:26:48 2026",
+    "md5": "65b48322e6805d5e2d8049f8ea96193c",
+    "removed": true
+  },
+  "J-Degrees.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2013/J-Degrees.pdf",
+    "retrieved": "Tue Dec 22 19:26:49 2026",
+    "md5": "9b9eadfca27f10aab8f81d0a22d5a88c",
+    "removed": true
+  },
+  "201112-gen.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-gen.pdf",
+    "retrieved": "Tue Dec 22 19:26:50 2026",
+    "md5": "5c8bf306cb21b4e019f2faeb898f1313",
+    "removed": false
+  },
+  "201112-enroll.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-enroll.pdf",
+    "retrieved": "Tue Dec 22 19:26:51 2026",
+    "md5": "a8b6de9e7a07e5b5c1b97458ed5d8267",
+    "removed": false
+  },
+  "201112-first-time.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-first-time.pdf",
+    "retrieved": "Tue Dec 22 19:26:51 2026",
+    "md5": "26ac503b45f263f2bdc7b86e56553876",
+    "removed": true
+  },
+  "201112-transfer.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-transfer.pdf",
+    "retrieved": "Tue Dec 22 19:26:52 2026",
+    "md5": "79befe60f17ff366fbf414587bd4072e",
+    "removed": true
+  },
+  "201112-academic.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-academic.pdf",
+    "retrieved": "Tue Dec 22 19:26:53 2026",
+    "md5": "f367eadd530fab029c5098bb9ba9dd8e",
+    "removed": true
+  },
+  "201112-students.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-students.pdf",
+    "retrieved": "Tue Dec 22 19:26:53 2026",
+    "md5": "e3e48011d281ebe70e4d3ecb7ca8bb28",
+    "removed": true
+  },
+  "201112-expenses.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-expenses.pdf",
+    "retrieved": "Tue Dec 22 19:26:54 2026",
+    "md5": "3985206f1a09fe9d10f9954f3cd88b6a",
+    "removed": false
+  },
+  "201112-financial-aid.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-financial-aid.pdf",
+    "retrieved": "Tue Dec 22 19:26:55 2026",
+    "md5": "76e21aac4704b454180b8dd593f91b70",
+    "removed": false
+  },
+  "201112-instructional.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-instructional.pdf",
+    "retrieved": "Tue Dec 22 19:26:56 2026",
+    "md5": "1e867ff7cb75e13f64ee421751ccc8f8",
+    "removed": true
+  },
+  "201112-degrees.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2012/201112-degrees.pdf",
+    "retrieved": "Tue Dec 22 19:26:56 2026",
+    "md5": "bf38f7e480f4164036c8c912ddec6b1c",
+    "removed": true
+  },
+  "A-Gen-Info.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/A-Gen-Info.pdf",
+    "retrieved": "Tue Dec 22 19:26:57 2026",
+    "md5": "57b0c003a786b50ffd9b06a41c3e8a94",
+    "removed": false
+  },
+  "cds-2011_B-Enroll.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/B-Enroll.pdf",
+    "retrieved": "Tue Dec 22 19:26:58 2026",
+    "md5": "2e06e2857565058aab72bff9bae9e9da",
+    "removed": false
+  },
+  "C-Fr-Adm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/C-Fr-Adm.pdf",
+    "retrieved": "Tue Dec 22 19:26:58 2026",
+    "md5": "5b5bf745eba130a22f5c6f4d106a4377",
+    "removed": true
+  },
+  "D-Tr-Adm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/D-Tr-Adm.pdf",
+    "retrieved": "Tue Dec 22 19:26:59 2026",
+    "md5": "f077ed79922736113af1a275a26a316c",
+    "removed": true
+  },
+  "cds-2011_E-Acad.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/E-Acad.pdf",
+    "retrieved": "Tue Dec 22 19:27:00 2026",
+    "md5": "779aaa69051a8d89e067a15b10471985",
+    "removed": true
+  },
+  "cds-2011_F-Stu.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/F-Stu.pdf",
+    "retrieved": "Tue Dec 22 19:27:00 2026",
+    "md5": "0eea26b5bec263eebd6b7382af2d499a",
+    "removed": true
+  },
+  "cds-2011_G-Exp.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/G-Exp.pdf",
+    "retrieved": "Tue Dec 22 19:27:01 2026",
+    "md5": "d330bd6223f94c8293f9e7f48f323801",
+    "removed": false
+  },
+  "cds-2011_H-FA.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/H-FA.pdf",
+    "retrieved": "Tue Dec 22 19:27:02 2026",
+    "md5": "a2a3982b0ff68fbd74e33cb5c4904771",
+    "removed": false
+  },
+  "I_Faculty.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/I_Faculty.pdf",
+    "retrieved": "Tue Dec 22 19:27:03 2026",
+    "md5": "11c7465be06e2be7160cd03c40ebf9ba",
+    "removed": true
+  },
+  "cds-2011_J-Degrees.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2011/J-Degrees.pdf",
+    "retrieved": "Tue Dec 22 19:27:03 2026",
+    "md5": "cc3ebe7009d5ecdd1b3a716cb666cac4",
+    "removed": true
+  },
+  "a_geninfo.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/a_geninfo.pdf",
+    "retrieved": "Tue Dec 22 19:27:04 2026",
+    "md5": "053c99bfdebcff69dc3a384d3a385a00",
+    "removed": false
+  },
+  "b_enroll.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/b_enroll.pdf",
+    "retrieved": "Tue Dec 22 19:27:05 2026",
+    "md5": "93953a57d6eae2186b61f4e0ac895363",
+    "removed": false
+  },
+  "c_fradm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/c_fradm.pdf",
+    "retrieved": "Tue Dec 22 19:27:05 2026",
+    "md5": "353e7656d44f3de394fc679619b10b67",
+    "removed": true
+  },
+  "d_tradm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/d_tradm.pdf",
+    "retrieved": "Tue Dec 22 19:27:06 2026",
+    "md5": "9e49b4417cfa4983042392e0f183c8c8",
+    "removed": true
+  },
+  "e_acad.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/e_acad.pdf",
+    "retrieved": "Tue Dec 22 19:27:07 2026",
+    "md5": "7fa53d19dffe1cd1e8cf59aaf1b23407",
+    "removed": true
+  },
+  "f_stu.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/f_stu.pdf",
+    "retrieved": "Tue Dec 22 19:27:07 2026",
+    "md5": "f0ba4fbaac338e72a5eb3845362895d2",
+    "removed": true
+  },
+  "g_exp.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/g_exp.pdf",
+    "retrieved": "Tue Dec 22 19:27:08 2026",
+    "md5": "f8343fcba18a118dc373eb4a10c63a64",
+    "removed": false
+  },
+  "h_fa.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/h_fa.pdf",
+    "retrieved": "Tue Dec 22 19:27:09 2026",
+    "md5": "322975e0330a06face30195a674c71d3",
+    "removed": false
+  },
+  "i_faculty.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/i_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:27:09 2026",
+    "md5": "df13f25e2d03cbf5706c9fd5c54625a1",
+    "removed": true
+  },
+  "j_degrees.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2010/j_degrees.pdf",
+    "retrieved": "Tue Dec 22 19:27:10 2026",
+    "md5": "46086e17db627f476ae85ae1339e8fd5",
+    "removed": true
+  },
+  "cds-2009_A-Gen-Info.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/A-Gen-Info.pdf",
+    "retrieved": "Tue Dec 22 19:27:11 2026",
+    "md5": "018af6e3ebcd9e6207649744d5d17b6a",
+    "removed": false
+  },
+  "cds-2009_b_enroll.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/b_enroll.pdf",
+    "retrieved": "Tue Dec 22 19:27:12 2026",
+    "md5": "9dcd5f376234fd91d132098b1f4a65a3",
+    "removed": false
+  },
+  "cds-2009_c_fradm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/c_fradm.pdf",
+    "retrieved": "Tue Dec 22 19:27:12 2026",
+    "md5": "8865543d1ab47138e9052b2931ef2e1c",
+    "removed": true
+  },
+  "cds-2009_d_tradm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/d_tradm.pdf",
+    "retrieved": "Tue Dec 22 19:27:13 2026",
+    "md5": "366af4727184411709f842c9ac395f8d",
+    "removed": true
+  },
+  "cds-2009_e_acad.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/e_acad.pdf",
+    "retrieved": "Tue Dec 22 19:27:14 2026",
+    "md5": "cf702df0a217fa0039d4a8ecdff37a2b",
+    "removed": true
+  },
+  "cds-2009_f_stu.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/f_stu.pdf",
+    "retrieved": "Tue Dec 22 19:27:15 2026",
+    "md5": "e5a8d6bb961130772a32499489ec0013",
+    "removed": true
+  },
+  "cds-2009_g_exp.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/g_exp.pdf",
+    "retrieved": "Tue Dec 22 19:27:15 2026",
+    "md5": "b4c161a8e6545dad5c0b9cc2856bb913",
+    "removed": false
+  },
+  "cds-2009_h_fa.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/h_fa.pdf",
+    "retrieved": "Tue Dec 22 19:27:16 2026",
+    "md5": "7faddb2607ced824acff61975a23a2ba",
+    "removed": false
+  },
+  "cds-2009_i_faculty.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/i_faculty.pdf",
+    "retrieved": "Tue Dec 22 19:27:17 2026",
+    "md5": "8669ebd9b7c75b5fa94b49ce9d27409b",
+    "removed": true
+  },
+  "cds-2009_j_degrees.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2009/j_degrees.pdf",
+    "retrieved": "Tue Dec 22 19:27:17 2026",
+    "md5": "cb4a3b7052b6fbecb678535338fcbaf7",
+    "removed": true
+  },
+  "cds-2008_a_geninfo.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/a_geninfo.pdf",
+    "retrieved": "Tue Dec 22 19:27:18 2026",
+    "md5": "78f8296f418882852439f9d25984c99a",
+    "removed": false
+  },
+  "cds-2008_b_enroll.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/b_enroll.pdf",
+    "retrieved": "Tue Dec 22 19:27:19 2026",
+    "md5": "d05d08517ebb7167cfd771b93d8407d6",
+    "removed": false
+  },
+  "cds-2008_c_fradm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/c_fradm.pdf",
+    "retrieved": "Tue Dec 22 19:27:19 2026",
+    "md5": "ef8006d9fe6b859d9d5b5de7751068df",
+    "removed": true
+  },
+  "cds-2008_d_tradm.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/d_tradm.pdf",
+    "retrieved": "Tue Dec 22 19:27:20 2026",
+    "md5": "5d24bcb3b708b98d8a936170f99a2aa4",
+    "removed": true
+  },
+  "cds-2008_e_acad.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/e_acad.pdf",
+    "retrieved": "Tue Dec 22 19:27:21 2026",
+    "md5": "4043db7bd130eee798a5597e06f74a37",
+    "removed": true
+  },
+  "cds-2008_f_stu.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/f_stu.pdf",
+    "retrieved": "Tue Dec 22 19:27:21 2026",
+    "md5": "f619a513fd0ba632bea591296fc016fd",
+    "removed": true
+  },
+  "cds-2008_g_exp.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/g_exp.pdf",
+    "retrieved": "Tue Dec 22 19:27:22 2026",
+    "md5": "b6ee3f9624eb31301a58ed2b90c1630d",
+    "removed": false
+  },
+  "cds-2008_h_fa.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/h_fa.pdf",
+    "retrieved": "Tue Dec 22 19:27:23 2026",
+    "md5": "0d6e11bedb7e649f88f7fc28b5531252",
+    "removed": false
+  },
+  "i_fac.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/i_fac.pdf",
+    "retrieved": "Tue Dec 22 19:27:23 2026",
+    "md5": "7077a313682538a1d6f6462dada0addc",
+    "removed": true
+  },
+  "cds-2008_j_degrees.pdf": {
+    "url": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2008/j_degrees.pdf",
+    "retrieved": "Tue Dec 22 19:27:24 2026",
+    "md5": "4bbf5e9d12cb240d61a93b83a421935a",
+    "removed": true
+  }
+}

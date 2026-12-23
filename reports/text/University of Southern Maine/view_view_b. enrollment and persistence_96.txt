@@ -1,0 +1,319 @@
+                                         Common Data Set 2017-2018
+
+
+                          B. ENROLLMENT AND PERSISTENCE
+B1   Institutional Enrollment - Men and Women Provide numbers of students for each of the following
+     categories as of the institution's official fall reporting date or as of October 15, 2017. Note: Report
+     students formerly designated as “first professional” in the graduate cells.
+B1                                                FULL-TIME                            PART-TIME
+B1                                          Men           Women                 Men             Women
+B1   Undergraduates
+B1   Degree-seeking, first-time
+     freshmen                                     362              526                    21                  14
+B1   Other first-year, degree-seeking            240               319                    69                 120
+B1   All other degree-seeking                  1,020             1,406                   488                 663
+B1   Total degree-seeking                      1,622             2,251                   578                 797
+B1   All other undergraduates enrolled
+     in credit courses                            21                 7                   382                 452
+B1   Total undergraduates                      1,643             2,258                   960               1,249
+B1   Graduate
+B1   Degree-seeking, first-time                   114               212                    59                 127
+B1   All other degree-seeking                     127               255                   161                 420
+B1   All other graduates enrolled in
+     credit courses                                 1                 3                    50                 155
+B1   Total graduate                               242               470                   270                 702
+B1   Total all undergraduates                                                                              6,110
+B1   Total all graduate                                                                                    1,684
+B1   GRAND TOTAL ALL STUDENTS                                                                              7,794
+
+B2   Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the
+     following categories as of the institution's official fall reporting date or as of October 15, 2017.
+     Include international students only in the category "Nonresident aliens." Complete the "Total
+     Undergraduates" column only if you cannot provide data for the first two columns. Report as your
+     institution reports to IPEDS: persons who are Hispanic should be reported only on the Hispanic
+     line, not under any race, and persons who are non-Hispanic multi-racial should be reported only
+     under "Two or more races."
+B2                                                                                                     Total
+                                                                           Degree-Seeking
+                                                        Degree-Seeking                           Undergraduates
+                                                                           Undergraduates
+                                                          First-Time                            (both degree- and
+                                                                          (include first-time
+                                                          First Year                               non-degree-
+                                                                              first-year)
+                                                                                                     seeking)
+B2   Nonresident aliens                                             22                    90                  97
+B2   Hispanic/Latino                                                37                   165                 170
+B2   Black or African American, non-Hispanic                        72                   304                 314
+B2   White, non-Hispanic                                           729                 4,182               4,414
+B2   American Indian or Alaska Native, non-Hispanic                  5                    39                  41
+B2   Asian, non-Hispanic                                            22                   130                 137
+B2   Native Hawaiian or other Pacific Islander, non-
+     Hispanic                                                        0                     1                   1
+B2   Two or more races, non-Hispanic                                25                   170                 174
+B2   Race and/or ethnicity unknown                                  11                   167                 762
+B2   TOTAL                                                         923                 5,248               6,110
+
+
+
+
+                                                   CDS-B                                                    Page 1
+
+                                         Common Data Set 2017-2018
+
+
+     Persistence
+B3   Number of degrees awarded from July 1, 2016 to June 30, 2017
+B3   Certificate/diploma                      49
+B3   Associate degrees                         1
+B3   Bachelor's degrees                     1131
+B3   Postbachelor's certificates              44
+B3   Master's degrees                        426
+B3   Post-Master's certificates               21
+B3   Doctoral degrees –
+     research/scholarship                      5
+B3   Doctoral degrees – professional
+     practice                                 80
+B3   Doctoral degrees – other                  0
+
+
+
+     Graduation Rates
+     The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+     System’s Graduation Rate Survey (GRS). For complete instructions and definitions of data elements, see
+     the IPEDS GRS Forms and Instructions for the 2017-18 Survey
+
+
+
+     For Bachelor's or Equivalent Institutions
+
+
+
+
+     In the following section for bachelor’s or equivalent programs, please disaggregate the Fall 2010 and Fall 20
+     groups:
+     • Students who received a Federal Pell Grant*
+     • Recipients of a subsidized Stafford Loan who did not receive a Pell Grant
+     • Students who did not receive either a Pell Grant or a subsidized Stafford Loan
+     • Total (all students, regardless of Pell Grant or subsidized loan status)
+     *Students who received both a Federal Pell Grant and a subsidized Stafford Loan should be reported in the
+     For each graduation rate grid below, the numbers in the first three columns for Questions A-G should sum to
+     CDS B4-B11).
+
+
+
+
+                                                    CDS-B                                                 Page 2
+
+                                                   Common Data Set 2017-2018
+
+
+
+
+      Fall 2011 Cohort
+
+
+
+                                                                 Recipients of a   Students who
+                                                                   Subsidized      did not receive
+                                                  Recipients of                                      Total (sum of 3
+                                                                 Stafford Loan      either a Pell
+                                                  a Federal Pell                                     columes to the
+                                                                   who did not       Grant or a
+                                                      Grant                                                left)
+                                                                  receive a Pell     subsidized
+                                                                      Grant        Stafford Loan
+
+For
+mer A- Initital 2011 cohort of first-time, full-
+    time bachelor's (or equivalent) degree           282        201                178               661
+ly  seeking undergraduate-students
+B4
+For B- Of the initial 2011 cohort, how many did not
+    persist and did not graduate for the following
+mer reasons: deceased, permanently disabled,
+    armed forces, foreign aid service of the federal
+                                                     0          0                  2                 2
+ly
+    government, or official church missions; total
+B5 allowable exclusions
+For
+mer C- Final 2011 cohort, after adjusting for
+                                                     282        201                176               659
+ly  allowable exclusions
+B6
+For
+mer D - Of the initial 2011 cohort, how many
+    completed the program in four years or           37         33                 26                96
+ly  less (by Aug. 31, 2015)
+B7
+For
+mer E - Of the initial 2011 cohort, how many
+    completed the program in more than four 34                  28                 29                91
+ly  years but in five years or less (after Aug.
+B8 31, 2015 and by Aug. 31, 2016)
+For
+mer F - Of the initial 2011 cohort, how many
+    completed the program in more than five 12                  12                 6                 30
+ly  years but in six years or less (after Aug.
+B9 31, 2016 and by Aug. 31, 2017)
+For
+mer G - Total graduating within six years (sum
+                                                     83         73                 61                217
+ly  of lines D, E, and F)
+B10
+For
+mer H - Six-year graduation rate for 2011
+                                                     29.4%      36.3%              34.7%             32.9%
+ly  cohort (G divided by C)
+B11
+
+
+      Fall 2010 Cohort
+
+
+
+
+                                                             CDS-B                                             Page 3
+
+                                                        Common Data Set 2017-2018
+
+
+
+
+                                                                       Recipients of a   Students who
+                                                                         Subsidized      did not receive
+                                                        Recipients of                                      Total (sum of 3
+                                                                       Stafford Loan      either a Pell
+                                                        a Federal Pell                                     columes to the
+                                                                         who did not       Grant or a
+                                                            Grant                                                left)
+                                                                        receive a Pell     subsidized
+                                                                            Grant        Stafford Loan
+
+For
+mer A- Initital 2010 cohort of first-time, full-
+       time bachelor's (or equivalent) degree                341            223               202               766
+ly        seeking undergraduate-students
+B4
+For B- Of the initial 2010 cohort, how many did not
+      persist and did not graduate for the following
+mer     reasons: deceased, permanently disabled,
+     armed forces, foreign aid service of the federal         2              0                 1                 3
+ly
+      government, or official church missions; total
+B5                allowable exclusions
+For
+mer C- Final 2010 cohort, after adjusting for
+                                                             339            223               201               763
+ly               allowable exclusions
+B6
+For
+mer D - Of the initial 2010 cohort, how many
+      completed the program in four years or                 41              35                28               104
+ly             less (by Aug. 31, 2014)
+B7
+For E - Of the initial 2010 cohort, how many
+mer completed the program in more than four
+                                                             47              33                38               118
+ly   years but in five years or less (after Aug.
+B8         31, 2014 and by Aug. 31, 2015)
+
+For
+mer F - Of the initial 2010 cohort, how many
+    completed the program in more than five                  13              11                12                36
+ly  years but in six years or less (after Aug.
+B9 31, 2015 and by Aug. 31, 2016)
+For
+mer G - Total graduating within six years (sum
+                                                             101             79                78               258
+ly  of lines D, E, and F)
+B10
+For
+mer H - Six-year graduation rate for 2010
+                                                           29.8%           35.4%             38.8%             33.8%
+ly  cohort (G divided by C)
+B11
+
+
+
+
+                                                                   CDS-B                                               Page 4
+
+                                            Common Data Set 2017-2018
+
+
+
+
+     For Two-Year Institutions
+
+     Please provide data for the 2014 cohort if available. If 2014 cohort data are not
+     available, provide data for the 2013 cohort.
+
+    2014 Cohort
+B12 Initial 2014 cohort, total of first-time, full-time degree/certificate-seeking students:
+B13 Of the initial 2014 cohort, how many did not persist and did not graduate for the
+    following reasons: death, permanent disability, service in the armed forces, foreign aid
+    service of the federal government, or official church missions; total allowable
+    exclusions:
+B14 Final 2014 cohort, after adjusting for allowable exclusions (Subtract question B13 from
+    question B12):                                                                                0
+B15 Completers of programs of less than two years duration (total):
+
+B16 Completers of programs of less than two years within 150 percent of normal time:
+
+B17 Completers of programs of at least two but less than four years (total):
+
+B18 Completers of programs of at least two but less than four-years within 150 percent of
+    normal time:
+B19 Total transfers-out (within three years) to other institutions:
+B20 Total transfers to two-year institutions:
+B21 Total transfers to four-year institutions:
+
+
+    2013 Cohort
+B12 Initial 2013 cohort, total of first-time, full-time degree/certificate-seeking students:
+B13 Of the initial 2013 cohort, how many did not persist and did not graduate for the
+    following reasons: death, permanent disability, service in the armed forces, foreign aid
+    service of the federal government, or official church missions; total allowable
+    exclusions:
+B14 Final 2013 cohort, after adjusting for allowable exclusions (Subtract question B13 from
+    question B12):                                                                                0
+B15 Completers of programs of less than two years duration (total):
+B16 Completers of programs of less than two years within 150 percent of normal time:
+B17 Completers of programs of at least two but less than four years (total):
+
+B18 Completers of programs of at least two but less than four-years within 150 percent of
+    normal time:
+B19 Total transfers-out (within three years) to other institutions:
+B20 Total transfers to two-year institutions:
+B21 Total transfers to four-year institutions:
+
+
+     Retention Rates
+
+
+
+
+                                                        CDS-B                                  Page 5
+
+                                          Common Data Set 2017-2018
+
+
+     Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+     students who entered in Fall 2016 (or the preceding summer term). The initial cohort may be adjusted for
+     students who departed for the following reasons: death, permanent disability, service in the armed forces,
+     foreign aid service of the federal government or official church missions. No other adjustments to the initial
+     cohort should be made.
+
+B22 For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered your institution as freshmen in Fall 2016 (or the preceding
+    summer term), what percentage was enrolled at your institution as of the date your
+    institution calculates its official enrollment in Fall 2017?
+                                                                                                           68.32%
+
+
+
+
+                                                      CDS-B                                                  Page 6
+

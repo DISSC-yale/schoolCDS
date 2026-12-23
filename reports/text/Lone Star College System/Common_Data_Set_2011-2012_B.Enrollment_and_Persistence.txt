@@ -1,0 +1,220 @@
+                                                          Common Data Set 2011-2012
+
+
+
+
+                          B. ENROLLMENT AND PERSISTENCE
+B1   Institutional Enrollment - Men and Women Provide numbers of students for each of the following
+     categories as of the institution's official fall reporting date or as of October 15, 2011. Note: Report
+     students formerly designated as “first professional” in the graduate cells.
+B1                                               FULL-TIME                               PART-TIME
+B1                                         Men           Women                    Men             Women
+B1   Undergraduates
+B1   Degree-seeking, first-time
+     freshmen                                 2,899             3,413                   3,164                    4,208
+B1   Other first-year, degree-seeking
+B1   All other degree-seeking                 7,735            11,630                  15,389                  27,242
+B1   Total degree-seeking                    10,634            15,043                  18,553                  31,450
+B1   All other undergraduates enrolled
+     in credit courses
+B1   Total undergraduates                    10,634            15,043                  18,553                  31,450
+B1   Graduate
+B1   Degree-seeking, first-time
+B1   All other degree-seeking
+B1   All other graduates enrolled in
+     credit courses
+B1   Total graduate                                0                    0                         0                  0
+B1   Total all undergraduates                                                                                  75,680
+B1   Total all graduate                                                                                             0
+B1   GRAND TOTAL ALL STUDENTS                                                                                  75,680
+
+B2   Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the
+     following categories as of the institution's official fall reporting date or as of October 15, 2011.
+     Include international students only in the category "Nonresident aliens." Complete the "Total
+     Undergraduates" column only if you cannot provide data for the first two columns. Report as your
+     institution reports to IPEDS: persons who are Hispanic should be reported only on the Hispanic
+     line, not under any race, and persons who are non-Hispanic multi-racial should be reported only
+     under "Two or more races."
+B2                                                                                                           Total
+                                                                             Degree-Seeking
+                                                       Degree-Seeking                                  Undergraduates
+                                                                             Undergraduates
+                                                         First-Time                                   (both degree- and
+                                                                            (include first-time
+                                                         First Year                                      non-degree-
+                                                                                first-year)
+                                                                                                           seeking)
+B2   Nonresident aliens
+B2   Hispanic                                                   4,602                  21,512
+B2   Black or African American, non-Hispanic                    2,867                  13,804
+B2   White, non-Hispanic                                        4,757                  29,642
+B2   American Indian or Alaska Native, non-Hispanic                46                     297
+B2   Asian, non-Hispanic                                          587                   4,407
+B2   Native Hawaiian or other Pacific Islander, non-
+     Hispanic
+B2   Two or more races, non-Hispanic                              401                   1,492
+B2   Race and/or ethnicity unknown                                424                   4,526
+B2   TOTAL                                                     13,684                  75,680                        0
+
+     Persistence
+B3   Number of degrees awarded from July 1, 2010 to June 30, 2011
+B3   Certificate/diploma                  1,437
+B3   Associate degrees                    3,249
+B3   Bachelor's degrees
+B3   Postbachelor's certificates
+B3   Master's degrees
+B3   Post-Master's certificates
+B3   Doctoral degrees –
+     research/scholarship
+B3   Doctoral degrees – professional
+     practice
+B3   Doctoral degrees – other
+
+     Graduation Rates
+
+
+
+
+                                                           Enrollment and Persistence                                     Page 1
+                                                              Common Data Set 2011-2012
+
+
+
+
+     The items in this section correspond to data elements collected by the IPEDS Web-based Data
+     Collection System's Graduation Rate Survey (GRS). For complete instructions and definitions of data
+     elements, see the IPEDS GRS instructions and glossary on the 2011 Web-based survey.
+
+
+     For Bachelor's or Equivalent Programs
+
+
+     Please provide data for the Fall 2005 cohort if available. If Fall 2005 cohort data are
+     not available, provide data for the Fall 2004 cohort.
+
+
+     Fall 2005 Cohort
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+     students who entered in Fall 2005. Include in the cohort those who entered your institution during the
+     summer term preceding Fall 2005.
+B4   Initial 2005 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:
+B5   Of the initial 2005 cohort, how many did not persist and did not graduate for the
+     following reasons: death, permanent disability, service in the armed forces, foreign
+     aid service of the federal government, or official church missions; total allowable
+     exclusions:
+B6   Final 2005 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)
+                                                                                                              0
+B7   Of the initial 2005 cohort, how many completed the program in four years or less (by
+     August 31, 2009):
+
+B8   Of the initial 2005 cohort, how many completed the program in more than four years
+     but in five years or less (after August 31, 2009 and by August 31, 2010):
+
+B9   Of the initial 2005 cohort, how many completed the program in more than five years
+     but in six years or less (after August 31, 2010 and by August 31, 2011):
+B10 Total graduating within six years (sum of questions B7, B8, and B9):
+                                                                                                              0
+B11 Six-year graduation rate for 2005 cohort (question B10 divided by question B6):
+                                                                                                       #DIV/0!
+
+
+
+     Fall 2004 Cohort
+
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+     students who entered in Fall 2004. Include in the cohort those who entered your institution during the
+     summer term preceding Fall 2004.
+B4   Initial 2004 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:
+B5   Of the initial 2004 cohort, how many did not persist and did not graduate for the
+     following reasons: death, permanent disability, service in the armed forces, foreign
+     aid service of the federal government, or official church missions; total allowable
+     exclusions:
+B6   Final 2004 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)                                                                                             0
+B7   Of the initial 2004 cohort, how many completed the program in four years or less (by
+     August 31, 2008):
+
+B8   Of the initial 2004 cohort, how many completed the program in more than four years
+     but in five years or less (after August 31, 2008 and by August 31, 2009):
+B9
+     Of the initial 2004 cohort, how many completed the program in more than five years
+     but in six years or less (after August 31, 2009 and by August 31, 2010):
+
+B10 Total graduating within six years (sum of questions B7, B8, and B9):
+                                                                                                              0
+B11 Six-year graduation rate for 2004 cohort (question B10 divided by question B6):
+                                                                                                       #DIV/0!
+
+
+
+
+                                                               Enrollment and Persistence                         Page 2
+                                                               Common Data Set 2011-2012
+
+
+
+
+     For Two-Year Institutions
+
+     Please provide data for the 2008 cohort if available. If 2008 cohort data are not
+     available, provide data for the 2007 cohort.
+
+    2008 Cohort
+B12 Initial 2008 cohort, total of first-time, full-time degree/certificate-seeking students:
+B13 Of the initial 2008 cohort, how many did not persist and did not graduate for the
+    following reasons: death, permanent disability, service in the armed forces, foreign
+    aid service of the federal government, or official church missions; total allowable
+    exclusions:
+B14 Final 2008 cohort, after adjusting for allowable exclusions (Subtract question B13
+    from question B12):                                                                                      0
+B15 Completers of programs of less than two years duration (total):
+
+B16 Completers of programs of less than two years within 150 percent of normal time:
+
+B17 Completers of programs of at least two but less than four years (total):
+
+B18 Completers of programs of at least two but less than four-years within 150 percent of
+    normal time:
+B19 Total transfers-out (within three years) to other institutions:
+B20 Total transfers to two-year institutions:
+B21 Total transfers to four-year institutions:
+
+
+    2007 Cohort
+B12 Initial 2007 cohort, total of first-time, full-time degree/certificate-seeking students:
+B13 Of the initial 2007 cohort, how many did not persist and did not graduate for the
+    following reasons: death, permanent disability, service in the armed forces, foreign
+    aid service of the federal government, or official church missions; total allowable
+    exclusions:
+B14 Final 2007 cohort, after adjusting for allowable exclusions (Subtract question B13
+    from question B12):                                                                                      0
+B15 Completers of programs of less than two years duration (total):
+B16 Completers of programs of less than two years within 150 percent of normal time:
+B17 Completers of programs of at least two but less than four years (total):
+
+B18 Completers of programs of at least two but less than four-years within 150 percent of
+    normal time:
+B19 Total transfers-out (within three years) to other institutions:
+B20 Total transfers to two-year institutions:
+B21 Total transfers to four-year institutions:
+
+
+     Retention Rates
+     Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+     students who entered in Fall 2010 (or the preceding summer term). The initial cohort may be adjusted for
+     students who departed for the following reasons: death, permanent disability, service in the armed
+     forces, foreign aid service of the federal government or official church missions. No other adjustments to
+     the initial cohort should be made.
+
+B22 For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered your institution as freshmen in Fall 2010 (or the preceding
+    summer term), what percentage was enrolled at your institution as of the date your
+    institution calculates its official enrollment in Fall 2011?
+
+
+
+
+                                                                Enrollment and Persistence                        Page 3

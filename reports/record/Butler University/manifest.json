@@ -1,0 +1,68 @@
+{
+  "CDS_2025-2025_A.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111832/CDS_2025-2025_A.pdf",
+    "retrieved": "Tue Dec 22 19:24:36 2026",
+    "md5": "e9c89d1888ca03dba71db6bd39540c21",
+    "removed": false
+  },
+  "CDS_2025-2025_B.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111833/CDS_2025-2025_B.pdf",
+    "retrieved": "Tue Dec 22 19:24:37 2026",
+    "md5": "1745875b933c862ebf732cc460036d07",
+    "removed": false
+  },
+  "CDS_2025-2025_C.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111834/CDS_2025-2025_C.pdf",
+    "retrieved": "Tue Dec 22 19:24:38 2026",
+    "md5": "1ab4196aa72e41c688a91a4fe9bcdc58",
+    "removed": true
+  },
+  "CDS_2025-2025_D.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111835/CDS_2025-2025_D.pdf",
+    "retrieved": "Tue Dec 22 19:24:39 2026",
+    "md5": "88c6f867d75487c7c8b66895a7d812f2",
+    "removed": true
+  },
+  "CDS_2025-2025_E.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111836/CDS_2025-2025_E.pdf",
+    "retrieved": "Tue Dec 22 19:24:39 2026",
+    "md5": "62be651e67ae0965a083895e28a1763d",
+    "removed": true
+  },
+  "CDS_2025-2025_F.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111837/CDS_2025-2025_F.pdf",
+    "retrieved": "Tue Dec 22 19:24:40 2026",
+    "md5": "642de95b3aa86f22a371b45d899544e3",
+    "removed": true
+  },
+  "CDS_2025-2025_G.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111838/CDS_2025-2025_G.pdf",
+    "retrieved": "Tue Dec 22 19:24:41 2026",
+    "md5": "83d1545a248f7be5c184fb6edba6a330",
+    "removed": false
+  },
+  "CDS_2025-2025_H.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111839/CDS_2025-2025_H.pdf",
+    "retrieved": "Tue Dec 22 19:24:42 2026",
+    "md5": "606e3d070bf2d7d0d05e1554e9a5e35e",
+    "removed": false
+  },
+  "CDS_2025-2025_I.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111840/CDS_2025-2025_I.pdf",
+    "retrieved": "Tue Dec 22 19:24:43 2026",
+    "md5": "4303c6f69d4aa5e54ed299f46ab33f25",
+    "removed": true
+  },
+  "CDS_2025-2025_J.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2026/03/26111841/CDS_2025-2025_J.pdf",
+    "retrieved": "Tue Dec 22 19:24:44 2026",
+    "md5": "6439295532e122ce302b17ae61f26c96",
+    "removed": true
+  },
+  "cds_definitions.pdf": {
+    "url": "https://cdn.butler.edu/www/sites/3/2025/02/08093226/cds_definitions.pdf",
+    "retrieved": "Tue Dec 22 19:24:45 2026",
+    "md5": "314cb3157edf0fc345f273dffa539c1c",
+    "removed": true
+  }
+}

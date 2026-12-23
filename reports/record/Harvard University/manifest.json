@@ -83,5 +83,17 @@
     "url": "https://oira.harvard.edu/files/2023/02/harvard_cds_2007-2008.pdf",
     "retrieved": "Wed Oct  9 07:43:20 2024",
     "md5": "a169b2726603fa2d9196d3bc422211b7"
+  },
+  "CDS_2025-2026.pdf": {
+    "url": "https://oira.harvard.edu/files/2026/07/CDS_2025-2026.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "f6c0113bd82615bed1686e87c9cb8bb2",
+    "removed": false
+  },
+  "HarvardUniversity_CDS_2024-2025.pdf": {
+    "url": "https://oira.harvard.edu/files/2025/06/HarvardUniversity_CDS_2024-2025.pdf",
+    "retrieved": "Tue Dec 22 18:43:58 2026",
+    "md5": "0d38e236a1469bf92894c95b4f023a90",
+    "removed": false
   }
 }

@@ -1,0 +1,1566 @@
+                                      Texas Tech University - Common Data Set 2008-2009
+
+
+                                       A. General Information
+
+A1   Address Information
+     Name of College/University:                Texas Tech University
+     Mailing Address:                           Box 45005
+
+        City:                                   Lubbock
+        State:                                  TX
+        Zip:                                    79409-5005
+        Country:                                USA
+     Street Address (if different):             15th & Boston
+
+       City:                                    Lubbock
+       State:                                   TX
+       Zip:                                     79409-5005
+       Country:                                 USA
+     Main Phone Number:                         (806) 742-2011
+     WWW Home Page Address:                     http://www.ttu.edu
+     Admissions Phone Number:                   (806) 742-1480
+     Admissions Toll-Free Phone Number:
+     Admissions Office Mailing Address:         Box 45005
+
+       City:                                    Lubbock
+       State:                                   TX
+       Zip:                                     79409-5005
+       Country:                                 USA
+     Admissions Fax Number:                     (806) 742-0062
+     Admissions E-mail Address:                 admissions@ttu.edu
+        If there is a separate URL for your
+        school’s online application, please     http://www.srel.ttu.edu/
+        specify:
+
+         If you have a mailing address other
+         than the above to which applications
+         should be sent, please provide:
+
+A2   Source of institutional control (Check only one):
+     Public                                 X
+     Private (nonprofit)
+     Proprietary
+
+A3   Classify your undergraduate institution:
+     Coeducational college                 X
+     Men's college
+     Women's college
+
+A4   Academic year calendar:
+     Semester                                    X
+     Quarter
+     Trimester
+     4-1-4
+     Continuous
+     Differs by program (describe):
+
+     Other (describe):
+
+
+A5   Degrees offered by your institution:
+
+
+
+
+CDS2008-2009                                                      CDS-A                   Page 1
+
+                                     Texas Tech University - Common Data Set 2008-2009
+
+
+    Certificate
+    Diploma
+    Associate
+    Transfer Associate
+    Terminal Associate
+    Bachelor's                                X
+    Postbachelor's certificate                X
+    Master's                                  X
+    Post-master's certificate
+    Doctoral                                  X
+    First professional                        X
+    First professional certificate
+
+
+
+
+CDS2008-2009                                              CDS-A                          Page 2
+
+                        Texas Tech University - Common Data Set 2008-2009
+
+                                B. ENROLLMENT AND PERSISTENCE
+
+B1   Institutional Enrollment - Men and Women Provide numbers of students for each of the following
+     categories as of the institution's official fall reporting date or as of October 15, 2008.
+                                                         FULL-TIME                           PART-TIME
+                                                  Men              Women               Men            Women
+     Undergraduates
+     Degree-seeking, first-time
+     freshmen                                          2,282             2,056                 29            18
+     Other first-year, degree-seeking                    927                554                69            44
+     All other degree-seeking                          8,587             6,797              1,005           712
+     Total degree-seeking                            11,796              9,407              1,103           774
+     All other undergraduates enrolled
+     in credit courses                                    18                  5                 0             4
+     Total undergraduates                            11,814              9,412              1,103           778
+     First-Professional
+     First-time, first-professional
+     students                                            114                 91                 0             0
+     All other first-professionals                       245                184                 7             4
+     Total first-professional                            359                275                 7             4
+     Graduate
+     Degree-seeking, first-time                          567                441               143           189
+     All other degree-seeking                          1,039                835               582           652
+     All other graduates enrolled in
+     credit courses                                       32                 16                76            98
+     Total graduate                                    1,638             1,292                801           939
+     Total all undergraduates                                                                                  23,107
+     Total all graduate and professional students                                                               5,315
+     GRAND TOTAL ALL STUDENTS                                                                                  28,422
+
+B2   Enrollment by Racial/Ethnic Category. Provide numbers of undergraduate students for each of the
+     following categories as of the institution's official fall reporting date or as of October 15, 2008. Include
+     international students only in the category "Nonresident aliens." Complete the "Total Undergraduates"
+     column only if you cannot provide data for the first two columns.
+                                                                                                            Total
+                                                                                Degree-Seeking
+                                                            Degree-Seeking                            Undergraduates
+                                                                                Undergraduates
+                                                              First-Time                             (both degree- and
+                                                                               (include first-time
+                                                              First Year                                non-degree-
+                                                                                   first-year)
+                                                                                                          seeking)
+     Nonresident aliens                                                  30                  223                  223
+     Black, non-Hispanic                                                218                  998                  998
+     American Indian or Alaska Native                                    24                  158                  158
+     Asian or Pacific Islander                                          144                  707                  707
+     Hispanic                                                           647                3,195                3,195
+     White, non-Hispanic                                              3,286               17,671               17,676
+     Race/ethnicity unknown                                              36                  128                  150
+     TOTAL                                                            4,385               23,080               23,107
+
+     Persistence
+B3   Number of degrees awarded from July 1, 2007 to June 30, 2008
+     Certificate/diploma
+
+
+CDS2008-2009                                           CDS-B                                                     Page 3
+
+                        Texas Tech University - Common Data Set 2008-2009
+
+     Associate degrees
+     Bachelor's degrees                            4,838
+     Postbachelor's certificates
+     Master's degrees                              1,114
+     Post-Master's certificates
+     Doctoral degrees                                230
+     First professional degrees                      239
+     First professional certificates
+
+     Graduation Rates
+     The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+     System's Graduation Rate Survey (GRS). For complete instructions and definitions of data elements, see
+     the IPEDS GRS instructions and glossary on the 2008 Web-based survey.
+
+     For Bachelor's or Equivalent Programs
+
+     Please provide data for the fall 2002 cohort if available. If fall 2001 cohort data are
+     not available, provide data for the fall 2001 cohort.
+
+     Fall 2002 Cohort
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+     students who entered in fall 2002. Include in the cohort those who entered your institution during the
+     summer term preceding fall 2002.
+B4   Initial 2002 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:                                                            4,283
+B5   Of the initial 2002 cohort, how many did not persist and did not graduate for the
+     following reasons: death, permanent disability, service in the armed forces, foreign aid
+     service of the federal government, or official church missions; total allowable
+     exclusions:                                                                                                0
+B6   Final 2002 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)                                                                                           4,283
+B7   Of the initial 2002 cohort, how many completed the program in four years or less (by
+     August 31, 2006):                                                                                      1,302
+B8   Of the initial 2002 cohort, how many completed the program in more than four years
+     but in five years or less (after August 31, 2006 and by August 31, 2007):                                905
+B9   Of the initial 2002 cohort, how many completed the program in more than five years but
+     in six years or less (after August 31, 2007 and by August 31, 2008):                                     255
+B10 Total graduating within six years (sum of questions B7, B8, and B9):                                   2,462
+B11 Six-year graduation rate for 2002 cohort (question B10 divided by question B6):                          57%
+
+     Fall 2001 Cohort
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+     students who entered in fall 2001. Include in the cohort those who entered your institution during the
+     summer term preceding fall 2001.
+B4   Initial 2001 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:                                                            4,075
+B5   Of the initial 2001 cohort, how many did not persist and did not graduate for the
+     following reasons: death, permanent disability, service in the armed forces, foreign aid
+     service of the federal government, or official church missions; total allowable
+     exclusions:                                                                                                0
+
+
+CDS2008-2009                                           CDS-B                                               Page 4
+
+                        Texas Tech University - Common Data Set 2008-2009
+
+B6   Final 2001 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)                                                                                           4,075
+B7   Of the initial 2001 cohort, how many completed the program in four years or less (by
+     August 31, 2005):                                                                                      1,133
+B8   Of the initial 2001 cohort, how many completed the program in more than four years
+     but in five years or less (after August 31, 2005 and by August 31, 2006):                                918
+B9   Of the initial 2001 cohort, how many completed the program in more than five years but
+     in six years or less (after August 31, 2006 and by August 31, 2007):                                     239
+B10 Total graduating within six years (sum of questions B7, B8, and B9):                                    2,290
+B11 Six-year graduation rate for 2001 cohort (question B10 divided by question B6):                           56%
+
+     Fall 2000 Cohort
+     Report for the cohort of full-time first-time bachelor's (or equivalent) degree-seeking undergraduate
+     students who entered in fall 2000. Include in the cohort those who entered your institution during the
+     summer term preceding fall 2000.
+B4   Initial 2000 cohort of first-time, full-time bachelor's (or equivalent) degree-seeking
+     undergraduate students; total all students:                                                            3,998
+B5   Of the initial 2000 cohort, how many did not persist and did not graduate for the
+     following reasons: death, permanent disability, service in the armed forces, foreign aid
+     service of the federal government, or official church missions; total allowable
+     exclusions:                                                                                                0
+B6   Final 2000 cohort, after adjusting for allowable exclusions: (subtract question B5 from
+     question B4)                                                                                           3,998
+B7   Of the initial 2000 cohort, how many completed the program in four years or less (by
+     August 31, 2004):                                                                                      1,005
+B8   Of the initial 2000 cohort, how many completed the program in more than four years
+     but in five years or less (after August 31, 2004 and by August 31, 2005):                                947
+B9   Of the initial 2000 cohort, how many completed the program in more than five years but
+     in six years or less (after August 31, 2005 and by August 31, 2006):                                     275
+B10 Total graduating within six years (sum of questions B7, B8, and B9):                                    2,227
+B11 Six-year graduation rate for 2000 cohort (question B10 divided by question B6):                           56%
+
+
+    Retention Rates
+    Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered in fall 2007 (or the preceding summer term). The initial cohort may be adjusted for
+    students who departed for the following reasons: death, permanent disability, service in the armed forces,
+    foreign aid service of the federal government or official church missions. No other adjustments to the initial
+    cohort should be made.
+B22 For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered your institution as freshmen in fall 2007 (or the preceding
+    summer term), what percentage was enrolled at your institution as of the date your
+    institution calculates its official enrollment in fall 2008?                                        80%
+
+
+
+
+CDS2008-2009                                          CDS-B                                                 Page 5
+
+                          Texas Tech University - Common Data Set 2008-2009
+
+
+              C. FIRST-TIME, FIRST-YEAR (FRESHMAN) ADMISSION
+
+     Applications
+C1   First-time, first-year, (freshmen) students: Provide the number of degree-seeking, first-time, first-year
+     students who applied, were admitted, and enrolled (full- or part-time) in Fall 2008. Include early decision,
+     early action, and students who began studies during summer in this cohort. Applicants should include only
+     those students who fulfilled the requirements for consideration for admission (i.e., who completed
+     actionable applications) and who have been notified of one of the following actions: admission,
+     nonadmission, placement on waiting list, or application withdrawn (by applicant or institution). Admitted
+     applicants should include wait-listed students who were subsequently offered admission.
+     Total first-time, first-year (freshman) men who applied                              8,390
+     Total first-time, first-year (freshman) women who applied                            7,753
+
+     Total first-time, first-year (freshman) men who were admitted                       6,001
+     Total first-time, first-year (freshman) women who were admitted                     5,642
+
+     Total full-time, first-time, first-year (freshman) men who enrolled                 2,282
+     Total part-time, first-time, first-year (freshman) men who enrolled                    29
+
+     Total full-time, first-time, first-year (freshman) women who enrolled               2,056
+     Total part-time, first-time, first-year (freshman) women who enrolled                  18
+
+C2   Freshman wait-listed students (students who met admission requirements but whose final
+     admission was contingent on space availability)
+                                                                                   Yes                No
+     Do you have a policy of placing students on a waiting list?                                      X
+     If yes, please answer the questions below for fall 2007 admissions:
+     Number of qualified applicants offered a placed on waiting list               N/A
+     Number accepting a place on the waiting list                                  N/A
+     Number of wait-listed students admitted                                       N/A
+                                                                                   Yes                No
+     Is your waiting list ranked?                                                  N/A
+     If yes, do you release that information to students?                          N/A
+     Do you release that information to school counselors?                         N/A
+
+     Admission Requirements
+C3   High school completion requirement
+     High school diploma is required and GED is
+                                                                   X
+     accepted
+     High school diploma is required and GED is not
+     accepted
+     High school diploma or equivalent is not required
+
+C4   Does your institution require or recommend a general college-preparatory program for degree-
+     seeking students?
+     Require
+     Recommend                                                     X
+     Neither require nor recommend
+
+
+
+
+CDS2008-2009                                             CDS-C                                                  Page 6
+
+                         Texas Tech University - Common Data Set 2008-2009
+
+
+C5   Distribution of high school units required and/or recommended. Specify the distribution of academic
+     high school course units required and/or recommended of all or most degree-seeking students using
+     Carnegie units (one unit equals one year of study or its equivalent). If you use a different system for
+     calculating units, please convert.
+                                           Units             Units
+                                          Required       Recommended
+     Total academic units                   11.0
+     English                                4.0
+     Mathematics                            3.0
+     Science                                2.0
+       Of these, units that must be
+                                             2.0
+       lab
+     Foreign language                        2.0
+     Social studies
+     History
+     Academic electives
+     Computer Science
+     Visual/Performing Arts
+     Other (specify)
+     Specify other academic units:
+
+     Basis for Selection
+C6   Do you have an open admission policy, under which virtually all secondary school graduates or students
+     with GED equivalency diplomas are admitted without regard to academic record, test scores, or other
+     qualifications? If so, check which applies:
+     Open admission policy as described above for all students                   No
+     Open admission policy as described above for most students, but--
+        selective admission for out-of-state students
+        selective admission to some programs
+     other (explain below)
+
+
+C7   Relative importance of each of the following academic and nonacademic factors in first-time, first-
+     year, degree-seeking (freshman) admission decisions.
+
+                                      Very Important       Important        Considered      Not Considered
+
+     Academic
+      Rigor of secondary school
+                                             X
+      record
+      Class rank                             X
+      Academic GPA                           X
+      Standardized test scores               X
+      Application Essay                                        X
+      Recommendation(s)                                                          X
+     Nonacademic
+      Interview                                                                                    X
+      Extracurricular activities                               X
+      Talent/ability                                           X
+      Character/personal qualities                             X
+      First generation                                                           X
+      Alumni/ae relation                                       X
+      Geographical residence                                                                       X
+
+
+
+CDS2008-2009                                         CDS-C                                                     Page 7
+
+                          Texas Tech University - Common Data Set 2008-2009
+
+       State residency                                                                                 X
+       Religious
+                                                                                                       X
+       affiliation/commitment
+       Racial/ethnic status                                                         X
+       Volunteer work                                             X
+       Work experience                                            X
+       Level of applicant’s interest                                                X
+
+      SAT and ACT Policies
+C8    Entrance exams
+                                                                                    Yes                  No
+C8A Does your institution make use of SAT, ACT, or SAT Subject Test
+    scores in admission decisions for first-time, first-year, degree-seeking         X
+    applicants?
+    If yes, place check marks in the appropriate boxes below to reflect your institution’s policies for use in
+    admission for Fall 2010.
+                                                                         ADMISSION
+                                             Require           Recommend     Require for Some      Consider if    Not
+                                                                                                    Submitted     Use
+    SAT or ACT                                 X
+    ACT only
+    SAT only
+    SAT and SAT Subject Tests or
+    ACT
+    SAT Subject Tests only
+
+C8B If your institution will make use of the ACT in admission decisions for first-time, first-year, degree-seeking
+    applicants for Fall 2010, please indicate which ONE of the following applies: (regardless of whether the writing
+    score will be used in the admissions process):
+    ACT with Writing Component required
+      ACT with Writing component recommended
+      ACT with or without Writing component accepted
+
+C8C      Please indicate how your institution will use the SAT or ACT writing component; check all that apply:
+                                                                                SAT Essay       ACT Essay
+      For admission
+      For placement
+      For advising
+      In place of an application essay
+      As a validity check on the
+      application essay
+      No college policy as of now
+      Not using essay component                                                     X                  X
+
+C8D In addition, does your institution use applicants' test scores for academic advising?
+                                             Yes                 No
+    Placement                                 X
+    Counseling                                X
+
+C8E Latest date by which SAT or ACT scores must be received for fall-              N/A
+    term admission
+
+
+
+
+CDS2008-2009                                           CDS-C                                                     Page 8
+
+                             Texas Tech University - Common Data Set 2008-2009
+
+      Latest date by which SAT Subject Test scores must be received for                    N/A
+      fall-term admission
+
+
+
+C8F If necessary, use this space to clarify your test policies (e.g., if tests are recommended for some students,
+
+
+
+
+C8G Please indicate which tests your institution uses for placement (e.g., state tests):
+    SAT                                             X
+      ACT                                            X
+      SAT Subject Tests                              X
+      AP                                             X
+      CLEP                                           X
+      Institutional Exam                             X
+      State Exam (specify below):
+
+
+      Freshman Profile
+      Provide percentages for ALL enrolled, degree-seeking, full-time and part-time, first-time, first-year
+      (freshman) students enrolled in Fall 2008, including students who began studies during summer,
+      international students/nonresident aliens, and students admitted under special arrangements.
+
+
+
+
+C9    Percent and number of first-time, first-year (freshman) students enrolled in Fall 2008 who
+      submitted national standardized (SAT/ACT) test scores. Include information for ALL enrolled,
+      degree-seeking, first-time, first-year (freshman) students who submitted test scores. Do not include
+      partial test scores (e.g., mathematics scores but not critical reading for a category of students) or combine
+      other standardized test results (such as TOEFL) in this item. Do not convert SAT scores to ACT scores
+      and vice versa. The 25th percentile is the score that 25 percent scored at or below; the 75th percentile
+      score is the one that 25 percent scored at or above.
+
+
+      Percent submitting SAT scores                65%           Number submitting SAT scores          2,850
+      Percent submitting ACT scores                37%           Number submitting ACT scores          1,519
+
+                                             25th Percentile      75th Percentile
+      SAT Critical Reading                        490                  590
+      SAT Math                                    520                  620
+      SAT Writing                                 460                  570
+      SAT Essay                                    6                    8
+      ACT Composite                                22                   26
+      ACT Math                                     21                   27
+      ACT English                                  21                   26
+      ACT Writing
+
+      Percent of first-time, first-year (freshman) students with scores in each range:
+                                              SAT Critical
+                                               Reading           SAT Math         SAT Writing
+      700-800                                    3.0%              5.0%              1.0%
+      600-699                                   20.0%              31.0%            13.0%
+
+
+
+CDS2008-2009                                                  CDS-C                                               Page 9
+
+                          Texas Tech University - Common Data Set 2008-2009
+
+     500-599                                  50.0%              50.0%           44.0%
+     400-499                                  25.0%              14.0%           38.0%
+     300-399                                  2.0%               0.0%            4.0%
+     200-299
+     Totals should = 100%                    100%               100%            100%
+                                         ACT Composite        ACT English      ACT Math
+    30-36                                    8.0%               10.0%            9.0%
+    24-29                                   46.0%               36.0%           46.0%
+    18-23                                   45.0%               47.0%           41.0%
+    12-17                                    1.0%               6.0%             4.0%
+    6-11                                                        1.0%
+    Below 6
+    Totals should = 100%                         100%            100%              100%
+C10 Percent of all degree-seeking, first-time, first-year (freshman) students who had high school class rank
+    within each of the following ranges (report information for those students from whom you collected high
+    school rank information).
+    Percent in top tenth of high school graduating class                           21.0%
+    Percent in top quarter of high school graduating class                         52.0%
+    Percent in top half of high school graduating class                            84.0%      Top half +
+    Percent in bottom half of high school graduating class                         16.0%      bottom half = 100%
+    Percent in bottom quarter of high school graduating class                      2.0%
+    Percent of total first-time, first-year (freshmen) students who submitted high school
+    class rank:                                                                                     99.6%
+
+
+C11 Percentage of all enrolled, degree-seeking, first-time, first-year (freshman) students who had high school
+    grade-point averages within each of the following ranges (using 4.0 scale). Report information only for
+    those students from whom you collected high school GPA.
+    Percent who had GPA of 3.75 and higher                         N/A
+    Percent who had GPA between 3.50 and 3.74                      N/A
+    Percent who had GPA between 3.25 and 3.49                      N/A
+    Percent who had GPA between 3.00 and 3.24                      N/A
+    Percent who had GPA between 2.50 and 2.99                      N/A
+    Percent who had GPA between 2.0 and 2.49                       N/A
+    Percent who had GPA between 1.0 and 1.99                       N/A
+    Percent who had GPA below 1.0                                  N/A
+    Totals should = 100%                                           N/A
+
+C12 Average high school GPA of all degree-seeking, first-time, first-year
+    (freshman) students who submitted GPA:
+                                                                                  N/A
+     Percent of total first-time, first-year (freshman) students who
+     submitted high school GPA:                                                   N/A
+
+
+     Admission Policies
+C13 Application Fee
+                                               Yes                 No
+     Does your institution have an
+                                                X
+     application fee?
+     Amount of application fee:              $50.00
+                                              Yes                  No
+     Can it be waived for applicants
+                                                X
+     with financial need?
+
+
+CDS2008-2009                                             CDS-C                                               Page 10
+
+                            Texas Tech University - Common Data Set 2008-2009
+
+
+
+      If you have an application fee and an on-line application option,
+      Same fee:                                  X
+      Free:
+      Reduced:
+
+                                               Yes                No
+      Can on-line application fee be
+      waived for applicants with                X
+      financial need?
+
+C14 Application closing date
+                                               Yes                No
+      Does your institution have an
+                                                X
+      application closing date?
+      Application closing date (fall):         5/1
+      Priority date:
+
+C15                                                                            Yes   No
+      Are first-time, first-year students accepted for terms other than
+                                                                               X
+      the fall?
+
+
+C16 Notification to applicants of admission decision sent (fill in one only)
+    On a rolling basis beginning           X
+    (date):
+    By (date):
+    Other:
+
+
+C17 Reply policy for admitted applicants (fill in one only)
+    Must reply by (date):
+    No set date: (put X in box)              X
+    Must reply by May 1 or within
+    _____ weeks if notified
+    thereafter (put X in first box and
+    weeks in 2nd box)
+    Other:
+
+                                                               at time of
+      Deadline for housing deposit (MM/DD):                   application
+      Amount of housing deposit:                                 $50.00
+      Refundable if student does not enroll?
+        Yes, in full
+        Yes, in part
+        No                                      X
+
+C18 Deferred admission
+                                                                               Yes   No
+      Does your institution allow students to postpone enrollment after
+      admission?                                                                     X
+
+      If yes, maximum period of postponement:                     N/A
+
+
+
+
+CDS2008-2009                                            CDS-C                             Page 11
+
+                         Texas Tech University - Common Data Set 2008-2009
+
+
+C19 Early admission of high school students
+                                                                                      Yes                 No
+    Does your institution allow high school students to enroll as full-time,
+    first-time, first-year (freshman) students one year or more before high            X
+    school graduation?
+
+
+
+
+C20 Common Application                Question removed from CDS.               (Initiated during 2006-2007 cycle)
+
+    Early Decision and Early Action Plans
+C21 Early Decision
+                                                                                      Yes                 No
+    Does your institution offer an early decision plan (an admission plan
+    that permits students to apply and be notified of an admission
+    decision well in advance of the regular notification date and that asks                                X
+    students to commit to attending if accepted) for first-time, first-year
+    (freshman) applicants for fall enrollment?
+    If “yes,” please complete the following:
+    First or only early decision plan closing date                                    N/A
+    First or only early decision plan notification date                               N/A
+    Other early decision plan closing date                                            N/A
+    Other early decision plan notification date                                       N/A
+    For the Fall 2007 entering class:                                                 N/A
+    Number of early decision applications received by your institution                N/A
+    Number of applicants admitted under early decision plan                           N/A
+    Please provide significant details about your early decision plan:
+    N/A
+
+
+
+
+C22 Early action
+                                                                                      Yes                 No
+    Do you have a nonbinding early action plan whereby students are
+    notified of an admission decision well in advance of the regular
+    notification date but do not have to commit to attending your college?                                 X
+
+
+    If “yes,” please complete the following:
+    Early action closing date                                                         N/A
+    Early action notification date                                                    N/A
+
+    Is your early action plan a “restrictive” plan under which you limit students from applying to other early plans?
+                   Yes                           No
+                                                 X
+
+
+
+
+CDS2008-2009                                           CDS-C                                                        Page 12
+
+                       Texas Tech University - Common Data Set 2008-2009
+
+
+                                     D. TRANSFER ADMISSION
+
+     Fall Applicants
+D1                                                                       Yes             No
+     Does your institution enroll transfer students? (If no,
+                                                                            X
+     please skip to Section E)
+     If yes, may transfer students earn advanced standing credit
+     by transferring credits earned from course work completed              X
+     at other colleges/universities?
+
+D2   Provide the number of students who applied, were admitted, and enrolled as degree-seeking transfer
+     students in fall 2008.
+                                                      Admitted         Enrolled
+                                     Applicants
+                                                      Applicants      Applicants
+     Men                               2,128           1,597            1,250
+     Women                             1,721           1,252             933
+     Total                             3,849           2,849            2,183
+
+     Application for Admission
+D3   Indicate terms for which transfers may enroll: (Check only if "Yes")
+     Fall                                X
+     Winter
+     Spring                              X
+     Summer                              X
+
+D4                                                                       Yes             No
+     Must a transfer applicant have a minimum number of
+     credits completed or else must apply as an entering                    X
+     freshman?
+                                                                                       Unit of
+                                                                        Credits       Measure
+     If yes, what is the minimum number of credits and the unit
+                                                                            12     credit hours
+     of measure?
+
+D5   Indicate all items required of transfer students to apply for admission:
+                                                      Recommended    Recommended
+                                    Required of All                                Required of Some   Not Required
+                                                          of All       of Some
+     High school transcript                               X
+     College transcript(s)                X
+     Essay or personal
+                                                                                                           X
+     statement
+     Interview                                                                                             X
+     Standardized test scores                             X
+     Statement of good standing
+     from prior institution(s)            X
+
+
+D6   If a minimum high school grade point average is required of
+                                                                         N/A
+     transfer applicants, specify (on a 4.0 scale):
+
+
+
+
+CDS2008-2009                                           CDS-D                                               Page 13
+
+                         Texas Tech University - Common Data Set 2008-2009
+
+D7    If a minimum college grade point average is required of
+                                                                            2.25
+      transfer applicants, specify (on a 4.0 scale):
+
+D8    List any other application requirements specific to transfer applicants:
+      If a student has any transferable credits, then they must apply as a transfer student. Twelve credit hours is
+      what is required to be considered a full transfer. If a student has less, then they are evaluated by both high
+      school and college coursework for admission.
+      If a student has 12-23 hours, they must have a 2.5 GPA. If they have 24+ hours, they must have a 2.25
+      GPA. If they have less than 12, then both high school and college coursework will be reviewed for an
+      admission decision.
+
+D9    List application priority, closing, notification, and candidate reply dates for transfer students. If applications
+      are reviewed on a continuous or rolling basis, place a check mark in the “Rolling admission” column.
+
+                                                                                                             Rolling
+                                       Priority Date    Closing Date   Notification Date    Reply Date
+                                                                                                            Admission
+      Fall                                                                                                      X
+      Winter
+      Spring                                                                                                    X
+      Summer                                                                                                    X
+
+D10                                                                          Yes               No
+      Does an open admission policy, if reported, apply to
+                                                                                                X
+      transfer students?
+
+D11 Describe additional requirements for transfer admission, if applicable:
+
+
+
+
+      Transfer Credit Policies
+D12 Report the lowest grade earned for any course that may be
+                                                                              D-
+    transferred for credit:
+
+D13                                                                       Number            Unit Type
+      Maximum number of credits or courses that may be
+                                                                              66           credit hours
+      transferred from a two-year institution:
+
+D14                                                                       Number            Unit Type
+      Maximum number of credits or courses that may be
+                                                                             N/A
+      transferred from a four-year institution:
+
+D15 Minimum number of credits that transfers must complete at
+                                                                             N/A
+    your institution to earn an associate degree:
+
+D16 Minimum number of credits that transfers must complete at             30 credit
+    your institution to earn a bachelor’s degree:                          hours
+
+D17 Describe other transfer credit policies:
+
+
+
+
+CDS2008-2009                                             CDS-D                                                   Page 14
+
+                       Texas Tech University - Common Data Set 2008-2009
+
+
+                        E. ACADEMIC OFFERINGS AND POLICIES
+E1   Special study options: Identify those programs available at your institution. Refer to the glossary
+     for definitions.
+     Accelerated program                                                                        X
+     Cooperative education program                                                              X
+     Cross-registration
+     Distance learning                                                                          X
+     Double major                                                                               X
+     Dual enrollment                                                                            X
+     English as a Second Language (ESL)                                                         X
+     Exchange student program (domestic)
+     External degree program                                                                    X
+     Honors Program                                                                             X
+     Independent study                                                                          X
+     Internships                                                                                X
+     Liberal arts/career combination                                                            X
+     Student-designed major                                                                     X
+     Study abroad                                                                               X
+     Teacher certification program                                                              X
+     Weekend college
+     Other (specify):
+
+
+E2   This question has been removed from the Common Data Set.
+
+E3   Areas in which all or most students are required to complete some course
+     work prior to graduation:
+     Arts/fine arts                                                                             X
+     Computer literacy
+     English (including composition)                                                            X
+     Foreign languages                                                                          X
+     History                                                                                    X
+     Humanities                                                                                 X
+     Mathematics                                                                                X
+     Philosophy                                                                                 X
+     Sciences (biological or physical)                                                          X
+     Social science                                                                             X
+     Other (describe):
+
+
+     Library Collections: The CDS Publishers will collect library data again
+     when a new ARL Academic Libraries Survey is in place.
+
+
+
+
+CDS2008-2009                                         CDS-E                                                 Page 15
+
+                       Texas Tech University - Common Data Set 2008-2009
+
+                                            F. STUDENT LIFE
+
+F1 Percentages of first-time, first-year (freshman) students and all degree-seeking
+   undergraduates enrolled in fall 2008 who fit the following categories:
+                                                          First-time, first-year
+                                                               (freshman)          Undergraduates
+                                                                 students
+    Percent who are from out of state (exclude
+    international/nonresident aliens from the numerator
+    and denominator)                                              4%                    4%
+    Percent of men who join fraternities                          16%                   15%
+    Percent of women who join sororities                          23%                   20%
+    Percent who live in college-owned, -operated, or -
+    affiliated housing                                            90%                   26%
+    Percent who live off campus or commute                        10%                   74%
+    Percent of students age 25 and older                          3%                    8%
+    Average age of full-time students                             18.0                  22.0
+    Average age of all students (full- and part-time)             18.0                  21.0
+
+F2 Activities offered Identify those programs available at your institution.
+   Campus Ministries                    X
+   Choral groups                        X
+   Concert band                         X
+   Dance                                X
+   Drama/theater                        X
+   International Student
+   Organization                         X
+   Jazz band                            X
+   Literary magazine
+   Marching band                        X
+   Model UN
+   Music ensembles                      X
+   Musical theater                      X
+   Opera
+   Pep band                             X
+   Radio station                        X
+   Student government                   X
+   Student newspaper                    X
+   Student-run film society
+   Symphony orchestra                   X
+   Television station                   X
+   Yearbook                             X
+
+F3 ROTC (program offered in cooperation with Reserve Officers' Training Corps)
+                                                       At Cooperating          Name of Cooperating
+                                      On Campus
+                                                           Institution             Institution
+   Army ROTC is offered:                   X
+   Naval ROTC is offered:
+   Air Force ROTC is offered:              X
+
+
+
+
+CDS2008-2009                                         CDS-F                                          Page 16
+
+                       Texas Tech University - Common Data Set 2008-2009
+
+F4 Housing: Check all types of college-owned, -operated, or -affiliated housing available for
+   undergraduates at your institution.
+   Coed dorms                          X
+   Men's dorms                         X
+   Women's dorms                       X
+   Apartments for married students
+
+    Apartments for single students      X
+    Special housing for disabled
+    students                            X
+    Special housing for international
+    students
+    Fraternity/sorority housing
+    Cooperative housing
+    Theme Housing                       X
+    Wellness Housing
+    Other housing options (specify):
+        Honors                          X
+
+
+
+
+CDS2008-2009                                        CDS-F                                       Page 17
+
+                          Texas Tech University - Common Data Set 2008-2009
+
+                                         G. ANNUAL EXPENSES
+
+     Provide 2009-2010 academic year costs of attendance for the following categories that are
+     applicable to your institution.
+
+   Check here if your institution's 2009-2010 academic year costs of attendance are not available at this time
+ X and provide an approximate date (i.e., month/day) when your institution's final 2009-2010 academic year
+   costs of attendance will be available:
+                 6/1/2009
+
+G1 Undergraduate full-time tuition, required fees, room and board List the typical tuition, required fees,
+   and room and board for a full-time undergraduate student for the FULL 2009-2010 academic year (30
+   semester or 45 quarter hours for institutions that derive annual tuition by multiplying credit hour cost by
+   number of credits). A full academic year refers to the period of time generally extending from September
+   to June; usually equated to two semesters, two trimesters, three quarters, or the period covered by a four-
+   one-four plan. Room and board is defined as double occupancy and 19 meals per week or the maximum
+   meal plan. Required fees include only charges that all full-time students must pay that are not included in
+   tuition (e.g., registration, health, or activity fees.) Do not include optional fees (e.g., parking, laboratory
+   use).
+                                         2009-2010
+G1                                               First-Year           Undergraduates
+     PRIVATE INSTITUTIONS
+     Tuition:
+     PUBLIC INSTITUTIONS
+     Tuition:                                      $4,875                  $4,875
+       In-district
+     PUBLIC INSTITUTIONS
+                                                   $4,875                  $4,875
+       In-state (out-of-district):
+     PUBLIC INSTITUTIONS
+                                                  $13,185                 $13,185
+       Out-of-state:
+     NONRESIDENT ALIENS
+                                                  $13,185                 $13,185
+     Tuition:
+
+     REQUIRED FEES:                                $2,610                  $2,610
+
+     ROOM AND BOARD:
+                                                   $7,527                  $7,527
+     (on-campus)
+     ROOM ONLY:
+                                                   $4,100                  $4,100
+     (on-campus)
+     BOARD ONLY:
+                                                   $3,427                  $3,427
+     (on-campus meal plan)
+
+     Comprehensive tuition and room and board fee (if your
+     college cannot provide separate tuition and room and
+     board fees):
+
+     Other:
+
+
+G2                                                                        Minimum                Maximum
+
+
+
+CDS2008-2009                                          CDS-G                                                 Page 18
+
+                            Texas Tech University - Common Data Set 2008-2009
+
+     Number of credits per term a student can take for the
+                                                                           15
+     stated full-time tuition
+
+G3                                                                         Yes                  No
+     Do tuition and fees vary by year of study (e.g., sophomore,
+                                                                                                 X
+     junior, senior)?
+
+G4 If tuition and fees vary by undergraduate instructional program, describe briefly:
+
+
+
+
+G5 Provide the estimated expenses for a typical full-time undergraduate student:
+                                                                     Commuters              Commuters
+                                             Residents
+                                                                  (living at home)      (not living at home)
+   Books and supplies                         $1,000                    $1,000                  $1,000
+   Room only                                  $4,100                    $1,500                  $5,500
+   Board only                                 $3,427                    $2,000                  $3,600
+     Room and board total (if your college
+     cannot provide separate room and board
+     figures for commuters not living at home):
+     Transportation                               $1,500                 $1,500               $2,500
+     Other expenses                               $1,890                 $1,890               $2,000
+
+
+G6 Undergraduate per-credit-hour charges (tuition only)
+   PRIVATE INSTITUTIONS:
+
+     PUBLIC INSTITUTIONS
+       In-district:
+     PUBLIC INSTITUTIONS
+                                                  $163
+       In-state (out-of-district):
+     PUBLIC INSTITUTIONS
+                                                  $440
+       Out-of-state:
+     NONRESIDENT ALIENS:
+                                                  $440
+
+
+
+
+CDS2008-2009                                         CDS-G                                             Page 19
+
+                            Texas Tech University - Common Data Set 2008-2009
+
+
+                                                     H. FINANCIAL AID
+
+     Aid Awarded to Enrolled Undergraduates
+     Enter total dollar amounts awarded to enrolled full-time and less than full-time degree-seeking
+     undergraduates (using the same cohort reported in CDS Question B1, “total degree-seeking”
+     undergraduates) in the following categories. (Note: If the data being reported are final figures for the 2007-
+     2008 academic year (see the next item below), use the 2007-2008 academic year's CDS Question B1
+     cohort.) Include aid awarded to international students (i.e., those not qualifying for federal aid). Aid that is
+     non-need-based but that was used to meet need should be reported in the need-based aid columns.
+     (For a suggested order of precedence in assigning categories of aid to cover need, see the entry for
+     “non-need-based scholarship or grant aid” on the last page of the definitions section.)
+
+
+H1                                                                                                  2008-2009            2007-2008
+                                                                                                    estimated               final
+H1   Indicate the academic year for which data are reported for items H1,
+                                                                                                                               X
+     H2, H2A, and H6 below:
+
+H3   Which needs-analysis methodology does your institution use in awarding institutional aid?
+H3   Federal methodology (FM)                                     X
+H3   Institutional methodology (IM)
+H3   Both FM and IM
+
+H1                                                                                                                       Non-need-
+                                                                                                  Need-based $
+                                                                                                  (Include non-need-
+                                                                                                                          based $
+                                                                                                   based aid used to   (Exclude non-need-
+                                                                                                      meet need.)       based aid used to
+                                                                                                                          meet need.)
+H1   Scholarships/Grants
+H1   Federal                                                                                       $16,230,044
+H1   State (i.e., all states, not only the state in which your institution is
+                                                                                                   $15,921,188
+     located)
+H1   Institutional: Endowed scholarships, annual gifts and tuition funded
+     grants, awarded by the college, excluding athletic aid and tuition                             $5,633,598           $7,785,439
+     waivers (which are reported below).
+H1   Scholarships/grants from external sources (e.g., Kiwanis, National
+                                                                                                                         $5,308,873
+     Merit) not awarded by the college
+H1   Total Scholarships/Grants                                                                     $37,784,830          $13,094,312
+H1   Self-Help
+H1   Student loans from all sources (excluding parent loans)                                       $31,423,466          $43,756,319
+H1   Federal Work-Study                                                                             $736,497
+H1   State and other (e.g., institutional) work-study/employment (Note:
+                                                                                                       $5,400
+     Excludes Federal Work-Study captured above.)
+H1   Total Self-Help                                                                               $32,165,363          $43,756,319
+H1   Other
+H1   Parent Loans                                                                                                       $16,566,901
+H1   Tuition Waivers
+     Reporting is optional. Report tuition waivers in this row if you choose to report them. Do
+     not report tuition waivers elsewhere.
+
+H1   Athletic Awards                                                                                                     $4,140,161
+
+
+
+CDS2008-2009                                                      CDS-H                                                         Page 20
+
+                         Texas Tech University - Common Data Set 2008-2009
+
+
+H2   Number of Enrolled Students Awarded Aid: List the number of degree-seeking full-time and less-than-
+     full-time undergraduates who applied for and were awarded financial aid from any source. Aid that is non-
+     need-based but that was used to meet need should be counted as need-based aid. Numbers should
+     reflect the cohort awarded the dollars reported in H1. Note: In the chart below, students may be counted in
+     more than one row, and full-time freshmen should also be counted as full-time undergraduates.
+
+
+H2                                                                  First-time      Full-time        Less Than
+                                                                    Full-time    Undergraduate        Full-time
+                                                                    Freshmen      (Incl. Fresh.)   Undergraduate
+H2   a) Number of degree-seeking undergraduate students
+        (CDS Item B1 if reporting on Fall 2008 cohort)                4338           21226             1881
+
+H2   b) Number of students in line a who applied for need-based
+                                                                      3110           13250             1173
+        financial aid
+H2   c) Number of students in line b who were determined to
+                                                                      1832            8604              855
+        have financial need
+H2   d) Number of students in line c who were awarded any
+                                                                      1764            8384              808
+        financial aid
+H2   e) Number of students in line d who were awarded any
+                                                                      1137            6204              610
+        need-based scholarship or grant aid
+H2   f) Number of students in line d who were awarded any
+                                                                      1292            6755              640
+        need-based self-help aid
+H2   g) Number of students in line d who were awarded any non-
+                                                                       786            2246              72
+        need-based scholarship or grant aid
+H2   h) Number of students in line d whose need was fully met
+        (exclude PLUS loans, unsubsidized loans, and private           118            412                9
+        alternative loans)
+H2   i) On average, the percentage of need that was met of
+        students who were awarded any need-based aid.
+        Exclude any aid that was awarded in excess of need as
+        well as any resources that were awarded to replace EFC         0.48            0.6             0.79
+        (PLUS loans, unsubsidized loans, and private alternative
+        loans)
+H2   j) The average financial aid package of those in line d.
+        Exclude any resources that were awarded to replace
+        EFC (PLUS loans, unsubsidized loans, and private             $7,492         $8,467            $5,828
+        alternative loans)
+H2      Average need-based scholarship and grant award of
+     k)                                                              $6,717         $5,574            $3,183
+        those in line e
+H2   l) Average need-based self-help award (excluding PLUS
+        loans, unsubsidized loans, and private alternative loans)    $3,151         $4,172            $3,997
+        of those in line f
+H2   m) Average need-based loan (excluding PLUS loans,
+        unsubsidized loans, and private alternative loans) of
+        those in line f who were awarded a need-based loan           $3,075         $4,061            $3,971
+
+
+
+
+CDS2008-2009                                              CDS-H                                          Page 21
+
+                          Texas Tech University - Common Data Set 2008-2009
+
+H2A Number of Enrolled Students Awarded Non-need-based Scholarships and Grants: List the number of
+    degree-seeking full-time and less-than-full-time undergraduates who had no financial need and who were
+    awarded institutional non-need-based scholarship or grant aid. Numbers should reflect the cohort awarded
+    the dollars reported in H1. Note: In the chart below, students may be counted in more than one row, and
+    full-time freshmen should also be counted as full-time undergraduates.
+
+H2A                                                                   First-time      Full-time     Less Than
+                                                                      Full-time      Undergrad       Full-time
+                                                                      Freshmen     (Incl. Fresh.)   Undergrad
+H2A n) Number of students in line a who had no financial need
+         and who were awarded institutional non-need-based
+         scholarship or grant aid (exclude those who were                255            629             4
+         awarded athletic awards and tuition benefits)
+H2A o) Average dollar amount of institutional non-need-based
+         scholarship and grant aid awarded to students in line n       $1,947         $1,893          $688
+
+H2A p) Number of students in line a who were awarded an
+         institutional non-need-based athletic scholarship or grant      75             372            11
+
+H2A q) Average dollar amount of institutional non-need-based
+         athletic scholarships and grants awarded to students in      $12,963        $11,048         $6,592
+         line p
+
+H3    Incorporated into H1 above.
+
+
+         Note: These are the graduates and loan types to include and exclude in order to fill out CDS H4, H4a,
+         H5, and H5a.
+         Include:    2008 undergraduate class who
+         graduated between July 1, 2007 and June 30,
+         2008 who started at your institution as first- time
+         students and received a bachelor's degree
+         between July 1, 2007 and June 30, 2008.
+          * only loans made to students who borrowed
+         while enrolled at your institution.
+         Exclude: * those who transferred in.
+          * money borrowed at other institutions.
+
+
+H4    Provide the percentage of the class (defined above) who borrowed at any time through
+      any loan programs (institutional, state, Federal Perkins, Federal Stafford Subsidized and
+      Unsubsidized, private loans that were certified by your institution, etc.; exclude parent
+      loans). Include both Federal Direct Student Loans and Federal Family Education Loans.
+                                                                                                              60%
+H4a
+      Provide the percentage of the class (defined above) who borrowed at any time through
+      federal loan programs--Federal Perkins, Federal Stafford Subsidized and Unsubsidized.
+      Include both Federal Direct Student Loans and Federal Family Education Loans. NOTE:
+      exclude all institutional, state, private alternative loans and parent loans.                           59%
+H5    Report the average per-borrower cumulative undergraduate indebtedness of those in line
+      H4                                                                                             $20,424
+
+
+
+
+CDS2008-2009                                               CDS-H                                         Page 22
+
+                        Texas Tech University - Common Data Set 2008-2009
+
+H5a Report the average per-borrower cumulative undergraduate indebtedness through federal
+    loan programs--Federal Perkins, Federal Stafford Subsidized and Unsubsidized. Include
+    both Federal Direct Student Loan and Federal Family Education Loans. These are listed               $17,173
+    in line 4a. NOTE: exclude all institutional, state, private alternative loans and exclude
+    parent loans.
+
+     Aid to Undergraduate Degree-seeking Nonresident Aliens (Note: Report numbers and
+     dollar amounts for the same academic year checked in item H1.)
+
+H6   Indicate your institution’s policy regarding institutional scholarship and grant aid for undergraduate degree-
+     seeking nonresident aliens:
+H6   Institutional need-based scholarship or grant aid is available                        x
+H6   Institutional non-need-based scholarship or grant aid is available                    x
+H6   Institutional scholarship or grant aid is not available
+
+H6   If institutional financial aid is available for undergraduate degree-seeking nonresident
+     aliens, provide the number of undergraduate degree-seeking nonresident aliens who
+     were awarded need-based or non-need-based aid:
+
+H6   Average dollar amount of institutional financial aid awarded to undergraduate degree-
+     seeking nonresident aliens:
+
+H6   Total dollar amount of institutional financial aid awarded to undergraduate degree-
+     seeking nonresident aliens:
+
+H7   Check off all financial aid forms nonresident alien first-year financial aid applicants must submit:
+H7   Institution’s own financial aid form
+H7   CSS/Financial Aid PROFILE
+H7   International Student’s Financial Aid Application
+H7   International Student’s Certification of Finances                                     x
+H7   Other (specify):
+
+
+
+     Process for First-Year/Freshman Students
+
+H8   Check off all financial aid forms domestic first-year (freshman) financial aid applicants must submit:
+H8   FAFSA                                                                                x
+H8   Institution's own financial aid form
+H8   CSS/Financial Aid PROFILE
+H8   State aid form
+H8   Noncustodial PROFILE
+H8   Business/Farm Supplement
+H8   Other (specify):
+
+
+
+H9   Indicate filing dates for first-year (freshman) students:
+H9   Priority date for filing required financial aid forms:                                     4/15
+H9   Deadline for filing required financial aid forms:
+
+H9   No deadline for filing required forms (applications processed on a
+
+
+
+CDS2008-2009                                           CDS-H                                                  Page 23
+
+                           Texas Tech University - Common Data Set 2008-2009
+
+
+H10 Indicate notification dates for first-year (freshman) students (answer a or b):
+H10 a) Students notified on or about (date):
+H10                                                                  Yes                   No
+H10 b) Students   notified on a rolling basis:                        x
+H10    If yes, starting date:
+
+H11 Indicate reply dates:
+H11 Students must reply by (date):
+H11 or within _______ weeks of notification.
+
+      Types of Aid Available
+      Please check off all types of aid available to undergraduates at your institution:
+H12   Loans
+H12   FEDERAL DIRECT STUDENT LOAN PROGRAM (DIRECT LOAN)
+H12   Direct Subsidized Stafford Loans
+H12   Direct Unsubsidized Stafford Loans
+H12   Direct PLUS Loans
+
+H12   FEDERAL FAMILY EDUCATION LOAN PROGRAM (FFEL)
+H12   FFEL Subsidized Stafford Loans                                                       x
+H12   FFEL Unsubsidized Stafford Loans                                                     x
+H12   FFEL PLUS Loans                                                                      x
+
+H12   Federal Perkins Loans                                                                x
+H12   Federal Nursing Loans                                                                x
+H12   State Loans                                                                          x
+H12   College/university loans from institutional funds                                    x
+H12   Other (specify):
+
+
+
+H13   Scholarships and Grants
+H13   NEED-BASED:
+H13   Federal Pell                                                                         x
+H13   SEOG                                                                                 x
+H13   State scholarships/grants                                                            x
+H13   Private scholarships                                                                 x
+H13   College/university scholarship or grant aid from institutional funds                 x
+H13   United Negro College Fund
+H13   Federal Nursing Scholarship
+H13   Other (specify):
+
+
+H14   Check off criteria used in awarding institutional aid. Check all that apply.
+H14                                                             Non-Need Based        Need-Based
+H14   Academics                                                       x                   x
+H14   Alumni affiliation
+H14   Art                                                               x
+H14   Athletics                                                         x
+H14   Job skills                                                        x
+H14   ROTC                                                              x
+H14   Leadership                                                        x                  x
+
+
+
+CDS2008-2009                                           CDS-H                                       Page 24
+
+                          Texas Tech University - Common Data Set 2008-2009
+
+H14   Minority status
+H14   Music/drama                                                          x                   x
+H14   Religious affiliation
+H14   State/district residency                                                                 x
+
+
+
+
+H15 If your institution has recently implemented any major financial aid policy, program, or initiative
+
+
+
+
+CDS2008-2009                                              CDS-H                                           Page 25
+
+                          Texas Tech University - Common Data Set 2008-2009
+
+
+                       I. INSTRUCTIONAL FACULTY AND CLASS SIZE
+     Please report the number of instructional faculty members in each category for Fall 2008. Include
+     faculty who are on your institution’s payroll on the census date your institution uses for
+I1   IPEDS/AAUP.
+     The following definition of full-time instructional faculty is used by the American Association of University Professors
+     (AAUP) in its annual Faculty Compensation Survey (the part time definitions are not used by AAUP). Instructional
+     Faculty is defined as those members of the instructional-research staff whose major regular assignment is instruction,
+     including those with released time for research. Use the chart below to determine inclusions and exclusions:
+
+
+                                                                                                           Full-time    Part-time
+          (a) instructional faculty in preclinical and clinical medicine, faculty who are not paid (e.g., Exclude      Include only if
+                                                                                                                       they teach one
+          those who donate their services or are in the military), or research-only faculty, post-
+                                                                                                                       or more non-
+          doctoral fellows, or pre-doctoral fellows                                                                    clinical credit
+                                                                                                                       courses
+
+          (b) administrative officers with titles such as dean of students, librarian, registrar, coach, Exclude       Include if they
+                                                                                                                       teach one or
+          and the like, even though they may devote part of their time to classroom instruction and
+                                                                                                                       more non-
+          may have faculty status                                                                                      clinical credit
+                                                                                                                       courses
+          (c) other administrators/staff who teach one or more non-clinical credit courses even          Exclude       Include
+          though they do not have faculty status
+          (d) undergraduate or graduate students who assist in the instruction of courses, but           Exclude       Exclude
+          have titles such as teaching assistant, teaching fellow, and the like
+          (e) faculty on sabbatical or leave with pay                                                    Include       Exclude
+
+          (f) faculty on leave without pay                                                               Exclude       Exclude
+
+          (g) replacement faculty for faculty on sabbatical leave or leave with pay                      Exclude       Include
+
+
+     Full-time instructional faculty: faculty employed on a full-time basis for instruction (including those with released time
+     for research)
+     Part-time instructional faculty: Adjuncts and other instructors being paid solely for part-time classroom instruction.
+     Also includes full-time faculty teaching less than two semesters, three quarters, two trimesters, or two four-month
+     sessions. Employees who are not considered full-time instructional faculty but who teach one or more non-clinical
+     credit courses may be counted as part-time faculty.
+     Minority faculty: includes faculty who designate themselves as black, non-Hispanic; American Indian or Alaska Native;
+     Asian or Pacific Islander; or Hispanic.
+     Doctorate: includes such degrees as Doctor of Education, Doctor of Juridical Science, Doctor of Public Health, and
+     Doctor of Philosophy degree in any field such as agronomy, food technology, education, engineering, public
+     administration, ophthalmology, or radiology.
+     First-professional: includes the fields of dentistry (DDS or DMD), medicine (MD), optometry (OD), osteopathic
+     medicine (DO), pharmacy (DPharm or BPharm), podiatric medicine (DPM), veterinary medicine (DVM), chiropractic
+     (DC or DCM), law (JD) and theological professions (MDiv, MHL).
+     Terminal degree: the highest degree in a field: example, M. Arch (architecture) and MFA (master of fine arts).
+
+
+
+                                                                                             Full-Time    Part-Time        Total
+     a)   Total number of instructional faculty                                               1,099           81          1,180
+     b)   Total number who are members of minority groups                                      177            6            183
+     c)   Total number who are women                                                           392            42           434
+     d)   Total number who are men                                                             707            39           746
+     e)   Total number who are nonresident aliens (international)                               68            3             71
+     f)   Total number with doctorate, first professional, or other terminal
+          degree                                                                               959            37           996
+
+
+CDS2008-2009                                                 CDS-I                                                          Page 26
+
+                         Texas Tech University - Common Data Set 2008-2009
+
+     g)     Total number whose highest degree is a master's but not a terminal
+            master's                                                                    99          28          127
+     h)     Total number whose highest degree is a bachelor's                           27          13          40
+            Total number whose highest degree is unknown or other (Note:
+     i)
+            Items f, g, h, and i must sum up to item a.)                                14           3          17
+            Total number in stand-alone graduate/ professional programs in
+     j)
+            which faculty teach virtually only graduate-level students                   0           0           0
+
+I2   Student to Faculty Ratio
+     Report the Fall 2008 ratio of full-time equivalent students (full-time plus 1/3 part time) to full-time equivalent
+     instructional faculty (full time plus 1/3 part time). In the ratio calculations, exclude both faculty and students
+     in stand-alone graduate or professional programs such as medicine, law, veterinary, dentistry, social work,
+     business, or public health in which faculty teach virtually only graduate-level students. Do not count
+     undergraduate or graduate student teaching assistants as faculty.
+
+     Fall 2008 Student to Faculty ratio                         18      to 1        (based on     25,362    students
+                                                                                          and     1,426     faculty).
+I3   Undergraduate Class Size
+     In the table below, please use the following definitions to report information about the size of classes and
+     class sections offered in the Fall 2008 term.
+     Class Sections: A class section is an organized course offered for credit, identified by discipline and
+     number, meeting at a stated time or times in a classroom or similar setting, and not a subsection such as a
+     laboratory or discussion session. Undergraduate class sections are defined as any sections in which at
+     least one degree-seeking undergraduate student is enrolled for credit. Exclude distance learning classes
+     and noncredit classes and individual instruction such as dissertation or thesis research, music instruction,
+     or one-to-one readings. Exclude students in independent study, co-operative programs, internships, foreign
+     language taped tutor sessions, practicums, and all students in one-on-one classes. Each class section
+     should be counted only once and should not be duplicated because of course catalog cross-listings.
+
+     Class Subsections: A class subsection includes any subsection of a course, such as laboratory,
+     recitation, and discussion subsections that are supplementary in nature and are scheduled to meet
+     separately from the lecture portion of the course. Undergraduate subsections are defined as any
+     subsections of courses in which degree-seeking undergraduate students enrolled for credit. As above,
+     exclude noncredit classes and individual instruction such as dissertation or thesis research, music
+     instruction, or one-to-one readings. Each class subsection should be counted only once and should not be
+     duplicated because of cross-listings.
+     Using the above definitions, please report for each of the following class-size intervals the number of class
+     sections and class subsections offered in Fall 2008. For example, a lecture class with 800 students who
+     met at another time in 40 separate labs with 20 students should be counted once in the “100+” column in
+     the class section column and 40 times under the “20-29” column of the class subsections table.
+
+                              Number of Class Sections with Undergraduates Enrolled
+
+                                    Undergraduate Class Size (provide numbers)
+           CLASS            2-9      10-19     20-29     30-39      40-49    50-99                 100+        Total
+          SECTIONS          74        441      432        439       253      274                   165         2078
+
+          CLASS SUB-        2-9        10-19       20-29       30-39       40-49       50-99       100+        Total
+           SECTIONS         121        535         728         105          25          27          3          1544
+
+
+
+
+CDS2008-2009                                            CDS-I                                                   Page 27
+
+                                  Texas Tech University - Common Data Set 2008-2009
+
+
+                                                 J. DEGREES CONFERRED
+J1   Degrees conferred between July 1, 2007 and June 30, 2008
+     For each of the following discipline areas, provide the percentage of diplomas/certificates, associate, and bachelor’s
+     degrees awarded. To determine the percentage, use majors, not headcount (e.g., students with one degree but a
+     double major will be represented twice). Calculate the percentage from your institution’s IPEDS Completions by using
+     the sum of 1st and 2nd majors for each CIP code as the numerator and the sum of the Grand Total by 1st Majors and
+     the Grand Total by 2nd major as the denominator. If you prefer, you can compute the percentages using 1st majors
+     only.
+
+                                                        Diploma/                                    CIP 2000 Categories to
+     Category                                                         Associate      Bachelor’s
+                                                       Certificates                                        Include
+     Agriculture                                                                        5.2%                   1
+     Natural resources/environmental science                                            0.7%                   3
+     Architecture                                                                       4.5%                   4
+     Area and ethnic studies                                                            0.1%                   5
+     Communications/journalism                                                          6.4%                   9
+     Communication technologies                                                         0.0%                  10
+     Computer and information sciences                                                  0.6%                  11
+     Personal and culinary services                                                     0.0%                  12
+     Education                                                                          0.0%                  13
+     Engineering                                                                        8.3%                  14
+     Engineering technologies                                                           1.3%                  15
+     Foreign languages and literature                                                   1.3%                  16
+     Family and consumer sciences                                                      11.4%                  19
+     Law/legal studies                                                                  0.0%                  22
+     English                                                                            5.0%                  23
+     Liberal arts/general studies                                                       1.7%                  24
+     Library science                                                                    0.0%                  25
+     Biological/life sciences                                                           4.9%                  26
+     Mathematics                                                                        0.8%                  27
+     Military science and technologies                                                  0.0%                  29
+     Interdisciplinary studies                                                          2.0%                  30
+     Parks and recreation                                                               4.2%                  31
+     Philosophy and religious studies                                                   0.5%                  38
+     Theology and religious vocations                                                   0.0%                  39
+     Physical sciences                                                                  0.9%                  40
+     Science technologies                                                               0.0%                  41
+     Psychology                                                                         5.0%                  42
+     Security and protective services                                                   0.0%                  43
+     Public administration and social services                                          0.4%                  44
+     Social sciences                                                                    4.7%                  45
+     Construction trades                                                                0.0%                  46
+     Mechanic and repair technologies                                                   0.0%                  47
+     Precision production                                                               0.0%                  48
+     Transportation and materials moving                                                0.0%                  49
+     Visual and performing arts                                                         3.7%                  50
+     Health professions and related sciences                                            0.1%                  51
+     Business/marketing                                                                24.4%                  52
+     History                                                                            1.9%                  54
+     Other
+     TOTAL (should = 100%)                               0.00%          0.00%         100.00%
+
+
+
+
+CDS2008-2009                                               CDS-J                                                    Page 28
+

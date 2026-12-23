@@ -1,0 +1,105 @@
+Reed College Common Data Set 2024-25
+
+
+                                              A. GENERAL INFORMATION
+
+
+     A0      Respondent Information (Not for Publication)          Response Text
+    A01     Name:                                                 Ellen Kotler
+    A02     Title:                                                Assistant Director
+    A03     Office:                                               Office of Institutional Research
+    A04     Mailing Address:                                      3203 SE Woodstock Blvd
+    A05     City/State/Zip/Country:                               Portland/Oregon/97202/United States
+    A06     Phone:                                                503-777-7501
+    A07     Fax:
+    A08     E-mail Address:                                       institution-research@groups.reed.edu
+
+                                                                  Response 'Y' or 'N'
+            Are your responses to the CDS posted for
+    A09     reference on your institution's Web site?             Y
+                                                                  Response URL
+            If yes, please provide the URL of the
+    A010    corresponding Web page:                               https://www.reed.edu/ir/cds/cdsindex.html
+                                                                  Response Text
+            We invite you to indicate if there are items on the
+            CDS for which you cannot use the requested
+            analytic convention, cannot provide data for the
+            cohort requested, whose methodology is unclear,
+            or about which you have questions or comments
+            in general. This information will not be published
+            but will help the publishers further refine CDS
+    A0A     items.
+
+
+
+     A1      Address Information                                   Response Text
+    A101    Name of College/University:                           Reed College
+    A102    Mailing Address:                                      3203 SE Woodstock Blvd
+    A103    City/State/Zip/Country:                               Portland/Oregon/97202/United States
+    A104    Street Address (if different):
+    A105    City/State/Zip/Country:
+    A106    Main Phone Number:                                    503-771-1112
+    A107    WWW Home Page Address:                                www.reed.edu
+    A108    Admissions Phone Number:                              503-777-7511
+    A109    Admissions Toll-Free Phone Number:                    800-547-4750
+    A110    Admissions Office Mailing Address:                    3203 SE Woodstock Blvd
+    A111    City/State/Zip/Country:                               Portland/Oregon/97202/United States
+    A112    Admissions E-mail Address:                            admission@reed.edu
+                                                                  Response URL
+
+Reed College Common Data Set 2024-25
+
+
+                                                                  Response URL
+            If there is a separate URL for your school’s online
+    A113    application, please specify:                          https://www.reed.edu/admission-aid/how-to-apply/
+                                                                  Response Text
+            If you have a mailing address other than the above
+            to which applications should be sent, please
+    A114    provide:
+
+
+     A2      Source of institutional control (Check only          Response 'x'
+    A201    Public
+    A202    Private (nonprofit)                                   x
+    A203    Proprietary
+
+     A3      Classify your undergraduate institution:              Response 'x'
+    A301    Coeducational college                                 x
+    A302    Men's college
+    A303    Women's college
+
+     A4      Academic year calendar:                               Response 'x'
+    A401    Semester                                              x
+    A402    Quarter
+    A403    Trimester
+    A404    4-1-4
+    A405    Continuous
+                                                                  Response Text
+    A406    Differs by program (describe):
+    A407    Other (describe)
+
+     A5      Degrees offered by your institution:                 Response 'x'
+    A501    Certificate
+    A502    Diploma
+    A503    Associate
+    A504    Transfer Associate
+    A505    Terminal Associate
+    A506    Bachelor's                                            x
+    A507    Postbachelor's certificate
+    A508    Master's                                              x
+    A509    Post-master's certificate
+    A510    Doctoral degree research/scholarship
+    A511    Doctoral degree – professional practice
+    A512    Doctoral degree -- other
+
+     A6      Diversity, Equity, and Inclusion                     Response URL
+
+Reed College Common Data Set 2024-25
+
+
+     A6      Diversity, Equity, and Inclusion                      Response URL
+            If you have a diversity, equity, and inclusion office
+            or department, please provide the URL of the
+    A601    corresponding Web page:                               https://www.reed.edu/institutional_diversity/
+

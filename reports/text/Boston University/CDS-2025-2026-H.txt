@@ -1,0 +1,280 @@
+Boston University Common Data Set                                                                                                               18
+
+
+
+H. Financial Aid
+
+H1. Aid Awarded to Enrolled Undergraduates
+(2025-26 estimated, Fall 2025)
+
+                                                                                                 Need-based             Non-need-based
+Aid Awarded                                                                               (Include non-need-based     (Exclude non-need-
+                                                                                            aid use to meet need.)   based aid use to meet
+Scholarships/Grants                                                                            Not Applicable            Not Applicable
+Federal                                                                                         $27,712,872                $536,224
+State all states, not only the state in which your institution is located                        $3,119,425                 $39,550
+Institutional: Endowed scholarships, annual gifts and tuition funded grants, awarded by
+the college, excluding athletic aid and tuition waivers (which are reported below).             $448,520,277              $27,156,717
+
+Scholarships/grants from external sources (e.g. Kiwanis, National Merit) not
+                                                                                                 $2,564,204               $3,537,569
+awarded by the college
+Total Scholarships/Grants                                                                       $481,916,778              $31,270,060
+Self-Help                                                                                      Not Applicable            Not Applicable
+Student loans from all sources (excluding parent loans)                                         $10,023,880               $42,468,172
+Federal Work-Study                                                                               $9,758,980
+State and other (e.g., institutional) work-study/employment (Note: Excludes Federal Work              $0                       $0
+Total Self-Help                                                                                  $19,782,860              $42,468,172
+Parent Loans                                                                                      $6,196,675              $23,673,604
+Tuition Waivers                                                                                  $6,292,777               $16,631,020
+Athletic Awards                                                                                   $2,671,828              $17,508,132
+
+H2. Number of Enrolled Students Awarded Aid
+
+                                                                                                                          Less Than
+                                                                 First-time Full-time       Full-time Undergrad            Full-time
+Number of Enrolled Students Awarded Aid
+                                                                 First-year Students          (Incl. First-Year)          Undergrad
+A. Number of degree-seeking undergraduate students (CDS
+Item $B$1 if reporting on Fall 2025 cohort)                               3,446                    17,423                     205
+
+B. Number of students in line a who applied for need-based
+financial aid                                                             1,817                    8,371                      35
+
+C. Number of students in line b who were determined to
+have financial need                                                       1,344                    7,378                      22
+
+D. Number of students in line c who were awarded any
+financial aid                                                             1,344                    7,369                      22
+
+E. Number of students in line d who were awarded any need-
+based scholarship or grant aid                                            1,340                    7,298                      21
+
+F. Number of students in line d who were awarded any need-
+                                                                           901                     4,823                      10
+based self-help aid
+G. Number of students in line d who were awarded any non-
+need-based scholarship or grant aid                                        658                     2,337                       6
+
+H. Number of students in line d whose need was fully met
+(exclude PLUS loans, unsubsidized loans, and private                       710                     2,708                       6
+alternative loans)
+I. On average, the percentage of need that was met of
+students who were awarded any need-based aid. Exclude
+any aid that was awarded in excess of need as well as any                 98%                       92%                      65%
+resources that were awarded to replace EFC (PLUS loans,
+unsubsidized loans, and private alternative loans)
+J. The average financial aid package of those in line d.
+Exclude any resources that were awarded to replace EFC
+                                                                         $70,629                  $69,396                   $16,321
+(PLUS loans, unsubsidized loans, and private alternative
+loans)
+K. Average need-based scholarship and grant award of
+                                                                         $66,926                  $65,706                   $12,836
+those in line e
+L. Average need-based self-help award (excluding PLUS
+loans, unsubsidized loans, and private alternative loans) of             $2,663                    $3,223                   $3,108
+those in line f
+M. Average need-based loan (excluding PLUS loans,
+unsubsidized loans, and private alternative loans) of those in            $510                     $1,239                   $2,008
+line f who were awarded a need-based loan
+
+
+
+
+Boston University
+Analytical Services Institutional Research                                                                                                2025-2026
+
+Boston University Common Data Set                                                                                                             19
+
+
+
+H2A. Number of Enrolled Students Awarded Non-need-based Scholarships and Grants
+
+                                                                     First-time               Full-time                 Less Than
+Number of Enrolled Students Awarded Non-need-                                                                            Full-time
+                                                                      Full-time              Undergrad
+based Scholarships and Grants                                                                                           Undergrad
+                                                                First-year Students       (Incl. First-year.)
+N. Number of students in line a who had no financial need
+and who were awarded institutional non-need-based
+scholarship or grant aid (exclude those who were awarded                116                      677                         20
+athletic awards and tuition benefits)
+O. Average dollar amount of institutional non-need-based
+scholarship and grant aid awarded to students in line n               $42,227                  $35,604                     $4,394
+
+P. Number of students in line a who were awarded an
+institutional non-need-based athletic scholarship or grant              59                       257                         0
+
+Q. Average dollar amount of institutional non-need-based
+athletic scholarships and grants awarded to students in line          $64,168                  $67,707                       $0
+p
+H4. Provide the number of students in the 2025 undergraduate class who started at your institution as first-time students and received
+a bachelor's degree between July 1, 2024 and June 30, 2025. Exclude students who transferred into your institution.
+
+Provide the number of students in the 2025 undergraduate class who started at
+your institution as first-time students and received a bachelor's degree between
+                                                                                                4,262
+July 1, 2024 and June 30, 2025. Exclude students who transferred into your
+institution.
+
+H5. Number and percent of students in class (defined in H4 above) borrowing from federal, non-federal, and any loan sources, and the
+average (or mean) amount borrowed.
+
+                                                                Number in the class                                     Average per-
+                                                                                          Percent of the class    undergraduate-borrower
+                                                               (defined in H4 above)
+                                                                                          (defined above) who       cumulative principal
+                                                                who borrowed from
+                    Source/Type of Loan                                                borrowed from the types borrowed from the types
+                                                                 the types of loans
+                                                                                        of loans specified in the of loans specified in the
+                                                                specified in the first
+                                                                                       first column (nearest 1%) first column (nearest $1)
+                                                                       column
+A. Any loan program: Federal Perkins, Federal Stafford
+Subsidized and Unsubsidized, institutional, state, private
+loans that your institution is aware of, etc. Include both             1,444                     34%                      $36,774
+Federal Direct Student Loans and Federal Family Education
+Loans.
+B. Federal loan programs: Federal Perkins, Federal Stafford
+Subsidized and Unsubsidized. Include both Federal Direct               1,381                     32%                      $28,464
+Student Loans and Federal Family Education Loans.
+C. Institutional loan programs.                                           0                       0%                        $0
+D. State loan programs.                                                  50                       1%                      $34,808
+E. Private student loans made by a bank or lender.                      418                      10%                      $71,577
+
+H6. Indicate your institution’s policy regarding institutional scholarship and grant aid for undergraduate degree-seeking nonresidents
+
+Indicate your institution’s policy regarding institutional scholarship and grant aid for undergraduate degree-seeking nonresidents:
+         Institutional need-based scholarship or grant aid is available
+   X     Institutional non-need-based scholarship or grant aid is available
+         Institutional scholarship or grant aid is not available
+
+If institutional financial aid is available for undergraduate degree-seeking
+nonresidents, provide the number of undergraduate degree-seeking                                 $231
+nonresidents who were awarded need-based or non-need-based aid:
+
+Average dollar amount of institutional financial aid awarded to undergraduate
+                                                                                               $56,639
+degree-seeking nonresidents:
+
+Total dollar amount of institutional financial aid awarded to undergraduate
+degree-seeking nonresidents:                                                                 $13,083,636
+
+
+
+
+Boston University
+Analytical Services Institutional Research                                                                                            2025-2026
+
+Boston University Common Data Set                                                                                          20
+
+
+
+H7. Check off all financial aid forms nonresident first-year financial aid applicants must submit
+
+Institution’s own financial aid form
+CSS Profile
+Other (specify):                               X
+      International Student's Certification of Finances: Required of all international students for full admission
+
+H8. Check off all financial aid forms domestic first-year financial aid applicants must submit
+
+FAFSA                                          X
+Institution's own financial aid form
+CSS Profile                                    X
+State aid form
+Noncustodial Profile                           X
+Business/Farm Supplement
+Other (specify):
+
+H9. Indicate filing dates for first-year students
+
+Priority date for filing required financial aid forms
+Deadline for filing required financial aid forms          January 5 (November 1 for ED)
+No deadline for filing required forms (applications
+processed on a rolling basis)
+
+H10. Indicate notification dates for first-year students (answer a or b)
+
+a) Students notified on or about (date):                  Late March (December 15 for ED)
+b) Students notified on a rolling basis:
+
+H11. Indicate reply dates
+
+Students must reply by (date):                                      May 1
+or within _______ weeks of notification.                             2
+
+H12. Loans
+
+Federal Direct Subsidized Loans                x
+Federal Direct Unsubsidized Loan               x
+Federal Direct PLUS Loans                      x
+Federal Nursing Loans
+State Loans                                    x
+College/university loans from
+institutional funds
+Other (specify):
+
+H13. Need Based Scholarships and Grants
+
+Federal Pell                                   x
+Federal SEOG                                   x
+State scholarships/grants                      x
+Private scholarships                           x
+College/university scholarship or
+                                               x
+grant aid from institutional funds
+United Negro College Fund
+Federal Nursing Scholarship
+Other (specify):
+
+
+
+
+Boston University
+Analytical Services Institutional Research                                                                           2025-2026
+
+Boston University Common Data Set                                                                                                              21
+
+
+
+H14. Check off criteria used in awarding institutional aid
+
+                                             Non-Need Based     Need-Based
+Academics                                          x                 x
+Alumni affiliation
+Art                                                x                 x
+Athletics                                          x
+Job skills
+ROTC                                               x          Not Applicable
+Leadership                                         x
+Music/drama                                        x                 x
+Religious affiliation                              x
+State/district residency
+
+H15. If your institution has recently implemented any major financial aid policy, program, or initiative to make your institution more
+affordable to incoming students such as replacing loans with grants, or waiving costs for families below a certain income level please
+provide details below:
+
+
+If your institution has recently implemented any major financial aid policy, program, or initiative to make your institution more affordable
+to incoming students such as replacing loans with grants, or waiving costs for families below a certain income level please provide
+details below:
+
+
+Students entering as Freshmen who are Pell Grant eligible students who complete their financial aid application by Boston University's
+published deadline and demonstrate need will be awarded financial aid packages which contain no loans and meet their full institutional
+demonstrated need.
+
+To ensure access to a BU education regardless of family means, our “affordableBU” program guarantees first-year undergraduate US
+students 100% financial assistance for demonstrated need for all four years, and our successful Pell Grant program guarantees eligible
+students a loan-free aid package.
+
+
+
+
+Boston University
+Analytical Services Institutional Research                                                                                              2025-2026
+

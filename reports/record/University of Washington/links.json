@@ -1,6 +1,6 @@
 {
   "school": "University of Washington",
   "url": "https://www.washington.edu/opb/uw-data/external-reporting/common-data-set/",
-  "retrieved": "Tue Oct 29 16:37:04 2024",
-  "links": ["http://depts.washington.edu/opbfiles/web/CB_2010-11_Print%20Survey.pdf", "http://depts.washington.edu/opbfiles/web/CDS_2009.pdf", "http://depts.washington.edu/opbfiles/web/common_data_set_2008.pdf"]
+  "retrieved": "Tue Dec 22 19:36:36 2026",
+  "links": ["https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2025-2026_seattle.pdf", "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2024-2025_seattle.pdf", "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_seattle_2023_2024.xlsx", "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2022-2023_seattle.xlsx", "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2021-2022_seattle.xlsx", "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2020-2021_seattle.xlsx"]
 }

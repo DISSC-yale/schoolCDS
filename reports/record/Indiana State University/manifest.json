@@ -1,0 +1,50 @@
+{
+  "CDS%202025.pdf": {
+    "url": "https://indianastate.edu/sites/default/files/2026-06/CDS%202025.pdf",
+    "retrieved": "Tue Dec 22 19:27:43 2026",
+    "md5": "fb5d937dc24510882ac34853664d3445",
+    "removed": false
+  },
+  "CDS24_1.pdf": {
+    "url": "https://indianastate.edu/sites/default/files/2025-03/CDS24_1.pdf",
+    "retrieved": "Tue Dec 22 19:27:44 2026",
+    "md5": "0a0e7259be9235762770d5bc57b4b610",
+    "removed": false
+  },
+  "CDS23.pdf": {
+    "url": "https://www.indianastate.edu/sites/default/files/2024-09/CDS23.pdf",
+    "retrieved": "Tue Dec 22 19:27:45 2026",
+    "md5": "a7fbe5d8121f1f2515fc396b549c4bef",
+    "removed": false
+  },
+  "CDS22.pdf": {
+    "url": "https://www.indianastate.edu/sites/default/files/2024-09/CDS22.pdf",
+    "retrieved": "Tue Dec 22 19:27:46 2026",
+    "md5": "4332544badd5669e1971dfe2f379ba77",
+    "removed": false
+  },
+  "CDS21.pdf": {
+    "url": "https://www.indianastate.edu/sites/default/files/2024-09/CDS21.pdf",
+    "retrieved": "Tue Dec 22 19:27:47 2026",
+    "md5": "5287134c76a26703651ee95a92961ebd",
+    "removed": false
+  },
+  "ir_CDS23.pdf": {
+    "url": "https://www.indianastate.edu/administration/academic-affairs/ir/CDS23.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "ir_CDS22.pdf": {
+    "url": "https://www.indianastate.edu/administration/academic-affairs/ir/CDS22.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  },
+  "ir_CDS21.pdf": {
+    "url": "https://www.indianastate.edu/administration/academic-affairs/ir/CDS21.pdf",
+    "retrieved": "",
+    "md5": "",
+    "removed": true
+  }
+}

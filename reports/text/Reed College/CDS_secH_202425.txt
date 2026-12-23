@@ -1,0 +1,684 @@
+Reed College Common Data Set 2024-25
+
+
+                                           H. FINANCIAL AID
+
+ Please refer to the following financial aid definitions when completing Section H.
+
+ Awarded aid: The dollar amounts offered to financial aid applicants
+
+ Financial aid applicant: Any applicant who submits any one of the institutionally required financial
+ aid applications/forms, such as the FAFSA.
+
+ Indebtedness: Aggregate dollar amount borrowed through any loan program (federal, state,
+ subsidized, unsubsidized, private, etc.; excluding parent loans) while the student was enrolled at an
+ institution. Student loans co-signed by a parent are assumed to be the responsibility of the student
+ and should be included.
+
+ Institutional scholarships and grants: Endowed scholarships, annual gifts and tuition funded grants
+ for which the institution determines the recipient.
+
+ Financial need: As determined by your institution using the federal methodology and/or your
+ institution's own standards.
+
+ Need-based aid: College-funded or college-administered award from institutional, state, federal, or
+ other sources for which a student must have financial need to qualify. This includes both institutional
+ and non-institutional student aid (grants, jobs, and loans).
+
+ Need-based scholarship or grant aid: Scholarships and grants from institutional, state, federal, or
+ other sources for which a student must have financial need to qualify.
+
+ Need-based self-help aid: Loans and jobs from institutional, state, federal, or other sources for which
+ a student must demonstrate financial need to qualify.
+
+ Non-need-based scholarship or grant aid: Scholarships and grants, gifts, or merit-based aid from
+ institutional, state, federal, or other sources (including unrestricted funds or gifts and endowment
+ income) awarded solely on the basis of academic achievement, merit, or any other non-need-based
+ reason. When reporting questions H1 and H2, non-need-based aid that is used to meet need should
+ be counted as need-based aid.
+
+ Note: Suggested order of precedence for counting non-need money as need-based:
+ 1. Non-need institutional grants              6. Non-need outside grants
+ 2. Non-need tuition waivers                   7. Non-need student loans
+ 3. Non-need athletic awards                   8. Non-need parent loans
+ 4. Non-need federal grants                    9. Non-need work
+
+Reed College Common Data Set 2024-25
+
+
+ Private student loans: A nonfederal loan made by a lender such as a bank, credit union or private
+ lender used to pay for up to the annual cost of education, less any financial aid received.
+
+ External scholarships and grants: Scholarships and grants received from outside (private) sources
+ that students bring with them (e.g., Kiwanis, National Merit scholarships). The institution may process
+ paperwork to receive the dollars, but it has no role in determining the recipient or the dollar amount
+ awarded.
+
+ Work study and employment: Federal and state work study aid, and any employment packaged by
+ your institution in financial aid awards.
+
+
+
+
+            Aid Awarded to Enrolled Undergraduates
+ H1
+            Enter total dollar amounts awarded to enrolled full-time and less than full-time degree-
+            seeking undergraduates (using the same cohort reported in CDS Question B1, “total
+            degree-seeking” undergraduates) in the following categories.
+            • If the data being reported are final figures for the 2023-2024 academic year (see the
+            next item below), use the 2023-2024 academic year's CDS Question B1 cohort.
+            • Include aid awarded to international students (i.e., those not qualifying for federal aid).
+            • Aid that is non-need-based but that was used to meet need should be reported in the
+            need-based aid column.
+            • For a suggested order of precedence in assigning categories of aid to cover need, see
+            the entry for “non-need-based scholarship or grant aid” on the last page of the definitions
+
+
+
+            Indicate the academic year for which data are
+
+                                                                      Response 'x'
+           2024-2025                                                 x
+H102       2023-2024 Final
+
+
+            Which needs-analysis methodology does your
+            institution use in awarding institutional aid?
+                                                                      Response 'x'
+            (Formerly H3)
+H103       Federal methodology (FM)
+H104       Institutional methodology (IM)                            x
+H105       Both FM and IM
+
+Reed College Common Data Set 2024-25
+
+
+           Aid Awarded
+
+           Need-based (Include non-need-based aid use to           Total
+
+          Scholarships/Grants
+H106      Federal                                                           $1,811,715
+          State all states, not only the state in which your
+H107      institution is located                                             $323,440
+          Institutional: Endowed scholarships, annual gifts and
+          tuition funded grants, awarded by the college,
+          excluding athletic aid and tuition waivers (which are
+H108      reported below).                                                 $39,881,764
+          Scholarships/grants from external sources (e.g.
+H109      Kiwanis, National Merit) not awarded by the college                $303,957
+H110      Total Scholarships/Grants                                        $42,320,876
+          Self-Help
+          Student loans from all sources (excluding parent
+H111      loans)                                                            $1,674,960
+H112      Federal Work-Study                                                  $606,427
+          State and other (e.g., institutional) work-
+          study/employment (Note: Excludes Federal Work-
+H113      Study captured above.)                                             $682,758
+H114      Total Self-Help                                                   $2,964,145
+H115      Parent Loans                                                             $0
+          Tuition Waivers
+          Note: Reporting is optional. Report tuition waivers in
+          this row if you choose to report them. Do not report
+H116      tuition waivers elsewhere.                                               $0
+H117      Athletic Awards                                                          $0
+
+
+          Non-need-based (Exclude non-need-based aid use           Total
+
+Reed College Common Data Set 2024-25
+
+
+          Non-need-based (Exclude non-need-based aid use           Total
+          to meet need.)
+          Scholarships/Grants
+H118      Federal                                                                     $239,984
+          State all states, not only the state in which your
+H119      institution is located                                                             $0
+          Institutional: Endowed scholarships, annual gifts and
+          tuition funded grants, awarded by the college,
+          excluding athletic aid and tuition waivers (which are
+H120      reported below).                                                                   $0
+          Scholarships/grants from external sources (e.g.
+H121      Kiwanis, National Merit) not awarded by the college                          $21,600
+H122      Total Scholarships/Grants                                                   $261,584
+          Self-Help
+          Student loans from all sources (excluding parent
+H123      loans)                                                                    $3,394,169
+          Federal Work-Study
+          State and other (e.g., institutional) work-
+          study/employment (Note: Excludes Federal Work-
+H124      Study captured above.)                                                             $0
+H125      Total Self-Help                                                           $3,394,169
+H126      Parent Loans                                                              $2,622,616
+          Tuition Waivers
+          Note: Reporting is optional. Report tuition waivers in
+          this row if you choose to report them. Do not report
+H127      tuition waivers elsewhere.                                                         $0
+H128      Athletic Awards                                                                    $0
+
+
+
+           Number of Enrolled Students Awarded Aid: List the number of degree-seeking full-time
+
+Reed College Common Data Set 2024-25
+
+
+           Number of Enrolled Students Awarded Aid: List the number of degree-seeking full-time
+ H2        and less-than-full-time undergraduates who applied for and were awarded financial
+           aid from any source.
+           • Aid that is non-need-based but that was used to meet need should be counted as
+           need-based aid.
+           • Numbers should reflect the cohort awarded the dollars reported in H1.
+           • In the chart below, students may be counted in more than one row, and full-time first-
+           year students should also be counted as full-time undergraduates.
+
+
+
+
+           Number of Enrolled Students Awarded Aid
+
+          First-time, Full-time, First-year Students               Number
+          A. Number of degree-seeking undergraduate students
+H201      (CDS Item B1 if reporting on Fall 2024 cohort)                                        303
+          B. Number of students in line a who applied for need-
+H202      based financial aid                                                                   221
+          C. Number of students in line b who were determined
+H203      to have financial need                                                                189
+          D. Number of students in line c who were awarded any
+H204      financial aid                                                                         189
+          E. Number of students in line d who were awarded any
+H205      need-based scholarship or grant aid                                                   189
+          F. Number of students in line d who were awarded any
+H206      need-based self-help aid                                                              148
+          G. Number of students in line d who were awarded any
+H207      non-need-based scholarship or grant aid                                                 0
+          H. Number of students in line d whose need was fully
+          met (exclude PLUS loans, unsubsidized loans, and
+H208      private alternative loans)                                                            189
+                                                                   Percentage
+          I. On average, the percentage of need that was met of
+          students who were awarded any need-based aid.
+          Exclude any aid that was awarded in excess of need as
+          well as any resources that were awarded to replace EFC
+          (PLUS loans, unsubsidized loans, and private
+H209      alternative loans)                                                                    100
+                                                                   Average in $
+
+Reed College Common Data Set 2024-25
+
+
+                                                                     Average in $
+          J. The average financial aid package of those in line d.
+          Exclude any resources that were awarded to replace                      $ 59,053
+          EFC (PLUS loans, unsubsidized loans, and private
+H210      alternative loans)
+          K. Average need-based scholarship and grant award of
+                                                                                  $ 55,303
+H211      those in line e
+          L. Average need-based self-help award (excluding
+          PLUS loans, unsubsidized loans, and private                               $ 4,036
+H212      alternative loans) of those in line f
+          M. Average need-based loan (excluding PLUS loans,
+          unsubsidized loans, and private alternative loans) of                     $ 3,457
+H213      those in line f who were awarded a need-based loan
+
+
+
+            Full-time Undergrad (incl. first-year)                   Number
+          A. Number of degree-seeking undergraduate students
+H214      (CDS Item B1 if reporting on Fall 2024 cohort)                                      1312
+          B. Number of students in line a who applied for need-
+H215      based financial aid                                                                  883
+          C. Number of students in line b who were determined
+H216      to have financial need                                                               800
+          D. Number of students in line c who were awarded any
+H217      financial aid                                                                        800
+          E. Number of students in line d who were awarded any
+H218      need-based scholarship or grant aid                                                  800
+          F. Number of students in line d who were awarded any
+H219      need-based self-help aid                                                             637
+          G. Number of students in line d who were awarded any
+H220      non-need-based scholarship or grant aid                                                0
+H221      H. Number of students in line d whose need was fully                                 800
+                                                                     Percentage
+          I. On average, the percentage of need that was met of
+          students who were awarded any need-based aid.
+          Exclude any aid that was awarded in excess of need as
+          well as any resources that were awarded to replace EFC
+          (PLUS loans, unsubsidized loans, and private
+H222      alternative loans)                                                                  100%
+                                                                     Average in $
+
+Reed College Common Data Set 2024-25
+
+
+                                                                     Average in $
+          J. The average financial aid package of those in line d.
+          Exclude any resources that were awarded to replace                      $ 56,255
+          EFC (PLUS loans, unsubsidized loans, and private
+H223      alternative loans)
+          K. Average need-based scholarship and grant award of
+                                                                                  $ 52,382
+H224      those in line e
+          L. Average need-based self-help award (excluding
+          PLUS loans, unsubsidized loans, and private                               $ 4,567
+H225      alternative loans) of those in line f
+          M. Average need-based loan (excluding PLUS loans,
+          unsubsidized loans, and private alternative loans) of                     $ 4,373
+H226      those in line f who were awarded a need-based loan
+
+
+
+            Less Than Full-time Undergrad                            Number
+          A. Number of degree-seeking undergraduate students
+H227      (CDS Item B1 if reporting on Fall 2024 cohort)                                      0
+          B. Number of students in line a who applied for need-
+H228      based financial aid                                                                 0
+          C. Number of students in line b who were determined
+H229      to have financial need                                                              0
+          D. Number of students in line c who were awarded any
+H230      financial aid                                                                       0
+          E. Number of students in line d who were awarded any
+H231      need-based scholarship or grant aid                                                 0
+          F. Number of students in line d who were awarded any
+H232      need-based self-help aid                                                            0
+          G. Number of students in line d who were awarded any
+H233      non-need-based scholarship or grant aid                                             0
+          H. Number of students in line d whose need was fully
+          met (exclude PLUS loans, unsubsidized loans, and
+H234      private alternative loans)                                                          0
+                                                                     Percentage
+          I. On average, the percentage of need that was met of
+          students who were awarded any need-based aid.
+          Exclude any aid that was awarded in excess of need as
+          well as any resources that were awarded to replace EFC
+          (PLUS loans, unsubsidized loans, and private
+H235      alternative loans)
+                                                                     Average in $
+
+Reed College Common Data Set 2024-25
+
+
+                                                                     Average in $
+          J. The average financial aid package of those in line d.
+          Exclude any resources that were awarded to replace
+          EFC (PLUS loans, unsubsidized loans, and private
+H236      alternative loans)
+          K. Average need-based scholarship and grant award of
+H237      those in line e
+          L. Average need-based self-help award (excluding
+          PLUS loans, unsubsidized loans, and private
+H238      alternative loans) of those in line f
+          M. Average need-based loan (excluding PLUS loans,
+          unsubsidized loans, and private alternative loans) of
+H239      those in line f who were awarded a need-based loan
+
+
+
+
+ H2A       Number of Enrolled Students Awarded Non-need-based Scholarships and Grants: List
+           the number of degree-seeking full-time and less-than-full-time undergraduates who had
+           no financial need and who were awarded institutional non-need-based scholarship or
+           grant aid.
+
+           • Numbers should reflect the cohort awarded the dollars reported in H1.
+           • In the chart below, students may be counted in more than one row, and full-time
+
+
+
+           Number of Enrolled Students Awarded Non-
+             need-based Scholarships and Grants
+
+          First-time, Full-time, First-year Students                 Number
+          N. Number of students in line a who had no financial
+          need and who were awarded institutional non-need-
+          based scholarship or grant aid (exclude those who
+H2A01     were awarded athletic awards and tuition benefits)                                       0
+                                                                     Average in $
+          O. Average dollar amount of institutional non-need-
+          based scholarship and grant aid awarded to students
+H2A02     in line n
+                                                                     Number
+          P. Number of students in line a who were awarded an
+          institutional non-need-based athletic scholarship or
+H2A03     grant
+                                                                     Average in $
+          Q. Average dollar amount of institutional non-need-
+          based athletic scholarships and grants awarded to
+H2A04     students in line p
+
+          Full-time Undergrad (Incl. First-year.)                    Number
+
+Reed College Common Data Set 2024-25
+
+
+          Full-time Undergrad (Incl. First-year.)                 Number
+          N. Number of students in line a who had no financial
+          need and who were awarded institutional non-need-
+          based scholarship or grant aid (exclude those who
+H2A05     were awarded athletic awards and tuition benefits)                                          0
+                                                                  Average in $
+          O. Average dollar amount of institutional non-need-
+          based scholarship and grant aid awarded to students
+H2A06     in line n
+                                                                  Number
+          P. Number of students in line a who were awarded an
+          institutional non-need-based athletic scholarship or
+H2A07     grant
+                                                                  Average in $
+          Q. Average dollar amount of institutional non-need-
+          based athletic scholarships and grants awarded to
+H2A08     students in line p
+
+          Less Than Full-time Undergrad                           Number
+          N. Number of students in line a who had no financial
+          need and who were awarded institutional non-need-
+          based scholarship or grant aid (exclude those who
+H2A09     were awarded athletic awards and tuition benefits)                                          0
+                                                                  Average in $
+          O. Average dollar amount of institutional non-need-
+          based scholarship and grant aid awarded to students
+H2A10     in line n
+                                                                  Number
+          P. Number of students in line a who were awarded an
+          institutional non-need-based athletic scholarship or
+H2A11     grant
+                                                                  Average in $
+          Q. Average dollar amount of institutional non-need-
+          based athletic scholarships and grants awarded to
+H2A12     students in line p
+
+
+
+           Note: These are the graduates and loan types to include and exclude in order to fill out
+
+Reed College Common Data Set 2024-25
+
+
+           Note: These are the graduates and loan types to include and exclude in order to fill out
+           CDS H4 and H5.
+           Include:
+           • 2024 undergraduate class: all students who started at your institution as first-time
+           students and received a bachelor's degree between July 1, 2023 and June 30, 2024.
+           • Only loans made to students who borrowed while enrolled at your institution.
+           • Co-signed loans.
+           Exclude
+           • Students who transferred in.
+           • Money borrowed at other institutions.
+           • Parent loans
+           • Students who did not graduate or who graduated with another degree or certificate (but
+
+
+
+
+ H4                                                                Number
+          Provide the number of students in the 2024
+          undergraduate class who started at your institution as
+          first-time students and received a bachelor's degree
+          between July 1, 2023 and June 30, 2024. Exclude
+H401      students who transferred into your institution.                                          291
+
+
+
+ H5        H5. Number and percent of students in class (defined in H4 above) borrowing from
+           federal, non-federal, and any loan sources, and the average (or mean) amount
+           borrowed.
+           • The “Average per-undergraduate-borrower cumulative principal borrowed,” is
+           designed to provide better information about student borrowing from federal and
+           nonfederal (institutional, state, commercial) sources.
+           • The numbers, percentages, and averages for each row should be based only on the
+           loan source specified for the particular row. For example, the federal loans average (row
+           b) should only be the cumulative average of federal loans and the private loans average
+
+Reed College Common Data Set 2024-25
+
+
+                          Source/Type of Loan
+
+          Number in the class (defined in H4 above) who            Number
+          borrowed from the types of loans specified in the
+          first column
+
+          A. Any loan program: Federal Perkins, Federal Stafford
+          Subsidized and Unsubsidized, institutional, state,
+          private loans that your institution is aware of, etc.
+          Include both Federal Direct Student Loans and Federal
+H501      Family Education Loans.                                                 137
+          B. Federal loan programs: Federal Perkins, Federal
+          Stafford Subsidized and Unsubsidized. Include both
+          Federal Direct Student Loans and Federal Family
+H502      Education Loans.                                                        129
+H503      C. Institutional loan programs.                                           6
+H504      D. State loan programs.                                                   0
+H505      E. Private student loans made by a bank or lender.                       22
+
+
+          Percent of the class (defined above) who borrowed        Percent
+          from the types of loans specified in the first column
+
+          A. Any loan program: Federal Perkins, Federal Stafford
+          Subsidized and Unsubsidized, institutional, state,
+          private loans that your institution is aware of, etc.
+          Include both Federal Direct Student Loans and Federal
+H506      Family Education Loans.                                                 47%
+          B. Federal loan programs: Federal Perkins, Federal
+          Stafford Subsidized and Unsubsidized. Include both
+          Federal Direct Student Loans and Federal Family
+H507      Education Loans.                                                        44%
+H508      C. Institutional loan programs.                                          2%
+H509      D. State loan programs.                                                  0%
+H510      E. Private student loans made by a bank or lender.                       8%
+
+
+          Average per-undergraduate-borrower cumulative            Average in $
+
+Reed College Common Data Set 2024-25
+
+
+          Average per-undergraduate-borrower cumulative             Average in $
+          principal borrowed from the types of loans
+          specified in the first column (nearest $1)
+
+
+          A. Any loan program: Federal Perkins, Federal Stafford
+          Subsidized and Unsubsidized, institutional, state,
+          private loans that your institution is aware of, etc.
+          Include both Federal Direct Student Loans and Federal
+H511      Family Education Loans.                                                  $29,615
+          B. Federal loan programs: Federal Perkins, Federal
+          Stafford Subsidized and Unsubsidized. Include both
+          Federal Direct Student Loans and Federal Family
+H512      Education Loans.                                                         $19,768
+H513      C. Institutional loan programs.                                          $17,067
+H514      D. State loan programs.                                                      $0
+H515      E. Private student loans made by a bank or lender.                       $63,849
+
+
+
+
+           Aid to Undergraduate Degree-seeking Nonresidents
+
+
+ H6       Indicate your institution’s policy regarding              Response 'x'
+          institutional scholarship and grant aid for
+
+          Institutional need-based scholarship or grant aid is
+H601      available                                                 x
+          Institutional non-need-based scholarship or grant aid
+H602      is available
+H603      Institutional scholarship or grant aid is not available
+
+                                                                    Number
+          If institutional financial aid is available for
+          undergraduate degree-seeking nonresidents, provide
+          the number of undergraduate degree-seeking
+          nonresidents who were awarded need-based or non-
+H604      need-based aid:                                                              48
+
+                                                                    Average in $
+          Average dollar amount of institutional financial aid
+          awarded to undergraduate degree-seeking
+H605      nonresidents:                                                            $66,151
+
+
+                                                                    Total in $
+
+Reed College Common Data Set 2024-25
+
+
+                                                                      Total in $
+          Total dollar amount of institutional financial aid
+          awarded to undergraduate degree-seeking
+H606      nonresidents:                                                                      $3,175,256
+
+
+
+ H7        Check off all financial aid forms nonresident first-year financial aid applicants must
+
+
+                                                                      Response 'x'
+H7101     Institution’s own financial aid form
+H7102     CSS/Financial Aid PROFILE                                  x
+                                                                         Response Text
+H7103     Other (specify):                                           International Student's Certification of Finances
+
+
+
+           Process for First-Year Students
+
+
+ H8        Select all financial aid forms domestic first-year financial aid applicants must submit:
+
+                                                                      Response 'x'
+H801      FAFSA                                                      x
+H802      Institution's own financial aid form
+H803      CSS PROFILE                                                x
+H804      State aid form
+H805      Noncustodial PROFILE                                       x
+H806      Business/Farm Supplement
+                                                                         Response Text
+H807      Other (specify):
+
+
+
+
+ H9        Indicate filing dates for first-year students:
+
+                                                                      Date
+H901      Priority date for filing required financial aid forms:                                   15-Jan
+H902      Deadline for filing required financial aid forms:                                        15-Jan
+                                                                      Response 'x'
+          No deadline for filing required forms (applications
+H903      processed on a rolling basis)
+
+
+
+ H10       Indicate notification dates for first-year students (answer a or b):
+
+Reed College Common Data Set 2024-25
+
+
+ H10       Indicate notification dates for first-year students (answer a or b):
+
+                                                                      Date
+H1001     a) Students notified on or about (date):                                             1-Apr
+
+
+
+                                                                      Response 'Y' or 'N'
+H1002     b) Students notified on a rolling basis:                   Y
+
+
+                                                                      Date
+H1003     If yes, starting date:                                                               1-Apr
+
+
+
+           Indicate reply dates:
+ H11
+
+                                                                      Date
+H1101     Students must reply by (date):                                                       1-May
+
+                                                                      Number of weeks
+H1102     or within____weeks of notification.                                                     2
+
+
+
+          Types of Aid Available
+          Please check off all types of aid available to undergraduates at your institution:
+
+ H12       Loans
+
+                                                                      Response 'x'
+H1201     Federal Direct Subsidized Stafford Loans                   x
+H1202     Federal Direct Unsubsidized Stafford Loans                 x
+H1203     Federal Direct PLUS Loans                                  x
+H1204     Federal Nursing Loans
+H1205     State Loans
+H1206     College/university loans from institutional funds          x
+                                                                      Response Text
+H1207     Other (specify):
+
+
+
+ H13       Need Based Scholarships and Grants
+
+Reed College Common Data Set 2024-25
+
+
+ H13       Need Based Scholarships and Grants
+
+                                                                    Response 'x'
+H1301     Federal Pell Grants                                      x
+H1302     Federal SEOG                                             x
+H1303     State scholarships/grants                                x
+H1304     Private scholarships                                     x
+          College/university scholarship or grant aid from
+H1305     institutional funds                                      x
+H1306     United Negro College Fund
+H1307     Federal Nursing Scholarship
+                                                                       Response Text
+H1308     Other (specify):
+
+
+
+
+ H14       Select criteria used in awarding institutional aid. Select all that apply.
+
+           Non-Need Based                                           Response 'x'
+H1401     Academics
+H1402     Alumni affiliation
+H1403     Art
+H1404     Athletics
+H1405     Job skills
+H1406     ROTC
+H1407     Leadership
+H1408     Music/drama
+H1409     Religious affiliation
+H1410     State/district residency
+
+           Need Based                                               Response 'x'
+H1411     Academics
+H1412     Alumni affiliation
+H1413     Art
+H1414     Athletics
+H1415     Job skills
+H1416     Leadership
+H1417     Music/drama
+H1418     Religious affiliation
+H1419     State/district residency
+
+Reed College Common Data Set 2024-25
+
+
+                                                                      Response Text
+ H15
+          If your institution has recently implemented any major
+          financial aid policy, program, or initiative to make your
+          institution more affordable to incoming students such
+          as replacing loans with grants, or waiving costs for
+          families below a certain income level please provide
+H1501     details:
+

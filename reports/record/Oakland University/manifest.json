@@ -1,0 +1,794 @@
+{
+  "CDS_2024-2025.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/CDS_2024-2025.pdf",
+    "retrieved": "Tue Dec 22 19:29:46 2026",
+    "md5": "0ca0f26cd79fdbb567bd825366acf25c",
+    "removed": false
+  },
+  "Oakland-University-CDS-2023-24.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/DaC/Oakland-University-CDS-2023-24.pdf",
+    "retrieved": "Tue Dec 22 19:29:47 2026",
+    "md5": "11bcc5f55a7453969a30dd021f2b5a40",
+    "removed": false
+  },
+  "CDS_2022-2023-official.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/DaC/CDS_2022-2023-official.pdf",
+    "retrieved": "Tue Dec 22 19:29:49 2026",
+    "md5": "3acf53531228fb5ba7bb4130d0cc0a68",
+    "removed": false
+  },
+  "CDS_2021-2022-official.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/DaC/CDS_2021-2022-official.pdf",
+    "retrieved": "Tue Dec 22 19:29:50 2026",
+    "md5": "ea69dd9482f5cb685bec95872c87d2b4",
+    "removed": false
+  },
+  "CDS_2020-2021-official.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/DaC/CDS_2020-2021-official.pdf",
+    "retrieved": "Tue Dec 22 19:29:51 2026",
+    "md5": "7126dd9de010f7db8d034df186a53478",
+    "removed": false
+  },
+  "CDS_2019-2020_official.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/DaC/CDS_2019-2020_official.pdf",
+    "retrieved": "Tue Dec 22 19:29:52 2026",
+    "md5": "e0c875f8ed6326fd6c462ba5dd816fa9",
+    "removed": false
+  },
+  "CDS_2018-2019.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/DaC/CDS_2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:29:54 2026",
+    "md5": "93a00280c55369d5fbb5fab4b3750917",
+    "removed": false
+  },
+  "CDS_2017-2018.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/DaC/CDS_2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:29:55 2026",
+    "md5": "3c4c7c642cc5b73496cd9482aa319014",
+    "removed": false
+  },
+  "IPEDSDFR2024_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2024_171571.pdf",
+    "retrieved": "Tue Dec 22 19:29:56 2026",
+    "md5": "72f10cab3c3014277017e79180b6526f",
+    "removed": true
+  },
+  "IPEDSDFR2023.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2023.pdf",
+    "retrieved": "Tue Dec 22 19:29:58 2026",
+    "md5": "69dc2785427cc4d9c8195d1e62ce473e",
+    "removed": true
+  },
+  "IPEDSDFR2022_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2022_171571.pdf",
+    "retrieved": "Tue Dec 22 19:29:59 2026",
+    "md5": "b9f084c9191376dea7ab727722cfa425",
+    "removed": true
+  },
+  "IPEDSDFR2021_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2021_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:00 2026",
+    "md5": "185a0d0d3140d027f557d0a77be74309",
+    "removed": true
+  },
+  "IPEDSDFR2020_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2020_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:01 2026",
+    "md5": "6a17160151b1dbd6bb490dd9f8c15b15",
+    "removed": true
+  },
+  "IPEDSDFR2019_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2019_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:02 2026",
+    "md5": "9a4c9c2b06f1b154ceeba39e72ee1890",
+    "removed": true
+  },
+  "IPEDSDFR2018_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2018_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:03 2026",
+    "md5": "7c5a028ee38205582ef61ff863eb4f32",
+    "removed": true
+  },
+  "IPEDSDFR2017_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2017_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:05 2026",
+    "md5": "9870b2c5bb5d037812675c11517fe655",
+    "removed": true
+  },
+  "IPEDSDFR2016_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2016_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:06 2026",
+    "md5": "a92ae56fff7af796625b490b76231ad7",
+    "removed": true
+  },
+  "IPEDSDFR2015_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2015_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:07 2026",
+    "md5": "241b511d4f0321e129a3fd3577969552",
+    "removed": true
+  },
+  "IPEDSDFR2014_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2014_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:08 2026",
+    "md5": "4727b80a242a199f6e78ff5fd74499f6",
+    "removed": true
+  },
+  "IPEDSDFR2013_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2013_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:09 2026",
+    "md5": "07cbbb89a2db44e6cbbaa97b4b39315e",
+    "removed": true
+  },
+  "IPEDSDFR2012_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2012_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:10 2026",
+    "md5": "7bf0e08763248988c7fea446e3fdf17f",
+    "removed": true
+  },
+  "IPEDSDFR2011_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2011_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:11 2026",
+    "md5": "176639d28d09ab57450b1c57cb15ac99",
+    "removed": true
+  },
+  "IPEDSDFR2010_171571.pdf": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/Publications/IPEDSDFR2010_171571.pdf",
+    "retrieved": "Tue Dec 22 19:30:12 2026",
+    "md5": "5759b2b49650f634e17fd1284a64500b",
+    "removed": true
+  },
+  "cds_1617_a.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_a.xlsx",
+    "retrieved": "Tue Dec 22 19:30:13 2026",
+    "md5": "d7b454d03d395afe1be028aafb44304b",
+    "removed": false
+  },
+  "cds_1617_b.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_b.xlsx",
+    "retrieved": "Tue Dec 22 19:30:14 2026",
+    "md5": "45f36395dac490a999cd2174ef677b7b",
+    "removed": false
+  },
+  "cds_1617_c.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_c.xlsx",
+    "retrieved": "Tue Dec 22 19:30:15 2026",
+    "md5": "b1f760a57df53f0bba444f7a62904885",
+    "removed": true
+  },
+  "cds_1617_d.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_d.xlsx",
+    "retrieved": "Tue Dec 22 19:30:17 2026",
+    "md5": "092a06ffc117bbf04c29b351d0796cd2",
+    "removed": true
+  },
+  "cds_1617_e.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_e.xlsx",
+    "retrieved": "Tue Dec 22 19:30:18 2026",
+    "md5": "a2882876388d0ec74a0ef76b6aedbd22",
+    "removed": true
+  },
+  "cds_1617_f.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_f.xlsx",
+    "retrieved": "Tue Dec 22 19:30:18 2026",
+    "md5": "3de814e42d1f1d4e244629ba9e782a8d",
+    "removed": true
+  },
+  "cds_1617_g.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_g.xlsx",
+    "retrieved": "Tue Dec 22 19:30:19 2026",
+    "md5": "7f70b79c7acb861b894c1afdfc426afb",
+    "removed": false
+  },
+  "cds_1617_h.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_h.xlsx",
+    "retrieved": "Tue Dec 22 19:30:21 2026",
+    "md5": "90b7ff27c03d492d4f1e37907eb56f9d",
+    "removed": false
+  },
+  "cds_1617_i.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_i.xlsx",
+    "retrieved": "Tue Dec 22 19:30:22 2026",
+    "md5": "1c59fdeb6599c66c863f99248ad9f1ed",
+    "removed": true
+  },
+  "cds_1617_j.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_j.xlsx",
+    "retrieved": "Tue Dec 22 19:30:23 2026",
+    "md5": "3c62328490c5093e52e955919a60bb70",
+    "removed": true
+  },
+  "cds_1617_definitions.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1617_definitions.xlsx",
+    "retrieved": "Tue Dec 22 19:30:24 2026",
+    "md5": "c1a7d88941ff3adaccf7ef78ba40feb2",
+    "removed": true
+  },
+  "cds_1516_a.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_a.xlsx",
+    "retrieved": "Tue Dec 22 19:30:25 2026",
+    "md5": "a6c77640b0ef81cfbf8564ee2838fa7d",
+    "removed": false
+  },
+  "cds_1516_b.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_b.xlsx",
+    "retrieved": "Tue Dec 22 19:30:26 2026",
+    "md5": "4be8a7f571ea4548f1e9ce160449434a",
+    "removed": false
+  },
+  "cds_1516_c.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_c.xlsx",
+    "retrieved": "Tue Dec 22 19:30:27 2026",
+    "md5": "00f3fd00c2988ad92e498e8e914e567e",
+    "removed": true
+  },
+  "cds_1516_d.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_d.xlsx",
+    "retrieved": "Tue Dec 22 19:30:29 2026",
+    "md5": "2e3095b6ba8c0bd1bdfe594f3334c255",
+    "removed": true
+  },
+  "cds_1516_e.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_e.xlsx",
+    "retrieved": "Tue Dec 22 19:30:30 2026",
+    "md5": "56d21a303406fb3158890a25430efa6e",
+    "removed": true
+  },
+  "cds_1516_f.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_f.xlsx",
+    "retrieved": "Tue Dec 22 19:30:31 2026",
+    "md5": "2b9f1feb23aedde0ba1aa4319ea2f86f",
+    "removed": true
+  },
+  "cds_1516_g.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_g.xlsx",
+    "retrieved": "Tue Dec 22 19:30:32 2026",
+    "md5": "5ff19304bd63896b5b94bf84151a34b6",
+    "removed": false
+  },
+  "cds_1516_h.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_h.xlsx",
+    "retrieved": "Tue Dec 22 19:30:33 2026",
+    "md5": "ed613f02550954eb1c03614f5b13c996",
+    "removed": false
+  },
+  "cds_1516_i.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_i.xlsx",
+    "retrieved": "Tue Dec 22 19:30:34 2026",
+    "md5": "679030b18e431b9d3854d2cacc8c6332",
+    "removed": true
+  },
+  "cds_1516_j.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1516_j.xlsx",
+    "retrieved": "Tue Dec 22 19:30:36 2026",
+    "md5": "c72639129498e7041e14c332b8ff8eb8",
+    "removed": true
+  },
+  "CDS_2014-2015.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/CDS_2014-2015.xls",
+    "retrieved": "Tue Dec 22 19:30:37 2026",
+    "md5": "beca83ede951788363cba605bbe478ea",
+    "removed": false
+  },
+  "B-Enrollment-and-Persistence.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/B-Enrollment-and-Persistence.xls",
+    "retrieved": "Tue Dec 22 19:30:40 2026",
+    "md5": "7d96fbc3e7cbdd7dfb577f881c1812ed",
+    "removed": false
+  },
+  "C-First-Time.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/C-First-Time.xls",
+    "retrieved": "Tue Dec 22 19:30:43 2026",
+    "md5": "7dfa923b89702f8b5cf4cabb40eff597",
+    "removed": false
+  },
+  "D-Transfer-Admissions.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/D-Transfer-Admissions.xls",
+    "retrieved": "Tue Dec 22 19:30:46 2026",
+    "md5": "de92feb5fecc0247fd4e8a069cb7d533",
+    "removed": false
+  },
+  "E-Academic-Offerings.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/E-Academic-Offerings.xls",
+    "retrieved": "Tue Dec 22 19:30:49 2026",
+    "md5": "59ecbf28cd9e04c28f473c6d7a70d2c8",
+    "removed": false
+  },
+  "Part-F_student-life.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/Part-F_student-life.xlsx",
+    "retrieved": "Tue Dec 22 19:30:52 2026",
+    "md5": "29e4a75028cb717c251473954e252380",
+    "removed": true
+  },
+  "Annual-Expenses-14-15.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/Annual-Expenses-14-15.xlsx",
+    "retrieved": "Tue Dec 22 19:30:53 2026",
+    "md5": "d5f80c93342ca0be092f25909a6650a0",
+    "removed": false
+  },
+  "CDS-Part-H-Fin-Aid.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/CDS-Part-H-Fin-Aid.xlsx",
+    "retrieved": "Tue Dec 22 19:30:54 2026",
+    "md5": "1b7a77ffd6a403e3ffd8ac5bdfd4dfd2",
+    "removed": false
+  },
+  "I-Instructional-Faculty.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/I-Instructional-Faculty.xls",
+    "retrieved": "Tue Dec 22 19:30:55 2026",
+    "md5": "b5ac374f1b12b464a782240ef9046ed9",
+    "removed": false
+  },
+  "J-Degrees-Conferred.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/J-Degrees-Conferred.xls",
+    "retrieved": "Tue Dec 22 19:30:59 2026",
+    "md5": "0b965113f35ec180728f761c5f4f6c87",
+    "removed": false
+  },
+  "CDS-Definitions.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/CDS-Definitions.xls",
+    "retrieved": "Tue Dec 22 19:31:02 2026",
+    "md5": "e18ab4201eeed67a9b2cec09599523dc",
+    "removed": false
+  },
+  "cds_1314_a.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_a.xlsx",
+    "retrieved": "Tue Dec 22 19:31:04 2026",
+    "md5": "48ea2e116f7745544a4159d1947b042d",
+    "removed": false
+  },
+  "cds_1314_b.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_b.xlsx",
+    "retrieved": "Tue Dec 22 19:31:06 2026",
+    "md5": "3e79d34449a1ee3b5ba2f501a1a8bc40",
+    "removed": false
+  },
+  "cds_1314_c.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_c.xlsx",
+    "retrieved": "Tue Dec 22 19:31:07 2026",
+    "md5": "af77d6f70595d4ecd204c490f609d5b7",
+    "removed": true
+  },
+  "cds_1314_d.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_d.xlsx",
+    "retrieved": "Tue Dec 22 19:31:08 2026",
+    "md5": "088d989fa16e6a0fb290ed58258bd7a0",
+    "removed": true
+  },
+  "cds_1314_e.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_e.xlsx",
+    "retrieved": "Tue Dec 22 19:31:09 2026",
+    "md5": "cd40d0feb4badaa82afbb94be6b9bf57",
+    "removed": true
+  },
+  "cds_1314_f.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_f.xlsx",
+    "retrieved": "Tue Dec 22 19:31:10 2026",
+    "md5": "b8d5774b6145c917ee6f0bd2292da48a",
+    "removed": true
+  },
+  "cds_1314_g.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_g.xlsx",
+    "retrieved": "Tue Dec 22 19:31:11 2026",
+    "md5": "1704c3360b47e5fefece9e000349f4d5",
+    "removed": false
+  },
+  "cds_1314_h.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_h.xlsx",
+    "retrieved": "Tue Dec 22 19:31:12 2026",
+    "md5": "80d5ae3ac66850ea64b882a4950f54da",
+    "removed": false
+  },
+  "cds_1314_i.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_i.xlsx",
+    "retrieved": "Tue Dec 22 19:31:13 2026",
+    "md5": "cf00109e33e03bcc68fd23b82a511752",
+    "removed": true
+  },
+  "cds_1314_j.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1314_j.xlsx",
+    "retrieved": "Tue Dec 22 19:31:14 2026",
+    "md5": "d9b701d00d6b25b9616a686918855c26",
+    "removed": true
+  },
+  "CDS_1314Definitions.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/CDS_1314Definitions.xls",
+    "retrieved": "Tue Dec 22 19:31:14 2026",
+    "md5": "e94b21c2940a462d1c4080e608b6bd69",
+    "removed": false
+  },
+  "cds_1213_a.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_a.xlsx",
+    "retrieved": "Tue Dec 22 19:31:17 2026",
+    "md5": "90fbe472eb917155129cec3b2b6722e8",
+    "removed": false
+  },
+  "cds_1213_b.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_b.xlsx",
+    "retrieved": "Tue Dec 22 19:31:17 2026",
+    "md5": "b41e1e606599dc9e86fb500f44d65fdb",
+    "removed": false
+  },
+  "cds_1213_c.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_c.xlsx",
+    "retrieved": "Tue Dec 22 19:31:18 2026",
+    "md5": "662cdee19618ac6b150e08c0b6312069",
+    "removed": true
+  },
+  "cds_1213_d.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_d.xlsx",
+    "retrieved": "Tue Dec 22 19:31:19 2026",
+    "md5": "f597482501f5d12b25f1a25d22c32e03",
+    "removed": true
+  },
+  "cds_1213_e.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_e.xlsx",
+    "retrieved": "Tue Dec 22 19:31:20 2026",
+    "md5": "f161f14680719f4b47ecbd5cbd804fa5",
+    "removed": true
+  },
+  "cds_1213_f.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_f.xlsx",
+    "retrieved": "Tue Dec 22 19:31:21 2026",
+    "md5": "cfe427067a0f6905c80ac10912bf3335",
+    "removed": true
+  },
+  "cds_1213_g.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_g.xlsx",
+    "retrieved": "Tue Dec 22 19:31:22 2026",
+    "md5": "5b85a12610bdaff26f7ea56ba15a4746",
+    "removed": false
+  },
+  "cds_1213_h.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_h.xlsx",
+    "retrieved": "Tue Dec 22 19:31:23 2026",
+    "md5": "cfc6849c3740a7ffae85a417f780e500",
+    "removed": false
+  },
+  "cds_1213_i.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_i.xlsx",
+    "retrieved": "Tue Dec 22 19:31:23 2026",
+    "md5": "9a5bb4d03d45dac9e540d4558c19092d",
+    "removed": true
+  },
+  "cds_1213_j.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_j.xlsx",
+    "retrieved": "Tue Dec 22 19:31:25 2026",
+    "md5": "b161a04e974203d7f216a6e904934767",
+    "removed": true
+  },
+  "cds_1213_definitions.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1213_definitions.xlsx",
+    "retrieved": "Tue Dec 22 19:31:25 2026",
+    "md5": "37d3d221540728ec752d3e33e004d677",
+    "removed": true
+  },
+  "cds_1112_a.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_a.xlsx",
+    "retrieved": "Tue Dec 22 19:31:26 2026",
+    "md5": "3b1ada0a2847af60b44351689f72120c",
+    "removed": false
+  },
+  "cds_1112_b.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_b.xlsx",
+    "retrieved": "Tue Dec 22 19:31:27 2026",
+    "md5": "1ab4f1c2b1e7d9254113ba969fd2f830",
+    "removed": false
+  },
+  "cds_1112_c.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_c.xlsx",
+    "retrieved": "Tue Dec 22 19:31:28 2026",
+    "md5": "9940f8cb8dda03260d287e036eeea5ee",
+    "removed": true
+  },
+  "cds_1112_d.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_d.xlsx",
+    "retrieved": "Tue Dec 22 19:31:29 2026",
+    "md5": "5c9ef2222d2efc86671439b5147997bb",
+    "removed": true
+  },
+  "cds_1112_e.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_e.xlsx",
+    "retrieved": "Tue Dec 22 19:31:30 2026",
+    "md5": "cf556e3d8feb6f64c62b79fab2e78fe1",
+    "removed": true
+  },
+  "cds_1112_f.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_f.xlsx",
+    "retrieved": "Tue Dec 22 19:31:31 2026",
+    "md5": "f1d6313160e31b5963d29ed4d3839b4d",
+    "removed": true
+  },
+  "cds_1112_g.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_g.xlsx",
+    "retrieved": "Tue Dec 22 19:31:32 2026",
+    "md5": "092c03bd37473722bc104b528bba754f",
+    "removed": false
+  },
+  "cds_1112_h.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_h.xlsx",
+    "retrieved": "Tue Dec 22 19:31:33 2026",
+    "md5": "e35e48987907a8fd268117a47fd8b6fc",
+    "removed": false
+  },
+  "cds_1112_i.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_i.xlsx",
+    "retrieved": "Tue Dec 22 19:31:34 2026",
+    "md5": "7d30be898ce4e8118a69c8151c2c8e2c",
+    "removed": true
+  },
+  "cds_1112_j.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_j.xlsx",
+    "retrieved": "Tue Dec 22 19:31:35 2026",
+    "md5": "9d6c34008472cd281f9a75745d3c640a",
+    "removed": true
+  },
+  "cds_1112_definitions.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1112_definitions.xlsx",
+    "retrieved": "Tue Dec 22 19:31:36 2026",
+    "md5": "104c3e566d306a76500925423cdcfe07",
+    "removed": true
+  },
+  "cds_1011_a.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_a.xlsx",
+    "retrieved": "Tue Dec 22 19:31:37 2026",
+    "md5": "56dfef7c4179afacc7b48995eb83b3e7",
+    "removed": false
+  },
+  "cds_1011_b.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_b.xlsx",
+    "retrieved": "Tue Dec 22 19:31:39 2026",
+    "md5": "11aae2e3a374fc9098a2648f7717775c",
+    "removed": false
+  },
+  "cds_1011_c.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_c.xlsx",
+    "retrieved": "Tue Dec 22 19:31:40 2026",
+    "md5": "868d00e0ab483a62cd12b6b035355ee2",
+    "removed": true
+  },
+  "cds_1011_d.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_d.xlsx",
+    "retrieved": "Tue Dec 22 19:31:41 2026",
+    "md5": "71faee515560d029517b327063c6c0e6",
+    "removed": true
+  },
+  "cds_1011_e.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_e.xlsx",
+    "retrieved": "Tue Dec 22 19:31:42 2026",
+    "md5": "5b4a6ec78e747a038f4abe8fd5bfa263",
+    "removed": true
+  },
+  "cds_1011_f.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_f.xlsx",
+    "retrieved": "Tue Dec 22 19:31:43 2026",
+    "md5": "d426d062ddf94a32f0b7f5fd0f147f4d",
+    "removed": true
+  },
+  "cds_1011_g.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_g.xlsx",
+    "retrieved": "Tue Dec 22 19:31:44 2026",
+    "md5": "ca35becc312a07c777b809727b99629f",
+    "removed": false
+  },
+  "cds_1011_h.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_h.xlsx",
+    "retrieved": "Tue Dec 22 19:31:45 2026",
+    "md5": "c33aecf724f0f9d58758e13b15b998b6",
+    "removed": false
+  },
+  "cds_1011_i.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_i.xlsx",
+    "retrieved": "Tue Dec 22 19:31:46 2026",
+    "md5": "5120d13635cd4da2b5c2e7f47038fd67",
+    "removed": true
+  },
+  "cds_1011_j.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_j.xlsx",
+    "retrieved": "Tue Dec 22 19:31:48 2026",
+    "md5": "54c6b7df2ba8316d28512d4b74237c7c",
+    "removed": true
+  },
+  "cds_1011_definitions.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_1011_definitions.xlsx",
+    "retrieved": "Tue Dec 22 19:31:49 2026",
+    "md5": "b644e55d1600d7a052b047cd8cc21bc6",
+    "removed": true
+  },
+  "cds_0910_a.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_a.xlsx",
+    "retrieved": "Tue Dec 22 19:31:50 2026",
+    "md5": "814875b40d966504f9c1218daab280cf",
+    "removed": false
+  },
+  "cds_0910_b.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_b.xlsx",
+    "retrieved": "Tue Dec 22 19:31:51 2026",
+    "md5": "78b26d5e4908c406e65c2e27c18578c1",
+    "removed": false
+  },
+  "cds_0910_c.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_c.xlsx",
+    "retrieved": "Tue Dec 22 19:31:52 2026",
+    "md5": "289165defe7dad32f953a609458f442f",
+    "removed": true
+  },
+  "cds_0910_d.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_d.xlsx",
+    "retrieved": "Tue Dec 22 19:31:53 2026",
+    "md5": "386efff60ee5d43b3963db1d3073afad",
+    "removed": true
+  },
+  "cds_0910_e.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_e.xlsx",
+    "retrieved": "Tue Dec 22 19:31:55 2026",
+    "md5": "b28bb9cc018aa110a4212869335c7582",
+    "removed": true
+  },
+  "cds_0910_f.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_f.xlsx",
+    "retrieved": "Tue Dec 22 19:31:56 2026",
+    "md5": "6775bc9b0713be9a68e29121109692f2",
+    "removed": true
+  },
+  "cds_0910_g.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_g.xlsx",
+    "retrieved": "Tue Dec 22 19:31:57 2026",
+    "md5": "31458e032f299e9aef6176683c724b85",
+    "removed": false
+  },
+  "cds_0910_h.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_h.xlsx",
+    "retrieved": "Tue Dec 22 19:31:58 2026",
+    "md5": "7e42dcdbe0b0f60d95dc3608206abb38",
+    "removed": false
+  },
+  "cds_0910_i.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_i.xlsx",
+    "retrieved": "Tue Dec 22 19:31:59 2026",
+    "md5": "e2130c086e3244a69733b9473ca6acbc",
+    "removed": true
+  },
+  "cds_0910_j.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_j.xlsx",
+    "retrieved": "Tue Dec 22 19:32:00 2026",
+    "md5": "625465e7d24b389995c071be3e9e16b1",
+    "removed": true
+  },
+  "cds_0910_definitions.xlsx": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds_0910_definitions.xlsx",
+    "retrieved": "Tue Dec 22 19:32:01 2026",
+    "md5": "a9b99b38b4d183b512e6f58712ab88ee",
+    "removed": true
+  },
+  "cds0809_a.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_a.xls",
+    "retrieved": "Tue Dec 22 19:32:02 2026",
+    "md5": "8598fa4db858084437a2c964ea50a4c2",
+    "removed": false
+  },
+  "cds0809_b.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_b.xls",
+    "retrieved": "Tue Dec 22 19:32:03 2026",
+    "md5": "908c18cf76640c6c8749d626bfaca927",
+    "removed": false
+  },
+  "cds0809_c.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_c.xls",
+    "retrieved": "Tue Dec 22 19:32:04 2026",
+    "md5": "de8fc0a970df6aceee0c724e5badb46c",
+    "removed": true
+  },
+  "cds0809_d.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_d.xls",
+    "retrieved": "Tue Dec 22 19:32:05 2026",
+    "md5": "f12a8fdac811e55bfb885e19bd1f123a",
+    "removed": true
+  },
+  "cds0809_e.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_e.xls",
+    "retrieved": "Tue Dec 22 19:32:06 2026",
+    "md5": "d47239d887a2345094a4b14a2b813e4c",
+    "removed": true
+  },
+  "cds0809_f.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_f.xls",
+    "retrieved": "Tue Dec 22 19:32:07 2026",
+    "md5": "550617a700ad1880fcde429cbe55f751",
+    "removed": true
+  },
+  "cds0809_g.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_g.xls",
+    "retrieved": "Tue Dec 22 19:32:08 2026",
+    "md5": "b0541053e6a5f52616b486da95b61119",
+    "removed": false
+  },
+  "cds0809_h.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_h.xls",
+    "retrieved": "Tue Dec 22 19:32:09 2026",
+    "md5": "4a75a6b4b2ce638134e13ac7dc03901d",
+    "removed": false
+  },
+  "cds0809_i.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_i.xls",
+    "retrieved": "Tue Dec 22 19:32:10 2026",
+    "md5": "815d31f26d6144ca52f66b5b9cdd1367",
+    "removed": true
+  },
+  "cds0809_j.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_j.xls",
+    "retrieved": "Tue Dec 22 19:32:11 2026",
+    "md5": "a72922eab435a277eeaae889a97f0df8",
+    "removed": true
+  },
+  "cds0809_Definitions.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0809_Definitions.xls",
+    "retrieved": "Tue Dec 22 19:32:12 2026",
+    "md5": "f2af0757d747e0395e40a83d7f997831",
+    "removed": true
+  },
+  "cds0708_a.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_a.xls",
+    "retrieved": "Tue Dec 22 19:32:13 2026",
+    "md5": "f01f84bd6a7a060237242f789168e32d",
+    "removed": false
+  },
+  "cds0708_b.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_b.xls",
+    "retrieved": "Tue Dec 22 19:32:13 2026",
+    "md5": "f77f3f2f0e845863ade54450fd3223e4",
+    "removed": false
+  },
+  "cds0708_c.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_c.xls",
+    "retrieved": "Tue Dec 22 19:32:14 2026",
+    "md5": "609cff78f1c0006a166d6428f2ea14e3",
+    "removed": true
+  },
+  "cds0708_d.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_d.xls",
+    "retrieved": "Tue Dec 22 19:32:15 2026",
+    "md5": "21c45aa9a59194049ce7dd9dbab8b527",
+    "removed": true
+  },
+  "cds0708_e.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_e.xls",
+    "retrieved": "Tue Dec 22 19:32:16 2026",
+    "md5": "b16472b1fdc4a7657e016bfb8095a8a4",
+    "removed": true
+  },
+  "cds0708_f.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_f.xls",
+    "retrieved": "Tue Dec 22 19:32:17 2026",
+    "md5": "678f7695a697bc5e1b00538fe707deaa",
+    "removed": true
+  },
+  "cds0708_g.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_g.xls",
+    "retrieved": "Tue Dec 22 19:32:18 2026",
+    "md5": "5ccb2f39f913831b6f41ac7259c0ad68",
+    "removed": false
+  },
+  "cds0708_h.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_h.xls",
+    "retrieved": "Tue Dec 22 19:32:19 2026",
+    "md5": "aba4c06aca8a18064c2b77cc4fd20332",
+    "removed": false
+  },
+  "cds0708_i.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_i.xls",
+    "retrieved": "Tue Dec 22 19:32:19 2026",
+    "md5": "7bcc7a00dcf3126839ea7ab7ac28321e",
+    "removed": true
+  },
+  "cds0708_j.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_j.xls",
+    "retrieved": "Tue Dec 22 19:32:20 2026",
+    "md5": "d73805eb20a0700fd4b59c1a1b5ce065",
+    "removed": true
+  },
+  "cds0708_Definitions.xls": {
+    "url": "https://www.oakland.edu/media/Oakland/Assets/OIRA/files/CDS/cds0708_Definitions.xls",
+    "retrieved": "Tue Dec 22 19:32:21 2026",
+    "md5": "d4035ac19f7d783981369425b0829c94",
+    "removed": true
+  }
+}

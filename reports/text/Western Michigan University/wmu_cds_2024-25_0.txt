@@ -1,0 +1,1572 @@
+                           Western Michigan University Common Data Set 2024-2025
+
+                                        A. General Information
+A0   Respondent Information (Not for Publication)
+     Name:                                         William M. McQuitty
+     Title:                                        Institutional Research Analyst
+     Office:                                       Office of Institutional Research
+     Mailing Address:                              2002 W Michigan Ave
+         City/State/Zip/Country:                   Kalamazoo MI 49008-5253 USA
+     Phone:                                        (269) 387-4431
+     E-mail Address:                               william.m.mcquitty@wmich.edu
+     Are your responses to the CDS posted for reference on your institution's Web site?          Yes       No
+                                                                                                  X
+     If Yes, please provide the URL of the
+                                                   https://wmich.edu/institutionalresearch/commondataset
+     corresponding Web page:
+
+A0A We invite you to indicate if there are items on the CDS for which you cannot use the requested analytic
+    convention, cannot provide data for the cohort requested, whose methodology is unclear, or about which
+    you have questions or comments in general. This information will not be published but will help the
+    publishers further refine CDS items.
+
+
+
+
+A1   Address Information
+     Please enter general institution information below:
+     Name of College/University:                Western Michigan University
+     Mailing Address:                           1903 W Michigan Ave
+        City/State/Zip/Country:                 Kalamazoo MI 49008-5200 USA
+     Main Institution Phone Number:             (269) 387-1000
+     Main Institution Website:                  wmich.edu
+     Main Institution Email:
+
+     Please enter Admissions Office information below:
+     Admissions Office Mailing Address:       1903 W Michigan Ave
+        City/State/Zip/Country:               Kalamazoo, MI 49008-5211 USA
+     Admissions Phone Number:                 (269) 387-2000
+     Admissions Toll-Free Phone Number:
+     Admissions Website:                      wmich.edu/apply
+     Admissions E-mail Address:
+
+     Is there a separate URL for your school's
+     online application? If yes, please specify:
+
+     If you have a mailing address other than
+     the above to which applications should
+     be sent, please provide:
+
+A2   Source of institutional control (Check only one):
+     Public                                    X
+     Private (nonprofit)
+     Proprietary
+
+
+
+
+                                                   CDS-A
+
+                          Western Michigan University Common Data Set 2024-2025
+A3   Classify your undergraduate institution:
+     Coeducational college                    X
+     Men's college
+     Women's college
+
+A4   Academic year calendar:
+     Semester                                    X
+     Quarter
+     Trimester
+     4-1-4
+     Continuous
+     Differs by program (describe):
+
+     Other (describe):
+
+
+A5   Degrees offered by your institution:
+     Certificate                                   X
+     Diploma
+     Associate
+     Transfer Associate
+     Terminal Associate
+     Bachelor's                                    X
+     Postbachelor's certificate                    X
+     Master's                                      X
+     Post-master's certificate                     X
+     Doctoral degree – Research/scholarship X
+     Doctoral degree – Professional practice       X
+     Doctoral degree – Other
+     Doctoral degree -- other
+A6   Diversity, Equity, and Inclusion
+     If you have a diversity, equity, and inclusion office or department, please provide the URL
+     of the corresponding Web page:
+     https://wmich.edu/diversity
+
+
+
+
+                                                     CDS-A
+
+                           Western Michigan University Common Data Set 2024-2025
+
+                            B. ENROLLMENT AND PERSISTENCE
+B1   Institutional Enrollment - Provide numbers of students for each of the following categories as of the
+     institution's official fall reporting date or as of October 15, 2024. Report students formerly designated as
+     “first professional” in the graduate cells.
+     Dual Enrollment: If your institution enrolls high school students in college courses for credit either within a
+     dual enrollment program or outside of a dual enrollment program, you may report the unduplicated count as
+     part of the full- or part-time “All other undergraduates” section.
+     Study Abroad: Please see: https://nces.ed.gov/ipeds/pdf/Reporting_Study_Abroad_Students.pdf
+     Undergraduate Students:                             Men            Women           Another          Unknown
+     Full-Time                                                                          Gender
+     Degree-seeking, first-time, first-year                  1,103           1,334                  0                0
+     Other first-year, degree-seeking                          352             364                  0                0
+     All other degree-seeking                                3,814           4,030                  0                0
+     Total degree-seeking                                    5,269           5,728                  0                0
+     All others enrolled in credit courses                       9               10                 0                0
+     Total UG Full-Time students                             5,278           5,738                  0                0
+
+     Undergraduate Students:                        Men             Women             Another           Unknown
+     Part-Time                                                                        Gender
+     Degree-seeking, first-time, first-year                  33               14                  0                 0
+     Other first-year, degree-seeking                        76               88                  0                 0
+     All other degree-seeking                               717              670                  0                 0
+     Total degree-seeking                                   826              772                  0                 0
+     All others enrolled in credit courses                  524              722                  0                 0
+     Total UG Part-Time students                          1,350            1,494                  0                 0
+
+
+     Graduate Students: Full-Time                   Men             Women             Another           Unknown
+                                                                                      Gender
+     Degree-seeking, first-time                             97               169                  0                 0
+     All other degree-seeking                              191               516                  0                 0
+     All others enrolled in credit courses                   1                 3                  0                 0
+     Total Graduate Full-Time students                     289               688                  0                 0
+
+     Graduate Students: Part-Time                   Men             Women             Another           Unknown
+                                                                                      Gender
+     Degree-seeking, first-time                             188              264                  0                 0
+     All other degree-seeking                               674            1,113                  0                 0
+     All others enrolled in credit courses                  224              305                  0                 0
+     Total Graduate Part-Time students                    1,086            1,682                  0                 0
+
+
+     Total Students                                 Men             Women             Another           Unknown
+                                                                                      Gender
+     Total Undergraduate students                         6,628            7,232                  0                 0
+     Total Graduate students                              1,375            2,370                  0                 0
+     Total all students                                   8,003            9,602                  0                 0
+
+     Total all undergraduates                           13,860
+     Total all graduates                                 3,745
+     GRAND TOTAL ALL STUDENTS                           17,605
+
+
+
+
+                                                       CDS-B
+
+                            Western Michigan University Common Data Set 2024-2025
+B2   Enrollment by Racial/Ethnic Category - Provide numbers of students for each of the following categories
+     as of the institution's official fall reporting date or as of October 15, 2024. Include international students only
+     in the category "Nonresidents." Report as your institution reports to IPEDS: persons who are Hispanic
+     should be reported only on the Hispanic line, not under any race, and persons who are non-Hispanic multi-
+     racial should be reported only under "Two or more races."
+     Reporting aggregate data: Racial/ethnic designations are requested only for United States citizens,
+     residents, and other eligible non-citizens. Eligible non-citizens include all students who completed high
+     school or a GED equivalency within the United States (including DACA and undocumented students) and
+     who were not on an F-1 non-immigrant student visa at the time of high school graduation.
+     Dual Enrollment: If your institution enrolls high school students in college courses for credit either within a
+     dual enrollment program or outside of a dual enrollment program, you may report the unduplicated count as
+     part of the non-degree-seeking students included in the “Total Undergraduates (both degree & non-degree-
+     seeking)” section.
+                                                                                                             Total
+                                               Degree-Seeking      Degree-Seeking           Total
+                                                                                                        Undergraduate
+                                                 First-Time         Undergraduate      Undergraduate
+                                                                                                         and Graduate
+                                                 First Year           Enrollment      Enrollment (both
+                                                                                                       (both degree and
+                                               Undergraduate      (include first-time degree and non-
+                                                                                                          non-degree-
+                                                 Enrollment           first-year)     degree-seeking)
+                                                                                                           seeking)
+     International (Nonresidents)                            42               514              1,334              1,995
+     Hispanic/Latino                                        227             1,168              1,220              1,462
+     Black or African American                              244             1,033              1,045              1,321
+     White                                                1,712             8,576              8,830             11,047
+     American Indian or Alaska Native                         4                41                 46                 74
+     Asian                                                   76               364                397                563
+     Native Hawaiian or Pacific Islander                      0                 6                  6                  9
+     Two or more races                                      140               602                624                705
+     Race and/or ethnicity unknown                           39               291                358                429
+     TOTAL                                               2,484            12,595             13,860             17,605
+
+     Persistence
+B3   Number of degrees awarded from July 1, 2023 to June 30, 2024
+     Certificate/diploma                                            12
+     Associate degrees                                               -
+     Bachelor's degrees                                          3,113
+     Postbachelor's certificates                                    77
+     Master's degrees                                              870
+     Post-Master's certificates                                      0
+     Doctoral degrees – Research/scholarship                       109
+     Doctoral degrees – Professional practice                       78
+     Doctoral degrees – Other                                        -
+     TOTAL                                                       4,259
+
+
+
+
+                                                        CDS-B
+
+                                Western Michigan University Common Data Set 2024-2025
+
+     B4-21: Graduation Rates
+     The items in this section correspond to data elements collected by the IPEDS Web-based Data Collection
+     System’s Graduation Rate Survey (GRS). For complete instructions and definitions of data elements, see
+     the IPEDS GRS Forms and Instructions for the 2024-25 Survey. https://nces.ed.gov/ipeds/use-the-
+
+     Fall 2018 Cohort (Bachelor's or Equivalent Programs)
+     Please disaggregate the Fall 2018 cohort (formerly CDS B4-B11). Students who received both a Federal
+     Pell Grant and a subsidized Stafford Loan should be reported with "Recipients of a Federal Pell Grant."
+     Row B Allowable Exclusions: Deceased, permanently disabled, armed forces, foreign aid service of the
+     federal government, or official church missions.
+                                                                      Recipients of a   Students who
+                                                                        Subsidized      did not receive
+                                                    Recipients of a                                       Total (sum of 3
+                                                                      Stafford Loan      either a Pell
+                                                     Federal Pell                                         columes to the
+                                                                        who did not       Grant or a
+                                                        Grant                                                   left)
+                                                                       receive a Pell     subsidized
+                                                                           Grant        Stafford Loan
+B4   A- Initital 2018 cohort of first-time, full-
+     time bachelor's (or equivalent) degree                   1,047               742             1,201             2,990
+     seeking undergraduate-students
+B5   B- Of the initial 2018 cohort, how many
+     did not persist and did not graduate for
+     the reasons described above. Report total                    1                 1                 2                 4
+     allowable exclusions
+
+B6   C- Final 2018 cohort, after adjusting for
+                                                              1,046               741             1,199             2,986
+     allowable exclusions
+B7   D - Of the initial 2018 cohort, how many
+     completed the program in four years or                     265               263               420               948
+     less (by Aug. 31, 2021)
+B8   E - Of the initial 2018 cohort, how many
+     completed the program in more than four
+     years but in five years or less (after Aug.                186               162               240               588
+     31, 2021 and by Aug. 31, 2022)
+B9   F - Of the initial 2018 cohort, how many
+     completed the program in more than five
+     years but in six years or less (after Aug.                  85                42                56               183
+     31, 2022 and by Aug. 31, 2023)
+B10 G - Total graduating within six years (sum
+    of lines D, E, and F)
+                                                                536               467               716             1,719
+B11 H - Six-year graduation rate for 2018
+    cohort (G divided by C)                                  51.2%             63.0%             59.7%             57.6%
+
+
+
+
+                                                            CDS-B
+
+                                Western Michigan University Common Data Set 2024-2025
+     Fall 2017 Cohort (Bachelor's or Equivalent Programs)
+     Please disaggregate the Fall 2017 cohort (formerly CDS B4-B11). Students who received both a Federal
+     Pell Grant and a subsidized Stafford Loan should be reported with "Recipients of a Federal Pell Grant."
+     Row B Allowable Exclusions: Deceased, permanently disabled, armed forces, foreign aid service of the
+     federal government, or official church missions.
+                                                                      Recipients of a   Students who
+                                                                        Subsidized      did not receive
+                                                    Recipients of a                                       Total (sum of 3
+                                                                      Stafford Loan      either a Pell
+                                                     Federal Pell                                         columes to the
+                                                                        who did not       Grant or a
+                                                        Grant                                                   left)
+                                                                       receive a Pell     subsidized
+                                                                           Grant        Stafford Loan
+B4   A- Initital 2017 cohort of first-time, full-
+     time bachelor's (or equivalent) degree                   1,235               808             1,095             3,138
+     seeking undergraduate-students
+B5   B- Of the initial 2017 cohort, how many
+     did not persist and did not graduate for
+     the reasons described above. Report total                    1                 4                 0                 5
+     allowable exclusions
+B6   C- Final 2017 cohort, after adjusting for
+                                                              1,234               804             1,095             3,133
+     allowable exclusions
+B7   D - Of the initial 2017 cohort, how many
+     completed the program in four years or                     250               265               393               908
+     less (by Aug. 31, 2020)
+B8   E - Of the initial 2017 cohort, how many
+     completed the program in more than four
+     years but in five years or less (after Aug.                283               181               236               700
+     31, 2020 and by Aug. 31, 2021)
+B9   F - Of the initial 2017 cohort, how many
+     completed the program in more than five
+     years but in six years or less (after Aug.                 102                46                54               202
+     31, 2021 and by Aug. 31, 2022)
+B10 G - Total graduating within six years (sum
+    of lines D, E, and F)
+                                                                635               492               683             1,810
+B11 H - Six-year graduation rate for 2017
+    cohort (G divided by C)                                  51.5%             61.2%             62.4%             57.8%
+
+
+
+B12-B21 For Two-Year Institutions
+
+B22 Retention Rates
+    Report for the cohort of all full-time, first-time bachelor’s (or equivalent) degree-seeking undergraduate
+    students who entered in Fall 2023 (or the preceding summer term). The initial cohort may be adjusted for
+    students who departed for the following reasons: Deceased, permanently disabled, armed forces, foreign
+    aid service of the federal government, or official church missions.
+     For the cohort of all full-time bachelor’s (or equivalent) degree-seeking undergraduate students who
+     entered your institution as first-year students in Fall 2023 (or the preceding summer term), what percentage
+     was enrolled at your institution as of the date your institution calculates its official enrollment in Fall 2024.
+     Total students retained = students from the Fall 2023 cohort who are still enrolled as of Fall 2024 + students
+     from Fall 2023 cohort who completed their bachelor’s program as of Fall 2024. (Students from the Fall 2023
+     cohort still enrolled as of Fall 2024 + Students from Fall 2023 cohort who completed their bachelor’s
+     program as of Fall 2024)/(Adjusted Fall 2023 cohort) *100
+
+     Enter retention rate:                                   81.1%
+
+
+
+                                                            CDS-B
+
+                           Western Michigan University Common Data Set 2024-2025
+
+                          C. FIRST-TIME, FIRST-YEAR ADMISSION
+     C1-2: Applications
+C1   First-time, first-year, students: Provide the number of degree-seeking, first-time, first-year students who
+     applied, were admitted, and enrolled (full- or part-time) in Fall 2024. Include early decision, early action, and
+     students who began studies during summer in this cohort. Applicants should include only those students
+     who fulfilled the requirements for consideration for admission (i.e., who completed actionable applications)
+     and who have been notified of one of the following actions: admission, nonadmission, placement on waiting
+     list, or application withdrawn (by applicant or institution). Admitted applicants should include wait-listed
+     students who were subsequently offered admission. The totals may include students who did not provide
+     gender data, the detail need not sum to the total.
+     Total first-time, first-year
+                                                 Men                Women          Another Gender       Unknown
+     students…
+     who applied                                       9,768              11,932                   0                 1
+     were admitted                                     8,121              10,237                   0                 1
+     enrolled                                          1,136               1,348                   0                 0
+         enrolled full-time                            1,103               1,334                   0                 0
+         enrolled part-time                                33                 14                   0                 0
+
+     If available, Please report based on known physical address at time of application.
+     Total first-time, first-year
+                                             In-State       Out-of-State       International           Unknown
+     students…
+     who applied                                   14,718             6,153               830                       0
+     were admitted                                 12,653             5,439               267                       0
+     enrolled                                       1,968               474                 42                      0
+
+     Total first-time, first-year (degree seeking) applied              21,701
+     Total first-time, first-year (degree seeking) admitted             18,359
+     Total first-time, first-year (degree seeking) enrolled              2,484
+
+     Acceptance Rate (students admitted/students applied)                                  84.6%
+
+C2   First-time, first-year wait-listed students (students who met admission requirements but whose final
+     admission was contingent on space availability)
+                                    Waiting List                                  Yes              No
+     Do you have a policy of placing students on a waiting list?                   X
+     If yes, please answer the questions below for Fall 2024 admissions:
+     Number of qualified applicants offered a place on waiting list
+     Number accepting a place on the waiting list
+     Number of wait-listed students admitted
+     Is your waiting list ranked?                                                                   X
+        If yes, do you release that information to students?
+        Do you release that information to school counselors?
+
+     C3-C5: Admission Requirements
+C3   High school completion requirement for degree-seeking entering students:
+     High school diploma is required and GED is accepted                      X
+     High school diploma is required and GED is not accepted
+     High school diploma or equivalent is not required
+
+C4   Does your institution require or recommend a general college-preparatory program for degree-
+     seeking students?
+     Require
+     Recommend                                              X
+     Neither require nor recommend
+                                                      CDS-C
+
+                          Western Michigan University Common Data Set 2024-2025
+C5   Distribution of high school units required and/or recommended. Specify the distribution of academic
+     high school course units required and/or recommended of all or most degree-seeking students using
+     Carnegie units (one unit equals one year of study or its equivalent).
+                                            Units              Units
+                                           Required        Recommended
+     Total academic units
+     English                                                     4
+     Mathematics                                                 3
+     Science                                                     3
+       Of these, units that must be lab
+     Foreign language                                            2
+     Social studies                                              3
+     History
+     Computer Science
+     Visual/Performing Arts
+     Academic electives
+     Other (specify)
+
+     C6-7: Basis for Selection
+C6   Do you have an open admission policy, under which virtually all           Yes              No
+     secondary school graduates or students with GED equivalency
+     diplomas are admitted without regard to academic record, test scores,                       X
+     or other qualifications?
+      If so, check which applies:
+     Open admission policy as described above for all students
+     Open admission policy as described above for most students
+         but-- selective admission for out-of-state students
+         but-- selective admission to some programs
+     Other (explain)
+
+C7   Relative importance of each of the following academic and nonacademic factors in first-time, first-
+     year, degree-seeking admission decisions.
+                                      Very Important    Important      Considered      Not Considered
+C7   Academic
+     Rigor of secondary school record                            X
+     Class rank                                                                 X
+     Academic GPA                              X
+     Standardized test scores                                                                    X
+     Application Essay                                                          X
+     Recommendation(s)                                                          X
+C7   Nonacademic
+     Interview                                                                                   X
+     Extracurricular activities                                                 X
+     Talent/ability                                                                              X
+     Character/personal qualities                                                                X
+     First generation                                                                            X
+     Alumni/ae relation                                                                          X
+     Geographical residence                                                                      X
+     State residency                                                                             X
+     Religious affiliation/commitment                                                            X
+     Volunteer work                                                             X
+     Work experience                                                            X
+     Level of applicant’s interest                                                               X
+     Legacy Status                                                                               X
+
+
+                                                   CDS-C
+
+                           Western Michigan University Common Data Set 2024-2025
+
+     SAT and ACT Policies
+C8A Entrance Exams                                                                       Yes                 No
+    Does your institution make use of SAT or ACT scores in admission
+    decisions for first-time, first-year, degree-seeking applicants?                                             X
+
+
+     If yes, please enter your institution’s policies for use in admission for students applying for Fall 2026
+                                           Required to be
+                                                                Require for         Consider if
+                 Admission                 considered for                                            Not Considered
+                                                                  Some              Submitted
+                                             admission
+     SAT or ACT                                                                                                  X
+     ACT only
+     SAT only
+
+C8D Does your institution use applicants' test scores for            Yes                 No
+    academic advising?                                                X
+
+C8E Latest date by which SAT or ACT scores must be received for fall-term admission                         N/A
+
+C8F If necessary, use this space to clarify your test policies (e.g., if tests are recommended for some students,
+    or if tests are not required of some students due to differences by academic program, student academic
+    background, or if other examinations may be considered in lieu of the SAT and ACT):
+     ACT/SAT scores will only be used if they benefit a student in the admission process; students will not be
+     penalized because of test scores.
+
+
+C8G Please indicate which tests your institution uses for placement (e.g., state tests):
+    SAT                                      X
+    ACT                                      X
+    AP                                       X
+    CLEP                                     X
+    Institutional Exam                       X
+    State Exam (specify):
+
+
+
+
+     C9-12: First-time, first-year Profile
+     Provide percentages for ALL enrolled, degree-seeking, full-time and part-time, first-time, first-year
+     students enrolled in Fall 2024, including students who began studies during summer, international
+     students/nonresidents, and students admitted under special arrangements.
+
+
+                                                       CDS-C
+
+                          Western Michigan University Common Data Set 2024-2025
+C9   Percent and number of first-time, first-year students enrolled in Fall 2024 who submitted national
+     standardized (SAT/ACT) test scores. Include information for ALL enrolled, degree-seeking, first-time,
+     first-year students who submitted test scores. Do not include partial test scores (e.g., mathematics
+     scores but not critical reading for a category of students) or combine other standardized test results (such
+     as TOEFL) in this item. Do not convert SAT scores to ACT scores and vice versa. If a student submitted
+     multiple sets of scores for a single test, report this information according to how you use the data. For
+     example: If you consider the highest scores from either submission, use the highest combination of scores
+     (e.g., verbal from one submission, math from the other). If you average the scores, use the average to
+     report the scores.
+                                                Percent            Number
+     Submitting SAT scores                             54.0%              1,341
+     Submitting ACT scores                              4.6%                114
+
+     SAT and ACT Assessment              25th Percentile 50th Percentile 75th Percentile             Average
+     SAT Composite                                  980            1100            1200                   1092.4
+     SAT Evidence-Based Reading
+     and Writing                                      500                    560           620              556.7
+     SAT Math                                         470                    530           600              535.5
+     ACT Composite                                     22                     26            29               25.3
+     ACT Math                                          22                     25            28               24.7
+     ACT English                                       20                     24            28               24.5
+     ACT Writing                                        6                      7             8                7.1
+     ACT Science                                       23                     25            28               25.1
+     ACT Reading                                       21                     26            31               26.1
+
+     Percent of first-time, first-year students with scores in each range:
+                                                            Evidence-Based
+     SAT Composite (SAT Sections) SAT Composite Reading and Writing                SAT Math
+     1400-1600 (700-800)                         2.68%               5.52%               3.28%
+     1200-1399 (600-699)                        24.91%              28.41%              22.15%
+     1000-1199 (500-599)                        44.22%              41.46%              44.15%
+     800-999 (400-499)                          24.83%              21.63%              22.89%
+     600-799 (300-399)                           3.28%               2.91%               7.38%
+     400-599 (200-299)                           0.07%               0.07%               0.15%
+     Totals should = 100%                       100.0%              100.0%              100.0%
+     ACT                                 ACT Composite        ACT English          ACT Math       ACT Science
+     30-36                                      18.42%              19.30%              13.16%          19.30%
+     24-29                                      38.60%              29.82%              40.35%          41.23%
+     18-23                                      38.60%              38.60%              32.46%          32.46%
+     12-17                                       4.39%              11.40%              14.04%           6.14%
+     6-11                                        0.00%               0.88%               0.00%           0.88%
+     Below 6                                     0.00%               0.00%               0.00%           0.00%
+     Totals should = 100%                       100.0%              100.0%              100.0%          100.0%
+
+C10 Percent of all degree-seeking, first-time, first-year students who had high school class rank within each of
+    the following ranges (report information for those students from whom you collected high school rank info.).
+    Percent in top tenth of high school graduating class                                   16.8%
+    Percent in top quarter of high school graduating class                                 41.0%
+    Percent in top half of high school graduating class                                    75.9% Top half +
+    Percent in bottom half of high school graduating class                                 24.1% bottom half =
+    Percent in bottom quarter of high school graduating class                               4.3%            100%
+    Percent of total first-time, first-year students who submitted high school class rank:                  64.0%
+
+
+
+
+                                                     CDS-C
+
+                            Western Michigan University Common Data Set 2024-2025
+C11 Percentage of all enrolled, degree-seeking, first-time, first-year students who had high school grade-point
+    averages within each of the following ranges (using 4.0 scale).
+    1. Report information only for those students from whom you collected high school GPA.
+    2. If you are able to report GPA ranges separately for students that also submitted at least one test score
+    versus those who did not submit a test score, please do so in the respective columns. If you are unable to
+    report these data, please report the ranges for all students.
+                                                              % of students      % of students     Percent of all
+    Score Range                                               who submitted       who did not    enrolled students
+                                                                  scores         submit scores
+    Percent who had GPA of 4.0 (or higher)                              21.8%             12.0%             17.7%
+    Percent who had GPA between 3.75 and 3.99                           22.6%             19.7%             21.4%
+    Percent who had GPA between 3.50 and 3.74                           17.3%             16.4%             16.9%
+    Percent who had GPA between 3.25 and 3.49                           13.3%             14.7%             13.9%
+    Percent who had GPA between 3.00 and 3.24                           11.4%             15.8%             13.3%
+    Percent who had GPA between 2.50 and 2.99                           12.5%             18.4%             15.0%
+    Percent who had GPA between 2.0 and 2.49                              1.0%             2.7%              1.7%
+    Percent who had GPA between 1.0 and 1.99                              0.1%             0.3%              0.2%
+    Percent who had GPA below 1.0                                         0.0%             0.0%              0.0%
+    Totals should = 100%                                               100.0%            100.0%            100.0%
+                                                                                25th Percentile   75th Percentile
+    GPA of first-time, first-year students at the 25th and 75th percentile                  3.16              3.91
+
+C12 Average high school GPA of all degree-seeking, first-time, first-year
+    students who submitted GPA:                                                            3.53
+    Percent of total first-time, first-year students who submitted high
+    school GPA:                                                                           96.9%
+
+      C13-20: Admission Policies
+C13 Application Fee                                                  Yes             No
+    Does your institution have an application fee?                    X
+    Amount of application fee:                    $40.00
+                                                               Yes               No
+      Can it be waived for applicants with financial need?      X
+      If you have an application fee and an online application option, please indicate policy for students
+      who apply online:
+      Same fee:                                   X
+      Free:
+      Reduced:
+                                                               Yes               No
+      Can the online application fee be waived for
+                                                                X
+      applicants with financial need?
+
+C14 Application closing date                                         Yes             No
+    Does your institution have an application closing date            X
+    Application closing date (fall):           6/1
+    Priority date:
+
+C15                                                                                 Yes                No
+      Are first-time, first-year students accepted for terms other than the fall?    X
+
+C16 Notification to applicants of admission decision sent (fill in one only)
+    On a rolling basis beginning:           10/1
+    By (date):
+    Other:                           Early February for competitive admission programs
+
+                                                        CDS-C
+
+                           Western Michigan University Common Data Set 2024-2025
+C17 Reply policy for admitted applicants (fill in one only)
+    Must reply by (date):
+    No set date:
+    Must reply by May 1 or within _____ weeks if
+    notified thereafter:
+    Other:                            May 1 for competitive admission programs
+    Housing Deposit
+    Deadline for housing deposit (MM/DD):                      N/A
+    Amount of housing deposit:                                $0.00
+    Refundable if student does not       Yes, in full       Yes, in part       No
+    enroll?                                                                    N/A
+
+C18 Deferred Admission                                                                Yes               No
+    Does your institution allow students to postpone enrollment after
+                                                                                       X
+    admission?
+    If yes, maximum period of postponement:               One year
+
+C19 Early Admission of High School Students                                           Yes               No
+    Does your institution allow high school students to enroll as full-time,
+    first-time, first-year students one year or more before high school                                  X
+    graduation?
+C20 Common Application                    Question removed from CDS.            (Initiated during 2006-2007 cycle)
+
+     C21-22: Early Decision and Early Action Plans
+C21 Early Decision                                                                    Yes               No
+    Does your institution offer an early decision plan (an admission plan
+    that permits students to apply and be notified of an admission decision
+    well in advance of the regular notification date and that asks students                              X
+    to commit to attending if accepted) for first-time, first-year applicants
+    for fall enrollment?
+    If “yes,” please complete the following:
+    First or only early decision plan closing date
+    First or only early decision plan notification date
+    For the Fall 2024 entering class:
+    Number of early decision applications received by your institution
+    Number of applicants admitted under early decision plan
+    Please provide significant details about your early decision plan:
+
+
+C22 Early Action                                                                      Yes               No
+    Do you have a nonbinding early action plan whereby students are
+    notified of an admission decision well in advance of the regular                   X
+    notification date but do not have to commit to attending your college?
+    If “yes,” please complete the following:
+    Early action closing date                                                               12/15
+    Early action notification date
+
+                                                                                      Yes               No
+     Is your early action plan a “restrictive” plan under which you limit
+     students from applying to other early plans?                                                        X
+
+     Please provide the numbers of Early Action applications who applied and were admitted in Fall 2024
+     Applied                                     18,502
+     Admitted                                    16,370
+     Enrolled                                     1,958
+
+                                                       CDS-C
+
+                           Western Michigan University Common Data Set 2024-2025
+
+                                    D. TRANSFER ADMISSION
+     D1-2: Fall Applicants
+D1                                                                     Yes             No
+     Does your institution enroll transfer students?
+                                                                        X
+     (If no, please skip to Section E)
+     If yes, may transfer students earn advanced standing credit
+     by transferring credits earned from course work completed          X
+     at other colleges/universities?
+
+D2   Provide the number of students who applied, were admitted, and enrolled as degree-seeking
+     transfer students in Fall 2024.
+                                               Admitted      Enrolled
+                                  Applicants
+                                              Applicants    Applicants
+     Men                             1,017       780            458
+     Women                           1,041       817            476
+     Another Gender                    0          0              0
+     Total                           2,058      1,597           934
+
+D2.1 Provide the count of transfer students entering your institution at the following levels
+                                    First-       Second-
+                                  semester,     semester,      Sophomore          Junior             Senior
+                                  First-year     first-year
+     Number of Entering Students      61             131            375            263                 50
+     Percent of Entering Students     7%            15%            43%             30%                 6%
+
+D2.2 Provide the count of transfer students entering your institution from the following programs
+                                    2-year        4-year
+                                                                Unknown
+                                  programs      programs
+     Number transferred from         622            240             18
+     Percent transferred from        71%           27%              2%
+
+     D3-11: Application for Admission
+D3   Indicate terms for which transfers may enroll:
+                                        Fall            Winter        Spring        Summer
+                                         X                X             X             X
+
+D4                                                                                     Yes             No
+     Must a transfer applicant have a minimum number of credits completed or
+                                                                                                        X
+     else must apply as an entering first-year student?
+     If yes, what is the minimum number of credits and the unit of measure?
+
+D5   Indicate all items by level of requirement for transfer students to apply for admission:
+                                                      Recommended   Recommended    Required of
+                                   Required of All                                                 Not Required
+                                                          of All       of Some       Some
+     High school transcript                                                             X
+     College transcript(s)               X
+     Essay or personal statement
+                                                                                                        X
+     Interview                                                                                          X
+     Standardized test scores                                                                           X
+     Statement of good standing
+     from prior institution(s)                                                    Guest App only
+
+
+
+                                                       CDS-D
+
+                             Western Michigan University Common Data Set 2024-2025
+D6    If a minimum high school grade point average is
+      required of transfer applicants, specify (on a 4.0 scale):       2.50 estimated
+
+D7    If a minimum college grade point average is required of
+      transfer applicants, specify (on a 4.0 scale):                               2.00
+
+D8    List any other application requirements specific to transfer applicants:
+      Applicants with fewer than 24 semester hours of transferable work completed must also submit a high
+      school transcript or an official GED score.
+
+D9    List application priority, closing, notification, and candidate reply dates for transfer students. If applications
+      are reviewed on a continuous or rolling basis, place a check mark in the “Rolling admission” column.
+                                                                          Notification                        Rolling
+                                       Priority Date Closing Date                         Reply Date
+                                                                             Date                           Admission
+      Fall                                        8/15 first day of class                                         X
+      Winter                                      12/1               1/1                                          X
+      Spring                                      12/1               5/1                                          X
+      Summer                                      12/1             6/15                                           X
+
+D10                                                                          Yes              No
+      Does an open admission policy, if reported, apply to                                    X
+
+D11 Describe additional requirements for transfer admission, if applicable:
+
+
+      D12-17: Transfer Credit Policies
+D12 Report the lowest grade earned for any course that may be "C" letter grade or 2.00 numerical grade on
+    transferred for credit:                                   official transcript
+
+D13                                                                       Number           Unit Type
+      Maximum number of credits or courses that may be
+                                                                           No limit
+      transferred from a two-year institution:
+
+D14                                                                       Number           Unit Type
+      Maximum number of credits or courses that may be
+                                                                           No limit
+      transferred from a four-year institution:
+
+D15 Minimum number of credits that transfers must complete at
+    your institution to earn an associate degree:
+
+D16 Minimum number of credits that transfers must complete at            30 semester
+    your institution to earn a bachelor’s degree:                              hours
+
+D17 Describe other transfer credit policies:
+    For the WMU bachelor's degree, at least 60 hours must be completed at a four-year accredited instutition,
+    including 30 at Western Michigan University.
+
+      D18-22: Military Service Transfer Credit Policies
+D18 Does your institution accept the following military/veteran transfer credits:
+                                                                         Yes                  No
+    American Council on Education (ACE)                                   X
+    College Level Examination Program (CLEP)                              X
+    DANTES Subject Standardized Tests (DSST)                                                   X
+
+
+                                                         CDS-D
+
+                              Western Michigan University Common Data Set 2024-2025
+D19                                                                        Number       Unit Type
+      Maximum number of credits or courses that may be
+      transferred based on military education evaluated by the             No Limit
+      American Council on Education (ACE):
+
+D20                                                                        Number       Unit Type
+      Maximum number of credits or courses that may be transferred
+      based on Department of Defense supported prior learning
+                                                                           No Limit
+      assessments (College Level Examination Program (CLEP) or
+      DANTES Subject Standardized Tests (DSST)):
+
+
+                                                                             Yes           No
+D21
+                                                                              X
+      Are the military/veteran credit transfer policies on your website?
+
+    If yes, please provide the URL where they can be located:
+D21 https://wmich.edu/transfer/credit/military
+
+D22 Describe other military/veteran transfer credit policies unique to your institution:
+    All WMU military/veteran students submitting the DD214 or an official JST will receive a
+    military block of 9 credit hours for basic training, which shall include two credit hours for
+    Area VIII Health and Well-Being of the General Education Program and deems this
+    requirement satisfied. Additional credit hours may be granted for various ACE
+    recommended, faculty approved courses listed on the Joint Services Transcript (JST).
+
+
+
+
+                                                            CDS-D
+
+                           Western Michigan University Common Data Set 2024-2025
+
+                        E. ACADEMIC OFFERINGS AND POLICIES
+
+E1   Special study options: Identify those programs available at your institution. Refer to the glossary for
+     definitions.
+ X   Accelerated program
+     Comprehensive transition and postsecondary program for students with intellectual disabilities
+ X   Cross-registration
+ X   Distance learning
+ X   Double major
+ X   Dual enrollment
+ X   English as a Second Language (ESL)
+     Exchange student program (domestic)
+     External degree program
+ X   Honors Program
+ X   Independent study
+ X   Internships
+     Liberal arts/career combination
+ X   Student-designed major
+ X   Study abroad
+ X   Teacher certification program
+ X   Undergraduate Research
+     Weekend college
+     Other (specify):
+
+
+E2   This question has been removed from the Common Data Set.
+
+E3   Areas in which all or most students are required to complete some course work prior to graduation:
+ X   Arts/fine arts
+     Computer literacy
+ X   English (including composition)
+     Foreign languages
+     History
+ X   Physical Education
+ X   Humanities
+     Intensive Writing
+ X   Mathematics
+     Philosophy
+ X   Sciences (biological or physical)
+ X   Social science
+ X   Other (describe):
+     U.S. Cultures and Non-western Cultures
+
+
+
+
+                                                     CDS-E
+
+                           Western Michigan University Common Data Set 2024-2025
+
+                                            F. STUDENT LIFE
+F1 Percentages of first-time, first-year degree-seeking students and degree-seeking undergraduates
+   enrolled in Fall 2024 who fit the following categories:
+                                                                 First-time, first-year
+                                                                                         Undergraduates
+                                                                       students
+   Percent who are from out of state (exclude international/
+   nonresidents from the numerator and denominator)                               20.9%             17.6%
+   Percent of men who join fraternities
+   Percent of women who join sororities
+   Percent who live in college-owned/operated/affiliated housing                  82.6%             30.0%
+   Percent who live off campus or commute                                         17.4%             70.0%
+   Percent of students age 25 and older                                            1.3%             10.5%
+   Average age of full-time students                                                  18                21
+   Average age of all students (full- and part-time)                                  18                21
+
+
+F2   Activities offered Identify those programs available at your institution.
+ X   Campus Ministries
+ X   Choral groups
+ X   Concert band
+ X   Dance
+ X   Drama/theater
+ X   International Student Organization
+ X   Jazz band
+ X   Literary magazine
+ X   Marching band
+ X   Model UN
+ X   Music ensembles
+ X   Musical theater
+ X   Opera
+ X   Pep band
+ X   Radio station
+ X   Student government
+ X   Student newspaper
+ X   Student-run film society
+ X   Symphony orchestra
+     Television station
+     Yearbook
+
+
+F3 ROTC (program offered in cooperation with Reserve Officers' Training Corps)
+                                                                   At Cooperating    Name of Cooperating
+                                               On Campus
+                                                                      Institution        Institution
+   Army ROTC is offered:                            X
+   Naval ROTC is offered:
+   Naval Marine ROTC is Offered:
+   Air Force ROTC is offered:                                              X           Michigan State U.
+
+
+
+
+                                                       CDS-F
+
+                          Western Michigan University Common Data Set 2024-2025
+F4 Housing: Check all types of college-owned, -operated, or -affiliated housing available for undergraduates at
+   your institution.
+ X Coed dorms
+   Men's dorms
+   Women's dorms
+ X Apartments for married students
+ X Apartments for single students
+ X Special housing for disabled students
+ X Special housing for international students
+   Fraternity/sorority housing
+   Cooperative housing
+ X Theme housing
+   Wellness housing
+ X Living Learning Communities
+ X Other housing options (specify):
+   Learning communities offered: aviation,
+   business, engineering, fine arts, global, health
+   professionals, honors, Spectrum House
+   (LGBTQ+); Bronco Connect a learning
+   community exclusive for housing scholarship
+   recipients
+
+
+
+
+                                                    CDS-F
+
+                            Western Michigan University Common Data Set 2024-2025
+
+                                        G. ANNUAL EXPENSES
+G0 Please provide the URL of your institution’s net price calculator:
+   https://wmich.edu/registrar/calculator
+
+   Provide 2025-2026 academic year costs of attendance for the following categories that are
+   applicable to your institution.
+ X Check here if your institution's 2025-2026 academic year costs of attendance are not available at this time.
+ X Check here if you are providing 2024-25 tuition until 2025-26 costs are available.
+   and provide an approximate date (i.e., month/day/year) when your institution's final 2025-2026 academic
+   year costs of attendance will be available:
+                                      6/29
+
+G1 Undergraduate full-time tuition, required fees, Housing and Food: List the typical tuition, required fees, and
+   Housing and Food for a full-time undergraduate student for the FULL academic year checked in item G0 (30
+   semester or 45 quarter hours for institutions that derive annual tuition by multiplying credit hour cost by
+   number of credits). A full academic year refers to the period of time generally extending from September to
+   June; usually equated to two semesters, two trimesters, three quarters, or the period covered by a four-one-
+   four plan. Housing and Food is defined as double occupancy and 19 meals per week or the maximum meal
+   plan. Required fees include only charges that all full-time students must pay that are not included in tuition
+   (e.g., registration, health, or activity fees.) Do not include optional fees (e.g., parking, laboratory use).
+
+G1                                               First-Year             Undergraduates
+     PRIVATE INSTITUTIONS
+     Tuition:                                        X                        X
+     PUBLIC INSTITUTIONS
+     Tuition: In-district                         $15,126                  $15,126
+     Tuition: In-state (out-of-district):         $15,126                  $15,126
+     Tuition: Out-of-state:                       $18,908                  $18,908
+     Tuition: Non-resident                        $18,908                  $18,908
+     FOR ALL INSTITUTIONS
+     Required Fees                                  $126                     $126
+     Food and Housing (on-campus):                $12,174                  $12,174
+     Housing only (on-campus):                     $6,279                   $6,279
+     Food only (on-campus meal plan):              $5,895                   $5,895
+
+     Comprehensive tuition and Housing and Food fee (if your college cannot provide
+     separate tuition and Housing and Food fees):
+     Other:
+
+G2 Credits Per Term                                                        Minimum              Maximum
+   Number of credits per term a student can take for the stated
+                                                                             12                     15
+   full-time tuition
+
+G3 Tuition and Fee Variance by Year of Study                                 Yes                   No
+   Do tuition and fees vary by year of study (e.g., sophomore,
+                                                                              X
+   junior, senior)?
+
+G4 Variance by Undergraduate Instructional Program                           Yes                   No
+   Do tuition and fees vary by undergraduate instructional
+   program?                                                                   X
+
+     If yes, what percentage of full-time undergraduates pay
+     more than the tuition and fees reported in G1?
+
+                                                     CDS-G
+
+                          Western Michigan University Common Data Set 2024-2025
+G5 Provide the estimated expenses for a typical full-time undergraduate student:
+                                                                      Commuters              Commuters
+                                               Residents
+                                                                   (living at home)      (not living at home)
+   Books and supplies                                   $1,128                  $1,128                   $1,128
+   Housing only                                                                                          $6,279
+   Food only                                                                    $5,895                   $5,895
+   Food and housing total*                                                                              $12,174
+   Transportation                                       $1,050                  $1,050                   $1,050
+   Other expenses                                       $1,647                  $1,647                   $1,647
+   *If your college cannot provide separate Housing and Food figures for commuters not living at home
+
+G6 Undergraduate per-credit-hour charges (tuition only)
+   PRIVATE INSTITUTIONS:                       X
+   PUBLIC INSTITUTIONS:
+       In-district:                        $630.25
+       In-state (out-of-district):         $630.25
+       Out-of-state:                       $787.81
+   International (Non-Resident):           $787.81
+
+
+
+
+                                                    CDS-G
+
+                     Western Michigan University Common Data Set 2024-2025
+
+                                      H. FINANCIAL AID
+
+Please refer to the following financial aid definitions when completing Section H.
+
+Awarded aid: The dollar amounts offered to financial aid applicants.
+Financial aid applicant: Any applicant who submits any one of the institutionally required financial aid
+applications/forms, such as the FAFSA.
+Indebtedness: Aggregate dollar amount borrowed through any loan program (federal, state, subsidized,
+unsubsidized, private, etc.; excluding parent loans) while the student was enrolled at an institution. Student
+loans co-signed by a parent are assumed to be the responsibility of the student and should be included.
+Institutional scholarships and grants: Endowed scholarships, annual gifts and tuition funded grants for
+which the institution determines the recipient.
+Financial need: As determined by your institution using the federal methodology and/or your institution's
+own standards.
+Need-based aid: College-funded or college-administered award from institutional, state, federal, or other
+sources for which a student must have financial need to qualify. This includes both institutional and non-
+institutional student aid (grants, jobs, and loans).
+Need-based scholarship or grant aid: Scholarships and grants from institutional, state, federal, or other
+sources for which a student must have financial need to qualify.
+Need-based self-help aid: Loans and jobs from institutional, state, federal, or other sources for which a
+student must demonstrate financial need to qualify.
+Non-need-based scholarship or grant aid: Scholarships and grants, gifts, or merit-based aid from
+institutional, state, federal, or other sources (including unrestricted funds or gifts and endowment income)
+awarded solely on the basis of academic achievement, merit, or any other non-need-based reason. When
+reporting questions H1 and H2, non-need-based aid that is used to meet need should be counted as need-
+based aid.
+       Note: Suggested order of precedence for counting non-need money as need-based:
+         1. Non-need institutional grants                6. Non-need outside grants
+         2. Non-need tuition waivers                     7. Non-need student loans
+         3. Non-need athletic awards                     8. Non-need parent loans
+         4. Non-need federal grants                      9. Non-need work
+         5. Non-need state grants
+Non-need-based self-help aid: Loans and jobs from institutional, state, or other sources for which a
+student need not demonstrate financial need to qualify.
+Private student loans: A nonfederal loan made by a lender such as a bank, credit union or private lender
+used to pay for up to the annual cost of education, less any financial aid received.
+External scholarships and grants: Scholarships and grants received from outside (private) sources that
+students bring with them (e.g., Kiwanis, National Merit scholarships). The institution may process
+paperwork to receive the dollars, but it has no role in determining the recipient or the dollar amount
+Work study and employment: Federal and state work study aid, and any employment packaged by your
+institution in financial aid awards.
+
+
+
+
+Aid Awarded to Enrolled Undergraduates
+
+                                                CDS-H
+
+                           Western Michigan University Common Data Set 2024-2025
+     Enter total dollar amounts awarded to enrolled full-time and less than full-time degree-seeking
+     undergraduates (using the same cohort reported in CDS Question B1, “total degree-seeking”
+     undergraduates) in the following categories. (Note: If the data being reported are final figures for the
+     2023-2024 academic year (see the next item below), use the 2023-2024 academic year's CDS
+     Question B1 cohort.) Include aid awarded to international students (i.e., those not qualifying for federal
+     aid). Aid that is non-need-based but that was used to meet need should be reported in the need-based aid
+     columns. (For a suggested order of precedence in assigning categories of aid to cover need, see the entry
+     for “non-need-based scholarship or grant aid” on the last page of the definitions section.)
+H1                                                                                  2024-2025       2023-2024
+                                                                                    Estimated           Final
+     Indicate the academic year for which data are reported for items H1,
+                                                                                        X
+     H2, H2A, and H6 below:
+
+     Which needs-analysis methodology does your institution use in awarding institutional aid?
+     Federal methodology (FM)                               X
+     Institutional methodology (IM)
+     Both FM and IM
+
+H1                                                                                                        Non-need-
+                                                                                   Need-based $
+                                                                                   (Include non-need-
+                                                                                                           based $
+                                                                                    based aid used to   (Exclude non-need-
+                                                                                       meet need.)       based aid used to
+                                                                                                           meet need.)
+     Scholarships/Grants
+     Federal                                                                           $23,968,690                    $0
+     State (all states, not only the state in which your institution is located)       $12,481,954               $17,302
+     Institutional: Endowed scholarships, annual gifts and tuition funded
+     grants, awarded by the college, excluding athletic aid and tuition
+     waivers (which are reported below).                                               $37,639,265          $14,310,884
+     Scholarships/grants from external sources (e.g., Kiwanis, National
+     Merit) not awarded by the college                                                  $5,749,560           $4,510,546
+     Total Scholarships/Grants                                                         $79,839,469          $18,838,732
+     Self-Help
+     Student loans from all sources (excluding parent loans)                           $28,438,155          $25,060,432
+     Federal Work-Study                                                                   $482,683
+     State and other (e.g., institutional) work-study/employment (Note:
+     Excludes Federal Work-Study captured above.)
+     Total Self-Help                                                                   $28,920,838          $25,060,432
+     Other
+     Parent Loans                                                                       $4,941,872          $11,117,593
+     Tuition Waivers (Optional. Do not report tuition wavers elsewhere)                   $726,036           $1,522,092
+     Athletic Awards                                                                    $1,517,985           $4,900,365
+
+
+
+
+H2   Number of Enrolled Students Awarded Aid: List the number of degree-seeking full-time and less-than-
+     full-time undergraduates who applied for and were awarded financial aid from any source. Aid that is non-
+     need-based but that was used to meet need should be counted as need-based aid. Numbers should
+     reflect the cohort awarded the dollars reported in H1. Note: In the chart below, students may be counted in
+     more than one row, and full-time freshmen should also be counted as full-time undergraduates.
+
+                                                        CDS-H
+
+                           Western Michigan University Common Data Set 2024-2025
+                                                                First-time      Full-time        Less Than
+                                                                 Full-time   Undergraduate        Full-time
+                                                                Freshmen      (Incl. Fresh.)   Undergraduate
+     a) Number of degree-seeking undergraduate students
+        from the cohort selected in item H1
+                                                                  2,435          10,995            1,585
+     b) Number of students in line a who applied for need-
+                                                                  2,153          8,056             889
+        based financial aid
+     c) Number of students in line b who were determined to
+                                                                  1,423          5,782             723
+        have financial need
+     d) Number of students in line c who were awarded any
+                                                                  1,411          5,699             671
+        financial aid
+     e) Number of students in line d who were awarded any
+                                                                  1,402          5,464             592
+        need-based scholarship or grant aid
+     f) Number of students in line d who were awarded any
+                                                                   650           3,274             439
+        need-based self-help aid
+     g) Number of students in line d who were awarded any
+                                                                   236            516                3
+        non-need-based scholarship or grant aid
+     h) Number of students in line d whose need was fully met
+        (exclude PLUS loans, unsubsidized loans, and private       269            597                5
+        alternative loans)
+     i) On average, the percentage of need that was met of
+        students who were awarded any need-based aid.
+        Exclude any aid that was awarded in excess of need as
+        well as any resources that were awarded to replace       72.9%           63.0%            32.0%
+        EFC (PLUS loans, unsubsidized loans, and private
+        alternative loans)
+     j) The average financial aid package of those in line d.
+        Exclude any resources that were awarded to replace
+        EFC (PLUS loans, unsubsidized loans, and private
+                                                                $17,856         $16,229          $ 8,941
+        alternative loans)
+        Average need-based scholarship and grant award of
+     k)                                                         $15,179         $13,632          $ 7,243
+        those in line e
+     l) Average need-based self-help award (excluding PLUS
+        loans, unsubsidized loans, and private alternative       $6,061         $7,643           $ 8,668
+        loans) of those in line f
+     m) Average need-based loan (excluding PLUS loans,
+        unsubsidized loans, and private alternative loans) of
+        those in line f who were awarded a need-based loan
+                                                                 $3,165         $4,166           $ 3,954
+
+
+
+
+H2A Number of Enrolled Students Awarded Non-need-based Scholarships and Grants: List the number of
+    degree-seeking full-time and less-than-full-time undergraduates who had no financial need and who were
+    awarded institutional non-need-based scholarship or grant aid. Numbers should reflect the cohort awarded
+    the dollars reported in H1. Note: In the chart below, students may be counted in more than one row, and
+    full-time freshmen should also be counted as full-time undergraduates.
+H2A                                                             First-time      Full-time        Less Than
+                                                                 Full-time     Undergrad         Full-time
+                                                                Freshmen      (Incl. Fresh.)    Undergrad
+
+
+
+
+                                                       CDS-H
+
+                           Western Michigan University Common Data Set 2024-2025
+     n) Number of students in line a who had no financial need
+        and who were awarded institutional non-need-based
+        scholarship or grant aid (exclude those who were            861              2,984               84
+        awarded athletic awards and tuition benefits)
+     o) Average dollar amount of institutional non-need-based
+        scholarship and grant aid awarded to students in line n   $3,861            $4,188             $3,273
+
+     p) Number of students in line a who were awarded an
+        institutional non-need-based athletic scholarship or        64                234                 3
+        grant
+     q) Average dollar amount of institutional non-need-based
+        athletic scholarships and grants awarded to students in   $22,235          $20,831             $8,661
+        line p
+
+     Note: These are the graduates and loan types to include and exclude in order to fill out CDS H4 and
+     H5.
+     Include: 2024 undergraduate class: all students
+                                                              Include: Only loans made to students
+     who started at your institution as first- time students                                        Include: Co-
+                                                             who borrowed while enrolled at your
+     and received a bachelor's degree between July 1,                                              signed loans.
+                                                             institution.
+     2023 and June 30, 2024 .
+     Exclude: Students who did not graduate or who            Exclude:            Exclude: Money
+                                                                                                    Exclude: Parent
+     graduated with another degree or certificate (but no Students who           borrowed at other
+                                                                                                   Loans.
+     bachelor's degree).                                     transferred in.     institutions.
+
+
+H4   Provide the number of students in the 2024 undergraduate class who started at your
+     institution as first-time students and received a bachelor's degree between July 1, 2023
+     and June 30, 2024. Exclude students who transferred into your institution                                1,839
+
+     Number and percent of students in class (defined in H4 above) borrowing from federal, non-federal, and
+H5
+     any loan sources, and the average (or mean) amount borrowed.
+                                                                               Percent of the   Average per-
+                                                             Number in the
+                                                                               class (defined undergraduate-
+                                                           class (defined in
+                                                                                above) who        borrower
+                                                            H4 above) who
+                                                                              borrowed from      cumulative
+                                                            borrowed from
+                    Source/Type of Loan                                         the types of       principal
+                                                              the types of
+                                                                              loans specified borrowed from
+                                                            loans specified
+                                                                                 in the first the first column's
+                                                               in the first
+                                                                             column (nearest types (nearest
+                                                                 column
+                                                                                     1%)              $1)
+     a) Any loan program: Federal Perkins, Federal Stafford
+        Subsidized and Unsubsidized, institutional, state,
+        private loans that your institution is aware of, etc.             1,140             62.0%          $39,102
+        Include both Federal Direct Student Loans and Federal
+        Family Education Loans
+     b) Federal loan programs: Federal Perkins, Federal
+        Stafford Subsidized and Unsubsidized. Include both
+        Federal Direct Student Loans and Federal Family                   1,105             60.1%          $24,493
+        Education Loans
+     c) Institutional loan programs                                           -                                  -
+     d) State loan programs                                                   -                                  -
+     e) Private alternative loans made by a bank or lender                  389             21.2%          $45,015
+
+     Aid to Undergraduate Degree-seeking Nonresidents (Note: Report numbers and dollar
+     amounts for the same academic year checked in item H1.)
+
+
+                                                        CDS-H
+
+                          Western Michigan University Common Data Set 2024-2025
+H6   Indicate your institution’s policy regarding institutional scholarship and grant aid for
+     undergraduate degree-seeking nonresidents:
+     Institutional need-based scholarship or grant aid is available
+     Institutional non-need-based scholarship or grant aid is available
+     Institutional scholarship or grant aid is not available                          X
+     If institutional financial aid is available for undergraduate degree-seeking nonresidents
+     Provide the number of undergraduate degree-seeking nonresidents who were awarded
+     need-based or non-need-based aid:
+     Average dollar amount of institutional financial aid awarded to undergraduate degree-
+     seeking nonresidents:
+     Total dollar amount of institutional financial aid awarded to undergraduate degree-
+     seeking nonresidents:
+
+H7   Check off all financial aid forms nonresidents first-year financial aid applicants must submit:
+     Institution’s own financial aid form
+     CSS Profile
+     Other (specify):
+
+     Process for First-Year/Freshman Students
+H8   Check off all financial aid forms domestic first-year (freshman) financial aid applicants must submit:
+     FAFSA                                                                         X
+     Institution's own financial aid form
+     CSS Profile
+     State aid form
+     Business/Farm Supplement
+     Other (specify):
+
+H9   Indicate filing dates for first-year (freshman) students:
+     Priority date for filing required financial aid forms:                       3/1
+     Deadline for filing required financial aid forms:
+     No deadline for filing required forms (applications processed on a rolling    X
+
+H10 Indicate notification dates for first-year (freshman) students (answer a or b):
+    a) Students notified on or about (date):
+                                                                Yes              No
+    b) Students notified on a rolling basis:                     X
+       If yes, starting date:                                  12/10
+
+H11 Indicate reply dates:
+    Students must reply by (date):
+       or within _______ weeks of notification.
+
+     Types of Aid Available Please check off all types of aid available to undergraduates at your institution:
+H12 Loans
+    Federal Direct Subsidized Stafford Loans                                       X
+    Federal Direct Unsubsidized Stafford Loans                                     X
+    Federal Direct PLUS Loans                                                      X
+    Federal Nursing Loans
+    State Loans
+    College/university loans from institutional funds
+    Other (specify): Private alternative loans                                     X
+
+H13 NEED BASED Scholarships and Grants
+    Federal Pell                                                                   X
+
+                                                        CDS-H
+
+                           Western Michigan University Common Data Set 2024-2025
+     Federal SEOG                                                                    X
+     State scholarships/grants                                                       X
+     Private scholarships                                                            X
+     College/university scholarship or grant aid from institutional funds            X
+     United Negro College Fund
+     Federal Nursing Scholarship
+     Other (specify):
+
+H14 Check off criteria used in awarding institutional aid. Check all that apply.
+                                                              Non-Need Based     Need-Based
+     Academics                                                        X              X
+     Alumni affiliation                                               X
+     Art                                                              X
+     Athletics                                                        X
+     Job skills
+     ROTC                                                             X
+     Leadership
+     Music/drama                                                      X
+     Religious affiliation
+     State/district residency                                         X
+
+H15 Affordable Policies
+    If your institution has recently implemented any major financial aid policy, program, or initiative to make
+    your institution more affordable to incoming students such as replacing loans with grants, or waiving costs
+    for families below a certain income level please provide details below:
+
+
+
+
+                                                      CDS-H
+
+                              Western Michigan University Common Data Set 2023-2024
+
+                       I. INSTRUCTIONAL FACULTY AND CLASS SIZE
+I1   Please report the number of instructional faculty members in each category for Fall 2024. Include
+     faculty who are on your institution’s payroll on the census date your institution uses for
+     IPEDS/AAUP.
+     The following definition of full-time instructional faculty is used by the American Association of University Professors
+     (AAUP) in its annual Faculty Compensation Survey (the part time definitions are not used by AAUP). Instructional
+     Faculty is defined as those members of the instructional-research staff whose major regular assignment is instruction,
+     including those with released time for research. Use the chart below to determine inclusions/exclusions:
+                                                                                                           Full-time      Part-time
+     (a) instructional faculty in preclinical and clinical medicine, faculty who are not paid (e.g.,
+     those who donate their services or are in the military), or research-only faculty, post-doctoral     Exclude        Include only if
+                                                                                                                           they teach
+     fellows, or pre-doctoral fellows
+                                                                                                                          one or more
+     (b) administrative officers with titles such as dean of students, librarian, registrar, coach, and                    non-clinical
+     the like, even though they may devote part of their time to classroom instruction and may            Exclude        credit courses
+     have faculty status
+     (c) other administrators/staff who teach one or more non-clinical credit courses even though
+                                                                                                          Exclude        Include
+     they do not have faculty status
+     (d) undergraduate or graduate students who assist in the instruction of courses, but have
+     titles such as teaching assistant, teaching fellow, and the like                                     Exclude        Exclude
+     (e) faculty on sabbatical or leave with pay                                                          Include        Exclude
+     (f) faculty on leave without pay                                                                     Exclude        Exclude
+     (g) replacement faculty for faculty on sabbatical leave or leave with pay                            Exclude        Include
+
+
+I1   Definitions
+     Full-time instructional faculty: Faculty employed on a full-time basis for instruction (including those with released
+     time for research)
+     Part-time instructional faculty: Adjuncts and other instructors being paid solely for part-time classroom instruction.
+     Also includes full-time faculty teaching less than two semesters, three quarters, two trimesters, or two four-month
+     sessions. Employees who are not considered full-time instructional faculty but who teach one or more non-clinical
+     credit courses may be counted as part-time faculty.
+     Minority faculty: Includes faculty who designate themselves as Black, non-Hispanic; American Indian or Alaska
+     Native; Asian, Native Hawaiian or other Pacific Islander, or Hispanic.
+     Doctorate: Includes such degrees as Doctor of Philosophy, Doctor of Education, Doctor of Juridical Science, and
+     Doctor of Public Health in any field such as arts, sciences, education, engineering, business, and public administration.
+     Also includes terminal degrees formerly designated as “first professional,” including dentistry (DDS or DMD), medicine
+     (MD), optometry (OD), osteopathic medicine (DO), pharmacy (DPharm or BPharm), podiatric medicine (DPM),
+     veterinary medicine (DVM), chiropractic (DC or DCM), or law (JD).
+     Terminal degree: The highest degree in a field: example, M. Arch (architecture) and MFA (master of fine arts).
+I1                                                                                           Full-Time Part-Time            Total
+     a)   Total number of instructional faculty                                                     735      457              1,192
+     b)   Total number who are members of minority groups                                           189       52                241
+     c)   Total number who are women                                                                344      294                638
+     d)   Total number who are men                                                                  391      163                554
+     e)   Total number who are international (non-residents)                                          6        5                 11
+     f)   Total number with doctorate, or other terminal degree                                     598      101                699
+     g)   Total number whose highest degree is a master's, but not a terminal
+          master's                                                                                  121          155               276
+     h)   Total number whose highest degree is a bachelor's                                          12           30                42
+     i)   Total number whose highest degree is unknown or other                                       4          171               175
+          Total number in stand-alone graduate/ professional programs in
+     j)
+          which faculty teach virtually only graduate-level students                                  -              -               -
+     z)   Total number whose highest degree is a Doctorate                                          560             90             650
+
+
+
+                                                             CDS-I
+
+                            Western Michigan University Common Data Set 2023-2024
+
+I2   Student to Faculty Ratio
+     Report the Fall 2023 ratio of full-time equivalent students (full-time plus 1/3 part time) to full-time equivalent
+     instructional faculty (full time plus 1/3 part time). In the ratio calculations, exclude both faculty and students
+     in stand-alone graduate or professional programs such as medicine, law, veterinary, dentistry, social work,
+     business, or public health in which faculty teach virtually only graduate-level students. Do not count
+     undergraduate or graduate student teaching assistants as faculty.
+
+     Student to Faculty ratio                                        16 to 1         (Based on      13,864 students
+                                                                                           and         887 faculty).
+I3   Undergraduate Class Size
+     In the table below, please use the following definitions to report information about the size of classes and
+     class sections offered in the Fall 2024 term.
+
+     Class Sections: A class section is an organized course offered for credit, identified by discipline and
+     number, meeting at a stated time or times in a classroom or similar setting, and not a subsection such as a
+     laboratory or discussion session. Undergraduate class sections are defined as any sections in which at least
+     one degree-seeking undergraduate student is enrolled for credit. Exclude distance learning classes and
+     noncredit classes and individual instruction such as dissertation or thesis research, music instruction, or one-
+     to-one readings. Exclude students in independent study, co-operative programs, internships, foreign
+     language taped tutor sessions, practicums, and all students in one-on-one classes. Each class section
+     should be counted only once and should not be duplicated because of course catalog cross-listings.
+
+     Class Subsections: A class subsection includes any subsection of a course, such as laboratory, recitation,
+     and discussion subsections that are supplementary in nature and are scheduled to meet separately from the
+     lecture portion of the course. Undergraduate subsections are defined as any subsections of courses in
+     which degree-seeking undergraduate students enrolled for credit. As above, exclude noncredit classes and
+     individual instruction such as dissertation or thesis research, music instruction, or one-to-one readings. Each
+     class subsection should be counted only once and should not be duplicated because of cross-listings.
+
+     Using the above definitions, please report for each of the following class-size intervals the number of class
+     sections and class subsections offered in Fall 2024. For example, a lecture class with 800 students who met
+     at another time in 40 separate labs with 20 students should be counted once in the “100+” column in the
+     class section column and 40 times under the “20-29” column of the class subsections table.
+
+                             Number of Class Sections with Undergraduates Enrolled
+I3                               Undergraduate Class Size (provide numbers)
+         CLASS              2-9    10-19      20-29     30-39     40-49    50-99                    100+        Total
+        SECTIONS            338     544        529       239       98        82                      34         1,864
+
+       CLASS SUB-           2-9        10-19       20-29         30-39     40-49       50-99        100+        Total
+        SECTIONS            87          108         86            10         1           0            0          292
+
+
+
+
+                                                         CDS-I
+
+                           Western Michigan University Common Data Set 2024-2025
+
+                                    J. DEGREES CONFERRED
+
+J1   Degrees conferred between July 1, 2023 and June 30, 2024
+     For each of the following discipline areas, provide the percentage of diplomas/certificates, associate, and
+     bachelor’s degrees awarded. To determine the percentage, use majors, not headcount (e.g., students with
+     one degree but a double major will be represented twice). Calculate the percentage from your institution’s
+     IPEDS Completions by using the sum of 1st and 2nd majors for each CIP code as the numerator and the
+     sum of the Grand Total by 1st Majors and the Grand Total by 2nd major as the denominator. If you prefer,
+     you can compute the percentages using 1st majors only.
+                                                       Diploma /                              CIP 2020 Categories
+                         Category                                  Associate Bachelor’s
+                                                     Certificates                                   to Include
+     Agriculture                                                                     0.03%              01
+     Natural resources and conservation                                              0.57%              03
+     Architecture                                                                    0.00%              04
+     Area, ethnic, and gender studies                                                0.09%              05
+     Communication/journalism                               8.33%                    2.87%              09
+     Communication technologies                                                             -           10
+     Computer and information sciences                                               1.84%              11
+     Personal and culinary services                                                         -           12
+     Education                                                                       7.01%              13
+     Engineering                                                                     7.83%              14
+     Engineering technologies                                                        1.18%              15
+     Foreign languages, literatures, and linguistics                                 1.18%              16
+     Family and consumer sciences                                                    1.09%              19
+     Law/legal studies                                                               0.45%              22
+     English                                                                         1.51%              23
+     Liberal arts/general studies                                                           -           24
+     Library science                                                                        -           25
+     Biological/life sciences                                                        3.66%              26
+     Mathematics and statistics                                                      0.27%              27
+     Military science and military technologies                                             -         28 & 29
+     Interdisciplinary studies                                                       6.53%              30
+     Parks and recreation                                                            3.20%              31
+     Philosophy and religious studies                                                0.27%              38
+     Theology and religious vocations                                                       -           39
+     Physical sciences                                     33.33%                    0.73%              40
+     Science technologies                                                                   -           41
+     Psychology                                                                      5.08%              42
+     Homeland Security, law enforcement,
+                                                                                     1.81%              43
+     firefighting, and protective services
+     Public administration and social services                                       1.96%              44
+     Social sciences                                                                 2.48%              45
+     Construction trades                                                                    -           46
+     Mechanic and repair technologies                                                       -           47
+     Precision production                                                                   -           48
+     Transportation and materials moving                                             8.04%              49
+     Visual and performing arts                            50.01%                    6.80%              50
+     Health professions and related programs                8.33%                    6.92%              51
+     Business/marketing                                                            26.18%               52
+     History                                                                         0.39%              54
+     Other                                                                                  -
+     TOTAL (should = 100%)                             100.00%       0.00%       100.0%
+
+
+
+                                                     CDS-J
+

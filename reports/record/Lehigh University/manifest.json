@@ -1,0 +1,80 @@
+{
+  "CDS_definitions_2022-2023.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_definitions_2022-2023.pdf",
+    "retrieved": "Tue Dec 22 19:28:06 2026",
+    "md5": "23cda9585512b6518824cf6149ab7e93",
+    "removed": true
+  },
+  "682026_CDS-2025-26_Revised_Published.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/682026_CDS-2025-26_Revised_Published.pdf",
+    "retrieved": "Tue Dec 22 19:28:07 2026",
+    "md5": "bec47c897ad21c25d7dc420506f6b75e",
+    "removed": false
+  },
+  "6.20.2025_CDS-2024-2025_FINAL_REVISED.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/6.20.2025_CDS-2024-2025_FINAL_REVISED.pdf",
+    "retrieved": "Tue Dec 22 19:28:08 2026",
+    "md5": "ce08c711e6f6444a579ff23104bcc1e8",
+    "removed": false
+  },
+  "Final_CDS_2023-2024_Revised_7.12.2024.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/Final_CDS_2023-2024_Revised_7.12.2024.pdf",
+    "retrieved": "Tue Dec 22 19:28:10 2026",
+    "md5": "ab5f146ec977ccec672535901e038a45",
+    "removed": false
+  },
+  "CDS_2022-2023_Revised%203.8.2023.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2022-2023_Revised%203.8.2023.pdf",
+    "retrieved": "Tue Dec 22 19:28:11 2026",
+    "md5": "5baffa53c4e24a32df923c6c663bc2e4",
+    "removed": false
+  },
+  "CDS_2021-2022_Revised_06.01.2022.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2021-2022_Revised_06.01.2022.pdf",
+    "retrieved": "Tue Dec 22 19:28:11 2026",
+    "md5": "5a017ef38aef326497123221a2802fd7",
+    "removed": false
+  },
+  "CDS_2020-2021_Revised_3.29.2022.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2020-2021_Revised_3.29.2022.pdf",
+    "retrieved": "Tue Dec 22 19:28:12 2026",
+    "md5": "a915609160bb149fd880c4d0a1cb3710",
+    "removed": false
+  },
+  "CDS_2019-2020_Revised_3.29.2022.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2019-2020_Revised_3.29.2022.pdf",
+    "retrieved": "Tue Dec 22 19:28:13 2026",
+    "md5": "1de7c670ccf3025b8f3329cb71034d88",
+    "removed": false
+  },
+  "CDS_2018-2019.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2018-2019.pdf",
+    "retrieved": "Tue Dec 22 19:28:14 2026",
+    "md5": "fc1c3710dc610a2a4b70610298ee342f",
+    "removed": false
+  },
+  "CDS_2017-2018.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2017-2018.pdf",
+    "retrieved": "Tue Dec 22 19:28:15 2026",
+    "md5": "97d452aefb950326fac61c82b206d5c1",
+    "removed": false
+  },
+  "CDS_2016-2017.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2016-2017.pdf",
+    "retrieved": "Tue Dec 22 19:28:16 2026",
+    "md5": "fe4bd4a6de40b5722c9ac9b54d80f0aa",
+    "removed": false
+  },
+  "CDS_2015-2016.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2015-2016.pdf",
+    "retrieved": "Tue Dec 22 19:28:17 2026",
+    "md5": "05915ad8f01f4101548dd5a9f11b6713",
+    "removed": false
+  },
+  "CDS_2014-2015.pdf": {
+    "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/CDS_2014-2015.pdf",
+    "retrieved": "Tue Dec 22 19:28:17 2026",
+    "md5": "c5906d9e1fc475344a87ffa46ebd6ece",
+    "removed": false
+  }
+}

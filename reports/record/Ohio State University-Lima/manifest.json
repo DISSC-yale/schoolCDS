@@ -1,0 +1,86 @@
+{
+  "CDS-2025-2026-OSU-Lima-Campus.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2026/03/CDS-2025-2026-OSU-Lima-Campus.pdf",
+    "retrieved": "Tue Dec 22 19:29:57 2026",
+    "md5": "00992e3858ae8e8833c99dc379a9f070",
+    "removed": false
+  },
+  "2024-25.pdf": {
+    "url": "https://irp.osu.edu/media/277#2024-25",
+    "retrieved": "Tue Dec 22 19:29:59 2026",
+    "md5": "085b6e825f0666a38f2f4e7c1455a3dd",
+    "removed": false
+  },
+  "2023-24.pdf": {
+    "url": "https://irp.osu.edu/media/271#2023-24",
+    "retrieved": "Tue Dec 22 19:30:01 2026",
+    "md5": "3aac7013cf942f75b2959853f97390bb",
+    "removed": false
+  },
+  "2022-23.pdf": {
+    "url": "https://irp.osu.edu/media/265#2022-23",
+    "retrieved": "Tue Dec 22 19:30:03 2026",
+    "md5": "8e5b7621f05324f41c9e4835cf0db97e",
+    "removed": false
+  },
+  "2021-22.pdf": {
+    "url": "https://irp.osu.edu/media/221#2021-22",
+    "retrieved": "Tue Dec 22 19:30:04 2026",
+    "md5": "13d64426fdccc226147ece01f5645bc0",
+    "removed": false
+  },
+  "2020-21.pdf": {
+    "url": "https://irp.osu.edu/media/215#2020-21",
+    "retrieved": "Tue Dec 22 19:30:06 2026",
+    "md5": "5b5509ffb83a08ce3f5213bb85b13cc9",
+    "removed": false
+  },
+  "2019-20.pdf": {
+    "url": "https://irp.osu.edu/media/209#2019-20",
+    "retrieved": "Tue Dec 22 19:30:07 2026",
+    "md5": "4d2c61b279ba2bfc7122cc17cf836221",
+    "removed": false
+  },
+  "2018-19.pdf": {
+    "url": "https://irp.osu.edu/media/203#2018-19",
+    "retrieved": "Tue Dec 22 19:30:08 2026",
+    "md5": "48dd4f3bca3e944acd5aac7210d80a19",
+    "removed": false
+  },
+  "2017-18.pdf": {
+    "url": "https://irp.osu.edu/media/198#2017-18",
+    "retrieved": "Tue Dec 22 19:30:09 2026",
+    "md5": "77ac71a538b96d7878db05b6c0324b37",
+    "removed": false
+  },
+  "2016_17.pdf": {
+    "url": "https://irp.osu.edu/media/191#2016%E2%80%9117",
+    "retrieved": "Tue Dec 22 19:30:11 2026",
+    "md5": "0cd76356bb985e1dbdb438210b849730",
+    "removed": false
+  },
+  "2015_16.pdf": {
+    "url": "https://irp.osu.edu/media/185#2015%E2%80%9116",
+    "retrieved": "Tue Dec 22 19:30:13 2026",
+    "md5": "17219295718e6bc49c95adfa75853a59",
+    "removed": false
+  },
+  "2014_15.pdf": {
+    "url": "https://irp.osu.edu/media/180#2014%E2%80%9115",
+    "retrieved": "Tue Dec 22 19:30:14 2026",
+    "md5": "7dfdc10b2a6bd43434b76524d3fc3c18",
+    "removed": false
+  },
+  "IPEDS-2025-Lima.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2026/03/IPEDS-2025-Lima.pdf",
+    "retrieved": "Tue Dec 22 19:30:15 2026",
+    "md5": "67786adf2443345207f1e0f7ccc8234e",
+    "removed": true
+  },
+  "2022-Lima-IPEDS-Report.pdf": {
+    "url": "https://irp.osu.edu/sites/default/files/documents/2023/09/2022-Lima-IPEDS-Report.pdf",
+    "retrieved": "Tue Dec 22 19:30:16 2026",
+    "md5": "9665fe223dcd83e8238f963e7b62faa0",
+    "removed": true
+  }
+}

@@ -113,5 +113,23 @@
     "url": "https://web.uri.edu/ir/wp-content/uploads/sites/276/cds01-02.pdf",
     "retrieved": "Wed Oct  9 07:48:11 2024",
     "md5": "4ae0d9c229e2a18cc8deef99d360c2b3"
+  },
+  "CDS-PDF-2025-2026_fillablePDF.pdf": {
+    "url": "https://web.uri.edu/ir/wp-content/uploads/sites/276/CDS-PDF-2025-2026_fillablePDF.pdf",
+    "retrieved": "Tue Dec 22 18:43:57 2026",
+    "md5": "c774d2beadf1fa3a2d1601d80946ecaf",
+    "removed": false
+  },
+  "CDS-2024-2025-fillable.pdf": {
+    "url": "https://web.uri.edu/ir/wp-content/uploads/sites/276/CDS-2024-2025-fillable.pdf",
+    "retrieved": "Tue Dec 22 18:43:59 2026",
+    "md5": "65156f909b325eafd2c3675be2c90b95",
+    "removed": false
+  },
+  "URI_CDS_2023-2024Final20250211-PTFNumbersUpdated.pdf": {
+    "url": "https://web.uri.edu/ir/wp-content/uploads/sites/276/URI_CDS_2023-2024Final20250211-PTFNumbersUpdated.pdf",
+    "retrieved": "Tue Dec 22 18:44:00 2026",
+    "md5": "5cbd29dc73de5241c8503c15621c8255",
+    "removed": false
   }
 }

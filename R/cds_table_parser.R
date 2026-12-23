@@ -9,7 +9,7 @@ cds_tokenize <- function(lines) {
     regmatches(x, m) <- lapply(regmatches(x, m), function(s) strrep(" ", nchar(s)))
     x
   }
-  lines <- blank("^\\s*(?:CDS[ -]*)?[A-Z]\\d{1,2}[A-Z]?[.:]?(?=\\s|$)", lines)
+  lines <- blank("^\\s*(?:CDS[ -]*)?[A-Z]\\d{1,3}[A-Z]?[.:]?(?=\\s|$)", lines)
   lines <- blank("^\\s*\\d{1,2}\\.(?=\\s+[A-Z])", lines)
   lines <- blank("\\((?:row|line|sum|n ?=|ipeds|cds item)[^)]*\\)?", lines)
   # line number columns may have wrapped
@@ -31,8 +31,13 @@ cds_tokenize <- function(lines) {
   lines <- gsub("-[$]?0-", " 0 ", lines)
   lines <- gsub("([$]\\s?[0-9]{1,3}), ([0-9]{3})(?![0-9])", " \\1,\\2", lines, perl = TRUE)
   lines <- gsub("[*](?=\\s{0,2}[A-Za-z])", ";", lines, perl = TRUE)
+  # spaces are sometimes used in place of commas
+  spaced <- "(?<=\\s{2})([0-9]{1,3}) ([0-9]{3})(?=\\s{2}|\\s*$)"
+  if (sum(lengths(regmatches(lines, gregexpr(spaced, lines, perl = TRUE)))) > 5L) {
+    lines <- gsub(spaced, "\\1,\\2", lines, perl = TRUE)
+  }
   # ranges cannot be a single value, but still take up a column
-  ranges <- gregexpr("(?<![A-Za-z0-9,._-])[$]?\\s?[0-9][0-9,]*\\s?-\\s?[$]?\\s?[0-9][0-9,]{2,}(?![0-9-])", lines, perl = TRUE)
+  ranges <- gregexpr("(?<![A-Za-z0-9,._-])[$]?\\s?[0-9][0-9,]*(?:\\.[0-9]{2})?\\s?(?:-|to(?=[ $]))\\s?[$]?\\s?[0-9][0-9,]{2,}(?:\\.[0-9]{2})?(?![0-9-])", lines, perl = TRUE)
   regmatches(lines, ranges) <- lapply(regmatches(lines, ranges), function(s) sprintf("%-*s", nchar(s), "  varies"))
   # numbers with missing digits
   broken <- gregexpr("(?<=\\s{3})(?:[0-9]{1,2} [0-9]|0[0-9]+)(?=\\s{3}|$)", lines, perl = TRUE)
@@ -312,4 +317,16 @@ cds_table_parser <- function(lines, rows, columns, header_lines = 12L, prefer_lo
       sep = "_"
     )
   ))
+}
+
+# Parses tables that are split into a section for each column, each starting with a header line.
+cds_stacked_parser <- function(lines, rows, sections) {
+  starts <- do.call(rbind, lapply(names(sections), function(name) {
+    line <- grep(sections[[name]], lines, perl = TRUE, ignore.case = TRUE)
+    if (length(line)) data.frame(name = name, line = line)
+  }))
+  starts <- starts[order(starts$line), ]
+  unlist(unname(Map(function(name, start, end) {
+    cds_table_parser(lines[seq(start, end)], rows, structure("^$", names = name))
+  }, starts$name, starts$line, c(starts$line[-1L] - 1L, length(lines)))), FALSE)
 }
